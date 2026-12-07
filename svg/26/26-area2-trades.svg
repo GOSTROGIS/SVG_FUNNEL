@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><radialGradient id="t_area2_gl" cx="0.5" cy="0.42" r="0.72"><stop offset="0" stop-color="#fffdf2"/><stop offset="0.6" stop-color="#fdf3cf"/><stop offset="1" stop-color="#f1e2a3"/></radialGradient><ellipse cx="58" cy="105" rx="18" ry="5" fill="#10131a" opacity="0.18"/><polygon points="54,42 58,44 58,98 54,96" fill="#8d97a5" stroke="#69727e" stroke-width="1"/>
+         <polygon points="58,44 62,46 62,100 58,98" fill="#76808e"/><g stroke="#7c8696" stroke-width="1.1" stroke-linejoin="round">
+        <polygon points="34,35 58,44 58,51 34,42" fill="#b9c1cd"/>
+        <polygon points="58,44 82,35 82,42 58,51" fill="#8d97a5"/>
+        <polygon points="58,26 82,35 58,44 34,35" fill="#cfd6e0"/></g><polygon points="58,30 75,35 58,40 41,35" fill="url(#t_area2_gl)" stroke="#e4d39a" stroke-width="1"/></g></svg>

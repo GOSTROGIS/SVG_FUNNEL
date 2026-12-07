@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><ellipse cx="60" cy="105" rx="22" ry="6" fill="#10131a" opacity="0.18"/><linearGradient id="t_capbank_c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cdd5e0"/><stop offset="0.5" stop-color="#aab3c0"/><stop offset="1" stop-color="#7c8696"/></linearGradient>
+           <rect x="44" y="22" width="32" height="68" rx="6" fill="url(#t_capbank_c)" stroke="#7c8696" stroke-width="1.4"/>
+           <ellipse cx="60" cy="22" rx="16" ry="5" fill="#dfe4ea" stroke="#7c8696" stroke-width="1.1"/>
+           <path d="M52 22 v6 M68 22 v6" stroke="#d98a3d" stroke-width="3" stroke-linecap="round"/>
+           <path d="M48 40 h24 M48 50 h24" stroke="#5f6a78" stroke-width="1.4" opacity=".5"/></g></svg>

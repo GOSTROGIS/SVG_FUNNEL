@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><ellipse cx="60" cy="105" rx="34" ry="6" fill="#10131a" opacity="0.16"/><linearGradient id="t_support_s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdd5e0"/><stop offset="1" stop-color="#8b94a2"/></linearGradient>
+           <path d="M18 40 h84 v10 h-10 v22 h-8 v-22 h-40 v22 h-8 v-22 h-10 Z" fill="url(#t_support_s)" stroke="#7c8696" stroke-width="1.3" stroke-linejoin="round"/>
+           <path d="M22 44 h76" stroke="#fff" stroke-width="1.4" opacity=".4"/></g></svg>

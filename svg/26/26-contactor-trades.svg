@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><ellipse cx="60" cy="105" rx="26" ry="6" fill="#10131a" opacity="0.2"/><linearGradient id="t_contactor_f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f6"/><stop offset="0.5" stop-color="#cdd5e0"/><stop offset="1" stop-color="#a7b0bd"/></linearGradient><linearGradient id="t_contactor_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+      <rect x="30" y="31" width="60" height="60" rx="6" fill="#9aa4b2"/>
+      <rect x="30" y="26" width="60" height="60" rx="6" fill="url(#t_contactor_f)" stroke="#7c8696" stroke-width="1.4"/>
+      <rect x="33" y="29" width="54" height="24" rx="3" fill="url(#t_contactor_g)"/><path d="M40 56 q5 -10 10 0 t10 0 t10 0 t10 0" fill="none" stroke="#7c8696" stroke-width="2"/>
+           <rect x="38" y="34" width="44" height="8" rx="2" fill="#a7b0bd" opacity=".6"/></g></svg>

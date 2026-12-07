@@ -1,0 +1,125 @@
+"""Import finished renders and their product-source records.
+
+    python3 tools/import_renders.py --out /tmp/symbols-pilot/out --specs /tmp/symbols-pilot/src/specs.json \
+        --renderer "Blender 5.3.0 (02f0899d78e3), Cycles CPU, OpenImageDenoise" --run "pilot round 1, 2026-12-07" \
+        [--styles trades layperson] [KEY ...]
+
+For each key it expects, in --out:
+  <key>.png        the 1024 px master. It is NOT copied: the PNG is too big to ship. It is encoded once
+                   to svg/<div>/renders/<key>-still.webp (Pillow, WebP quality 90, method 6) and its
+                   size and sha256 are recorded so the still can be traced to the master.
+  <key>_240.webp   the small still, copied byte for byte to <key>-small.webp
+  <key>_turn.webp  the turntable, copied byte for byte to <key>-turn.webp
+and in --specs the pipeline's record for the key (products, dim_sources). A key without a products list
+with at least one URL, or without dim_sources, is refused: every render must carry its source.
+Pixel sizes, frame counts and frame durations are read from the files, not typed.
+"""
+import argparse
+import json
+import os
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+from common import ROOT, KEY_RE, sha256, file_record, load_catalog, save_catalog, webp_info
+
+STILL_QUALITY, STILL_METHOD = 90, 6
+
+
+def split_sources(dim_sources):
+    """Sort the pipeline's dim_sources lines by what they say about themselves. Nothing is reworded:
+    a line that starts with "read" is read, "measured" is measured, a key naming NOT SOURCED is not sourced,
+    and anything else is kept under other, verbatim."""
+    out = {"read": [], "measured": [], "notSourced": [], "other": []}
+    for what, note in dim_sources.items():
+        n = str(note).strip().lower()
+        if "not sourced" in what.lower():
+            out["notSourced"].append({"what": what, "note": note})
+        elif n.startswith("read"):
+            out["read"].append({"what": what, "note": note})
+        elif n.startswith("measured"):
+            out["measured"].append({"what": what, "note": note})
+        else:
+            out["other"].append({"what": what, "note": note})
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--specs", required=True)
+    ap.add_argument("--renderer", required=True, help="renderer and version, as the pipeline report states it")
+    ap.add_argument("--run", required=True, help="which render run these files came from")
+    ap.add_argument("--styles", nargs="+", default=["trades", "layperson"])
+    ap.add_argument("keys", nargs="*")
+    a = ap.parse_args()
+    from PIL import Image, __version__ as pil_version
+
+    out, specs_path = Path(a.out), Path(a.specs)
+    specs = json.loads(specs_path.read_text(encoding="utf-8"))
+    cat = load_catalog()
+    keys = a.keys or sorted(p.name[:-4] for p in out.glob("*.png") if KEY_RE.match(p.name[:-4]))
+    done = []
+    for key in keys:
+        sym = cat["symbols"].get(key)
+        if not sym:
+            sys.exit("%s: not a symbol of the catalogue" % key)
+        spec = specs.get(key) or {}
+        products = spec.get("products") or []
+        if not products or not any(u.startswith("https://") for p in products for u in p.get("urls", [])):
+            sys.exit("%s: the specs give no product with an https URL, so the render has no source" % key)
+        if not spec.get("dim_sources"):
+            sys.exit("%s: the specs give no dim_sources" % key)
+        png, small, turn = out / (key + ".png"), out / (key + "_240.webp"), out / (key + "_turn.webp")
+        for f in (png, small, turn):
+            if not f.is_file():
+                sys.exit("%s: %s is missing" % (key, f))
+        folder = "svg/%s/renders" % sym["div"]
+        (ROOT / folder).mkdir(parents=True, exist_ok=True)
+
+        master = png.read_bytes()
+        im = Image.open(png)
+        im.load()
+        still_path = "%s/%s-still.webp" % (folder, key)
+        im.save(ROOT / still_path, "WEBP", quality=STILL_QUALITY, method=STILL_METHOD)
+        small_path, turn_path = "%s/%s-small.webp" % (folder, key), "%s/%s-turn.webp" % (folder, key)
+        (ROOT / small_path).write_bytes(small.read_bytes())
+        (ROOT / turn_path).write_bytes(turn.read_bytes())
+
+        def rec(path, **extra):
+            r = file_record(path)
+            info = webp_info((ROOT / path).read_bytes())
+            r.update({"px": [info["width"], info["height"]], "frames": info["frames"]})
+            if info["durations"]:
+                r["frameMs"] = sorted(set(info["durations"]))
+            r.update(extra)
+            return r
+
+        sym["render"] = {
+            "styles": list(a.styles),
+            "still": rec(still_path, madeFrom={"file": png.name, "px": list(im.size), "bytes": len(master),
+                                               "sha256": sha256(master),
+                                               "encoder": "Pillow %s WebP quality %d method %d" % (pil_version, STILL_QUALITY, STILL_METHOD)}),
+            "small": rec(small_path, copiedFrom={"file": small.name, "sha256": sha256(small.read_bytes())}),
+            "turn": rec(turn_path, copiedFrom={"file": turn.name, "sha256": sha256(turn.read_bytes())}),
+            "renderer": a.renderer,
+            "run": a.run,
+            "rig": specs.get("_rig"),
+            "source": {
+                "name": spec.get("name"),
+                "builder": spec.get("builder"),
+                "products": products,
+                "dimSources": spec.get("dim_sources"),
+                "values": split_sources(spec["dim_sources"]),
+                "specsFile": specs_path.name,
+                "specsModified": datetime.fromtimestamp(os.path.getmtime(specs_path), timezone.utc).replace(microsecond=0).isoformat(),
+                "note": "products[].file names a copy kept by the render pipeline, not a file of this repository.",
+            },
+        }
+        done.append(key)
+    save_catalog(cat)
+    print("renders imported: %d (%s)" % (len(done), ", ".join(done)))
+
+
+if __name__ == "__main__":
+    main()

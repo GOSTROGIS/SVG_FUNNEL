@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><ellipse cx="60" cy="105" rx="20" ry="6" fill="#10131a" opacity="0.18"/><g stroke="#b3a98f" stroke-width="1.2" stroke-linejoin="round">
+        <polygon points="43,42.5 60,51 60,95 43,86.5" fill="#e6e0d0"/>
+        <polygon points="60,51 77,42.5 77,86.5 60,95" fill="#d2c9b4"/>
+        <polygon points="60,34 77,42.5 60,51 43,42.5" fill="#f7f3ea"/>
+      </g><rect x="54" y="40" width="12" height="22" rx="5" fill="#fbf8f1" stroke="#bdb39c" stroke-width="1.1" transform="skewY(-26)" transform-origin="60 50"/><text x="60" y="83" text-anchor="middle" font-size="12" font-weight="800" fill="#b3a98f" font-family="Arial,sans-serif" paint-order="stroke" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round">S4</text></g></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><ellipse cx="60" cy="105" rx="42" ry="6" fill="#10131a" opacity="0.16"/><g stroke="#69727e" stroke-width="1.2" stroke-linejoin="round">
+        <polygon points="14,57 60,70 60,90 14,77" fill="#bcc4d0"/>
+        <polygon points="60,70 106,57 106,77 60,90" fill="#9aa4b2"/>
+        <polygon points="60,44 106,57 60,70 14,57" fill="#e7ebf1"/>
+      </g><path d="M71.5 47.25 L25.5 60.25" stroke="#9aa4b2" stroke-width="1.1" opacity=".7"/><path d="M83 50.5 L37 63.5" stroke="#9aa4b2" stroke-width="1.1" opacity=".7"/><path d="M94.5 53.75 L48.5 66.75" stroke="#9aa4b2" stroke-width="1.1" opacity=".7"/></g></svg>

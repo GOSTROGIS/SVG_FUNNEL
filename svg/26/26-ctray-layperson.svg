@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><ellipse cx="60" cy="105" rx="40" ry="6" fill="#10131a" opacity="0.16"/><g stroke="#69727e" stroke-width="1.1" stroke-linejoin="round">
+             <polygon points="16,70 60,92 60,106 16,84" fill="#bcc4d0"/>
+             <polygon points="60,92 104,70 104,84 60,106" fill="#9aa4b2"/>
+             <polygon points="60,48 104,70 60,92 16,70" fill="none"/>
+           </g>
+           <path d="M27 64.5 L71 86.5" stroke="#9aa4b2" stroke-width="2"/><path d="M38 59 L82 81" stroke="#9aa4b2" stroke-width="2"/><path d="M49 53.5 L93 75.5" stroke="#9aa4b2" stroke-width="2"/></g></svg>

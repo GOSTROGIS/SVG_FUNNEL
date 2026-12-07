@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48"><g transform="translate(3 0) scale(0.4)"><ellipse cx="60" cy="105" rx="24" ry="6" fill="#10131a" opacity="0.2"/><linearGradient id="l_sw3_f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f1"/><stop offset="0.5" stop-color="#efe9dc"/><stop offset="1" stop-color="#ddd5c2"/></linearGradient><linearGradient id="l_sw3_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+      <rect x="36" y="21" width="48" height="82" rx="9" fill="#d2c9b4"/>
+      <rect x="36" y="16" width="48" height="82" rx="9" fill="url(#l_sw3_f)" stroke="#bdb39c" stroke-width="1.4"/>
+      <rect x="39" y="19" width="42" height="24" rx="6" fill="url(#l_sw3_g)"/><linearGradient id="l_sw3_t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f1"/><stop offset="1" stop-color="#d8cfb8"/></linearGradient>
+        <rect x="52" y="34" width="16" height="48" rx="7" fill="#d2c9b4"/>
+        <rect x="52" y="30" width="16" height="48" rx="7" fill="url(#l_sw3_t)" stroke="#bdb39c" stroke-width="1.2"/>
+        <rect x="55" y="34" width="10" height="20" rx="4" fill="#fff" opacity=".6"/><text x="60" y="98" text-anchor="middle" font-size="13" font-weight="800" fill="#bdb39c" font-family="Arial">S3</text></g></svg>
