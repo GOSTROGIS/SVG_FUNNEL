@@ -10,6 +10,11 @@ For each key it expects, in --out:
                    size and sha256 are recorded so the still can be traced to the master.
   <key>_240.webp   the small still, copied byte for byte to <key>-small.webp
   <key>_turn.webp  the turntable, copied byte for byte to <key>-turn.webp
+With --layout r2 (the round 2 batch runner in renders/) it expects instead
+  <key>.png, <key>-240.webp, <key>-turn.webp as above, and
+  <key>-hero.png   the 1024 px opaque studio still. Like the master it is NOT copied: it is encoded once to
+                   svg/<div>/renders/<key>-hero.webp (same encoder) and its size and sha256 are recorded.
+--rig names the specs.json key of the studio rig the files were made with (_rig for round 1, _rig2 for round 2).
 and in --specs the pipeline's record for the key (products, dim_sources). A key without a products list
 with at least one URL, or without dim_sources, is refused: every render must carry its source.
 Pixel sizes, frame counts and frame durations are read from the files, not typed.
@@ -51,6 +56,8 @@ def main():
     ap.add_argument("--renderer", required=True, help="renderer and version, as the pipeline report states it")
     ap.add_argument("--run", required=True, help="which render run these files came from")
     ap.add_argument("--styles", nargs="+", default=["trades", "layperson"])
+    ap.add_argument("--layout", choices=["r1", "r2"], default="r1", help="file names of the render run (see above)")
+    ap.add_argument("--rig", default="_rig", help="specs.json key of the studio rig")
     ap.add_argument("keys", nargs="*")
     a = ap.parse_args()
     from PIL import Image, __version__ as pil_version
@@ -70,8 +77,13 @@ def main():
             sys.exit("%s: the specs give no product with an https URL, so the render has no source" % key)
         if not spec.get("dim_sources"):
             sys.exit("%s: the specs give no dim_sources" % key)
-        png, small, turn = out / (key + ".png"), out / (key + "_240.webp"), out / (key + "_turn.webp")
-        for f in (png, small, turn):
+        hero_png = None
+        if a.layout == "r2":
+            png, small, turn = out / (key + ".png"), out / (key + "-240.webp"), out / (key + "-turn.webp")
+            hero_png = out / (key + "-hero.png")
+        else:
+            png, small, turn = out / (key + ".png"), out / (key + "_240.webp"), out / (key + "_turn.webp")
+        for f in (png, small, turn) + ((hero_png,) if hero_png else ()):
             if not f.is_file():
                 sys.exit("%s: %s is missing" % (key, f))
         folder = "svg/%s/renders" % sym["div"]
@@ -102,9 +114,20 @@ def main():
                                                "encoder": "Pillow %s WebP quality %d method %d" % (pil_version, STILL_QUALITY, STILL_METHOD)}),
             "small": rec(small_path, copiedFrom={"file": small.name, "sha256": sha256(small.read_bytes())}),
             "turn": rec(turn_path, copiedFrom={"file": turn.name, "sha256": sha256(turn.read_bytes())}),
+        }
+        if hero_png:
+            hm = hero_png.read_bytes()
+            him = Image.open(hero_png)
+            him.load()
+            hero_path = "%s/%s-hero.webp" % (folder, key)
+            him.save(ROOT / hero_path, "WEBP", quality=STILL_QUALITY, method=STILL_METHOD)
+            sym["render"]["hero"] = rec(hero_path, madeFrom={"file": hero_png.name, "px": list(him.size), "bytes": len(hm),
+                                                         "sha256": sha256(hm),
+                                                         "encoder": "Pillow %s WebP quality %d method %d" % (pil_version, STILL_QUALITY, STILL_METHOD)})
+        sym["render"].update({
             "renderer": a.renderer,
             "run": a.run,
-            "rig": specs.get("_rig"),
+            "rig": specs.get(a.rig),
             "source": {
                 "name": spec.get("name"),
                 "builder": spec.get("builder"),
@@ -115,7 +138,7 @@ def main():
                 "specsModified": datetime.fromtimestamp(os.path.getmtime(specs_path), timezone.utc).replace(microsecond=0).isoformat(),
                 "note": "products[].file names a copy kept by the render pipeline, not a file of this repository.",
             },
-        }
+        })
         done.append(key)
     save_catalog(cat)
     print("renders imported: %d (%s)" % (len(done), ", ".join(done)))

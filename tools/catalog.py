@@ -7,7 +7,7 @@
 check proves:
   * every symbol key is NN-token or an-token, sits in its division's folder, and each division's count holds;
   * every SVG exists, its bytes and sha256 match, and it is framed by svgWrap;
-  * every render file (still, small, turntable) exists, its bytes, sha256, pixel size and frame count match,
+  * every render file (still, small, turntable, and the hero when there is one) exists, its bytes, sha256, pixel size and frame count match,
     and every render has a source record: at least one product with an https URL and its dimSources;
   * every file under svg/ is named by the catalogue, no PNG is in the repository, no file is over the size cap;
   * .nojekyll is present, so GitHub Pages serves the files as they are.
@@ -25,6 +25,7 @@ from common import ROOT, STYLES, KEY_RE, SAFE_PATH, sha256, load_catalog, save_c
 MAX_FILE = 1024 * 1024      # one file; the 1024 px PNG masters are what this keeps out
 SKIP_DIRS = {".git"}
 RENDER_PARTS = ("still", "small", "turn")
+OPTIONAL_PARTS = ("hero",)   # opaque studio still, checked when present
 
 
 def art_records(cat):
@@ -37,7 +38,7 @@ def render_records(cat):
     for key, sym in cat["symbols"].items():
         r = sym.get("render")
         if r:
-            for part in RENDER_PARTS:
+            for part in RENDER_PARTS + OPTIONAL_PARTS:
                 if part in r:
                     yield key, part, r[part]
 
@@ -160,10 +161,11 @@ def check(cat, slipcurve=None):
                 fail("%s render: a render may stand for trades or layperson, not %r" % (key, style))
         if not r.get("styles"):
             fail("%s render: names no style" % key)
-        for part in RENDER_PARTS:
+        for part in RENDER_PARTS + OPTIONAL_PARTS:
             rec = r.get(part)
             if not rec:
-                fail("%s render: no %s" % (key, part))
+                if part in RENDER_PARTS:
+                    fail("%s render: no %s" % (key, part))
                 continue
             data = check_file(key, part, rec, folder)
             if data is None:

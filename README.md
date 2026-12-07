@@ -19,6 +19,8 @@ fallback when it cannot.
   the shared annotation set. Names are lowercase kebab-case, as above.
 - `svg/<division>/renders/<key>-still.webp`, `-small.webp`, `-turn.webp`: photoreal renders of a real
   product (1024 px still, 240 px still, 24-frame turntable). Only symbols that have one.
+- `svg/<division>/renders/<key>-hero.webp`: the same product as an opaque 1024 px studio still on a dark
+  sweep (round 2 renders on). Optional: a render without it is still complete.
 - `catalog.json`: one record per symbol with every file's path, size and sha256, and for each render
   its product-source record. SlipCurve reads this file.
 - `tools/`: the import, build and check scripts. Python 3, Pillow for render imports, Node for the
@@ -81,6 +83,11 @@ python3 tools/import_renders.py --out <folder> --specs <folder>/specs.json \
 
 The PNG master is never copied: it is encoded once to the still WebP (quality 90) and its size and
 sha256 are recorded. A key must already be a symbol in the catalogue.
+
+Round 2 renders come from the batch runner, which names its files `<key>.png`, `<key>-240.webp`,
+`<key>-turn.webp` and `<key>-hero.png`. Import them with `--layout r2 --rig _rig2`. The hero PNG is
+encoded once to `<key>-hero.webp` the same way as the still, and the catalogue records it under
+`render.hero` with its master's size and sha256. Records made before the hero existed stay valid.
 
 Add a symbol: add it to SlipCurve's kit and regenerate its packs (`node tools/symbolgen.mjs` there),
 then re-import here with `python3 tools/import_slipcurve_art.py ../slipcurve`. The import keeps every
