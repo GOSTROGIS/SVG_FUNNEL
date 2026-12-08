@@ -7573,5 +7573,137 @@
    "conflict": "the drawn front body top sits 7 px (0.10 in) below the 10.54 extension line and the 7.15 right extension line stops 10 px short of the drawn body; the printed 7.15 and 10.54 are used, positions measured from the body edges",
    "NOT SOURCED": "groove depth (0.03 in) and window recess depth (0.03 in) not shown, bottom cable tabs, side cover flap, PANDUIT lettering, keyhole slots on the back and the Mini-Com panel inside not modelled, edge radius, black colour value (JZ palette ink). Alternatives: CPB6BL 6 port, CPB24BL and CPB48BL 19 in panel boxes, Leviton 49225-24E low profile zone enclosure"
   }
+ },
+ "27-wap": {
+  "builder": "d3233_site",
+  "name": "Indoor Wi-Fi 6 access point, ceiling mount, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 7.49,
+    "d": 1.88,
+    "h": 6.93
+   },
+   "envelope_text": "7.49 W x 1.88 D x 6.93 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "RUCKUS (CommScope)",
+    "cat": "R550 (901-R550)",
+    "desc": "Indoor 802.11ax dual band 2x2:2 access point, 2 x 1 GbE, PoE, plenum rated, wall, ceiling or desk mount",
+    "urls": [
+     "https://webresources.ruckuswireless.com/datasheets/r550/ds-ruckus-r550.pdf"
+    ],
+    "file": "specs/ruckus_R550_datasheet_2022-11.pdf",
+    "note": "RUCKUS R550 data sheet (2022-11-22), from the maker's web resources site, checked to be a PDF (6 pages). Shown face-on as the library shows ceiling devices"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       7.49,
+       1.88,
+       6.93
+      ],
+      "loc": [
+       0.0,
+       -0.94,
+       3.465
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.056
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet Physical characteristics: Physical Size 17.60 cm (L), 19.02 cm (W), 4.78 cm (H), 6.93 in (L) x 7.49 in (W) x 1.88 in (H)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 7.49 W x 1.88 D x 6.93 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.056 in. (rendering choice), not modelled: rounded housing, LEDs, ports and bracket. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "27-poesw": {
+  "builder": "d3233_site",
+  "name": "24-port PoE+ access switch, 1U, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 17.5,
+    "d": 11.3,
+    "h": 1.73
+   },
+   "envelope_text": "17.5 W x 11.3 D x 1.73 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Cisco",
+    "cat": "Catalyst C9200L-24P-4G",
+    "desc": "Catalyst 9200L 24 port full PoE+ switch, 4 x 1G fixed uplinks, 1 RU rack mount",
+    "urls": [
+     "https://pimcontent1.ingrammicro.com/pe/assets/media/brochure/000000000004521762_4521764.pdf"
+    ],
+    "file": "specs/cisco_catalyst_9200_series_datasheet_2022-10_ingram_copy.pdf",
+    "note": "Cisco Catalyst 9200 Series data sheet (2022-10), Ingram Micro copy of the maker document (cisco.com PDF https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9200-series-switches/nb-06-cat9200-ser-data-sheet-cte-en.pdf returned an HTML page to scripts, its current table gives the same chassis dimensions), checked to be a PDF (48 pages). Chassis only, front toward the camera"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       17.5,
+       11.3,
+       1.73
+      ],
+      "loc": [
+       0.0,
+       -5.65,
+       0.865
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.052
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet p23 Table 12 Model dimensions: C9200L-24P-4G chassis 1.73 x 17.5 x 11.3 in. (4.4 x 44.5 x 28.8 cm) H x W x D, chassis plus FEP and fan 1.73 x 17.5 x 12.9 in. (chassis used)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 17.5 W x 11.3 D x 1.73 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.052 in. (rendering choice), not modelled: ports, LEDs, rack ears, power supply and fan protrusion (FEP and fan add 1.6 in. depth). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
  }
 }

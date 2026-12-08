@@ -15107,5 +15107,1186 @@
    "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 48 W x 25 D x 29 H in.. front toward the camera (-Y), back face on y 0, up +Z",
    "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: sloped roof, louvres, base and lid seams. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
   }
+ },
+ "26-gndrod": {
+  "builder": "d3233_site",
+  "name": "Copper-bonded ground rod, 5/8 in. x 8 ft, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 0.56,
+    "len": 96.0
+   },
+   "envelope_text": "0.56 dia x 96.0 in. (axis z)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "nVent ERICO",
+    "cat": "615880",
+    "desc": "Copper-bonded ground rod, pointed, 5/8 in. nominal (0.56 in. actual) x 8 ft, 10 mil plating, UL 467",
+    "urls": [
+     "https://cdn-storage-product-mdm-dam-prod-eastus-01.azureedge.net/pdf/D12000153762336.pdf"
+    ],
+    "file": "specs/erico_615880_copper_bonded_ground_rod_2018.pdf",
+    "note": "ERICO (Pentair, now nVent) product data sheet 615880 (2018-04), maker's product data asset host, checked to be a PDF (2 pages). nVent product page https://www.nvent.com/en-us/erico/products/efs615880 gives the same attributes. Shown vertical"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 0.56,
+      "len": 96.0,
+      "loc": [
+       0.0,
+       0.0,
+       48.0
+      ],
+      "axis": "z",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.017
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet: Ground Rod Diameter, Actual (O) 0.56 in., Length (L) 8 ft (96 in.)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 0.56 dia x 96.0 in. (axis z). axis vertical (+Z), bottom on z 0",
+   "NOT SOURCED": "edge round 0.017 in. (rendering choice), not modelled: pointed tip and chamfered top (drawn on a broken sketch without dimensions). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-gnd": {
+  "builder": "d3233_site",
+  "name": "Ground electrode (driven rod), 5/8 in. x 8 ft, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 0.56,
+    "len": 96.0
+   },
+   "envelope_text": "0.56 dia x 96.0 in. (axis z)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "nVent ERICO",
+    "cat": "615880",
+    "desc": "Copper-bonded ground rod, pointed, 5/8 in. nominal (0.56 in. actual) x 8 ft, 10 mil plating, UL 467, used as the driven ground electrode",
+    "urls": [
+     "https://cdn-storage-product-mdm-dam-prod-eastus-01.azureedge.net/pdf/D12000153762336.pdf"
+    ],
+    "file": "specs/erico_615880_copper_bonded_ground_rod_2018.pdf",
+    "note": "Same product and document as 26-gndrod. Shown vertical"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 0.56,
+      "len": 96.0,
+      "loc": [
+       0.0,
+       0.0,
+       48.0
+      ],
+      "axis": "z",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.017
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet: Ground Rod Diameter, Actual (O) 0.56 in., Length (L) 8 ft (96 in.)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 0.56 dia x 96.0 in. (axis z). axis vertical (+Z), bottom on z 0",
+   "NOT SOURCED": "edge round 0.017 in. (rendering choice), not modelled: pointed tip and chamfered top (drawn on a broken sketch without dimensions). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-disc": {
+  "builder": "d3233_site",
+  "name": "General duty safety switch, 30 A 2 pole, NEMA 3R, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 7.75,
+    "d": 3.75,
+    "h": 9.63
+   },
+   "envelope_text": "7.75 W x 3.75 D x 9.63 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Square D (Schneider Electric)",
+    "cat": "DU221RB",
+    "desc": "Safety switch, general duty, non fusible, 2 pole, 240 VAC, 30 A, NEMA 3R, bolt-on hub provision",
+    "urls": [
+     "https://images.salsify.com/image/upload/s---Upu-TlC--/efb49d1a5d7e16ab376e0a25fa01cd2321a6807f.pdf"
+    ],
+    "file": "specs/squared_DU221RB_product_data_sheet_2026-06-19.pdf",
+    "note": "Schneider Electric product data sheet DU221RB (2026-06-19), the maker's document linked as the specification sheet from the Graybar product page, checked to be a PDF (5 pages). se.com product page https://www.se.com/us/en/product/DU221RB lists the same dimensions"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       7.75,
+       3.75,
+       9.63
+      ],
+      "loc": [
+       0.0,
+       -1.875,
+       4.815
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.112
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Product data sheet p1 Complementary: Depth 3.75 in (95.25 mm), Width 7.75 in (196.85 mm), Height 9.63 in (244.60 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 7.75 W x 3.75 D x 9.63 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.112 in. (rendering choice), not modelled: rain hood, side handle, hubs and knockouts (not dimensioned). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "conflict": "an earlier worker found a low-resolution generic illustration giving 6.75 x 9.00 x 4.60 in., the data sheet table 7.75 x 9.63 x 3.75 in. is used, FLAGGED"
+  }
+ },
+ "26-wprecep": {
+  "builder": "d3233_site",
+  "name": "Weatherproof in-use cover, 1-gang, on receptacle, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 3.79,
+    "d": 3.07,
+    "h": 5.54
+   },
+   "envelope_text": "3.79 W x 3.07 D x 5.54 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Hubbell TayMac",
+    "cat": "MM410C",
+    "desc": "1-gang weatherproof in-use cover, horizontal or vertical, 16-in-1, 2-3/4 in. deep, clear polycarbonate, NEMA 3R",
+    "urls": [
+     "https://res.cloudinary.com/wernerelectric/image/upload/f_pdf,q_auto:good/Hubbell/TAYMAC_RLB075_Catalog.pdf"
+    ],
+    "file": "specs/taymac_catalog_section_C_inuse_covers_detailed_drawings_C26.pdf",
+    "note": "Hubbell TayMac catalogue section C (Weatherproof), page C26 Detailed Drawings kept (one page extracted from the 48 page distributor copy of the maker catalogue, 2026-08). Hubbell spec sheet TAYM-MM410C-SPEC-EN rev 5/2024 (https://ideadigitalasset.com/DAMRoot/Original/12817/11275_UKYLIH2JOSN1ZDX4.pdf, copy specs/taymac_MM410C_spec_rev2024-05.pdf) also kept"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       3.79,
+       3.07,
+       5.54
+      ],
+      "loc": [
+       0.0,
+       -1.535,
+       2.77
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.092
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Catalogue p C26 drawing MM410: height 5.54, width 3.79, depth 3.07 in. (MM410CA with round box adapter is 3.39 deep)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 3.79 W x 3.07 D x 5.54 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.092 in. (rendering choice), not modelled: bubble lid, hinge, lockable tab, base plate and the receptacle. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "conflict": "spec sheet MM410C lists Height 5.5 in, Width 4 in, Depth 2.75 in, Actual Depth 3.25 in, the catalogue drawing gives 5.54 x 3.79 x 3.07 in., the drawing is used per the figure rule, FLAGGED"
+  }
+ },
+ "26-photocell": {
+  "builder": "d3233_site",
+  "name": "Stem mount thermal photocontrol, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 1.563,
+    "d": 1.563,
+    "h": 3.0
+   },
+   "envelope_text": "1.563 W x 1.563 D x 3.0 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Intermatic",
+    "cat": "K4121C",
+    "desc": "Stem mount thermal photocontrol, 120 V, 1/2 in.-14 NPSM stem, gray polycarbonate housing",
+    "urls": [
+     "https://djuly1j3idynn.cloudfront.net/userfiles/images/inriver/original/215307_photocontrol_k4121c_technical_data_en.pdf"
+    ],
+    "file": "specs/intermatic_K4121C_technical_data_2026-04-30.pdf",
+    "note": "Intermatic technical data sheet K4121C (2026-04-30), distributor CDN copy of the maker document, checked to be a PDF (3 pages). Intermatic K4100 series sheet (2011) gives 1-9/16 in. square, 3 in. long. Shown stem down, upright"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       1.563,
+       1.563,
+       3.0
+      ],
+      "loc": [
+       0.0,
+       -0.7815,
+       1.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.047
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Technical data p1 Dimensions: Product Height 3 in (76.2 mm), Product Width 1.563 in (39.7 mm), Product Depth 1.563 in (39.7 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 1.563 W x 1.563 D x 3.0 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.047 in. (rendering choice), not modelled: stem, lock nut, photocell window and wire leads. Intermatic names gray (no published value). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-dimctrl": {
+  "builder": "d3233_site",
+  "name": "Low voltage dimming wall switch, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 1.3,
+    "d": 1.7,
+    "h": 4.1
+   },
+   "envelope_text": "1.3 W x 1.7 D x 4.1 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Legrand Wattstopper",
+    "cat": "LMDM-101",
+    "desc": "DLM 1-button dimming wall switch, 24 VDC from the DLM local network, 2 RJ45 ports, decorator style",
+    "urls": [
+     "https://default.assets-hunzicker-prod.roccommercecloud.com/assets%2F0049d58ba4e0fd84e8ef3933e7c7dfa1/WattStopper_LMDM_101_Data_Sheet.pdf"
+    ],
+    "file": "specs/wattstopper_LMDM-101_data_sheet_30705_2016-07.pdf",
+    "note": "Wattstopper data sheet Pub. No. 30705 Rev. 07/2016, distributor copy of the maker document (legrand.us print page returned an HTML page to scripts), checked to be a PDF (2 pages)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       1.3,
+       1.7,
+       4.1
+      ],
+      "loc": [
+       0.0,
+       -0.85,
+       2.05
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.039
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet p2 Controls and Dimensions isometric: 4.1 in (104 mm) height, 1.7 in (43 mm) depth, 1.3 in (33 mm) width (axes read from the arrows on the isometric)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 1.3 W x 1.7 D x 4.1 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.039 in. (rendering choice), not modelled: paddle, LED bar, yoke, RJ45 ports and wall plate (plate not included with the switch). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-lgateway": {
+  "builder": "d3233_site",
+  "name": "DLM wired network bridge, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 2.5,
+    "d": 2.0,
+    "h": 1.6
+   },
+   "envelope_text": "2.5 W x 2.0 D x 1.6 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Legrand Wattstopper",
+    "cat": "LMBC-300",
+    "desc": "DLM wired network bridge, BACnet MS/TP segment connection, 2 RJ45 ports, DIN mounting bracket included",
+    "urls": [
+     "https://d35yacua9reot7.cloudfront.net/userfiles/ad/documents/wattstopper_lmbc-300_specification_sheet.pdf"
+    ],
+    "file": "specs/wattstopper_LMBC-300_cutsheet_27126r3_2026-01.pdf",
+    "note": "Wattstopper cutsheet 27126r3 Rev 01/26, distributor CDN copy of the maker document, checked to be a PDF (3 pages)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       2.5,
+       2.0,
+       1.6
+      ],
+      "loc": [
+       0.0,
+       -1.0,
+       0.8
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.048
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Cutsheet p2 Product Dimensions isometric: 2.5 in (63 mm) length, 1.6 in (40 mm) height, 2.0 in (51 mm) width",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 2.5 W x 2.0 D x 1.6 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.048 in. (rendering choice), not modelled: rounded housing, terminal block, RJ45 ports, LEDs and DIN bracket. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "conflict": "legrand.us product page lists Height 3.1 in, Width 2.0 in, Depth 1.7 in, the cutsheet figure 2.5 x 2.0 x 1.6 in. is used, FLAGGED"
+  }
+ },
+ "26-undercab": {
+  "builder": "d3233_site",
+  "name": "LED under-cabinet light, 12 in., generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 12.0,
+    "d": 2.83,
+    "h": 1.03
+   },
+   "envelope_text": "12.0 W x 2.83 D x 1.03 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Lithonia Lighting (Acuity Brands)",
+    "cat": "UCEL 12IN 30K 90CRI SWR WH",
+    "desc": "Economy linkable LED under-cabinet light, 12 in. nominal, rocker switch, white steel housing, acrylic diffuser",
+    "urls": [
+     "https://pdmassets.azureedge.net/library/LL/documents/specsheets/UCEL.pdf"
+    ],
+    "file": "specs/lithonia_UCEL_spec_sheet_rev2024-11-13.pdf",
+    "note": "Lithonia UCEL spec sheet Rev. 11/13/24, Acuity product data host, checked to be a PDF (3 pages). The current sheet lists the 12IN length only"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       12.0,
+       2.83,
+       1.03
+      ],
+      "loc": [
+       0.0,
+       -1.415,
+       0.515
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.031
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Spec sheet p1 Specifications 1 ft: Length 12 (30.5), Width 2.83 (7.2), Height 1.03 (2.6) in. (cm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 12.0 W x 2.83 D x 1.03 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.031 in. (rendering choice), not modelled: rounded diffuser, end caps and rocker switch. Lithonia names white finish (no published value). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-obox": {
+  "builder": "d3233_site",
+  "name": "Octagon outlet box, 4 in. x 1-1/2 in. deep, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 4.0,
+    "len": 1.5
+   },
+   "envelope_text": "4.0 dia x 1.5 in. (axis y)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Steel City (ABB, Thomas and Betts)",
+    "cat": "54151 A",
+    "desc": "4 in. octagon box, 15.8 cu. in., 1-1/2 in. deep, 1/2 in. knockouts, pre-galvanized drawn steel, armored cable clamps",
+    "urls": [
+     "https://dcngli4g50fhp.cloudfront.net/userfiles/ad/abb/documents/steel_city_54151_a_specification_sheet.pdf"
+    ],
+    "file": "specs/steelcity_54151A_octagon_box_spec_sheet.pdf",
+    "note": "Thomas and Betts (ABB) catalogue sheet 54151 A, distributor CDN copy of the maker document, checked to be a PDF (1 page). ABB Steel City counter mat 9AKK108471A7216 (library.e.abb.com, 2025-09) lists 54151 family depth 1-1/2 in., 15.8 cu. in. The 4 in. octagon is published only as a 4 in. diameter, so the generic form is a disc of that diameter, shown face-on as the library shows ceiling boxes"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 4.0,
+      "len": 1.5,
+      "loc": [
+       0.0,
+       -0.75,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.045
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "T&B sheet Dimension Information: Diameter (inches) 4, Depth (inches) 1 1/2",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 4.0 dia x 1.5 in. (axis y). axis toward the camera (-Y), back face on y 0, device shown face-on as the library shows ceiling and wall devices",
+   "NOT SOURCED": "edge round 0.045 in. (rendering choice), not modelled: octagon sides, ears, knockouts and clamps (the octagon side length is not published). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-canopy": {
+  "builder": "d3233_site",
+  "name": "LED parking garage and canopy luminaire, round, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 12.0,
+    "len": 3.375
+   },
+   "envelope_text": "12.0 dia x 3.375 in. (axis y)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Cooper Lighting Solutions (Lumark)",
+    "cat": "RPGC",
+    "desc": "Lumark RPGC parking garage and canopy luminaire, low profile die-cast aluminum housing, round drop lens, selectable lumens and CCT",
+    "urls": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/05812b7c5f704fd8928fad4100837cd3"
+    ],
+    "file": "specs/lumark_RPGC_canopy_spec_PS51529425EN_2026-02.pdf",
+    "note": "Cooper Lighting spec sheet PS51529425EN (2026-02-18), from the maker's asset server, checked to be a PDF (3 pages). Shown face-on as the library shows ceiling devices"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 12.0,
+      "len": 3.375,
+      "loc": [
+       0.0,
+       -1.6875,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.101
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Spec sheet p1 Dimensional Details: diameter 12 in. [305 mm], height 3-3/8 in. [84 mm] without sensor (sensor options add 3/8 or 1-1/8 in.), other figure values 7-1/8 in. and 5 in. are inner parts",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 12.0 dia x 3.375 in. (axis y). axis toward the camera (-Y), back face on y 0, device shown face-on as the library shows ceiling and wall devices",
+   "NOT SOURCED": "edge round 0.101 in. (rendering choice), not modelled: finned die-cast housing, drop lens and mounting plate. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-flood": {
+  "builder": "d3233_site",
+  "name": "LED bullet flood light with knuckle, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 4.08,
+    "d": 7.74,
+    "h": 4.79
+   },
+   "envelope_text": "4.08 W x 7.74 D x 4.79 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Stanpro (Standard Products)",
+    "cat": "BFL-PS25-Q-3C-BK (70438)",
+    "desc": "LED bullet flood light, 15/20/25 W selectable, 3 CCT selectable, integrated photocell, die-cast aluminum, black, knuckle mount",
+    "urls": [
+     "https://www.standardpro.com/hubfs/stanpro/spec-sheets/en/SSS_BFL_EN.pdf?hsLang=en"
+    ],
+    "file": "specs/stanpro_BFL_spec_sheet_rev2026-11-25.pdf",
+    "note": "Stanpro BFL series spec sheet R\u00e9v. 2026-11-25 (Dorval, Quebec), from standardpro.com, checked to be a PDF (4 pages). Stanpro names a black finish (no published value)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       4.08,
+       7.74,
+       4.79
+      ],
+      "loc": [
+       0.0,
+       -3.87,
+       2.395
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Spec sheet p3 Dimensions and weight, 25 W: A 7.74 in. (body length, side view), B 4.79 in. (height including the knuckle, side view), C 4.08 in. (front diameter, front view)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 4.08 W x 7.74 D x 4.79 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: round barrel, fins, lens, knuckle and conduit nipple. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-hazlight": {
+  "builder": "d3233_site",
+  "name": "Hazardous location LED linear luminaire, 2 ft, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 23.6,
+    "d": 5.0,
+    "h": 7.6
+   },
+   "envelope_text": "23.6 W x 5.0 D x 7.6 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "AimLite",
+    "cat": "C4L-LA1-8-C/40K-T",
+    "desc": "C4L-L hazardous location LED linear luminaire, Class I Div 2, Class II Div 1, IP66, grey copper-free aluminum casting, pendant standard",
+    "urls": [
+     "https://www.aimlite.com/hubfs/migration_aimlite/catalogue/en/C4L-L-en.pdf?hsLang=en"
+    ],
+    "file": "specs/aimlite_C4L-L_spec_sheet_rev2024-02-13.pdf",
+    "note": "AimLite C4L-L spec sheet Rev. 2024-2-13 (Canadian maker), from aimlite.com, checked to be a PDF (4 pages). AimLite names a grey casting colour (no published value)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       23.6,
+       5.0,
+       7.6
+      ],
+      "loc": [
+       0.0,
+       -2.5,
+       3.8
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Spec sheet p2 Mounting table: C4L-LA1 dimensions (L x W x H) 23.6 x 5 x 7.6 in., net weight 12.1 lb, drawing also shows 23.6 in. and 7.6 in.",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 23.6 W x 5.0 D x 7.6 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: driver compartment, lens, fins and pendant hub. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-poollight": {
+  "builder": "d3233_site",
+  "name": "Underwater pool light, stainless shell, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 10.12,
+    "len": 7.72
+   },
+   "envelope_text": "10.12 dia x 7.72 in. (axis y)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Pentair",
+    "cat": "Amerlite 78441100",
+    "desc": "Amerlite underwater incandescent pool light with stainless steel face ring, 400 W 120 V, 15 ft cord, 8-3/8 in. prismatic tempered glass lens",
+    "urls": [
+     "https://pentair.asia/wp-content/uploads/2024/01/US-lights-catalog.pdf"
+    ],
+    "file": "specs/pentair_2023_pool_lighting_catalog_amerlite_p182.pdf",
+    "note": "Pentair 2023 Product Catalog Pool Lighting (US), page 182 Amerlite (cont'd) Dimensions and Certifications kept (one page extracted from the 22 page maker catalogue on Pentair's Asia site). The pentair.com product page lists the same product. Shown face-on, lens toward the camera, as installed in a pool wall niche"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 10.12,
+      "len": 7.72,
+      "loc": [
+       0.0,
+       -3.86,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Catalogue p182 drawing: face diameter 10.12 in., overall depth 7.72 in.",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 10.12 dia x 7.72 in. (axis y). axis toward the camera (-Y), back face on y 0, device shown face-on as the library shows ceiling and wall devices",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: conical shell, face ring profile and lens. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-dcdisc": {
+  "builder": "d3233_site",
+  "name": "Heavy duty safety switch 30 A 600 V, NEMA 3R, used as PV DC disconnect, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 6.62,
+    "d": 5.106,
+    "h": 14.843
+   },
+   "envelope_text": "6.62 W x 5.106 D x 14.843 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Square D (Schneider Electric)",
+    "cat": "VHU361RB",
+    "desc": "Safety switch, VisiPacT, heavy duty, unfused, viewing window, NEMA 3R, 600 V AC/DC, 30 A, 3 pole",
+    "urls": [
+     "https://d1ooohe1jqfe9s.cloudfront.net/userfiles/images/products/documents/square_d_vhu361rb_specification_sheet.pdf"
+    ],
+    "file": "specs/squared_VHU361RB_product_data_sheet_2026-10.pdf",
+    "note": "Schneider Electric product data sheet VHU361RB, distributor CDN copy of the maker document, checked to be a PDF (3 pages). The item's earlier product HU361RB is discontinued (2023-06-23 per the earlier worker), VHU361RB is the same maker's current replacement, not another maker's product"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       6.62,
+       5.106,
+       14.843
+      ],
+      "loc": [
+       0.0,
+       -2.553,
+       7.4215
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Product data sheet Complementary: Depth 5.106 in (129.692 mm), Width 6.62 in (168.15 mm), Height 14.843 in (377.012 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 6.62 W x 5.106 D x 14.843 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: rain hood, side handle, viewing window and hubs. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-elevdisc": {
+  "builder": "d3233_site",
+  "name": "Heavy duty fusible safety switch 30 A 600 V, NEMA 3R, elevator disconnect, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 6.62,
+    "d": 5.106,
+    "h": 14.843
+   },
+   "envelope_text": "6.62 W x 5.106 D x 14.843 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Square D (Schneider Electric)",
+    "cat": "VH361RBGL",
+    "desc": "Safety switch, VisiPacT, heavy duty, fused, viewing window, NEMA 3R, 600 V, 30 A, 3 pole, ground lugs",
+    "urls": [
+     "https://d1ooohe1jqfe9s.cloudfront.net/userfiles/images/products/documents/square_d_vh361rbgl_specification_sheet.pdf"
+    ],
+    "file": "specs/squared_VH361RBGL_product_data_sheet_2026-10.pdf",
+    "note": "Schneider Electric product data sheet VH361RBGL, distributor CDN copy of the maker document, checked to be a PDF (3 pages). The item's earlier product H361RB is discontinued (2023-07-21 per the earlier worker), VH361RBGL is the same maker's current replacement, not another maker's product"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       6.62,
+       5.106,
+       14.843
+      ],
+      "loc": [
+       0.0,
+       -2.553,
+       7.4215
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Product data sheet Complementary: Depth 5.106 in (129.692 mm), Width 6.62 in (168.15 mm), Height 14.843 in (377.012 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 6.62 W x 5.106 D x 14.843 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: rain hood, side handle, viewing window and hubs. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-rapidshut": {
+  "builder": "d3233_site",
+  "name": "Module level PV rapid shutdown device, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 5.45,
+    "d": 0.9,
+    "h": 5.5
+   },
+   "envelope_text": "5.45 W x 0.9 D x 5.5 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Tigo Energy",
+    "cat": "TS4-A-F 725 W",
+    "desc": "Module level rapid shutdown device for one PV module up to 725 W, 22 A Isc, snaps to the module frame, IP68",
+    "urls": [
+     "https://cdn.prod.website-files.com/5fad551d7419c7a0e9e4aba4/688276b9f911953631c3be72_002-00222-00%201.1%20Datasheet%20TS4-A-F%20(725W)%2020250710%20-%20EN.pdf"
+    ],
+    "file": "specs/tigo_TS4-A-F_725W_datasheet_002-00222-00_2025-07.pdf",
+    "note": "Tigo data sheet 002-00222-00 Rev 1.1 (2025-07-10), linked from tigoenergy.com downloads, served from Tigo's site file host, checked to be a PDF (2 pages)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       5.45,
+       0.9,
+       5.5
+      ],
+      "loc": [
+       0.0,
+       -0.45,
+       2.75
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.027
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet p2 Mechanical: Dimensions (H/W/D) 139.7 x 138.4 x 22.9 mm (5.4 x 5.5 x 0.9 in.), modelled from the mm values: 5.5 H x 5.45 W x 0.9 D in.",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 5.45 W x 0.9 D x 5.5 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.027 in. (rendering choice), not modelled: clip, cable exits, cables and MC4 connectors. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "conflict": "the inch values printed (5.4 x 5.5 x 0.9) swap height and width against the mm values (139.7 H = 5.50 in., 138.4 W = 5.45 in.), the mm values are used, FLAGGED"
+  }
+ },
+ "26-meter": {
+  "builder": "d3233_site",
+  "name": "Meter socket, 200 A oversize, combination overhead-underground, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 12.0,
+    "d": 5.4375,
+    "h": 17.125
+   },
+   "envelope_text": "12.0 W x 5.4375 D x 17.125 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Microlectric (ABB, Thomas and Betts Canada)",
+    "cat": "BS2-TCVBC",
+    "desc": "200 A 600 V oversize weatherproof meter socket, 4 jaw, combination overhead-underground, 3 in. knockout, Type 3R, screw type ring",
+    "urls": [
+     "https://tnb.ca.abb.com/en/pdf-catalogues/boxes-and-covers-meter-sockets/meter-sockets/D_Meter_Sockets-E.pdf"
+    ],
+    "file": "specs/microlectric_meter_sockets_catalogue_2026_BS2_page.pdf",
+    "note": "Microlectric Meter Sockets and EVEMS catalogue (ABB T&B Canada, 2026-11), the BS2 series page kept (one page extracted from the 119 page maker catalogue). The revenue meter itself is utility supplied and has no published drawing, so the generic form is the socket enclosure only"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       12.0,
+       5.4375,
+       17.125
+      ],
+      "loc": [
+       0.0,
+       -2.7188,
+       8.5625
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Catalogue BS2 Series table: BS2-TCVBC Combination, overhead-underground, H 17-1/8, W 12, D 5-7/16 in., 14 lb",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 12.0 W x 5.4375 D x 17.125 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: meter glass, ring, hub, knockouts and the revenue meter (not dimensioned). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-anode": {
+  "builder": "d3233_site",
+  "name": "Packaged magnesium anode 17 lb, cotton bag, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 5.5,
+    "len": 29.0
+   },
+   "envelope_text": "5.5 dia x 29.0 in. (axis z)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Corrpro",
+    "cat": "17D3 high potential, cotton bag package (54073614)",
+    "desc": "High potential cast magnesium anode 17 lb, prepackaged in a cotton bag with 75 percent gypsum, 20 percent bentonite, 5 percent sodium sulfate backfill, 10 ft #10 lead",
+    "urls": [
+     "https://s3-us-west-1.amazonaws.com/demo.pacesupply.com/DAMRoot/Original/1/CorrproMagnesiumPackagedAnodeDatarev5.pdf"
+    ],
+    "file": "specs/corrpro_HP_magnesium_packaged_anode_data_rev5.pdf",
+    "note": "Corrpro High Potential Cast Magnesium Anodes data sheet rev 5, PACE Supply copy of the maker document (linked as the specification sheet for Corrpro 54073614 on pacesupply.com), checked to be a PDF (2 pages). Shown standing upright"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 5.5,
+      "len": 29.0,
+      "loc": [
+       0.0,
+       0.0,
+       14.5
+      ],
+      "axis": "z",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet Standard Dimensions table, package type cotton bags, 17D3: D 29.0 in. (737) package length, E 5.5 in. (140) package diameter, bare anode A 3.75 x B 3.5 x C 25.8 in.",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 5.5 dia x 29.0 in. (axis z). axis vertical (+Z), bottom on z 0",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: gathered and tied bag neck, lead wire. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "conflict": "other makers publish different packages for 17D3 (Galvotec 7.5 dia x 34 in., BK Corrosion 7.5 dia x 24 in., Corrpro cardboard tube 5.0 dia x 30.0 in.), Corrpro cotton bag used, FLAGGED"
+  }
  }
 }

@@ -6502,5 +6502,202 @@
    "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 36 W x 36 D x 5.875 H in.. front toward the camera (-Y), back face on y 0, up +Z",
    "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: threshold, tiling flange, floor slope, drain and strainer. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
   }
+ },
+ "22-trapprimer": {
+  "builder": "d3233_site",
+  "name": "Trap primer valve, pressure drop activated, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 1.25,
+    "len": 4.375
+   },
+   "envelope_text": "1.25 dia x 4.375 in. (axis z)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Precision Plumbing Products",
+    "cat": "P1-500 trap primer valve",
+    "desc": "Pressure drop activated trap primer, 1/2 in. NPT, lead free brass, primes 1 to 4 floor drains",
+    "urls": [
+     "https://d1gwoui0vzuwqz.cloudfront.net/userfiles/documents/product/p/ppp_p1_500_specification_sheet.pdf"
+    ],
+    "file": "specs/ppp_P1-500_P2-500_submittal_rev04-22.pdf",
+    "note": "PPP project submittal (Rev 04/22, document dated 2022-11-16), distributor CDN copy of the maker document linked from pppinc.net product page, checked to be a PDF (2 pages). The maker's own older copy https://www.pppinc.net/pdf/P1_P2-500.pdf (Rev 07/15) gives width 1-1/8 in. (29 mm). Installed plumb, shown upright"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 1.25,
+      "len": 4.375,
+      "loc": [
+       0.0,
+       0.0,
+       2.1875
+      ],
+      "axis": "z",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.037
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Submittal p1 (photo with dimension lines): body length 4 3/8 in. (111 mm) below the 1/2 in. NPT (M) inlet thread, width 1 1/4 in. (31.75 mm). Body is round (turned brass), so the generic form is a cylinder of that width as diameter",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 1.25 dia x 4.375 in. (axis z). axis vertical (+Z), bottom on z 0",
+   "NOT SOURCED": "edge round 0.037 in. (rendering choice), not modelled: 1/2 in. NPT male inlet nipple (length not dimensioned), hex, knurl, vacuum breaker ports, outlet port and adjusting screw. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "conflict": "the 2015 submittal (pppinc.net/pdf/P1_P2-500.pdf) gives width 1 1/8 in. (29 mm), the current Rev 04/22 sheet gives 1 1/4 in. (31.75 mm), current sheet used, FLAGGED"
+  }
+ },
+ "22-urinal": {
+  "builder": "d3233_site",
+  "name": "Wall-hung washout urinal, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 18.0,
+    "d": 14.125,
+    "h": 26.875
+   },
+   "envelope_text": "18.0 W x 14.125 D x 26.875 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Kohler",
+    "cat": "K-4991-ET Bardon",
+    "desc": "High-efficiency washout urinal, wall-hung, 0.125 to 1.0 gpf, 3/4 in. top spud, vitreous china",
+    "urls": [
+     "https://techcomm.kohler.com/techcomm/pdf/K-4991-ET_spec_US-CA_Kohler_en.pdf"
+    ],
+    "file": "specs/kohler_K-4991-ET_bardon_spec_US-CA_2026-11-24.pdf",
+    "note": "Kohler specification sheet US-CA dated 2026-11-24, from Kohler's techcomm server, checked to be a PDF (3 pages). Wall-hung, shown with its back on the wall plane at floor level of the scene, mounting height not modelled"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       18.0,
+       14.125,
+       26.875
+      ],
+      "loc": [
+       0.0,
+       -7.0625,
+       13.4375
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Spec sheet p3 drawing: overall width 18 in. (457 mm) (front view), overall height 26-7/8 in. (683 mm), projection from wall 14-1/8 in. (359 mm) (side view), installation note 14 in. (356 mm) extended rim",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 18.0 W x 14.125 D x 26.875 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: vitreous china bowl, lip, rim, spud, outlet and wall hangers, rim height 24 in. above floor. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-tub": {
+  "builder": "d3233_site",
+  "name": "Alcove bathtub, 60 x 30-1/4 in., generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 60.0,
+    "d": 30.25,
+    "h": 14.5
+   },
+   "envelope_text": "60.0 W x 30.25 D x 14.5 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Kohler",
+    "cat": "K-837 Bellwether",
+    "desc": "60 x 30-1/4 in. alcove bath, left drain, enameled cast iron, integral apron and flange",
+    "urls": [
+     "https://techcomm.kohler.com/techcomm/pdf/K-837_spec_US-CA_Kohler_en.pdf"
+    ],
+    "file": "specs/kohler_K-837_bellwether_spec_US-CA_2026-11.pdf",
+    "note": "Kohler specification sheet US-CA (2026-11), from Kohler's techcomm server, checked to be a PDF (3 pages)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       60.0,
+       30.25,
+       14.5
+      ],
+      "loc": [
+       0.0,
+       -15.125,
+       7.25
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Spec sheet p3 drawing: length 60 in. (1524 mm), width 30-1/4 in. (768 mm), overall height 14-1/2 in. (368 mm) to the top of the flange, apron height 14 in. (356 mm). Technical information: basin top 54-11/16 x 21-3/16 in., basin bottom 48-3/4 x 19-5/16 in., water depth 9 in.",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 60.0 W x 30.25 D x 14.5 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: basin, apron, rim flange, lumbar support and drain. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
  }
 }

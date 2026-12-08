@@ -2767,5 +2767,69 @@
    "measured": "page 11 rendered at 400 dpi, 3.68 to 3.69 px/mm from 289, 52.3 and 164.6. Glass inside the frame lip 283.7 x 179.9 mm, screen 218.5 x 137.2 mm (agrees with 21.7 x 13.6 cm), two 3.3 mm LEDs at the top right, body 21.1 deep, rear electronics box 199 x 139 x 24.4 mm, its left edge 76.7 mm from the frame edge (bottom view at 100 dpi)",
    "NOT SOURCED": "Frame corner radius (0.04 in. bevel), glass and screen standing 0.15 to 0.2 mm proud, connectors, vents and cable clamp on the back not modelled. Shown as surface or panel door mounted with the back visible, wall frame PXA.V40 not modelled. Aluminum rgb a rendering choice, glass and screen in JZ house palette ink and obsidian. Alternatives: Distech Controls Eclypse Display ECY-Display-10, Delta Controls and Johnson Controls touch displays"
   }
+ },
+ "25-sensoroccupancy": {
+  "builder": "d3233_site",
+  "name": "Dual technology ceiling occupancy sensor, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 4.5,
+    "len": 1.02
+   },
+   "envelope_text": "4.5 dia x 1.02 in. (axis y)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Legrand Wattstopper",
+    "cat": "DT-300",
+    "desc": "Low voltage dual technology (PIR and ultrasonic) 360 degree ceiling occupancy sensor, isolated relay, light level sensor, white",
+    "urls": [
+     "https://images.salsify.com/image/upload/s--WFUTN960--/caccc35e2a66b8ecb875ceb581f99e4dedbd94a6.pdf"
+    ],
+    "file": "specs/wattstopper_DT-300_series_spec_27333r4_2025-04.pdf",
+    "note": "Wattstopper DT-300 series spec sheet 27333r4 Rev 04/2025, Legrand's own document served from Legrand's Salsify asset host, checked to be a PDF (3 pages). Shown face-on as the library shows ceiling devices. Legrand names the colour white but publishes no value, so the neutral material is used"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 4.5,
+      "len": 1.02,
+      "loc": [
+       0.0,
+       -0.51,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.031
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Spec sheet p2 Specifications: Dimensions 4.50 in. diameter x 1.02 in. deep (114.3 mm x 25.9 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 4.5 dia x 1.02 in. (axis y). axis toward the camera (-Y), back face on y 0, device shown face-on as the library shows ceiling and wall devices",
+   "NOT SOURCED": "edge round 0.031 in. (rendering choice), not modelled: Fresnel lens dome, ultrasonic diffusers, LEDs, spring clips and rear housing. Legrand names the colour white (no published value). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
  }
 }

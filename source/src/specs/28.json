@@ -3495,5 +3495,468 @@
    "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 2.75 W x 0.75 D x 4.5 H in.. front toward the camera (-Y), back face on y 0, up +Z",
    "NOT SOURCED": "edge round 0.022 in. (rendering choice), not modelled: faceplate, keys, LEDs and back body. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
   }
+ },
+ "28-cardreader": {
+  "builder": "d3233_site",
+  "name": "Proximity and mobile card reader, wall mount, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 3.15,
+    "d": 0.77,
+    "h": 4.78
+   },
+   "envelope_text": "3.15 W x 0.77 D x 4.78 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "HID Global",
+    "cat": "Signo 40 (40NKS)",
+    "desc": "Signo 40 wall switch reader, 13.56 MHz and 125 kHz, Bluetooth and NFC, OSDP/Wiegand, mounts over a single gang box",
+    "urls": [
+     "https://cdn.adiglobaldistribution.us/pim/Original/July-2026/HU_40NKS010275RY_Product_Data_Sheet.pdf"
+    ],
+    "file": "specs/hid_signo_reader_family_datasheet_2026-02-04.pdf",
+    "note": "HID Signo readers family datasheet PLT-04831 (2026-02-04), ADI Global Distribution copy of the maker document (hidglobal.com returned an HTML page to scripts: https://www.hidglobal.com/sites/default/files/documentlibrary/pacs-signo-reader-family-ds-en_4.pdf), checked to be a PDF (2 pages)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       3.15,
+       0.77,
+       4.78
+      ],
+      "loc": [
+       0.0,
+       -0.385,
+       2.39
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.023
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Datasheet p2 table, model 40: Dimensions (width x length x depth) 3.15 in x 4.78 in x 0.77 in (80 mm x 121.5 mm x 19.5 mm), length taken as height (wall mount, single gang)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 3.15 W x 0.77 D x 4.78 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.023 in. (rendering choice), not modelled: rounded bezel, silver trim baseplate, reader face and LED. HID names black or white bezel with silver trim (no published value). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-rex": {
+  "builder": "d3233_site",
+  "name": "Request-to-exit PIR detector, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 6.25,
+    "d": 1.5,
+    "h": 1.5
+   },
+   "envelope_text": "6.25 W x 1.5 D x 1.5 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Bosch Security Systems",
+    "cat": "DS150i",
+    "desc": "Request-to-exit PIR detector, light gray, wall or ceiling surface mount, two Form C relays",
+    "urls": [
+     "https://cdn-storage-product-mdm-dam-prod-eastus-01.azureedge.net/pdf/D1200013124955.pdf"
+    ],
+    "file": "specs/bosch_DS150i_series_REX_datasheet_2634162571_2023-11.pdf",
+    "note": "Bosch data sheet DS150i Series 2634162571 (2023-11-16), product data asset host copy of the maker document, checked to be a PDF (2 pages). Mounted above the door, long side horizontal"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       6.25,
+       1.5,
+       1.5
+      ],
+      "loc": [
+       0.0,
+       -0.75,
+       0.75
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.045
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet p2 Technical specifications: Enclosure Dimensions 3.8 cm x 15.9 cm x 3.8 cm (1.5 in. x 6.25 in. x 1.5 in.), the long side shown horizontal",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 6.25 W x 1.5 D x 1.5 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.045 in. (rendering choice), not modelled: rounded housing, lens window and LED. Bosch names light gray (no published value). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-motion": {
+  "builder": "d3233_site",
+  "name": "PIR motion detector, wall mount, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 2.4,
+    "d": 1.7,
+    "h": 4.2
+   },
+   "envelope_text": "2.4 W x 1.7 D x 4.2 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Bosch Security Systems",
+    "cat": "ISC-BPR2-W12 Blue Line Gen2",
+    "desc": "PIR motion detector, 12 m x 12 m (40 ft x 40 ft), white, high-impact ABS",
+    "urls": [
+     "https://cdn.adiglobaldistribution.us/pim/Original/10235/9eb508ae3cb1d27f51536c80f84d26641ede0f81.pdf"
+    ],
+    "file": "specs/bosch_ISC-BPR2_blue_line_gen2_PIR_datasheet_2019.pdf",
+    "note": "Bosch Blue Line Gen2 PIR data sheet (2019-02), ADI Global Distribution copy of the maker document, checked to be a PDF (3 pages)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       2.4,
+       1.7,
+       4.2
+      ],
+      "loc": [
+       0.0,
+       -0.85,
+       2.1
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.051
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet Mechanical: Dimensions 105 mm x 61 mm x 44 mm (4.2 in. x 2.4 in. x 1.7 in.), the sheet does not label the order, taken as height x width x depth (wall unit standing upright), FLAGGED",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 2.4 W x 1.7 D x 4.2 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.051 in. (rendering choice), not modelled: two Fresnel lens windows, tapered front and bubble level. Bosch names white (no published value). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-ductsmoke": {
+  "builder": "d3233_site",
+  "name": "Duct smoke detector housing, rectangular configuration, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 14.38,
+    "d": 2.5,
+    "h": 5.0
+   },
+   "envelope_text": "14.38 W x 2.5 D x 5.0 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "System Sensor (Mircom catalogue)",
+    "cat": "DNR InnovairFlex",
+    "desc": "Intelligent non-relay photoelectric duct smoke detector housing, pivoting housing for rectangular or square footprint, clear cover, sampling tube not included",
+    "urls": [
+     "https://mircom.com/wp-content/uploads/product_documents/CAT-5932_DNR_Intelligent_Non-relay_Photoelectric_Duct_Smoke_Detector-1.pdf"
+    ],
+    "file": "specs/mircom_CAT-5932_systemsensor_DNR_duct_smoke_2026-08.pdf",
+    "note": "Mircom catalogue sheet CAT-5932 (2026-08), Canadian distributor and maker of record for System Sensor in Canada, from mircom.com, checked to be a PDF (2 pages). The same values appear on the Honeywell System Sensor sheet. Shown with its back on the duct face"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       14.38,
+       2.5,
+       5.0
+      ],
+      "loc": [
+       0.0,
+       -1.25,
+       2.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.075
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "CAT-5932 Physical Specifications: Size (Rectangular) 14.38 in (37 cm) Length, 5 in (12.7 cm) Width, 2.5 in (6.36 cm) Depth. Square configuration 7.75 L x 9 W x 2.5 D in. not used",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 14.38 W x 2.5 D x 5.0 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.075 in. (rendering choice), not modelled: pivoting two-part housing, clear cover, sampling tube and exhaust tube. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-siren": {
+  "builder": "d3233_site",
+  "name": "Indoor dual-tone siren, surface mount, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 4.0,
+    "d": 2.0,
+    "h": 4.0
+   },
+   "envelope_text": "4.0 W x 2.0 D x 4.0 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "DSC (Johnson Controls)",
+    "cat": "SD-15W",
+    "desc": "15 W dual-tone surface mount siren, 6 to 12 VDC, 105 dB, ABS",
+    "urls": [
+     "https://s3.us-east-1.amazonaws.com/sdepot.com/lit/DSC001/SD-15W_DS.pdf"
+    ],
+    "file": "specs/dsc_sirens_buzzers_SD15W_sheet_29003905.pdf",
+    "note": "DSC Sirens and Buzzers sheet 29003905 (DSC Downsview, Ontario), distributor copy of the maker document, checked to be a PDF (2 pages). ADI and Anixter product pages list the same 4 x 4 x 2 in."
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       4.0,
+       2.0,
+       4.0
+      ],
+      "loc": [
+       0.0,
+       -1.0,
+       2.0
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.06
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "DSC sheet p1 Sirens table, SD15W: DIMENSIONS 4 in. W x 4 in. H x 2 in. D (10.2 x 10.2 x 5.1 cm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 4.0 W x 2.0 D x 4.0 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.06 in. (rendering choice), not modelled: horn opening, grille and mounting flange. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "conflict": "DSC SD-15WULF specification quoted by distributors gives 110 x 110 x 55.2 mm (H x W x D), the DSC sheet for SD-15W gives 4 x 4 x 2 in., DSC sheet used, FLAGGED"
+  }
+ },
+ "28-panicbtn": {
+  "builder": "d3233_site",
+  "name": "Panic / hold-up switch, under-counter, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 1.77,
+    "d": 0.76,
+    "h": 2.9
+   },
+   "envelope_text": "1.77 W x 0.76 D x 2.9 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "George Risk Industries",
+    "cat": "GR3045",
+    "desc": "Panic switch, finger-tip pull lever, closed loop reed contacts, mounts under or on the side of a desk or counter, white",
+    "urls": [
+     "https://www.grisk.com/wp-content/uploads/mdocs/GR3045_Panic%20Switch1.pdf"
+    ],
+    "file": "specs/gri_GR3045_panic_switch_2025-05.pdf",
+    "note": "GRI GR3045 Series catalogue pages 155 and 156 (2025-05), from grisk.com, checked to be a PDF (2 pages). Sentrol 3040 (ADI copy of the 2000 bulletin) lists the same 1.77 W x 2.90 L x 0.76 H in. Shown face-on as if mounted on the side of a kneehole"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       1.77,
+       0.76,
+       2.9
+      ],
+      "loc": [
+       0.0,
+       -0.38,
+       1.45
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.023
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "GR3045 sheet p1 drawing (built to scale): width 1.77 in (45 mm), length 2.9 in (74 mm), height .76 in (19.3 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 1.77 W x 0.76 D x 2.9 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.023 in. (rendering choice), not modelled: pull lever, rounded housing and screw holes. GRI names white (no published value). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-codet": {
+  "builder": "d3233_site",
+  "name": "Carbon monoxide detector, system connected, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 3.3,
+    "d": 1.3,
+    "h": 5.1
+   },
+   "envelope_text": "3.3 W x 1.3 D x 5.1 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "System Sensor",
+    "cat": "CO1224A (Canada)",
+    "desc": "12/24 VDC system-monitored CO detector with RealTest, trouble relay, ULC CSA 6.19-01, wall or ceiling, single gang box",
+    "urls": [
+     "https://cdn.adiglobaldistribution.us/pim/Original/10783/BK-CO1224T_Product-Data-Sheet.pdf"
+    ],
+    "file": "specs/systemsensor_CO1224_series_CO_detector_CODS88600.pdf",
+    "note": "System Sensor data sheet CODS88600 (10/16, covers CO1224T, CO1224TR and Canadian CO1224A), ADI Global Distribution copy of the maker document, checked to be a PDF (2 pages). Shown wall mounted, length vertical"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       3.3,
+       1.3,
+       5.1
+      ],
+      "loc": [
+       0.0,
+       -0.65,
+       2.55
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.039
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Data sheet Physical Specifications: Size CO1224T and CO1224A Length 5.1 in (130 mm), Width 3.3 in (84 mm), Height 1.3 in (33 mm), height is the projection from the wall",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 3.3 W x 1.3 D x 5.1 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.039 in. (rendering choice), not modelled: rounded housing, vents, LEDs and test button. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
  }
 }
