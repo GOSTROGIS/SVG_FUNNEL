@@ -17,3 +17,10 @@ Design rules Gabriel delegated to the coordinator (2026-12-08). Apply them witho
 - Never pick a colour by eye. Use a published standard only when the product source names it; otherwise keep the colour flagged NOT SOURCED.
 - When a product type has several common forms, model the most common commercial form (ceiling cassette for VRF indoor, open DIN-rail for contactor, U-channel for sign post) and note the alternatives.
 - Skip an item rather than invent a dimension.
+- Colours (Gabriel, 2026-12-08): when the product source names no colour, use the JZ Electric house palette in /tmp/pckit/jz-palette.json instead of a flagged placeholder. Light housings and grilles: opal. Dark housings and plastics: ink. Trim and accents: gold. Record the source as "JZ Electric house palette (jzelectric.ca --name)". Exceptions: colours a code or standard sets (fire alarm red with white lettering, fire protection red where the maker's own photos show red, hydrant municipal colour, safety yellow). A photo never supplies a colour value: reuse the fire red already in specs.json, flagged and colours the product source names stay as they are.
+- Named finish with no published value (for example walnut, light gray granite, grey): use the nearest JZ palette tone (light greys: opal, dark: ink, wood and brass tones: gold-deep), flagged with the maker's finish name.
+- Simplify only by leaving a part off. Never change a part's shape (a tapered dome is not a cylinder, a bowl is not a flat top). If the visible shape cannot be built from the source, skip the item.
+- Exit signs: legend green and red are code colours; reuse the library's existing value, flagged. A directional exit shows its chevrons only when the source draws them.
+- Every skipped item gets status "skip" and a one-line reason in manifest.json (key "hold"), under flock, so the completion check can see it.
+- Parts the source does not dimension (handles, hinges, hasps, labels) are left off: model the dimensioned box and the dimensioned parts only.
+- Galvanized, stainless and plated metals with no published colour use opal as a metal, flagged.

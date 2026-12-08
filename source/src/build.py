@@ -2081,6 +2081,277 @@ def d40_build_proc():
                         rot=rots[ax], m=M(Nt["mat"]), verts=6, bevel=0.02)
 BUILD["d40_proc"] = d40_build_proc
 
+
+# ---------------------------------------------------------------- Division 21 builder, second agent (d21b)
+def d21b_exty(name, outline, y0, y1, m=None, bevel=0.0, shear=None):
+    """Extrude a closed (x, z) outline along Y from y0 to y1 (Division 21b helper). shear = [za, ya, zb, yb] adds a
+    y offset that varies linearly with z (ya at za, yb at zb), for a plate bent back like a sprinkler deflector hat."""
+    def off(z):
+        if not shear: return 0.0
+        za, ya, zb, yb = shear
+        return ya + (z - za) * (yb - ya) / (zb - za)
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    a = [bm.verts.new((x, y0 + off(z), z)) for x, z in outline]
+    b = [bm.verts.new((x, y1 + off(z), z)) for x, z in outline]
+    bm.faces.new(a[::-1])
+    bm.faces.new(b)
+    n = len(outline)
+    for i in range(n):
+        j = (i + 1) % n
+        bm.faces.new((a[i], a[j], b[j], b[i]))
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    bm.to_mesh(me)
+    bm.free()
+    ob = link(bpy.data.objects.new(name, me))
+    if m: ob.data.materials.append(m)
+    if bevel > 0: add_bevel(ob, bevel, 2)
+    smooth(ob)
+    return ob
+
+def d21b_build_proc():
+    """Everything of d40_build_proc from dims.site, plus dims.site.exty: closed (x, z) outlines extruded along Y
+    from y0 to y1, with an optional linear shear (Division 21b)."""
+    d40_build_proc()
+    for e in D["site"].get("exty", []):
+        d21b_exty(e["name"], [tuple(p) for p in e["pts"]], e["y0"], e["y1"], m=M(e["mat"]), bevel=e.get("bevel", 0.0),
+                  shear=e.get("shear"))
+BUILD["d21b_proc"] = d21b_build_proc
+
+
+# ---------------------------------------------------------------- Division 28 builder, second agent (d28b)
+def d28b_fit_text(T):
+    """Flat text on a front face (normal -Y) scaled so its glyph box is exactly w wide and h tall, centred at (x, z),
+    with its back on the plane y (Division 28b helper). The typeface is Blender's built-in font, a rendering choice."""
+    ob = text(T["name"], T["s"], 1.0, (0.0, 0.0, 0.0), M(T["mat"]), depth=T.get("depth", 0.01)/2)
+    bpy.context.view_layer.update()
+    ev = ob.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    bx = [Vector(c) for c in ev.bound_box]
+    x0, x1 = min(v.x for v in bx), max(v.x for v in bx)
+    y0, y1 = min(v.y for v in bx), max(v.y for v in bx)
+    sx, sy = T["w"]/max(x1 - x0, 1e-6), T["h"]/max(y1 - y0, 1e-6)
+    ob.scale = (sx, sy, 1.0)
+    cx, cy = (x0 + x1)/2*sx, (y0 + y1)/2*sy
+    ob.location = (T["x"] - cx, T["y"] - T.get("depth", 0.01)/2, T["z"] - cy)
+    return ob
+
+def d28b_build_proc():
+    """Everything of d21b_build_proc from dims.site, plus dims.site.texts: raised lettering fitted to a measured box
+    (w, h) on a front face at depth y (Division 28b)."""
+    d21b_build_proc()
+    for T in D["site"].get("texts", []):
+        d28b_fit_text(T)
+BUILD["d28b_proc"] = d28b_build_proc
+
+
+# ---------------------------------------------------------------- Division 28 builder, fifth agent (d28e)
+def d28e_cut_after(target, cutter):
+    """Boolean difference appended after every other modifier, so a pocket keeps sharp edges and is not rounded by the
+    part's bevel (Division 28e helper)."""
+    md = target.modifiers.new("cut_" + cutter.name, "BOOLEAN")
+    md.operation = "DIFFERENCE"
+    md.object = cutter
+    md.solver = "EXACT"
+    cutter.hide_render = True
+    cutter.hide_viewport = True
+    if target.modifiers.find("d28e_wn") < 0:  # flat faces stay flat after the cut (bevel harden normals would smear)
+        wn = target.modifiers.new("d28e_wn", "WEIGHTED_NORMAL")
+        wn.keep_sharp = True
+    else:
+        target.modifiers.move(target.modifiers.find("d28e_wn"), len(target.modifiers) - 1)
+    return md
+
+def d28e_build_proc():
+    """Everything of d28b_build_proc from dims.site, plus dims.site.cuts: boxes (size, loc) or cylinders (d, len, loc,
+    axis) subtracted from a named part after its bevel, for flush inlays framed by a seam (Division 28e)."""
+    d28b_build_proc()
+    rots = {"x": (0, math.radians(90), 0), "y": (math.radians(90), 0, 0), "z": (0, 0, 0)}
+    for k, C in enumerate(D["site"].get("cuts", [])):
+        nm = "d28e_cut%d_%s" % (k, C["part"])
+        if C.get("d"):
+            cu = cyl(nm, C["d"]/2, C["len"], loc=tuple(C["loc"]), rot=rots[C.get("axis", "y")], verts=C.get("verts", 48))
+        else:
+            cu = box(nm, *C["size"], loc=tuple(C["loc"]))
+        d28e_cut_after(bpy.data.objects[C["part"]], cu)
+BUILD["d28e_proc"] = d28e_build_proc
+
+
+# ---------------------------------------------------------------- Division 21/22 builder, sixth agent (d21f)
+def d21f_slathe(name, L, m):
+    """Solid of revolution about a vertical axis from a closed (r, z) outline, placed at (x, y, z) and scaled across
+    by (sx, sy), so one profile gives an oval bowl or body (Division 21f helper)."""
+    ob = d23b_lathez(name, [tuple(p) for p in L["profile"]], m, steps=L.get("steps", 96))
+    ob.location = (L.get("x", 0.0), L.get("y", 0.0), L.get("z", 0.0))
+    ob.scale = (L.get("sx", 1.0), 1.0, L.get("sy", 1.0))  # local z is world -y after the lathe turn
+    return ob
+
+def d21f_build_proc():
+    """Everything of d28e_build_proc from dims.site, plus dims.site.slathe (oval solids of revolution about Z, see
+    d21f_slathe) and dims.site.fcuts: shaped pockets subtracted from a named part after its bevel, either a closed
+    (x, y) outline extruded from z0 to z1 (zpts) or an oval solid of revolution (profile, as slathe) (Division 21f)."""
+    d28e_build_proc()
+    S = D["site"]
+    for L in S.get("slathe", []):
+        ob = d21f_slathe(L["name"], L, M(L["mat"]))
+        if L.get("bevel"): add_bevel(ob, L["bevel"], 2)
+    for k, C in enumerate(S.get("fcuts", [])):
+        nm = "d21f_cut%d_%s" % (k, C["part"])
+        mcut = M(C.get("mat", next(iter(SPEC["materials"]))))
+        if C.get("zpts"):
+            cu = d23c_extz(nm, [tuple(p) for p in C["zpts"]], C["z0"], C["z1"], m=mcut)
+        else:
+            cu = d21f_slathe(nm, C, mcut)
+        d28e_cut_after(bpy.data.objects[C["part"]], cu)
+BUILD["d21f_proc"] = d21f_build_proc
+
+
+# ---------------------------------------------------------------- Division 27 builder, third agent (d27c)
+def d27c_build_fiberport():
+    """QuickPort wallplate from dims.plate (build_dataport), with the snap-in bodies replaced by fibre adapters from
+    dims.fiber: a body (w, h, depth, mat) behind each opening, cuts [dx, dz, w, h, depth] from its face (a shallow
+    window, then the LC port pockets beside the centre) and a dark floor in each pocket deeper than floor_at (Division 27c)."""
+    build_dataport()
+    for ob in [o for o in bpy.data.objects if o.name.startswith(("jack", "pcav"))]:
+        bpy.data.objects.remove(ob, do_unlink=True)
+    P, J, F = D["plate"], D["jack"], D["fiber"]
+    yf = -P["t"] + J["recess"]
+    BM, DK = M(F["mat"]), M("contact_shadow")
+    for n, (x, z) in enumerate(P["ports"]):
+        bd = box("d27c_adapter%d" % n, F["w"], F["depth"], F["h"], loc=(x, yf + F["depth"]/2, z + F.get("dz", 0.0)), m=BM, bevel=0.01, seg=2)
+        for k, (dx, dz, w, h, dep) in enumerate(F["cuts"]):
+            cut(bd, box("d27c_cut%d_%d" % (n, k), w, 2*dep, h, loc=(x + dx, yf, z + dz)))
+            if dep >= F["floor_at"]:
+                box("d27c_floor%d_%d" % (n, k), w, 0.02, h, loc=(x + dx, yf + dep - 0.01, z + dz), m=DK)
+BUILD["d27c_fiberport"] = d27c_build_fiberport
+
+
+def d27c_build_qport():
+    """QuickPort wallplate and snap-in jacks from dims.plate and dims.jack (build_dataport), then dims.modules: on each
+    listed port the jack is removed and a module built instead, a body (w, h, depth, mat) behind the opening plus parts,
+    each a closed (x, z) outline relative to the port centre extruded from y0 to y1 behind the module face (d21b_exty),
+    either cut from the body or an earlier part (cut: part name) or added in its own material (Division 27c)."""
+    build_dataport()
+    P, J = D["plate"], D["jack"]
+    yf = -P["t"] + J["recess"]
+    for Mo in D.get("modules", []):
+        n = Mo["port"]
+        x, z = P["ports"][n]
+        for nm in ("jack%d" % n, "pcav%d" % n):
+            if nm in bpy.data.objects:
+                bpy.data.objects.remove(bpy.data.objects[nm], do_unlink=True)
+        obs = {"body": box("d27c_mod%d" % n, Mo["w"], Mo["depth"], Mo["h"], loc=(x, yf + Mo["depth"]/2, z), m=M(Mo["mat"]),
+                           bevel=0.01, seg=2)}
+        for Pt in Mo["parts"]:
+            pts = [(x + a, z + b) for a, b in Pt["pts"]]
+            nm = "d27c_m%d_%s" % (n, Pt["name"])
+            if Pt.get("cut"):
+                cut(obs[Pt["cut"]], d21b_exty(nm, pts, yf + Pt["y0"], yf + Pt["y1"]))
+            else:
+                obs[Pt["name"]] = d21b_exty(nm, pts, yf + Pt["y0"], yf + Pt["y1"], m=M(Pt["mat"]), bevel=Pt.get("bevel", 0.0))
+BUILD["d27c_qport"] = d27c_build_qport
+
+
+# ---------------------------------------------------------------- Division 22 builder, third agent (d22c)
+def d22c_frustum(name, F, m=None):
+    """Closed solid between two horizontal rectangles centred on (x, y): w0 x d0 at z0 and w1 x d1 at z1, for a
+    drafted basin cavity, a tapered body or a sloped floor (Division 22c helper)."""
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    x, y = F.get("x", 0.0), F.get("y", 0.0)
+    def ring(w, d, z):
+        return [bm.verts.new((x + sx*w/2, y + sy*d/2, z)) for sx, sy in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+    a = ring(F["w0"], F["d0"], F["z0"])
+    b = ring(F["w1"], F["d1"], F["z1"])
+    bm.faces.new(a[::-1])
+    bm.faces.new(b)
+    for i in range(4):
+        j = (i + 1) % 4
+        bm.faces.new((a[i], a[j], b[j], b[i]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    bm.to_mesh(me)
+    bm.free()
+    ob = link(bpy.data.objects.new(name, me))
+    if m: ob.data.materials.append(m)
+    return ob
+
+def d22c_build_proc():
+    """Everything of d21f_build_proc from dims.site, plus dims.site.frustums: solids between two centred horizontal
+    rectangles (d22c_frustum), each either added in its own material or, with part, cut from that part after its bevel
+    (Division 22c)."""
+    d21f_build_proc()
+    for k, F in enumerate(D["site"].get("frustums", [])):
+        if F.get("part"):
+            cu = d22c_frustum("d22c_cut%d_%s" % (k, F["part"]), F)
+            d28e_cut_after(bpy.data.objects[F["part"]], cu)
+        else:
+            ob = d22c_frustum(F["name"], F, M(F["mat"]))
+            if F.get("bevel"): add_bevel(ob, F["bevel"], 2)
+            smooth(ob)
+BUILD["d22c_proc"] = d22c_build_proc
+
+
+# ---------------------------------------------------------------- Division 26 builder, part 1 agent (d26e)
+def d26e_shadow_clear():
+    """Materials flagged shadow_clear in specs.json let shadow rays pass (Light Path Is Shadow Ray mixes in a
+    transparent BSDF), so a dial or lamp behind a clear crystal or lens stays lit while refractive caustics are off in
+    the rig. Only the d26e_proc builder calls it, so no other item changes (Division 26e helper)."""
+    for name, c in SPEC["materials"].items():
+        if not c.get("shadow_clear"): continue
+        m = bpy.data.materials.get(name)
+        if not m: continue
+        nt = m.node_tree
+        out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+        lk = out.inputs["Surface"].links
+        if not lk: continue
+        src = lk[0].from_socket
+        lp = nt.nodes.new("ShaderNodeLightPath")
+        tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        mx = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(lp.outputs["Is Shadow Ray"], mx.inputs["Fac"])
+        nt.links.new(src, mx.inputs[1])
+        nt.links.new(tr.outputs["BSDF"], mx.inputs[2])
+        nt.links.new(mx.outputs["Shader"], out.inputs["Surface"])
+
+def d26e_build_proc():
+    """Everything of d22c_build_proc from dims.site, then d26e_shadow_clear for materials flagged shadow_clear
+    (Division 26e)."""
+    d22c_build_proc()
+    d26e_shadow_clear()
+BUILD["d26e_proc"] = d26e_build_proc
+
+
+# ---------------------------------------------------------------- Division 26 builder, part 1 remainder agent (d26f)
+def d26f_yfrustum(name, F, m=None):
+    """Closed solid between two rectangles facing the camera, centred on (x, z): w0 x h0 at y0 and w1 x h1 at y1, for a
+    stamped plate with chamfered edges, a tapered lens or a drafted housing (Division 26f helper). Built with
+    d22c_frustum and turned a quarter turn about X, so local z runs along -Y."""
+    ob = d22c_frustum(name, {"x": F.get("x", 0.0), "y": F.get("z", 0.0), "w0": F["w0"], "d0": F["h0"], "z0": -F["y0"],
+                             "w1": F["w1"], "d1": F["h1"], "z1": -F["y1"]}, m)
+    ob.rotation_euler = (math.radians(90), 0, 0)
+    return ob
+
+def d26f_build_proc():
+    """Everything of d26e_build_proc from dims.site, plus dims.site.yfrustums: solids between two rectangles facing
+    the camera (d26f_yfrustum), each added in its own material, then dims.site.ycuts: cylinders or boxes (as
+    dims.site.cuts) subtracted from a yfrustum part after its bevel (Division 26f)."""
+    d26e_build_proc()
+    rots = {"x": (0, math.radians(90), 0), "y": (math.radians(90), 0, 0), "z": (0, 0, 0)}
+    S = D["site"]
+    for F in S.get("yfrustums", []):
+        ob = d26f_yfrustum(F["name"], F, M(F["mat"]))
+        if F.get("bevel"): add_bevel(ob, F["bevel"], 2)
+        smooth(ob)
+    for k, C in enumerate(S.get("ycuts", [])):
+        nm = "d26f_cut%d_%s" % (k, C["part"])
+        if C.get("d"):
+            cu = cyl(nm, C["d"]/2, C["len"], loc=tuple(C["loc"]), rot=rots[C.get("axis", "y")], verts=C.get("verts", 64))
+        else:
+            cu = box(nm, *C["size"], loc=tuple(C["loc"]))
+        d28e_cut_after(bpy.data.objects[C["part"]], cu)
+BUILD["d26f_proc"] = d26f_build_proc
+
+
 BUILD[SPEC["builder"]]()
 
 # ---------------------------------------------------------------- framing

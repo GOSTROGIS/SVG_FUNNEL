@@ -1,0 +1,21 @@
+Symbol sourcing queue (Gabriel, 2026-12-08): electrical and mechanical divisions only. Pause all symbol work when every physical item below is ready, done or skipped with a reason, then write the completion memo.
+Division 25: 7 ready. Left: sensoroccupancy, flowsw, basctrl, basrouter, basgw, graphicterminal, meterbtu.
+Division 21: 4 ready (sidewall, concealed, ESFR, gauge). Left: alarm check, deluge and preaction valves, backflow, control valve, aux drain, inspector's test (AGF 1011A first), hose valve, FDC, risers, fire and jockey pumps, dry pendent.
+In progress: Division 28 (worker started 13:30 UTC)
+Next, one worker each, in this order:
+1. Division 21 leftovers, then Division 25 leftovers (worker started 13:52 UTC)
+2. Division 22 plumbing (fixtures, valves, pumps, drains)
+3. Division 26, part 1: devices, lighting, exit and emergency
+4. Division 26, part 2: disconnects, fuses, ATS, grounding, EV, generator, hangers and the rest
+5. Division 27 communications
+6. Any items left in 21, 22, 23, 25, 26, 27, 28
+Not in scope: Divisions 01-14, 32, 33, 34, 40 beyond what is already done.
+
+Non-sourcing tasks, in order, as worker slots free:
+A. Palette pass: apply jz-palette.json to every NOT SOURCED colour in specs.json per the brief's colour rule, then requeue the affected done items on the PC with requeue true and their outputs moved aside, and re-push them to SVG_FUNNEL after re-render.
+B. Takeoff collaboration in SlipCurve Drawings (REPORT.md phases 0-4), after the Drawings finishing worker.
+
+Status 14:25 UTC: Division 28 complete (ready, done or skipped). Division 27 worker started 14:25 UTC. Division 21 last items and Division 25 leftovers in progress. Then 22, then 26 parts 1 and 2.
+Status 14:50 UTC: Divisions 21, 25, 28 complete. 23 complete. Running: 27. Next: 22 (worker started 14:50), then 26 parts 1 and 2.
+
+PC repair, 14:45 UTC: the PC's manifest.json was cut off by the full disk. batch.py (safe save, one-time merge of manifest-add) and an empty manifest-add.json are on the PC. Still to write once Gabriel frees space, in this order, from /mnt/user-data/outputs/kit/src: build.py (expected mtime 1796732278990), specs.json (1796732278985), then manifest.json (1796739264046, the rebuilt one: 75 done, 107 ready). Re-stage first if any mtime changed. Then run a sync for 23-ducttee, 23-ducttransition, 23-turningvane and later renders.

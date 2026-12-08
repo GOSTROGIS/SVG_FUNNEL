@@ -3400,6 +3400,1618 @@
    "round": 2,
    "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, vertical receiver with skirt and feet, pump platform, crankcase with two tilted cylinder blocks, motor, beltguard, inlet filter, outlet valve, ASME plate. Pump detail simplified to blocks",
    "hold": "motor length and cylinder depth were estimated, not read from a source. Held by the coordinator under the skip-rather-than-invent rule until a dimensioned motor and pump drawing is found."
+  },
+  "25-actuator": {
+   "id": "25-actuator",
+   "name": "Damper / valve actuator",
+   "class": "physical",
+   "product": [
+    "Belimo LMB24-3-T non-spring return damper actuator, 45 in-lb"
+   ],
+   "sources": [
+    "https://alliedcontrols.com/downloads/belimo/datasheets/LMB24-3-T.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, base block, universal clamp with bore, studs and nuts, indicator plate, main housing, override button. Simplified (no vent slots or terminal cover, colours placeholder grey)"
+  },
+  "25-tstat": {
+   "id": "25-tstat",
+   "name": "Thermostat / room sensor",
+   "class": "physical",
+   "product": [
+    "Honeywell TR23/U wall module with setpoint dial and override"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/hbt-bms-TR21-TR22-TR23-WallModules-EN-SpecificationData.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, crowned body on the wall, bezel and setpoint knob, override button, LED, bottom tab. Simplified (no vent slots, scale marks or logo, colours placeholder grey)"
+  },
+  "25-sensortemp": {
+   "id": "25-sensortemp",
+   "name": "Temperature sensor",
+   "class": "physical",
+   "product": [
+    "Honeywell C7041B duct temperature sensor, 6 in probe"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/installation-guides/62-0220.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 9 s): builds and renders, enclosure on its mounting plate, slotted ears, top latch, bottom tab, knockout discs, 6 in probe with round tip. Simplified (no cover window or ribs, colours placeholder)"
+  },
+  "25-vavctrl": {
+   "id": "25-vavctrl",
+   "name": "VAV controller",
+   "class": "physical",
+   "product": [
+    "Distech Controls ECB-VAVS VAV controller with integrated actuator"
+   ],
+   "sources": [
+    "https://www.messung.com/images/marketing-collateral/bacnet-ms-tp-controllers/ECB-VAV/ECB-VAVS-SP/ECB-VAVS-SP.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 9 s): builds and renders, rear section, crowned front cover, actuator housing, clamp bar with U-bolt, studs and nuts, output hub, grommet tab, pressure barbs. Simplified (terminal blocks omitted, colours placeholder)"
+  },
+  "25-sensorco2": {
+   "id": "25-sensorco2",
+   "name": "CO2 sensor",
+   "class": "physical",
+   "product": [
+    "Honeywell C7232A wall mount CO2 sensor"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/63-2571.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 9 s): builds and renders, chamfered housing on the wall with front panel. Simplified (parts placed by ratio because Fig. 1 is not to one scale, no vents, logo or LCD, colour placeholder)"
+  },
+  "25-sensorhumidity": {
+   "id": "25-sensorhumidity",
+   "name": "Humidity sensor",
+   "class": "physical",
+   "product": [
+    "Honeywell TR21-H/U wall module, humidity and temperature"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/hbt-bms-TR21-TR22-TR23-WallModules-EN-SpecificationData.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 10 s): builds and renders, crowned plain housing on the wall with bottom tab. Simplified (no vent slots or logo, colour placeholder). Same housing as 25-tstat without the dial"
+  },
+  "25-sensorpressure": {
+   "id": "25-sensorpressure",
+   "name": "Pressure sensor",
+   "class": "physical",
+   "product": [
+    "Setra Model 264 low differential pressure transducer, terminal strip"
+   ],
+   "sources": [
+    "https://www.transcat.ca/media/pdf/Setra264.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 10 s): builds and renders, plated base with four slots on the wall, case lip and case, two port bosses with barbs. Simplified (base ears and terminal cover not modelled, colours placeholder)"
+  },
+  "21-sprsidewall": {
+   "id": "21-sprsidewall",
+   "name": "Sidewall sprinkler",
+   "class": "physical",
+   "product": [
+    "Johnson Controls (TYCO) TY3331 (Series TY-FRB)"
+   ],
+   "sources": [
+    "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/GjYamLcgtxwHCclUKVEuNg/content"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 8 s): builds and renders, deflector plate with bent-back hat, compression screw, bulb and button visible behind, base and thread at the wall"
+  },
+  "21-sprconcealed": {
+   "id": "21-sprconcealed",
+   "name": "Concealed sprinkler",
+   "class": "physical",
+   "product": [
+    "Johnson Controls (TYCO) TY3531 Series RFII + cover plate 567924135"
+   ],
+   "sources": [
+    "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/xmJhVJHLJCO77YuktCNBQg/content"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, flat white cover plate on the ceiling plane with rim, cup and thread hidden behind the ceiling in the still (visible in the turntable)"
+  },
+  "21-spresfr": {
+   "id": "21-spresfr",
+   "name": "ESFR sprinkler",
+   "class": "physical",
+   "product": [
+    "Johnson Controls (TYCO) Model ESFR-25 (TY9226)"
+   ],
+   "sources": [
+    "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/Hw0FcFvFTQeaX2w0E2C7UQ/content"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, 1 in. thread, yoke, two converging frame arms, link and strut, boss and 1.77 in. deflector disc"
+  },
+  "21-pressgaugef": {
+   "id": "21-pressgaugef",
+   "name": "Pressure gauge",
+   "class": "physical",
+   "product": [
+    "Ashcroft 1005P XUL 3-1/2 in. (35W1005PH02LXUL 300#)"
+   ],
+   "sources": [
+    "https://www.ashcroft.com/wp-content/uploads/2020/09/datasheet-ashcroft-1005p-xul-fire-sprinkler-gauge.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, black case with front rim, recessed white dial (no graphics or pointer), brass hex socket and 1/4 NPT thread below"
+  },
+  "28-pull": {
+   "id": "28-pull",
+   "name": "Manual pull station",
+   "class": "physical",
+   "product": [
+    "Edwards 278B-1120"
+   ],
+   "sources": [
+    "https://s3.amazonaws.com/s3-absupply-net/pdf/edwards-278b-279b-series-pull-stations-catalogpage.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, red Lexan station semi-flush on the wall, door on frame, side lock boss, handle opening as seam lines, PULL FOR / FIRE lettering in white (fire alarm convention per Mircom CAT-5156, not Edwards-sourced), changed from JZ gold 2026-12-08"
+  },
+  "28-maglock": {
+   "id": "28-maglock",
+   "name": "Magnetic lock",
+   "class": "physical",
+   "product": [
+    "Securitron M62 Magnalock"
+   ],
+   "sources": [
+    "https://www.securitron.com/content/dam/assa-abloy/americas/ems/securitron/document/AADSS1204562.pdf",
+    "https://jmacfiles.s3.amazonaws.com/SECURITRON-M62-DataSheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, satin stainless magnet 8 x 3 x 1.75 with the 6 x 2.75 x 0.5 strike centred on its face, plain boxes (no bolt head or core face)"
+  },
+  "21-inspectorstest": {
+   "id": "21-inspectorstest",
+   "name": "Inspector's test connection",
+   "class": "physical",
+   "product": [
+    "AGF TESTanDRAIN 1011 with A-Kit, 1 in. 5.6K (212A)"
+   ],
+   "sources": [
+    "https://agfmfg.com/with-pressure-relief/1011A",
+    "https://content.agfmfg.com/assets/Uploads/TechDataSheet-1011.pdf",
+    "https://content.agfmfg.com/assets/Uploads/M1011A-L-PDF.zip"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s) after recolour: handle and relief casing fire red [0.5, 0.025, 0.03] (flagged), bronze body, opal drain tube"
+  },
+  "28-exitbtn": {
+   "id": "28-exitbtn",
+   "name": "Exit / request-to-exit button",
+   "class": "physical",
+   "product": [
+    "Camden Door Controls CM-400R"
+   ],
+   "sources": [
+    "https://www.camdencontrols.com/pipelines/resource/7162_CM_400_Spec_Sheet_R7.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, single gang stainless plate with red 1-5/8 in mushroom button on its bushing"
+  },
+  "21-controlvalve": {
+   "id": "21-controlvalve",
+   "name": "Control valve",
+   "class": "physical",
+   "product": [
+    "Victaulic FireLock Series 705 4 in. butterfly valve, supervised open"
+   ],
+   "sources": [
+    "https://www.victaulic.com/products/series-705-firelock-butterfly-valve-supervised-open/",
+    "https://assets.victaulic.com/assets/uploads/literature/10.81.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, black grooved body with open bore and nickel disc, ink gearbox, gold handwheel"
+  },
+  "28-waterflow": {
+   "id": "28-waterflow",
+   "name": "Waterflow switch",
+   "class": "physical",
+   "product": [
+    "Potter VSR-4 Canadian (1144504)"
+   ],
+   "sources": [
+    "https://www.pottersignal.com/product/datasheet/5401151_VSRCanada.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, opal composite cover on die-cast base and saddle, two U-bolt nuts on the ledge, U-bolt round a 4 in pipe stub (pipe is context, ink)"
+  },
+  "21-sprdry": {
+   "id": "21-sprdry",
+   "name": "Dry pendent sprinkler",
+   "class": "physical",
+   "product": [
+    "TYCO Series DS-1 TY3255 dry pendent, 5.6K, standard escutcheon, 6 in. order length"
+   ],
+   "sources": [
+    "https://docs.jci.com/tycofire/tfp500",
+    "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/lkiOaD2fyhNnstSpBHpeEQ/content"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, chrome escutcheon on the ceiling plane, bulb seat, frame arms, red bulb and deflector toward the camera, casing hidden behind the mounting plane"
+  },
+  "28-tamper": {
+   "id": "28-tamper",
+   "name": "Tamper / supervisory switch",
+   "class": "physical",
+   "product": [
+    "Potter OSYSU-1 (1010102)"
+   ],
+   "sources": [
+    "https://www.pottersignal.com/product/datasheet/5401525_OSYSU.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, opal cover on black flange and base, trapezoid bracket with notch and feet, trip rod fully extended, clamp bar and studs not modelled"
+  },
+  "28-camptz": {
+   "id": "28-camptz",
+   "name": "Dome / PTZ camera",
+   "class": "physical",
+   "product": [
+    "AXIS P3275-LVE 10 mm"
+   ],
+   "sources": [
+    "https://www.axis.com/dam/public/permalink/240575/dimension-drawing-axis-p3275-lve-dome-camera-10-mm-en-US_240575.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, white NCS S 1002-B casing with dark dome, weathershield and lens module not modelled"
+  },
+  "28-camfixed": {
+   "id": "28-camfixed",
+   "name": "Fixed camera",
+   "class": "physical",
+   "product": [
+    "AXIS M2036-LE (02125-001)"
+   ],
+   "sources": [
+    "https://www.axis.com/dam/public/97/9e/1e/axis-m2036-le-bullet-camera-en-US-335620.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, white bullet on arm and round wall base, blocky (front window and lens not dimensioned, front face plain)"
+  },
+  "28-dps": {
+   "id": "28-dps",
+   "name": "Door position switch",
+   "class": "physical",
+   "product": [
+    "George Risk Industries (GRI) 180-12"
+   ],
+   "sources": [
+    "https://www.grisk.com/wp-content/uploads/mdocs/180%20184%208080-T%20Series_.75%20and%201%20In.%20Steel%20Door%20Recessed.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, identical to 28-doorcontact (GRI 180-12 flange, body behind the wall plane)"
+  },
+  "21-fdc": {
+   "id": "21-fdc",
+   "name": "Fire department connection",
+   "class": "physical",
+   "product": [
+    "Zurn FDC2 4X212-FDC2-EX-SC exposed 2-way FDC, 4 x 2-1/2 x 2-1/2"
+   ],
+   "sources": [
+    "https://www.zurn.com/products/fire-protection/fire-department-connections",
+    "https://files.zurn.com/spec-sheets/fdc2-fire-department-connections.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, brass hub, two 45 deg swivels with dark bores, outlet hub on the wall"
+  },
+  "21-backflowf": {
+   "id": "21-backflowf",
+   "name": "Backflow preventer",
+   "class": "physical",
+   "product": [
+    "Zurn Wilkins 4-350DA double check detector assembly, flanged OS&Y gates"
+   ],
+   "sources": [
+    "https://www.zurn.com/products/water-control/backflow-preventers/350da/4-350da",
+    "https://files.zurn.com/spec-sheets/350da_spec.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, build 8.5 s, render 9 s): builds and renders, red flanged OS&Y gates with drilled flanges and open ports, ink two-bowl body with cover, bypass omitted (flagged)"
+  },
+  "28-vencoder": {
+   "id": "28-vencoder",
+   "name": "Video encoder",
+   "class": "physical",
+   "product": [
+    "Axis Communications AXIS M7104 Video Encoder (part 01679-001)"
+   ],
+   "sources": [
+    "https://www.axis.com/dam/public/f2/6f/a7/axis-m7104-video-encoder-en-US-113454.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, ink box on feet with four BNC at the front and the raised top slab, fins and rear terminals not modelled"
+  },
+  "21-drainaux": {
+   "id": "21-drainaux",
+   "name": "Auxiliary drain",
+   "class": "physical",
+   "product": [
+    "AGF COLLECTanDRAIN 5300A auxiliary drain, 1 in., galvanized"
+   ],
+   "sources": [
+    "https://agfmfg.com/collectandrain/auxiliary-drains/5300/",
+    "https://content.agfmfg.com/assets/Uploads/M5300.pdf",
+    "https://content.agfmfg.com/assets/Uploads/TechDataSheet-5300-5300ALBV.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 3 s): builds and renders, galvanized collars and cones, red signage band, brass ball valves with red levers, collecting position"
+  },
+  "28-nvr": {
+   "id": "28-nvr",
+   "name": "NVR / recorder",
+   "class": "physical",
+   "product": [
+    "Axis Communications AXIS S3008 Mk II Recorder (2, 4 or 8 TB)"
+   ],
+   "sources": [
+    "https://www.axis.com/dam/public/0b/1a/f4/dimension-drawing-axis-s3008-mk-ii-recorder-en-US-419710.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s) after the flush-jack change: builds and renders, black square recorder on corner feet, PoE jack block, LAN jack and DC input flush with the casing and read as seam lines, lid inset and logo not modelled"
+  },
+  "28-dvr": {
+   "id": "28-dvr",
+   "name": "DVR / recorder",
+   "class": "physical",
+   "product": [
+    "Hikvision iDS-7208HQHI-M1/XT AcuSense DVR"
+   ],
+   "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000128024/iDS-7208HQHI-M1_XT_Datasheet_20250208.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, ink 1U box with IR window, three gold buttons, two vent slots, USB opening, all flush with seam lines, rear connectors not modelled",
+   "replaced": "iDS-7208HUHI-M1/S (discontinued) replaced by the current iDS-7208HQHI-M1/XT on 2026-12-08"
+  },
+  "21-delugevalve": {
+   "id": "21-delugevalve",
+   "name": "Deluge valve",
+   "class": "physical",
+   "product": [
+    "Victaulic FireLock NXT Series 769N deluge valve, 4 in., bare"
+   ],
+   "sources": [
+    "https://www.victaulic.com/products/series-769n-firelock-nxt-deluge-system-check-valve",
+    "https://assets.victaulic.com/assets/uploads/literature/31.81.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, ink body with octagonal cover plate, window and seven bolts, plain grooved hubs"
+  },
+  "28-glassbreak": {
+   "id": "28-glassbreak",
+   "name": "Glass-break sensor",
+   "class": "physical",
+   "product": [
+    "Bosch Security Systems DS1101i Glassbreak Detector"
+   ],
+   "sources": [
+    "https://cdn.adiglobaldistribution.us/pim/Original/July-2026/NA_10046_Upload_DS_DS1101I_AssemblyInstructions_pdf.pdf"
+   ],
+   "status": "skip",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, opal disc on the wall at the published envelope only (dome, grille and LED not dimensioned so not modelled), very plain",
+   "hold": "Envelope-only source: Bosch publishes only the overall size, so the housing shape would be invented. Skipped for consistency with the smoke, heat and CO detectors."
+  },
+  "21-preactionvalve": {
+   "id": "21-preactionvalve",
+   "name": "Preaction valve",
+   "class": "physical",
+   "product": [
+    "TYCO DV-5A diaphragm valve 4 in. flanged, bare, for preaction systems (TFP1461)"
+   ],
+   "sources": [
+    "https://www.tyco-fire.com/products-and-solutions/valves-devices-and-components/deluge-and-preaction-valves-and-components/dv5a_pretrim_preaction_valve_fsp/dv-5a-pretrim-preaction-valve",
+    "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/8C2gZWFzGmMBdW4jm3~C7w/content"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 6 s): builds and renders, red square body and cover with diaphragm dome, hub, four corner nuts, drilled Class 150 flanges"
+  },
+  "21-jockeypump": {
+   "id": "21-jockeypump",
+   "name": "Jockey pump",
+   "class": "physical",
+   "product": [
+    "Grundfos CR 3-15 vertical multistage pump, 3 hp 3 phase, 1 1/4 in. ANSI flanges"
+   ],
+   "sources": [
+    "https://www.gogrundfos.com/hubfs/GRUNDFOS%20PRODUCT%20GUIDES/CR%20Product%20Guide-USA.pdf?hsLang=en"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, ink base, flanges and motor with terminal box, stainless sleeve, stool and pump head"
+  },
+  "25-basrouter": {
+   "id": "25-basrouter",
+   "name": "BAS network router",
+   "class": "physical",
+   "product": [
+    "Contemporary Controls BASrouter BASRT-B"
+   ],
+   "sources": [
+    "https://ccontrols.com/basautomation/basrouter.php",
+    "https://www.ccontrol.com/pdf/ds/BASrouter-datasheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, ink DIN module with top and front terminal blocks, RJ45 and Aux openings, three LEDs"
+  },
+  "25-basgw": {
+   "id": "25-basgw",
+   "name": "BAS gateway",
+   "class": "physical",
+   "product": [
+    "Contemporary Controls BASgatewayLX BASGLX-M1"
+   ],
+   "sources": [
+    "http://www.ccontrols.com/basautomation/basgatewaylx.php",
+    "https://ccontrols.com/pdf/ds/DS-BASGTWY0B.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, opal DIN module with ink terminal blocks, RJ45 and USB openings, LEDs"
+  },
+  "25-flowsw": {
+   "id": "25-flowsw",
+   "name": "Flow / status switch",
+   "class": "physical",
+   "product": [
+    "McDonnell & Miller FS4-3 (114400) paddle flow switch, 1 in. NPT"
+   ],
+   "sources": [
+    "https://www.xylem.com/en-us/products--services/heating-ventilation-air-conditioning-hvac-plumbing/steam-boiler-controls/flow-switches/series-fs4-3-general-purpose-liquid-flow-switches/",
+    "https://d1gwoui0vzuwqz.cloudfront.net/userfiles/documents/product/m/mcdonnell_miller_114400_specification_sheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, opal enclosure with knock-outs, ink hex and 1 in. NPT thread, stainless paddle"
+  },
+  "28-massnotif": {
+   "id": "28-massnotif",
+   "name": "Mass notification",
+   "class": "physical",
+   "product": [
+    "System Sensor L-Series SWL-CLR-ALERT wall strobe"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/hon-ba-fire-l-series-ecs-mns-datasheet-avds871-03.pdf",
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/AVDS884_Wall_HornStrobe.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 8 s): builds and renders, white L-Series housing with grille and clear lens on the wall, same geometry as 28-strobe, ALERT lettering not modelled"
+  },
+  "25-meterbtu": {
+   "id": "25-meterbtu",
+   "name": "BTU meter",
+   "class": "physical",
+   "product": [
+    "ONICON System-10 BTU Meter, NEMA 13 enclosure with LCD"
+   ],
+   "sources": [
+    "https://www.onicon.com/products/system-10-btu-meter",
+    "https://www.onicon.com/wp-content/uploads/system-10-installation-and-operation-guide-doc-0002341.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, opal NEMA 13 enclosure with window frame, ink keypad panel, LCD, three keys, ink latches, three side conduit holes"
+  },
+  "25-basctrl": {
+   "id": "25-basctrl",
+   "name": "BAS controller",
+   "class": "physical",
+   "product": [
+    "Distech Controls ECB-600 BACnet B-AAC programmable controller"
+   ],
+   "sources": [
+    "https://www.distech-controls.com/products/detail/947845/distech-controls/ecb-600-and-ecx-400-series",
+    "https://www.controlstraders.com/assets/brochures/ECB-600.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, black stepped DIN profile casing with grey terminal rows"
+  },
+  "21-firepump": {
+   "id": "21-firepump",
+   "name": "Fire pump",
+   "class": "physical",
+   "product": [
+    "Armstrong Series 4600F horizontal split case fire pump, 6x5x15, bare pump"
+   ],
+   "sources": [
+    "https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/fireset-horizontal-split-case-diesel-and-electric/f46-49_4600f_pump_submittal.pdf?la=en"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, red split case pump with volute, bearing housings, shaft, drilled discharge flange, feet"
+  },
+  "27-clgspkr": {
+   "id": "27-clgspkr",
+   "name": "Ceiling speaker",
+   "class": "physical",
+   "product": [
+    "AtlasIED FAP62T-USA",
+    "AtlasIED FA720-6"
+   ],
+   "sources": [
+    "https://www.atlasied.com/ATS005741-FAP62T-USA-Data-Sheet.pdf",
+    "https://www.atlasied.com/vcd/ATS003026-6-Inch-Mounting-System0Datasheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, white 9 5/8 in grille disc in front of the black FA97-6 can, grille ring and mesh not distinguished (not dimensioned)"
+  },
+  "27-patchpanel": {
+   "id": "27-patchpanel",
+   "name": "Patch panel",
+   "class": "physical",
+   "product": [
+    "Panduit DP24688TGY"
+   ],
+   "sources": [
+    "https://d14aeh40s5zf9b.cloudfront.net/userfiles/productdocuments/PANDDP24688TGY/47919972_LineDrawing.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, black 1 RU panel, 4 bezels of 6 RJ45 openings, rack holes, rear housing and punchdown blocks not modelled"
+  },
+  "21-riserdry": {
+   "id": "21-riserdry",
+   "name": "Dry riser",
+   "class": "physical",
+   "product": [
+    "TYCO Model DPV-1 Dry Pipe Valve, 4 in. flange x flange, bare valve"
+   ],
+   "sources": [
+    "https://firealarm.com/wp-content/uploads/2025/10/TFP1020_01_2025.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, ink body with offset bulge, drilled flanges, handhole cover with window and six bolts"
+  },
+  "27-wallcab": {
+   "id": "27-wallcab",
+   "name": "Wall comm cabinet",
+   "class": "physical",
+   "product": [
+    "Hammond Rack Basics RB-FW12"
+   ],
+   "sources": [
+    "https://www.hammfg.com/files/parts/pdf/RB-FW12.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, black 12U cabinet with front frame and 19 in rails, door removed as drawn, rail holes and latches not modelled"
+  },
+  "21-riserwet": {
+   "id": "21-riserwet",
+   "name": "Wet riser",
+   "class": "physical",
+   "product": [
+    "AGF RiserPACK Model 8011, 4 in. groove x groove steel, drawing M8011C-L-400G"
+   ],
+   "sources": [
+    "https://content.agfmfg.com/assets/Uploads/M8011CS_pdf.zip"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, red 4 in. manifold, gold test and drain with relief valve, gauge with valve and handwheel, red flow switch on saddle"
+  },
+  "25-graphicterminal": {
+   "id": "25-graphicterminal",
+   "name": "Graphic terminal",
+   "class": "physical",
+   "product": [
+    "Siemens PXM40.E 10.1 in. BACnet/IP touch panel"
+   ],
+   "sources": [
+    "https://cache.industry.siemens.com/dl/files/447/109996447/att_1346502/v1/A6V11687148.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, aluminum frame, dark glass with screen and LEDs, body and rear box behind"
+  },
+  "27-display": {
+   "id": "27-display",
+   "name": "Display / monitor",
+   "class": "physical",
+   "product": [
+    "Samsung QM55C"
+   ],
+   "sources": [
+    "https://biz.ods.co.jp/uploads/images/SAMSUNG/55_QxC_SET%20DIMENSION_241031.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, charcoal 11.5 mm bezel around a black screen, slim rear cover from the side view, function key and VESA holes not modelled"
+  },
+  "27-pokethru": {
+   "id": "27-pokethru",
+   "name": "Poke-thru (data)",
+   "class": "physical",
+   "product": [
+    "Legrand Wiremold 4ATCAA"
+   ],
+   "sources": [
+    "https://d14aeh40s5zf9b.cloudfront.net/userfiles/productdocuments/WMLD4ATCP2RBK/SPEC_55993623_SpecificationSheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, brushed aluminium 5 1/2 in surface style cover with 8 deg bevel lying on the floor, hinge and egress doors not modelled (photo only)"
+  },
+  "27-wallspkr": {
+   "id": "27-wallspkr",
+   "name": "Wall speaker",
+   "class": "physical",
+   "product": [
+    "AtlasIED WD417-72",
+    "AtlasIED 417-8WD"
+   ],
+   "sources": [
+    "https://www.atlasied.com/ATS003637-WD-Series-Datasheet.pdf",
+    "https://www.atlasied.com/ATS006620-Slope-Front-Wooden-Baffles-Datasheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, walnut 9 1/2 x 10 1/2 in wedge projecting 5 1/2 in at the top and 3 3/4 in at the bottom, black cloth grille inset 0.5 in, speaker and keyhole bar not modelled"
+  },
+  "22-emergshower": {
+   "id": "22-emergshower",
+   "name": "Emergency shower",
+   "class": "physical",
+   "product": [
+    "Guardian G1643SSH horizontally mounted emergency shower, stainless steel head"
+   ],
+   "sources": [
+    "https://www.gesafety.com/downloads/safety-solutions-catalog.pdf",
+    "http://www.gesafety.com/downloads/G1643.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, stainless head on galvanized elbow and pipe, chrome valve at the wall, 45 deg arm, pull rod and triangle handle"
+  },
+  "27-fiberout": {
+   "id": "27-fiberout",
+   "name": "Fiber outlet",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-2WP",
+    "Leviton 41086-LLW"
+   ],
+   "sources": [
+    "https://leviton.com/products/41080-2wp",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41086-xLx.DXF"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, white 2-port QuickPort plate with two duplex LC adapters, shallow window and two port pockets each, shutters and aqua coupler not modelled"
+  },
+  "22-wallhydrant": {
+   "id": "22-wallhydrant",
+   "name": "Wall hydrant",
+   "class": "physical",
+   "product": [
+    "Zurn Z1310 Ecolotrol exposed non-freeze wall hydrant"
+   ],
+   "sources": [
+    "https://www.zurn.com/products/water-control/hydrants",
+    "https://files.zurn.com/spec-sheets/z1310.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, stainless face plate with five screws, stem opening with key stub, bronze 3/4 hose outlet"
+  },
+  "27-avout": {
+   "id": "27-avout",
+   "name": "A/V outlet",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-2WP",
+    "Leviton 40834-W",
+    "Leviton 61110-RW6"
+   ],
+   "sources": [
+    "https://leviton.com/products/40834-w",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/40834-00x.dxf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, white 2-port QuickPort plate, gold HDMI shell on its side with dark socket and tongue above a Cat 6 jack"
+  },
+  "27-intercom": {
+   "id": "27-intercom",
+   "name": "Intercom station",
+   "class": "physical",
+   "product": [
+    "Aiphone IX-SS-2G"
+   ],
+   "sources": [
+    "https://www.aiphone.net/products/brochure/documents/pdf/ix_system_catalog.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 10 s, build 9 s): builds and renders, stainless 120 mm panel with 37 speaker slots, mic slot, call button and bezel, three indicators, four screws, rear body not modelled"
+  },
+  "22-valvegatep": {
+   "id": "22-valvegatep",
+   "name": "Gate valve",
+   "class": "physical",
+   "product": [
+    "NIBCO T-113-LF 3/4 in. lead-free bronze gate valve, non-rising stem, threaded (NL0J0X8)"
+   ],
+   "sources": [
+    "https://www.nibco.com/nibco-products/valves/gate-valves/t-113-lf",
+    "https://media.nibco.com/asset/56a22f5b-2474-498c-b4f3-160a76f2bcb4/T-S-113-LF-Spec-Sheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, bronze hubs with threaded bores, stepped bonnet and packing nut, white handwheel"
+  },
+  "27-projector": {
+   "id": "27-projector",
+   "name": "Projector",
+   "class": "physical",
+   "product": [
+    "Epson PowerLite EB-L630U"
+   ],
+   "sources": [
+    "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, opal 440 x 304 x 122 mm body with 25 mm plan corners, recessed lens surround, ink lens barrel with zoom tabs, vents and feet not modelled"
+  },
+  "22-valvecheckp": {
+   "id": "22-valvecheckp",
+   "name": "Check valve",
+   "class": "physical",
+   "product": [
+    "NIBCO T-413-Y-LF 3/4 in. lead-free bronze Y-pattern swing check valve, threaded"
+   ],
+   "sources": [
+    "https://www.nibco.com/nibco-products/valves/check-valves/t-413-y-lf",
+    "https://media.nibco.com/asset/e4bbb7a4-800d-4809-a1d2-a2dc4fe1e88a/Lead-Free-Valve-Catalog.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, bronze Y body with 45 deg bonnet, hinge dome, threaded hubs"
+  },
+  "22-recircpump": {
+   "id": "22-recircpump",
+   "name": "Recirculation pump",
+   "class": "physical",
+   "product": [
+    "Grundfos UP 15-10 B7 bronze recirculation circulator, 3/4 in. sweat (59896226)"
+   ],
+   "sources": [
+    "https://20924342.fs1.hubspotusercontent-na1.net/hubfs/20924342/GRUNDFOS%20SUBMITTAL%20SHEETS/GRUNDFOS%20-%20UP/59896226-Sub.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, vertical bronze sweat body and pump head, ink motor block with rear terminal box"
+  },
+  "22-sumppump": {
+   "id": "22-sumppump",
+   "name": "Sump pump",
+   "class": "physical",
+   "product": [
+    "Zoeller M53 Mighty-mate cast iron submersible sump pump, automatic (53-0001)"
+   ],
+   "sources": [
+    "https://zoellerpumps.com/product/model-m53-sump-pump",
+    "https://zoellerpumps.com/wp-content/uploads/sites/3/2023/10/SED.50Series.drawing1.jpg",
+    "https://zoellerpumps.com/wp-content/uploads/sites/3/2024/07/fm2778.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, cast iron body, discharge boss, float on its rod and switch arm"
+  },
+  "22-pressgaugep": {
+   "id": "22-pressgaugep",
+   "name": "Pressure gauge",
+   "class": "physical",
+   "product": [
+    "WIKA Type 111.10 2-1/2 in. pressure gauge, 1/4 in. NPT lower mount"
+   ],
+   "sources": [
+    "https://www.wika.com/media/Data-sheets/Pressure/Pressure-gauges/ds_111.10_en_us.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, black case and rim, white dial, brass square and thread"
+  },
+  "22-sinkmop": {
+   "id": "22-sinkmop",
+   "name": "Mop sink",
+   "class": "physical",
+   "product": [
+    "FIAT MSB2424 Molded Stone 24 x 24 in. mop service basin, white"
+   ],
+   "sources": [
+    "https://fiatproducts.com/products/mop-service-basins/msb2424-24-x-24-molded-stone-mop-basin/",
+    "https://fiatproducts.com/wp-content/uploads/2025/06/MSB2424_3624-B.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, white basin with drafted cavity cut by the new frustum cuts, rim shoulder, sloped floor and strainer"
+  },
+  "27-mic": {
+   "id": "27-mic",
+   "name": "Microphone",
+   "class": "physical",
+   "product": [
+    "Shure MXA920W-S"
+   ],
+   "sources": [
+    "https://pubs.shure.com/view/guide/MXA920/en-US.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, white 582.8 mm square panel 25 mm thick with the 10.5 mm perimeter flange, rear centre housing not modelled"
+  },
+  "27-codec": {
+   "id": "27-codec",
+   "name": "Video codec",
+   "class": "physical",
+   "product": [
+    "Cisco Codec Pro G2"
+   ],
+   "sources": [
+    "https://www.cisco.com/c/dam/en/us/td/docs/telepresence/endpoint/room-kit/cad-drawing/codec-pro-g2-cad-drawings.PDF"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, 435 x 253 x 63.8 mm ink body with two dark front vent panels, feet, logo and ports not modelled"
+  },
+  "22-drinkingfountain": {
+   "id": "22-drinkingfountain",
+   "name": "Drinking fountain",
+   "class": "physical",
+   "product": [
+    "Elkay EZS8L wall mount ADA refrigerated cooler, non-filtered, Light Gray Granite"
+   ],
+   "sources": [
+    "https://www.elkay.com/products/drinking-water/water-coolers-fountains/standard-wall-mount/ezs8l",
+    "https://www.prodrinkingfountains.com/content/ElkaySpecs/ezs8l_spec.pdf"
+   ],
+   "status": "skip",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, sloped shroud over tapered cabinet, side louvres and push pad, bubbler. Basin bowl not modelled (undimensioned)",
+   "hold": "The basin bowl is not dimensioned, and modelling a closed top would show a different shape. Skipped: simplify only by leaving parts off, never by changing a shape."
+  },
+  "27-clock": {
+   "id": "27-clock",
+   "name": "Clock",
+   "class": "physical",
+   "product": [
+    "Sapling SAP-1BS-12R-0"
+   ],
+   "sources": [
+    "https://sapling-inc.com/wp-content/uploads/Sapling-SAP-Series-IP-Round-Clock-Specifications-V5.9.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (16 spp, 18 s): builds and renders, 12.75 in black metal case, lip and bezel ring, opal dial lit through the clear domed crystal, hands not modelled"
+  },
+  "22-bottlefiller": {
+   "id": "22-bottlefiller",
+   "name": "Bottle filler",
+   "class": "physical",
+   "product": [
+    "Elkay LZWSMDK ezH2O in-wall bottle filling station with mounting frame, filtered, non-refrigerated, stainless"
+   ],
+   "sources": [
+    "https://www.elkay.com/products/details/lzwsmdk",
+    "https://www.prodrinkingfountains.com/content/ElkaySpecs/lzwsmdk_spec.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, stainless face in two sections, drain tray, alcove and top band seams, sensor. Outlet not modelled (projection undimensioned)"
+  },
+  "27-soundmask": {
+   "id": "27-soundmask",
+   "name": "Sound masking",
+   "class": "physical",
+   "product": [
+    "Biamp Cambridge Qt Emitter E-A-W"
+   ],
+   "sources": [
+    "https://products.biamp.com/api/media/file/Biamp_Data_Sheet_Cambridge_Qt_Emitters_Dec24_12943.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp, 10 s, build 3.4 s): builds and renders, 3.25 in domed white cap with 61 grille holes, 2.5 in body behind the ceiling plane"
+  },
+  "22-sinkkitchen": {
+   "id": "22-sinkkitchen",
+   "name": "Kitchen sink",
+   "class": "physical",
+   "product": [
+    "Elkay LR33224 Lustertone Classic 33 x 22 x 8-1/8 in. equal double bowl drop-in sink, 4 faucet holes"
+   ],
+   "sources": [
+    "https://www.elkay.com/products/sinks/installation-type/drop-in/lr3322",
+    "https://dp-assets-new.s3.amazonaws.com/assets/81989233/SpecificationSheetpdf.pdf",
+    "https://dp-assets-new.s3.amazonaws.com/assets/2242756/01-160D_LR3322_Q_AD_ADQ_.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, deck with drop ledge, two rounded bowls with drains, four faucet holes. Floor coves not modelled"
+  },
+  "27-fibersplice": {
+   "id": "27-fibersplice",
+   "name": "Fiber splice enclosure",
+   "class": "physical",
+   "product": [
+    "Panduit FWME2"
+   ],
+   "sources": [
+    "https://www.panduit.com/content/dam/panduit/en/products/media/8/88/288/1288/21288.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, 12.00 x 10.18 x 2.32 in black box with door seams, latch recesses and lock knockouts"
+  },
+  "22-greaseinterceptor": {
+   "id": "22-greaseinterceptor",
+   "name": "Grease interceptor",
+   "class": "physical",
+   "product": [
+    "Canplas Endura 3915A02 15 GPM polypropylene grease interceptor, 2 in. hub connections"
+   ],
+   "sources": [
+    "https://canplas.com/product/15-20-gpm-grease-interceptor",
+    "https://canplas.com/wp-content/uploads/2024/03/submittal-sheet-en-endura-15-grease-interceptor.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 6 s): builds and renders, tank, flared collar, lid, inlet and outlet stubs. Ribs, feet and lid pattern not modelled"
+  },
+  "22-od": {
+   "id": "22-od",
+   "name": "Overflow drain",
+   "class": "physical",
+   "product": [
+    "Zurn Z100-NH-W2 4 in. 15 in. roof drain with 2 in. internal water dam (overflow service), low silhouette Poly-Dome"
+   ],
+   "sources": [
+    "https://www.zurn.com/tools/options-specials?productNumber=Z-100&type=options",
+    "https://files.zurn.com/spec-sheets/z100.pdf"
+   ],
+   "status": "skip",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, flange, sump, hub, clamp ring, slotted dome (straight perforated side, simplification). Internal dam hidden, not modelled",
+   "hold": "The tapered dome was modelled as a straight cylinder, which changes the shape. Skipped under the same rule."
+  },
+  "22-valvebalancing": {
+   "id": "22-valvebalancing",
+   "name": "Balancing valve",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "reason": "2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale"
+  },
+  "22-trapprimer": {
+   "id": "22-trapprimer",
+   "name": "Trap primer",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "reason": "2026-12-08: PPP P1-500 submittal (pppinc.net, Rev 09/26) shows only a product photo with overall length 4-3/8 and width 1-1/4, no drawing of the turned body (hex, knurl, threads, port), envelope only for a shaped body"
+  },
+  "26-exit": {
+   "id": "26-exit",
+   "name": "Exit (single)",
+   "class": "physical",
+   "product": [
+    "Stanpro RMPS0WH-UDC"
+   ],
+   "sources": [
+    "https://www.standardpro.com/hubfs/stanpro/spec-sheets/en/SSS_RMPS_EN.pdf?hsLang=en"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp, 9 s): builds and renders, 13.75 x 7.5 x 2.25 in white sign with canopy and neck, green panel with traced running man, door and right arrow"
+  },
+  "26-exitdir": {
+   "id": "26-exitdir",
+   "name": "Exit (directional)",
+   "class": "physical",
+   "product": [
+    "Stanpro RMPS0WH-UDC"
+   ],
+   "sources": [
+    "https://www.standardpro.com/hubfs/stanpro/spec-sheets/en/SSS_RMPS_EN.pdf?hsLang=en"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, same geometry as 26-exit with the drawn right arrow face"
+  },
+  "26-exit2": {
+   "id": "26-exit2",
+   "name": "Exit (double)",
+   "class": "physical",
+   "product": [
+    "Stanpro RMPS2WH-UDC"
+   ],
+   "sources": [
+    "https://www.standardpro.com/hubfs/stanpro/spec-sheets/en/SSS_RMPS_EN.pdf?hsLang=en"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 8 s): builds and renders, as 26-exit plus the legend panel and pictogram on the back face (mirrored to read from behind)"
+  },
+  "21-alarmvalve": {
+   "id": "21-alarmvalve",
+   "name": "Alarm check valve",
+   "status": "skip",
+   "hold": "Victaulic 751 figure covers all sizes with trim, ends do not match the 4.5 in OD, no body dimensions."
+  },
+  "21-hosevalve": {
+   "id": "21-hosevalve",
+   "name": "Hose valve",
+   "status": "skip",
+   "hold": "National Fire A56E sheet gives no body depth."
+  },
+  "22-co": {
+   "id": "22-co",
+   "name": "Cleanout",
+   "status": "skip",
+   "hold": "Zurn Z1440 drawing is generic for all sizes; A is only the nominal pipe size."
+  },
+  "22-rd": {
+   "id": "22-rd",
+   "name": "Roof drain",
+   "status": "skip",
+   "hold": "Zurn Z100 dome slots are not dimensioned."
+  },
+  "22-eyewash": {
+   "id": "22-eyewash",
+   "name": "Eyewash station",
+   "status": "skip",
+   "hold": "Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width."
+  },
+  "22-valveprv": {
+   "id": "22-valveprv",
+   "name": "Pressure reducing valve",
+   "status": "skip",
+   "hold": "Zurn Wilkins 70XL figure is not to scale and disagrees with its table."
+  },
+  "22-valvemixing": {
+   "id": "22-valvemixing",
+   "name": "Thermostatic mixing valve",
+   "status": "skip",
+   "hold": "Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table."
+  },
+  "22-strainerp": {
+   "id": "22-strainerp",
+   "name": "Strainer",
+   "status": "skip",
+   "hold": "Apollo 59LF gives length only."
+  },
+  "22-union": {
+   "id": "22-union",
+   "name": "Union",
+   "status": "skip",
+   "hold": "NIBCO 733 gives one dimension only."
+  },
+  "22-hosebibb": {
+   "id": "22-hosebibb",
+   "name": "Hose bibb",
+   "status": "skip",
+   "hold": "Woodford 17 gives no head or handle dimensions."
+  },
+  "22-ejectorpump": {
+   "id": "22-ejectorpump",
+   "name": "Sewage ejector",
+   "status": "skip",
+   "hold": "Zoeller 267 current sheet has no drawing."
+  },
+  "25-sensoroccupancy": {
+   "id": "25-sensoroccupancy",
+   "name": "Occupancy sensor (BAS)",
+   "status": "skip",
+   "hold": "Wattstopper DT-300 gives overall size only; Acuity CM 9 sketch is a perspective view."
+  },
+  "26-emcombo": {
+   "id": "26-emcombo",
+   "name": "Exit/emerg combo",
+   "status": "skip",
+   "hold": "Stanpro PRMS drawing is schematic: front view about 25% off between axes, C and F disagree."
+  },
+  "27-poesw": {
+   "id": "27-poesw",
+   "name": "PoE switch",
+   "status": "skip",
+   "hold": "Switch makers publish overall dimensions only, no port layout."
+  },
+  "27-das": {
+   "id": "27-das",
+   "name": "DAS antenna",
+   "status": "skip",
+   "hold": "Galtronics sheet unavailable to scripts; the drawn CommScope antenna family has obsolete members, currency not confirmed."
+  },
+  "27-wap": {
+   "id": "27-wap",
+   "name": "Wireless access point",
+   "status": "skip",
+   "hold": "Ruckus, Meraki, Cisco and Extreme publish only overall sizes for shaped housings."
+  },
+  "27-paging": {
+   "id": "27-paging",
+   "name": "Paging horn",
+   "status": "skip",
+   "hold": "APF-15T sheet has a front view only, no profile."
+  },
+  "27-liu": {
+   "id": "27-liu",
+   "name": "Fiber LIU",
+   "status": "skip",
+   "hold": "Panduit FCE1U curved cable-guide ears are not dimensioned."
+  },
+  "28-smoke": {
+   "id": "28-smoke",
+   "name": "Smoke detector",
+   "status": "skip",
+   "hold": "System Sensor, Mircom, Notifier, Hochiki and Edwards give only diameter and height, no profile."
+  },
+  "28-heat": {
+   "id": "28-heat",
+   "name": "Heat detector",
+   "status": "skip",
+   "hold": "Same as smoke detectors: envelope only, no profile drawing."
+  },
+  "28-codet": {
+   "id": "28-codet",
+   "name": "CO detector",
+   "status": "skip",
+   "hold": "Envelope only, no profile drawing."
+  },
+  "28-cardreader": {
+   "id": "28-cardreader",
+   "name": "Card reader",
+   "status": "skip",
+   "hold": "HID Signo gives only W x H x D for a shaped housing."
+  },
+  "28-rex": {
+   "id": "28-rex",
+   "name": "Request-to-exit",
+   "status": "skip",
+   "hold": "Bosch DS150i gives only W x H x D for a shaped housing."
+  },
+  "28-ductsmoke": {
+   "id": "28-ductsmoke",
+   "name": "Duct smoke detector",
+   "status": "skip",
+   "hold": "System Sensor DNR/DNRA give overall size only."
+  },
+  "28-motion": {
+   "id": "28-motion",
+   "name": "Motion detector (PIR)",
+   "status": "skip",
+   "hold": "Bosch ISC-BPR2-W12 gives overall dimensions only."
+  },
+  "28-keypad": {
+   "id": "28-keypad",
+   "name": "Keypad",
+   "status": "skip",
+   "hold": "Camden CM-120 faceplate thickness not published."
+  },
+  "28-annunc": {
+   "id": "28-annunc",
+   "name": "Annunciator",
+   "status": "skip",
+   "hold": "Mircom BB-1001D gives box size only; door window not dimensioned."
+  },
+  "28-beamdet": {
+   "id": "28-beamdet",
+   "name": "Beam detector",
+   "status": "skip",
+   "hold": "System Sensor BEAM1224A curved housing has no drawing."
+  },
+  "28-gasdet": {
+   "id": "28-gasdet",
+   "name": "Gas detector",
+   "status": "skip",
+   "hold": "Honeywell E3Point drawing shows only the back box."
+  },
+  "28-turnstile": {
+   "id": "28-turnstile",
+   "name": "Turnstile / portal",
+   "status": "skip",
+   "hold": "Boon Edam Trilock 60 arm angles not dimensioned."
+  },
+  "28-siren": {
+   "id": "28-siren",
+   "name": "Siren / sounder",
+   "status": "skip",
+   "hold": "DSC SD-15W envelope only; Honeywell WAVE2 drawing not to scale."
+  },
+  "28-panicbtn": {
+   "id": "28-panicbtn",
+   "name": "Panic / hold-up button",
+   "status": "skip",
+   "hold": "Sentrol 3040 envelope only; GRI GR3045 page is a shaded picture with overall sizes."
+  },
+  "28-firephone": {
+   "id": "28-firephone",
+   "name": "Firefighter phone",
+   "status": "skip",
+   "hold": "Mircom, Siemens FJ-303 and Honeywell FFT-FPJ give envelopes only."
+  },
+  "28-gateop": {
+   "id": "28-gateop",
+   "name": "Gate operator",
+   "status": "skip",
+   "hold": "LiftMaster CSL24U drawing not to scale and its own dimensions disagree; RSW12U also not to scale."
+  },
+  "22-watersoftener": {
+   "id": "22-watersoftener",
+   "name": "Water softener",
+   "class": "physical",
+   "product": [
+    "Watts Locksmith CLS-DM M3011-L10SM-CR-CMP residential dual media softener, 10x54 mineral tank, 18x36 brine tank (68112308)"
+   ],
+   "sources": [
+    "https://www.watts.ca/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/668040-source/639293358440000000/es-wq-cls-dm.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, ink mineral tank with base boot and dome, opal brine tank with flared shoulder and crowned lid. Control valve head not modelled (envelope only)"
+  },
+  "22-lav": {
+   "id": "22-lav",
+   "name": "Lavatory",
+   "class": "physical",
+   "product": [
+    "Kohler K-2210-0 Caxton 19-1/4 in. oval undermount vitreous china lavatory, White"
+   ],
+   "sources": [
+    "https://www.kohler.com/en/products/bathroom-sinks/shop-bathroom-sinks/caxton-19-1-4-oval-undermount-bathroom-sink-2210-2210",
+    "https://techcomm.kohler.com/techcomm/pdf/K-2210_spec_US-CA_Kohler_en.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, opal china oval bowl with 1/2 flange, basin cavity and drain boss. Overflow and drain fitting not modelled"
+  },
+  "26-emremote": {
+   "id": "26-emremote",
+   "name": "Remote head",
+   "class": "physical",
+   "product": [
+    "Stanpro I1-12-24V9WLJ-WH"
+   ],
+   "sources": [
+    "https://www.standardpro.com/product/i-series",
+    "https://www.standardpro.com/hubfs/stanpro/spec-sheets/en/I-EN.pdf?hsLang=en"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp, 8 s): builds and renders, 4.25 x 4.75 in white head with clear lens on a stainless U bracket and 4 in domed canopy, pivot nuts and knob"
+  },
+  "22-sinkservice": {
+   "id": "22-sinkservice",
+   "name": "Service sink",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "reason": "2026-12-08: Kohler K-6716 Bannon spec sheet (US-CA 11-20-2026) gives a front and a side elevation only, no plan of the rounded rim corners and no section of the basin, so the visible top and basin cannot be built"
+  },
+  "22-backwatervalve": {
+   "id": "22-backwatervalve",
+   "name": "Backwater valve",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "reason": "2026-12-08: Mainline ML-4963A fullport submittal (Edmonton, ABS black) dimensions the side section only (A 11-1/2, B 15-1/4, D 13-1/2), the body width across the flow and its plan shape are not drawn or dimensioned"
+  },
+  "22-backflowp": {
+   "id": "22-backflowp",
+   "name": "Backflow preventer",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "reason": "2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built"
+  },
+  "22-showerp": {
+   "id": "22-showerp",
+   "name": "Shower",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "reason": "2026-12-08: FIAT 36WL Cascade shower floor sheet (Revised 06/2024) shows broken-view sections only, the drawn threshold width (2.54 in. at the sheet's own A scale) disagrees with the printed 2-3/4 minimum and the floor slope to the drain is only shown across a break"
+  },
+  "26-dimmer": {
+   "id": "26-dimmer",
+   "name": "Dimmer switch",
+   "class": "physical",
+   "product": [
+    "Lutron DVWCL-153PH-WHC (DVCL-153P-WH with CW-1-WH)"
+   ],
+   "sources": [
+    "https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Lutron-DVCL-153P-WH-Submittal.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp, 9 s): builds and renders, 2.94 x 4.69 in white plate with device face, tilted paddle, slider slot and slider"
+  },
+  "26-floorbox": {
+   "id": "26-floorbox",
+   "name": "Floor box",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Steel City 641 + P-64 cover (ABB T&B catalogue C, p28-29): generic 640 series drawing, side view A drawn 7 percent short against C, leveling lugs, hubs and cover plug positions not dimensioned",
+   "round": 2
+  },
+  "26-floorrecep": {
+   "id": "26-floorrecep",
+   "name": "Floor recept.",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Hubbell B2436 + S3825 duplex flap cover (Hubbell section O p26) and Steel City 641 + P-64-DU: only envelope dimensions for the shaped cast body, flap and plug positions not dimensioned",
+   "round": 2
+  },
+  "22-wc": {
+   "id": "22-wc",
+   "name": "Water closet",
+   "status": "skip",
+   "hold": "Kohler K-3999 Highline sheet is marked discontinued and gives only an envelope and rough-in points for the shaped bowl and tank."
+  },
+  "22-urinal": {
+   "id": "22-urinal",
+   "name": "Urinal",
+   "status": "skip",
+   "hold": "Kohler K-4991-ET Bardon sheet gives only overall size and rough-in points for the shaped vitreous china body."
+  },
+  "22-tub": {
+   "id": "22-tub",
+   "name": "Bathtub",
+   "status": "skip",
+   "hold": "Kohler K-837 Bellwether sheet dimensions the envelope and apron only, the basin outline and floor are not dimensioned."
+  },
+  "22-fs": {
+   "id": "22-fs",
+   "name": "Floor sink",
+   "status": "skip",
+   "hold": "Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan."
+  },
+  "26-support": {
+   "id": "26-support",
+   "name": "Strut support",
+   "class": "physical",
+   "product": [
+    "Unistrut P1000T PG"
+   ],
+   "sources": [
+    "https://unistrut.biz/content/CatalogPDFs/1-5-8-Channel.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, 12 in piece of 1-5/8 strut with curled lips, open face up, slotted back underneath"
+  },
+  "26-gndrod": {
+   "id": "26-gndrod",
+   "name": "Ground rod",
+   "status": "skip",
+   "hold": "nVent ERICO 615880 sheet gives 0.56 in x 8 ft only; the pointed tip and chamfered top are drawn on a broken, not to scale sketch without dimensions."
+  },
+  "26-gnd": {
+   "id": "26-gnd",
+   "name": "Ground electrode",
+   "status": "skip",
+   "hold": "Same product as the ground rod (nVent ERICO 615880): tip and chamfer not dimensioned, sketch not to scale."
+  },
+  "22-pipeanchor": {
+   "id": "22-pipeanchor",
+   "name": "Pipe anchor",
+   "status": "skip",
+   "hold": "Pipe anchors are fabricated to the engineer's detail; no catalogue anchor with a to-scale drawing was found in one try."
+  },
+  "26-clockrecep": {
+   "id": "26-clockrecep",
+   "name": "Clock outlet",
+   "class": "physical",
+   "product": [
+    "Leviton T5361-CH"
+   ],
+   "sources": [
+    "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/product_specification/Q-918%20TR%20Single%20Clock%20Hanger%20Recpt%20PB.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp, 7 s): builds and renders, 2.75 x 4.50 in stainless chamfered plate with 1.70 in recess, white 5-20R face, clip and hook, four screw heads"
+  },
+  "26-fuse": {
+   "id": "26-fuse",
+   "name": "Fuse",
+   "class": "physical",
+   "product": [
+    "Eaton Bussmann LPJ-30SP"
+   ],
+   "sources": [
+    "https://www.eaton.com/us/en-us/skuPage.LPJ-30SP.html",
+    "https://d36aiwq7h8e0h3.cloudfront.net/userfiles/inriver/documents/at/ad/_4/data%20sheet%20-%20eaton-bussmann_00342_1-4_data.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, 2.25 x 0.81 in ferrule fuse lying on its side, gold ferrules, opal tube"
+  },
+  "26-lockrecep": {
+   "id": "26-lockrecep",
+   "name": "Locking recept.",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Leviton 2310 (CATSTD-02310-0XX-D01, 1:1): face is drawn as line work only, which arcs of the ring groove are open slots and which are bridges cannot be read, so the L5-20R face cannot be built without guessing",
+   "round": 2
+  },
+  "26-wprecep": {
+   "id": "26-wprecep",
+   "name": "Weatherproof",
+   "class": "physical",
+   "status": "skip",
+   "hold": "TayMac MM410 in-use cover (Hubbell TayMac catalogue C, detailed drawings C26): only the 5.54 x 3.79 x 3.39 in envelope is given for the shaped bubble lid and base",
+   "round": 2
+  },
+  "26-disc": {
+   "id": "26-disc",
+   "name": "Disconnect",
+   "status": "skip",
+   "hold": "Square D DU221RB (NEMA 3R) illustration is a low-res generic raster whose 6.75 x 9.00 x 4.60 disagrees with the listed 7.75 x 9.63 x 3.75; handle not dimensioned."
+  },
+  "26-fusedsw": {
+   "id": "26-fusedsw",
+   "name": "Fused switch",
+   "status": "skip",
+   "hold": "Square D D-series NEMA 3R illustration is the same generic raster that disagrees with the listed sizes; the indoor fused D221N is already 26-discf."
+  },
+  "26-gbus": {
+   "id": "26-gbus",
+   "name": "Ground bus",
+   "status": "skip",
+   "hold": "nVent ERICO, Harger and Panduit give bar size and overall height only; insulators and brackets are not dimensioned."
+  },
+  "26-welderrecep": {
+   "id": "26-welderrecep",
+   "name": "Welder recept.",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Leviton 5374 (CATSTD-05374-XXX-D, 1:1): the face drawn has two vertical slots of different length, not the two horizontal 6-50R slots named for 5374 (Leviton also links a 5373 drawing to this family), so the face cannot be confirmed from the source",
+   "round": 2
+  },
+  "27-cp": {
+   "id": "27-cp",
+   "name": "Consolidation point",
+   "class": "physical",
+   "product": [
+    "Panduit CPB12BL PanZone 12 port consolidation point box, black"
+   ],
+   "sources": [
+    "https://www.panduit.com/content/dam/panduit/en/products/media/6/76/976/9976/111689976.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, black box with cover seams, top lip groove and raised label window, back on the wall"
+  },
+  "26-range": {
+   "id": "26-range",
+   "name": "Range / dryer",
+   "class": "physical",
+   "product": [
+    "Leviton 279-S00"
+   ],
+   "sources": [
+    "https://leviton.com/products/279-s00",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/279-S%20Dimensional%20Data.PDF"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, 2.42 x 3.75 in steel strap with 12 mounting holes, 2.10 in black round face with chamfered rim, two hot slots, neutral slot and U ground"
+  },
+  "26-xfmencl": {
+   "id": "26-xfmencl",
+   "name": "Xfmr (enclosed)",
+   "class": "physical",
+   "product": [
+    "Hammond Power Solutions (HPS) Q010PEKF"
+   ],
+   "sources": [
+    "https://engprd01.hammondpowersolutions.com/info/en/pn/Q010PEKF"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, NQ6 case with rear top tabs and slots, hinged lower panel seam, side knockout. Drawing is NTS so the seam height is a drawn proportion"
+  },
+  "26-obox": {
+   "id": "26-obox",
+   "name": "Outlet box",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "Steel City 54151 octagon box: ABB catalogue and spec sheets give only 4 in size and 1-1/2 in depth, no drawing of the octagon side length, ears or knockout positions (envelope only)"
+  },
+  "26-encl": {
+   "id": "26-encl",
+   "name": "NEMA enclosure",
+   "class": "physical",
+   "product": [
+    "Hammond Manufacturing 1414N4K Type 4 mild steel junction box, lift-off cover"
+   ],
+   "sources": [
+    "https://www.hammfg.com/pdf/1414N4.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, grey body with overlapping lift-off cover pan, four rounded mounting feet with holes on the back, clamps left off (not dimensioned)"
+  },
+  "26-termcab": {
+   "id": "26-termcab",
+   "name": "Terminal cabinet",
+   "class": "physical",
+   "product": [
+    "Hammond Manufacturing CHKO12126 Type 1 hinged door box with knockouts"
+   ],
+   "sources": [
+    "https://www.hammfg.com/pdf/CBox_HwKO.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, grey 12 x 12 x 6 box with concentric knockouts on top, bottom and sides, door seam, hinge and latch left off (not dimensioned), plain front"
+  },
+  "26-occc": {
+   "id": "26-occc",
+   "name": "Occupancy (clg)",
+   "class": "physical",
+   "product": [
+    "Leviton OSC20-M0W"
+   ],
+   "sources": [
+    "https://leviton.com/products/osc20-m0w",
+    "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/product_specification/Multi-Technology-Ceiling-Mount-Occupancy-Sensor-OSCxx-MxW-English-Data-Sheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 8 s): builds and renders, 4.20 in off-white domed housing with raised PIR lens, face toward camera"
   }
  }
 }

@@ -33,7 +33,14 @@ def save(m, key=None):
     in progress (new items, status changes) are never lost."""
     if key is not None:
         disk = load(); disk["items"][key] = m["items"][key]; m = disk
-    tmp = MAN + ".tmp"; json.dump(m, open(tmp, "w", encoding="utf-8"), indent=1); os.replace(tmp, MAN)
+    tmp = MAN + ".tmp"
+    try:
+        with open(tmp, "w", encoding="utf-8") as f:   # closed and synced before the swap, so a full disk can never leave a cut-off manifest
+            json.dump(m, f, indent=1); f.flush(); os.fsync(f.fileno())
+        os.replace(tmp, MAN)
+    except OSError:
+        if os.path.exists(tmp): os.remove(tmp)     # the old manifest.json stays whole
+        raise
 def log(rec):
     with open(LOG, "a") as f: f.write(json.dumps(rec) + "\n"); f.flush(); os.fsync(f.fileno())
 
@@ -106,11 +113,14 @@ def main(a):
         add = f"{SRC}/manifest-add.json"     # queue written by the coordinator: merged here so only this runner writes manifest.json
         if os.path.exists(add):
             q = json.load(open(add, encoding="utf-8")).get("items", {}); m = load(); n_add = 0
+            stamp = os.path.getmtime(add)
+            if m.get("_add_mtime") == stamp: q = {}   # this queue file was merged already: a requeue must not repeat every pass
             for k, it in q.items():
                 cur = m["items"].get(k)
                 if cur is None or (cur.get("status") == "todo" and it.get("status") in ("ready", "done")) or (it.get("status") == "ready" and it.get("requeue")):
                     m["items"][k] = it; n_add += 1
-            if n_add: save(m); print("queued", n_add, flush=True)
+            if q: m["_add_mtime"] = stamp; save(m)
+            if n_add: print("queued", n_add, flush=True)
         m = load()
         only = a[a.index("--only") + 1].split(",") if "--only" in a else None
         force = a[a.index("--force") + 1].split(",") if "--force" in a else []

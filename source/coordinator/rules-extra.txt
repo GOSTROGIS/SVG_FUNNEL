@@ -1,0 +1,1 @@
+Per-axis scale rule: when each axis carries its own printed dimension, scaling each axis to it is measurement, not invention; flag it. Dimensions disagree means a printed dimension conflicts with the drawn length on the same axis by more than drawing tolerance.
