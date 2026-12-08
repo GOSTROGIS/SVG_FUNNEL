@@ -2802,8 +2802,19 @@
   }
  },
  "28-glassbreak": {
-  "builder": "d28b_proc",
-  "name": "Acoustic glass break detector, round, wall or ceiling mount",
+  "builder": "d3233_site",
+  "name": "Acoustic glass break detector, round, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 3.4,
+    "len": 0.83
+   },
+   "envelope_text": "3.4 dia x 0.83 in. (axis y)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
   "products": [
    {
     "mfr": "Bosch Security Systems",
@@ -2821,7 +2832,7 @@
    "site": {
     "cyls": [
      {
-      "name": "body",
+      "name": "generic_envelope",
       "d": 3.4,
       "len": 0.83,
       "loc": [
@@ -2830,31 +2841,73 @@
        0.0
       ],
       "axis": "y",
-      "mat": "abs_housing",
-      "verts": 96,
-      "bevel": 0.12
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.025
      }
     ]
    }
   },
   "materials": {
-   "abs_housing": {
+   "generic_neutral": {
     "rgb": [
-     0.7682,
-     0.7529,
-     0.7084
+     0.5,
+     0.5,
+     0.5
     ],
-    "rough": 0.4,
+    "rough": 0.45,
     "metal": 0.0,
-    "finish": "plastic",
-    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+    "finish": "plastic"
    }
   },
   "dim_sources": {
-   "read": "Data sheet: Dimensions (H x Diameter) 2.1 cm x 8.6 cm (0.83 in. x 3.4 in.), high-impact ABS plastic enclosure. Installation instructions 26227_01: round enclosure 3.4 in. diameter by 0.83 in. D, mounts directly to the ceiling or a wall",
-   "NOT SOURCED": "only the overall envelope is published: the detector is drawn as a 3.4 in. by 0.83 in. disc with a 0.12 in. edge round (rendering choice), the domed front profile, microphone grille, alarm LED, logo and cover screw are not modelled, enclosure colour not named by Bosch so JZ Electric house palette opal is used (JZ Electric house palette (jzelectric.ca --opal))"
+   "read": "Bosch data sheet 2636471179: Dimensions (H x Diameter) 2.1 cm x 8.6 cm (0.83 in. x 3.4 in.). Installation instructions 26227_01: round enclosure 3.4 in. diameter by 0.83 in. D",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 3.4 dia x 0.83 in. (axis y). axis toward the camera (-Y), back face on y 0, device shown face-on as the library shows ceiling and wall devices",
+   "NOT SOURCED": "edge round 0.025 in. (rendering choice), not modelled: domed front profile, microphone grille, LED, logo and cover screw. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
   },
-  "mount": "plate"
+  "held_model": {
+   "builder": "d28b_proc",
+   "name": "Acoustic glass break detector, round, wall or ceiling mount",
+   "dims": {
+    "site": {
+     "cyls": [
+      {
+       "name": "body",
+       "d": 3.4,
+       "len": 0.83,
+       "loc": [
+        0.0,
+        -0.415,
+        0.0
+       ],
+       "axis": "y",
+       "mat": "abs_housing",
+       "verts": 96,
+       "bevel": 0.12
+      }
+     ]
+    }
+   },
+   "materials": {
+    "abs_housing": {
+     "rgb": [
+      0.7682,
+      0.7529,
+      0.7084
+     ],
+     "rough": 0.4,
+     "metal": 0.0,
+     "finish": "plastic",
+     "src": "JZ Electric house palette (jzelectric.ca --opal)"
+    }
+   },
+   "dim_sources": {
+    "read": "Data sheet: Dimensions (H x Diameter) 2.1 cm x 8.6 cm (0.83 in. x 3.4 in.), high-impact ABS plastic enclosure. Installation instructions 26227_01: round enclosure 3.4 in. diameter by 0.83 in. D, mounts directly to the ceiling or a wall",
+    "NOT SOURCED": "only the overall envelope is published: the detector is drawn as a 3.4 in. by 0.83 in. disc with a 0.12 in. edge round (rendering choice), the domed front profile, microphone grille, alarm LED, logo and cover screw are not modelled, enclosure colour not named by Bosch so JZ Electric house palette opal is used (JZ Electric house palette (jzelectric.ca --opal))"
+   },
+   "mount": "plate",
+   "_note": "shaped model held back by the earlier skip, kept unchanged for reference, not built"
+  }
  },
  "28-massnotif": {
   "builder": "avwall",
@@ -2984,5 +3037,463 @@
    "read": "AVDS871-03: SWL-CLR-ALERT strobe, white, wall, clear lens, ALERT marking, wall-mount 5.6 x 4.7 x 1.91 in. read: AVDS884-02 L-Series Dimensions, drawing A0550-00 'Strobe, Horn Strobe': 4.70 W x 5.67 H, 1.91 overall depth (to the strobe lens), 1.25 to the housing face. Spec table: wall-mount 5.6 L x 4.7 W, compact and standard depth 1.91 in the AVDS865 copy"
   },
   "mount": "plate"
+ },
+ "28-smoke": {
+  "builder": "d3233_site",
+  "name": "Photoelectric smoke detector with base, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 5.3,
+    "len": 2.0
+   },
+   "envelope_text": "5.3 dia x 2 in. (axis y)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "System Sensor (Honeywell), Canadian catalogue by Mircom",
+    "cat": "i3 Series C2W-BA",
+    "desc": "i3 series 2-wire photoelectric smoke detector, plug-in, mounting base included, ULC",
+    "urls": [
+     "https://www.systemsensor.ca"
+    ],
+    "file": "specs/mircom_CAT-5131_systemsensor_i3_C2W-BA_smoke_detector_canada.pdf",
+    "note": "Mircom catalogue CAT-5131 i3 Series Photoelectric Smoke Detector (Canada), 2 pages, checked to be a PDF. Second source System Sensor A05-0348-003 (i3 sounder and relay smoke detectors) copy specs/systemsensor_A05-0348-003_i3_sounder_relay_smoke_detectors.pdf, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 5.3,
+      "len": 2.0,
+      "loc": [
+       0.0,
+       -1.0,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.06
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "CAT-5131: Dimensions (including base) 5.3 inches diameter, 2.0 inches (51 mm) height. CONFLICT FLAGGED: CAT-5131 prints the metric diameter as 127 mm, System Sensor A05-0348-003 prints 5.3 inches (134 mm) for the same i3 housing with base, so the inch value 5.3 is used",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 5.3 dia x 2 in. (axis y). axis toward the camera (-Y), back face on y 0, device shown face-on as the library shows ceiling and wall devices",
+   "NOT SOURCED": "edge round 0.060 in. (rendering choice), not modelled: dome, smoke chamber vents, LEDs and base ears. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-heat": {
+  "builder": "d3233_site",
+  "name": "Mechanical heat detector with mounting bracket, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 4.57,
+    "len": 1.69
+   },
+   "envelope_text": "4.57 dia x 1.69 in. (axis y)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "System Sensor (Honeywell)",
+    "cat": "5601A (5600 series)",
+    "desc": "Mechanical fixed temperature heat detector, ULC listed, reversible mounting bracket",
+    "urls": [
+     "https://www.systemsensor.com"
+    ],
+    "file": "specs/systemsensor_5600_series_mechanical_heat_detectors.pdf",
+    "note": "System Sensor 5600 series data sheet, 2 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 4.57,
+      "len": 1.69,
+      "loc": [
+       0.0,
+       -0.845,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.051
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "5600 series data sheet: Dimensions with mounting bracket Diameter: 4.57 inches (11.6 cm), Height: 1.69 inches (4.3 cm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 4.57 dia x 1.69 in. (axis y). axis toward the camera (-Y), back face on y 0, device shown face-on as the library shows ceiling and wall devices",
+   "NOT SOURCED": "edge round 0.051 in. (rendering choice), not modelled: housing profile, heat collector and bracket. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-annunc": {
+  "builder": "d3233_site",
+  "name": "Remote multiplex annunciator enclosure, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 12.75,
+    "d": 1.85,
+    "h": 9.0
+   },
+   "envelope_text": "12.75 W x 1.85 D x 9 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Mircom",
+    "cat": "RA-1000 series, BB-1001D enclosure",
+    "desc": "Remote multiplex annunciator, single tier backbox and door",
+    "urls": [
+     "https://www.mircom.com"
+    ],
+    "file": "specs/mircom_CAT-5505_RA-1000_remote_annunciators.pdf",
+    "note": "Mircom catalogue CAT-5505 RA-1000 series (2023-01), 3 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       12.75,
+       1.85,
+       9.0
+      ],
+      "loc": [
+       0.0,
+       -0.925,
+       4.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.056
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "CAT-5505 Dimensions: BB-1001D Enclosure: 9 in. H x 12.75 in. W x 1.85 in. D",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 12.75 W x 1.85 D x 9 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.056 in. (rendering choice), not modelled: door, window, display, keys, lock and hinges. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-beamdet": {
+  "builder": "d3233_site",
+  "name": "Single ended reflected beam smoke detector, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 7.5,
+    "d": 3.3,
+    "h": 10.0
+   },
+   "envelope_text": "7.5 W x 3.3 D x 10 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "System Sensor (Honeywell)",
+    "cat": "BEAM1224",
+    "desc": "Conventional single-ended reflected type beam smoke detector (transmitter/receiver unit)",
+    "urls": [
+     "https://www.systemsensor.com"
+    ],
+    "file": "specs/systemsensor_BEAM1224_beam_detector_datasheet.pdf",
+    "note": "System Sensor BEAM1224(S) data sheet, 2 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       7.5,
+       3.3,
+       10.0
+      ],
+      "loc": [
+       0.0,
+       -1.65,
+       5.0
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.099
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "BEAM1224 data sheet: Detector Dimensions 10 in. H x 7.5 in. W x 3.3 in. D (the reflector is a separate part, not modelled)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 7.5 W x 3.3 D x 10 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.099 in. (rendering choice), not modelled: curved cover, lens window, LEDs, reflector. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-gasdet": {
+  "builder": "d3233_site",
+  "name": "Toxic and combustible gas detector, surface mount, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 5.87,
+    "d": 2.65,
+    "h": 8.09
+   },
+   "envelope_text": "5.87 W x 2.65 D x 8.09 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Honeywell Analytics",
+    "cat": "E3Point E3SA (1309A0042)",
+    "desc": "E3Point surface-mount gas detector, 4-20 mA, 24 Vac/dc, base unit (sensor cartridge sold separately)",
+    "urls": [
+     "https://www.honeywellanalytics.com"
+    ],
+    "file": "specs/honeywell_E3Point_gas_detector_product_submittal.pdf",
+    "note": "Honeywell E3Point product submittal, 6 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       5.87,
+       2.65,
+       8.09
+      ],
+      "loc": [
+       0.0,
+       -1.325,
+       4.045
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.08
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "E3Point submittal: Size 20.56 x 14.90 x 6.72 cm (8.09 x 5.87 x 2.65 in.) (H x W x D)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 5.87 W x 2.65 D x 8.09 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.080 in. (rendering choice), not modelled: housing shape, display window, sensor cartridge and conduit entries. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-turnstile": {
+  "builder": "d3233_site",
+  "name": "Tripod turnstile, 18 in. passage, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 25.0,
+    "d": 27.0,
+    "h": 38.0
+   },
+   "envelope_text": "25 W x 27 D x 38 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Boon Edam",
+    "cat": "Trilock 60, 18 in. passage width",
+    "desc": "Tripod turnstile, mechanical or electric",
+    "urls": [
+     "https://www.boonedam.com"
+    ],
+    "file": "specs/boonedam_trilock60_tripod_turnstile.pdf",
+    "note": "Boon Edam Trilock 60 sheet (2018), 2 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       25.0,
+       27.0,
+       38.0
+      ],
+      "loc": [
+       0.0,
+       -13.5,
+       19.0
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Trilock 60 Dimensions and Specifications, 18 in. passage row: C overall width 25 in. (across the passage, arms included), F unit length 27 in., E overall height 38 in. (arm height 33, unit width 7, arm length 16 not modelled separately)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 25 W x 27 D x 38 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: cabinet, tripod arms, top and indicator lights. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "28-keypad": {
+  "builder": "d3233_site",
+  "name": "Digital keypad, single gang, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 2.75,
+    "d": 0.75,
+    "h": 4.5
+   },
+   "envelope_text": "2.75 W x 0.75 D x 4.5 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Camden Door Controls",
+    "cat": "CM-120i",
+    "desc": "Digital keypad, indoor, selectable stand-alone or Wiegand, single gang flush mount",
+    "urls": [
+     "https://www.camdencontrols.com"
+    ],
+    "file": "specs/camden_CM-120_series_keypads_2021-11.pdf",
+    "note": "Camden CM-120 series sheet (2021-11), 2 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       2.75,
+       0.75,
+       4.5
+      ],
+      "loc": [
+       0.0,
+       -0.375,
+       2.25
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.022
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "CM-120 series sheet: DIMENSION 4 1/2 in. H x 2 3/4 in. W x 3/4 in. D (114 mm x 70 mm x 19 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 2.75 W x 0.75 D x 4.5 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.022 in. (rendering choice), not modelled: faceplate, keys, LEDs and back body. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
  }
 }

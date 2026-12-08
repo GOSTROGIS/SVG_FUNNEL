@@ -188,7 +188,7 @@
   },
   "26-troffer": {
    "id": "26-troffer",
-   "name": "2\u00d74 troffer",
+   "name": "2×4 troffer",
    "class": "physical",
    "product": [
     "Lithonia Lighting (Acuity Brands) 2BLT4 (BLT series)"
@@ -258,7 +258,7 @@
   },
   "26-lum2x2": {
    "id": "26-lum2x2",
-   "name": "2\u00d72 fixture",
+   "name": "2×2 fixture",
    "class": "physical",
    "product": [
     "Lithonia Lighting (Acuity Brands) 2BLT2 33L ADP LP840"
@@ -404,7 +404,7 @@
   },
   "26-lum1x4": {
    "id": "26-lum1x4",
-   "name": "1\u00d74 fixture",
+   "name": "1×4 fixture",
    "class": "physical",
    "product": [
     "Lithonia Lighting (Acuity Brands) BLT4 40L ADP LP840"
@@ -3082,7 +3082,7 @@
    ],
    "status": "ready",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, 2-3/8 OD inverted U with half circle top, two \u00d86 flanges, 3 washers and button heads each. Flange thickness and bolt head size not sourced"
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, 2-3/8 OD inverted U with half circle top, two Ø6 flanges, 3 washers and button heads each. Flange thickness and bolt head size not sourced"
   },
   "32-trashrecept": {
    "id": "32-trashrecept",
@@ -3930,12 +3930,15 @@
     "Bosch Security Systems DS1101i Glassbreak Detector"
    ],
    "sources": [
-    "https://cdn.adiglobaldistribution.us/pim/Original/July-2026/NA_10046_Upload_DS_DS1101I_AssemblyInstructions_pdf.pdf"
+    "https://nbgtele.com/wp-content/uploads/2023/06/DS1101i_Series_Data_sheet_enUS_2636471179.pdf"
    ],
-   "status": "skip",
+   "status": "ready",
    "round": 2,
    "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, opal disc on the wall at the published envelope only (dome, grille and LED not dimensioned so not modelled), very plain",
-   "hold": "Envelope-only source: Bosch publishes only the overall size, so the housing shape would be invented. Skipped for consistency with the smoke, heat and CO detectors."
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (3.4 dia x 0.83 in. (axis y)), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Envelope-only source: Bosch publishes only the overall size, so the housing shape would be invented. Skipped for consistency with the smoke, heat and CO detectors."
   },
   "21-preactionvalve": {
    "id": "21-preactionvalve",
@@ -4416,13 +4419,15 @@
     "Elkay EZS8L wall mount ADA refrigerated cooler, non-filtered, Light Gray Granite"
    ],
    "sources": [
-    "https://www.elkay.com/products/drinking-water/water-coolers-fountains/standard-wall-mount/ezs8l",
     "https://www.prodrinkingfountains.com/content/ElkaySpecs/ezs8l_spec.pdf"
    ],
-   "status": "skip",
+   "status": "ready",
    "round": 2,
    "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, sloped shroud over tapered cabinet, side louvres and push pad, bubbler. Basin bowl not modelled (undimensioned)",
-   "hold": "The basin bowl is not dimensioned, and modelling a closed top would show a different shape. Skipped: simplify only by leaving parts off, never by changing a shape."
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (18.375 W x 19 D x 19.8125 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "The basin bowl is not dimensioned, and modelling a closed top would show a different shape. Skipped: simplify only by leaving parts off, never by changing a shape."
   },
   "27-clock": {
    "id": "27-clock",
@@ -4520,13 +4525,15 @@
     "Zurn Z100-NH-W2 4 in. 15 in. roof drain with 2 in. internal water dam (overflow service), low silhouette Poly-Dome"
    ],
    "sources": [
-    "https://www.zurn.com/tools/options-specials?productNumber=Z-100&type=options",
     "https://files.zurn.com/spec-sheets/z100.pdf"
    ],
-   "status": "skip",
+   "status": "ready",
    "round": 2,
    "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, flange, sump, hub, clamp ring, slotted dome (straight perforated side, simplification). Internal dam hidden, not modelled",
-   "hold": "The tapered dome was modelled as a straight cylinder, which changes the shape. Skipped under the same rule."
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (15 dia x 9.9375 in. (axis z)), not the product shape (task C 2026-12-08)",
+   "prior_hold": "The tapered dome was modelled as a straight cylinder, which changes the shape. Skipped under the same rule."
   },
   "22-valvebalancing": {
    "id": "22-valvebalancing",
@@ -4534,7 +4541,8 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "reason": "2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: 2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale",
+   "prior_hold": "2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale"
   },
   "22-trapprimer": {
    "id": "22-trapprimer",
@@ -4542,7 +4550,9 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "reason": "2026-12-08: PPP P1-500 submittal (pppinc.net, Rev 09/26) shows only a product photo with overall length 4-3/8 and width 1-1/4, no drawing of the turned body (hex, knurl, threads, port), envelope only for a shaped body"
+   "refetch_envelope": true,
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: 2026-12-08: PPP P1-500 submittal (pppinc.net, Rev 09/26) shows only a product photo with overall length 4-3/8 and width 1-1/4, no drawing of the turned body (hex, knurl, threads, port), envelope only for a shaped body",
+   "prior_hold": "2026-12-08: PPP P1-500 submittal (pppinc.net, Rev 09/26) shows only a product photo with overall length 4-3/8 and width 1-1/4, no drawing of the turned body (hex, knurl, threads, port), envelope only for a shaped body"
   },
   "26-exit": {
    "id": "26-exit",
@@ -4589,206 +4599,350 @@
   "21-alarmvalve": {
    "id": "21-alarmvalve",
    "name": "Alarm check valve",
-   "status": "skip",
-   "hold": "Victaulic 751 figure covers all sizes with trim, ends do not match the 4.5 in OD, no body dimensions."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (26.75 W x 12.38 D x 22.25 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Victaulic 751 figure covers all sizes with trim, ends do not match the 4.5 in OD, no body dimensions.",
+   "product": [
+    "Victaulic FireLock Series 751 alarm check valve, 4 in., standard trim"
+   ],
+   "sources": [
+    "https://www.victaulic.com"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "21-hosevalve": {
    "id": "21-hosevalve",
    "name": "Hose valve",
    "status": "skip",
-   "hold": "National Fire A56E sheet gives no body depth."
+   "hold": "no published envelope: the National Fire A55E/A56E sheet on file (tools_d21c/dl/nf_a56e.pdf) gives handwheel diameter A, height B and width E, the body depth is not published. Earlier reason: National Fire A56E sheet gives no body depth.",
+   "prior_hold": "National Fire A56E sheet gives no body depth."
   },
   "22-co": {
    "id": "22-co",
    "name": "Cleanout",
    "status": "skip",
-   "hold": "Zurn Z1440 drawing is generic for all sizes; A is only the nominal pipe size."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1440 drawing is generic for all sizes, A is only the nominal pipe size.",
+   "prior_hold": "Zurn Z1440 drawing is generic for all sizes, A is only the nominal pipe size."
   },
   "22-rd": {
    "id": "22-rd",
    "name": "Roof drain",
-   "status": "skip",
-   "hold": "Zurn Z100 dome slots are not dimensioned."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (15 dia x 9.9375 in. (axis z)), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Zurn Z100 dome slots are not dimensioned.",
+   "product": [
+    "Zurn Z100-NH 4 in. 15 in. main roof drain, low silhouette Poly-Dome"
+   ],
+   "sources": [
+    "https://files.zurn.com/spec-sheets/z100.pdf"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-eyewash": {
    "id": "22-eyewash",
    "name": "Eyewash station",
    "status": "skip",
-   "hold": "Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width.",
+   "prior_hold": "Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width."
   },
   "22-valveprv": {
    "id": "22-valveprv",
    "name": "Pressure reducing valve",
    "status": "skip",
-   "hold": "Zurn Wilkins 70XL figure is not to scale and disagrees with its table."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins 70XL figure is not to scale and disagrees with its table.",
+   "prior_hold": "Zurn Wilkins 70XL figure is not to scale and disagrees with its table."
   },
   "22-valvemixing": {
    "id": "22-valvemixing",
    "name": "Thermostatic mixing valve",
    "status": "skip",
-   "hold": "Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table.",
+   "prior_hold": "Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table."
   },
   "22-strainerp": {
    "id": "22-strainerp",
    "name": "Strainer",
    "status": "skip",
-   "hold": "Apollo 59LF gives length only."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Apollo 59LF gives length only.",
+   "prior_hold": "Apollo 59LF gives length only."
   },
   "22-union": {
    "id": "22-union",
    "name": "Union",
    "status": "skip",
-   "hold": "NIBCO 733 gives one dimension only."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: NIBCO 733 gives one dimension only.",
+   "prior_hold": "NIBCO 733 gives one dimension only."
   },
   "22-hosebibb": {
    "id": "22-hosebibb",
    "name": "Hose bibb",
    "status": "skip",
-   "hold": "Woodford 17 gives no head or handle dimensions."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Woodford 17 gives no head or handle dimensions.",
+   "prior_hold": "Woodford 17 gives no head or handle dimensions."
   },
   "22-ejectorpump": {
    "id": "22-ejectorpump",
    "name": "Sewage ejector",
    "status": "skip",
-   "hold": "Zoeller 267 current sheet has no drawing."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zoeller 267 current sheet has no drawing.",
+   "prior_hold": "Zoeller 267 current sheet has no drawing."
   },
   "25-sensoroccupancy": {
    "id": "25-sensoroccupancy",
    "name": "Occupancy sensor (BAS)",
    "status": "skip",
-   "hold": "Wattstopper DT-300 gives overall size only; Acuity CM 9 sketch is a perspective view."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Wattstopper DT-300 gives overall size only, Acuity CM 9 sketch is a perspective view.",
+   "refetch_envelope": true,
+   "prior_hold": "Wattstopper DT-300 gives overall size only, Acuity CM 9 sketch is a perspective view."
   },
   "26-emcombo": {
    "id": "26-emcombo",
    "name": "Exit/emerg combo",
    "status": "skip",
-   "hold": "Stanpro PRMS drawing is schematic: front view about 25% off between axes, C and F disagree."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Stanpro PRMS drawing is schematic: front view about 25% off between axes, C and F disagree.",
+   "prior_hold": "Stanpro PRMS drawing is schematic: front view about 25% off between axes, C and F disagree."
   },
   "27-poesw": {
    "id": "27-poesw",
    "name": "PoE switch",
    "status": "skip",
-   "hold": "Switch makers publish overall dimensions only, no port layout."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Switch makers publish overall dimensions only, no port layout.",
+   "refetch_envelope": true,
+   "prior_hold": "Switch makers publish overall dimensions only, no port layout."
   },
   "27-das": {
    "id": "27-das",
    "name": "DAS antenna",
    "status": "skip",
-   "hold": "Galtronics sheet unavailable to scripts; the drawn CommScope antenna family has obsolete members, currency not confirmed."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Galtronics sheet unavailable to scripts, the drawn CommScope antenna family has obsolete members, currency not confirmed.",
+   "prior_hold": "Galtronics sheet unavailable to scripts, the drawn CommScope antenna family has obsolete members, currency not confirmed."
   },
   "27-wap": {
    "id": "27-wap",
    "name": "Wireless access point",
    "status": "skip",
-   "hold": "Ruckus, Meraki, Cisco and Extreme publish only overall sizes for shaped housings."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Ruckus, Meraki, Cisco and Extreme publish only overall sizes for shaped housings.",
+   "refetch_envelope": true,
+   "prior_hold": "Ruckus, Meraki, Cisco and Extreme publish only overall sizes for shaped housings."
   },
   "27-paging": {
    "id": "27-paging",
    "name": "Paging horn",
    "status": "skip",
-   "hold": "APF-15T sheet has a front view only, no profile."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: APF-15T sheet has a front view only, no profile.",
+   "prior_hold": "APF-15T sheet has a front view only, no profile."
   },
   "27-liu": {
    "id": "27-liu",
    "name": "Fiber LIU",
    "status": "skip",
-   "hold": "Panduit FCE1U curved cable-guide ears are not dimensioned."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Panduit FCE1U curved cable-guide ears are not dimensioned.",
+   "prior_hold": "Panduit FCE1U curved cable-guide ears are not dimensioned."
   },
   "28-smoke": {
    "id": "28-smoke",
    "name": "Smoke detector",
-   "status": "skip",
-   "hold": "System Sensor, Mircom, Notifier, Hochiki and Edwards give only diameter and height, no profile."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (5.3 dia x 2 in. (axis y)), not the product shape (task C 2026-12-08)",
+   "prior_hold": "System Sensor, Mircom, Notifier, Hochiki and Edwards give only diameter and height, no profile.",
+   "product": [
+    "System Sensor i3 C2W-BA photoelectric smoke detector"
+   ],
+   "sources": [
+    "https://www.systemsensor.ca"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM"
   },
   "28-heat": {
    "id": "28-heat",
    "name": "Heat detector",
-   "status": "skip",
-   "hold": "Same as smoke detectors: envelope only, no profile drawing."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (4.57 dia x 1.69 in. (axis y)), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Same as smoke detectors: envelope only, no profile drawing.",
+   "product": [
+    "System Sensor 5601A heat detector"
+   ],
+   "sources": [
+    "https://www.systemsensor.com"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM"
   },
   "28-codet": {
    "id": "28-codet",
    "name": "CO detector",
    "status": "skip",
-   "hold": "Envelope only, no profile drawing."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Envelope only, no profile drawing.",
+   "refetch_envelope": true,
+   "prior_hold": "Envelope only, no profile drawing."
   },
   "28-cardreader": {
    "id": "28-cardreader",
    "name": "Card reader",
    "status": "skip",
-   "hold": "HID Signo gives only W x H x D for a shaped housing."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: HID Signo gives only W x H x D for a shaped housing.",
+   "refetch_envelope": true,
+   "prior_hold": "HID Signo gives only W x H x D for a shaped housing."
   },
   "28-rex": {
    "id": "28-rex",
    "name": "Request-to-exit",
    "status": "skip",
-   "hold": "Bosch DS150i gives only W x H x D for a shaped housing."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Bosch DS150i gives only W x H x D for a shaped housing.",
+   "refetch_envelope": true,
+   "prior_hold": "Bosch DS150i gives only W x H x D for a shaped housing."
   },
   "28-ductsmoke": {
    "id": "28-ductsmoke",
    "name": "Duct smoke detector",
    "status": "skip",
-   "hold": "System Sensor DNR/DNRA give overall size only."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: System Sensor DNR/DNRA give overall size only.",
+   "refetch_envelope": true,
+   "prior_hold": "System Sensor DNR/DNRA give overall size only."
   },
   "28-motion": {
    "id": "28-motion",
    "name": "Motion detector (PIR)",
    "status": "skip",
-   "hold": "Bosch ISC-BPR2-W12 gives overall dimensions only."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Bosch ISC-BPR2-W12 gives overall dimensions only.",
+   "refetch_envelope": true,
+   "prior_hold": "Bosch ISC-BPR2-W12 gives overall dimensions only."
   },
   "28-keypad": {
    "id": "28-keypad",
    "name": "Keypad",
-   "status": "skip",
-   "hold": "Camden CM-120 faceplate thickness not published."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (2.75 W x 0.75 D x 4.5 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Camden CM-120 faceplate thickness not published.",
+   "product": [
+    "Camden CM-120i digital keypad"
+   ],
+   "sources": [
+    "https://www.camdencontrols.com"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "28-annunc": {
    "id": "28-annunc",
    "name": "Annunciator",
-   "status": "skip",
-   "hold": "Mircom BB-1001D gives box size only; door window not dimensioned."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (12.75 W x 1.85 D x 9 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Mircom BB-1001D gives box size only, door window not dimensioned.",
+   "product": [
+    "Mircom RA-1000 annunciator in BB-1001D"
+   ],
+   "sources": [
+    "https://www.mircom.com"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "28-beamdet": {
    "id": "28-beamdet",
    "name": "Beam detector",
-   "status": "skip",
-   "hold": "System Sensor BEAM1224A curved housing has no drawing."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (7.5 W x 3.3 D x 10 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "System Sensor BEAM1224A curved housing has no drawing.",
+   "product": [
+    "System Sensor BEAM1224 beam smoke detector"
+   ],
+   "sources": [
+    "https://www.systemsensor.com"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "28-gasdet": {
    "id": "28-gasdet",
    "name": "Gas detector",
-   "status": "skip",
-   "hold": "Honeywell E3Point drawing shows only the back box."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (5.87 W x 2.65 D x 8.09 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Honeywell E3Point drawing shows only the back box.",
+   "product": [
+    "Honeywell E3Point E3SA gas detector"
+   ],
+   "sources": [
+    "https://www.honeywellanalytics.com"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "28-turnstile": {
    "id": "28-turnstile",
    "name": "Turnstile / portal",
-   "status": "skip",
-   "hold": "Boon Edam Trilock 60 arm angles not dimensioned."
+   "status": "ready",
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (25 W x 27 D x 38 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Boon Edam Trilock 60 arm angles not dimensioned.",
+   "product": [
+    "Boon Edam Trilock 60 tripod turnstile"
+   ],
+   "sources": [
+    "https://www.boonedam.com"
+   ],
+   "class": "physical",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "28-siren": {
    "id": "28-siren",
    "name": "Siren / sounder",
    "status": "skip",
-   "hold": "DSC SD-15W envelope only; Honeywell WAVE2 drawing not to scale."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: DSC SD-15W envelope only, Honeywell WAVE2 drawing not to scale.",
+   "refetch_envelope": true,
+   "prior_hold": "DSC SD-15W envelope only, Honeywell WAVE2 drawing not to scale."
   },
   "28-panicbtn": {
    "id": "28-panicbtn",
    "name": "Panic / hold-up button",
    "status": "skip",
-   "hold": "Sentrol 3040 envelope only; GRI GR3045 page is a shaded picture with overall sizes."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Sentrol 3040 envelope only, GRI GR3045 page is a shaded picture with overall sizes.",
+   "refetch_envelope": true,
+   "prior_hold": "Sentrol 3040 envelope only, GRI GR3045 page is a shaded picture with overall sizes."
   },
   "28-firephone": {
    "id": "28-firephone",
    "name": "Firefighter phone",
    "status": "skip",
-   "hold": "Mircom, Siemens FJ-303 and Honeywell FFT-FPJ give envelopes only."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Mircom, Siemens FJ-303 and Honeywell FFT-FPJ give envelopes only.",
+   "refetch_envelope": true,
+   "prior_hold": "Mircom, Siemens FJ-303 and Honeywell FFT-FPJ give envelopes only."
   },
   "28-gateop": {
    "id": "28-gateop",
    "name": "Gate operator",
    "status": "skip",
-   "hold": "LiftMaster CSL24U drawing not to scale and its own dimensions disagree; RSW12U also not to scale."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: LiftMaster CSL24U drawing not to scale and its own dimensions disagree, RSW12U also not to scale.",
+   "prior_hold": "LiftMaster CSL24U drawing not to scale and its own dimensions disagree, RSW12U also not to scale."
   },
   "22-watersoftener": {
    "id": "22-watersoftener",
@@ -4838,9 +4992,19 @@
    "id": "22-sinkservice",
    "name": "Service sink",
    "class": "physical",
-   "status": "skip",
+   "status": "ready",
    "round": 2,
-   "reason": "2026-12-08: Kohler K-6716 Bannon spec sheet (US-CA 11-20-2026) gives a front and a side elevation only, no plan of the rounded rim corners and no section of the basin, so the visible top and basin cannot be built"
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (24 W x 20.25 D x 23 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "2026-12-08: Kohler K-6716 Bannon spec sheet (US-CA 11-20-2026) gives a front and a side elevation only, no plan of the rounded rim corners and no section of the basin, so the visible top and basin cannot be built",
+   "hold": "",
+   "product": [
+    "Kohler K-6716 Bannon service sink"
+   ],
+   "sources": [
+    "https://www.kohler.ca"
+   ],
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-backwatervalve": {
    "id": "22-backwatervalve",
@@ -4848,7 +5012,8 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "reason": "2026-12-08: Mainline ML-4963A fullport submittal (Edmonton, ABS black) dimensions the side section only (A 11-1/2, B 15-1/4, D 13-1/2), the body width across the flow and its plan shape are not drawn or dimensioned"
+   "hold": "no published envelope: the Mainline ML-4963A submittal on file (dl22e/fp.pdf) gives A, B, C, D, E and Z1 along the flow only, the body width across the flow is not published. Earlier reason: 2026-12-08: Mainline ML-4963A fullport submittal (Edmonton, ABS black) dimensions the side section only (A 11-1/2, B 15-1/4, D 13-1/2), the body width across the flow and its plan shape are not drawn or dimensioned",
+   "prior_hold": "2026-12-08: Mainline ML-4963A fullport submittal (Edmonton, ABS black) dimensions the side section only (A 11-1/2, B 15-1/4, D 13-1/2), the body width across the flow and its plan shape are not drawn or dimensioned"
   },
   "22-backflowp": {
    "id": "22-backflowp",
@@ -4856,15 +5021,26 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "reason": "2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built"
+   "hold": "no published envelope: the Watts ES-LF009 sheet on file (dl22e/lf009.pdf) gives A, B, C, D, L, M, N in side view only, no width across the pipe. Earlier reason: 2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built",
+   "prior_hold": "2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built"
   },
   "22-showerp": {
    "id": "22-showerp",
    "name": "Shower",
    "class": "physical",
-   "status": "skip",
+   "status": "ready",
    "round": 2,
-   "reason": "2026-12-08: FIAT 36WL Cascade shower floor sheet (Revised 06/2024) shows broken-view sections only, the drawn threshold width (2.54 in. at the sheet's own A scale) disagrees with the printed 2-3/4 minimum and the floor slope to the drain is only shown across a break"
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (36 W x 36 D x 5.875 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "2026-12-08: FIAT 36WL Cascade shower floor sheet (Revised 06/2024) shows broken-view sections only, the drawn threshold width (2.54 in. at the sheet's own A scale) disagrees with the printed 2-3/4 minimum and the floor slope to the drain is only shown across a break",
+   "hold": "",
+   "product": [
+    "FIAT 36WL Cascade shower floor"
+   ],
+   "sources": [
+    "https://www.fiatproducts.com"
+   ],
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "26-dimmer": {
    "id": "26-dimmer",
@@ -4884,41 +5060,68 @@
    "id": "26-floorbox",
    "name": "Floor box",
    "class": "physical",
-   "status": "skip",
-   "hold": "Steel City 641 + P-64 cover (ABB T&B catalogue C, p28-29): generic 640 series drawing, side view A drawn 7 percent short against C, leveling lugs, hubs and cover plug positions not dimensioned",
-   "round": 2
+   "status": "ready",
+   "hold": "",
+   "round": 2,
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (5.5 W x 4 D x 3.625 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Steel City 641 + P-64 cover (ABB T&B catalogue C, p28-29): generic 640 series drawing, side view A drawn 7 percent short against C, leveling lugs, hubs and cover plug positions not dimensioned",
+   "product": [
+    "Steel City 641 cast iron floor box"
+   ],
+   "sources": [
+    "https://new.abb.com"
+   ],
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "26-floorrecep": {
    "id": "26-floorrecep",
    "name": "Floor recept.",
    "class": "physical",
-   "status": "skip",
-   "hold": "Hubbell B2436 + S3825 duplex flap cover (Hubbell section O p26) and Steel City 641 + P-64-DU: only envelope dimensions for the shaped cast body, flap and plug positions not dimensioned",
-   "round": 2
+   "status": "ready",
+   "hold": "",
+   "round": 2,
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (4.69 W x 4.69 D x 3.2 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Hubbell B2436 + S3825 duplex flap cover (Hubbell section O p26) and Steel City 641 + P-64-DU: only envelope dimensions for the shaped cast body, flap and plug positions not dimensioned",
+   "product": [
+    "Hubbell B2436 floor box with S3825 cover"
+   ],
+   "sources": [
+    "https://www.hubbell-wiring.com"
+   ],
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-wc": {
    "id": "22-wc",
    "name": "Water closet",
    "status": "skip",
-   "hold": "Kohler K-3999 Highline sheet is marked discontinued and gives only an envelope and rough-in points for the shaped bowl and tank."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Kohler K-3999 Highline sheet is marked discontinued and gives only an envelope and rough-in points for the shaped bowl and tank.",
+   "refetch_envelope": true,
+   "prior_hold": "Kohler K-3999 Highline sheet is marked discontinued and gives only an envelope and rough-in points for the shaped bowl and tank."
   },
   "22-urinal": {
    "id": "22-urinal",
    "name": "Urinal",
    "status": "skip",
-   "hold": "Kohler K-4991-ET Bardon sheet gives only overall size and rough-in points for the shaped vitreous china body."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Kohler K-4991-ET Bardon sheet gives only overall size and rough-in points for the shaped vitreous china body.",
+   "refetch_envelope": true,
+   "prior_hold": "Kohler K-4991-ET Bardon sheet gives only overall size and rough-in points for the shaped vitreous china body."
   },
   "22-tub": {
    "id": "22-tub",
    "name": "Bathtub",
    "status": "skip",
-   "hold": "Kohler K-837 Bellwether sheet dimensions the envelope and apron only, the basin outline and floor are not dimensioned."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Kohler K-837 Bellwether sheet dimensions the envelope and apron only, the basin outline and floor are not dimensioned.",
+   "refetch_envelope": true,
+   "prior_hold": "Kohler K-837 Bellwether sheet dimensions the envelope and apron only, the basin outline and floor are not dimensioned."
   },
   "22-fs": {
    "id": "22-fs",
    "name": "Floor sink",
    "status": "skip",
-   "hold": "Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan.",
+   "prior_hold": "Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan."
   },
   "26-support": {
    "id": "26-support",
@@ -4938,19 +5141,24 @@
    "id": "26-gndrod",
    "name": "Ground rod",
    "status": "skip",
-   "hold": "nVent ERICO 615880 sheet gives 0.56 in x 8 ft only; the pointed tip and chamfered top are drawn on a broken, not to scale sketch without dimensions."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: nVent ERICO 615880 sheet gives 0.56 in x 8 ft only, the pointed tip and chamfered top are drawn on a broken, not to scale sketch without dimensions.",
+   "refetch_envelope": true,
+   "prior_hold": "nVent ERICO 615880 sheet gives 0.56 in x 8 ft only, the pointed tip and chamfered top are drawn on a broken, not to scale sketch without dimensions."
   },
   "26-gnd": {
    "id": "26-gnd",
    "name": "Ground electrode",
    "status": "skip",
-   "hold": "Same product as the ground rod (nVent ERICO 615880): tip and chamfer not dimensioned, sketch not to scale."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Same product as the ground rod (nVent ERICO 615880): tip and chamfer not dimensioned, sketch not to scale.",
+   "refetch_envelope": true,
+   "prior_hold": "Same product as the ground rod (nVent ERICO 615880): tip and chamfer not dimensioned, sketch not to scale."
   },
   "22-pipeanchor": {
    "id": "22-pipeanchor",
    "name": "Pipe anchor",
    "status": "skip",
-   "hold": "Pipe anchors are fabricated to the engineer's detail; no catalogue anchor with a to-scale drawing was found in one try."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Pipe anchors are fabricated to the engineer's detail, no catalogue anchor with a to-scale drawing was found in one try.",
+   "prior_hold": "Pipe anchors are fabricated to the engineer's detail, no catalogue anchor with a to-scale drawing was found in one try."
   },
   "26-clockrecep": {
    "id": "26-clockrecep",
@@ -4986,42 +5194,59 @@
    "name": "Locking recept.",
    "class": "physical",
    "status": "skip",
-   "hold": "Leviton 2310 (CATSTD-02310-0XX-D01, 1:1): face is drawn as line work only, which arcs of the ring groove are open slots and which are bridges cannot be read, so the L5-20R face cannot be built without guessing",
-   "round": 2
+   "hold": "no published envelope: the Leviton CATSTD-02310-0XX-D01 drawing on file (dl26f/lev2310.pdf) prints 1.69 x 3.63 and 1.06 / 1.31 behind the strap, the overall depth including the face is not printed. Earlier reason: Leviton 2310 (CATSTD-02310-0XX-D01, 1:1): face is drawn as line work only, which arcs of the ring groove are open slots and which are bridges cannot be read, so the L5-20R face cannot be built without guessing",
+   "round": 2,
+   "prior_hold": "Leviton 2310 (CATSTD-02310-0XX-D01, 1:1): face is drawn as line work only, which arcs of the ring groove are open slots and which are bridges cannot be read, so the L5-20R face cannot be built without guessing"
   },
   "26-wprecep": {
    "id": "26-wprecep",
    "name": "Weatherproof",
    "class": "physical",
    "status": "skip",
-   "hold": "TayMac MM410 in-use cover (Hubbell TayMac catalogue C, detailed drawings C26): only the 5.54 x 3.79 x 3.39 in envelope is given for the shaped bubble lid and base",
-   "round": 2
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: TayMac MM410 in-use cover (Hubbell TayMac catalogue C, detailed drawings C26): only the 5.54 x 3.79 x 3.39 in envelope is given for the shaped bubble lid and base",
+   "round": 2,
+   "refetch_envelope": true,
+   "prior_hold": "TayMac MM410 in-use cover (Hubbell TayMac catalogue C, detailed drawings C26): only the 5.54 x 3.79 x 3.39 in envelope is given for the shaped bubble lid and base"
   },
   "26-disc": {
    "id": "26-disc",
    "name": "Disconnect",
    "status": "skip",
-   "hold": "Square D DU221RB (NEMA 3R) illustration is a low-res generic raster whose 6.75 x 9.00 x 4.60 disagrees with the listed 7.75 x 9.63 x 3.75; handle not dimensioned."
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Square D DU221RB (NEMA 3R) illustration is a low-res generic raster whose 6.75 x 9.00 x 4.60 disagrees with the listed 7.75 x 9.63 x 3.75, handle not dimensioned.",
+   "refetch_envelope": true,
+   "prior_hold": "Square D DU221RB (NEMA 3R) illustration is a low-res generic raster whose 6.75 x 9.00 x 4.60 disagrees with the listed 7.75 x 9.63 x 3.75, handle not dimensioned."
   },
   "26-fusedsw": {
    "id": "26-fusedsw",
    "name": "Fused switch",
    "status": "skip",
-   "hold": "Square D D-series NEMA 3R illustration is the same generic raster that disagrees with the listed sizes; the indoor fused D221N is already 26-discf."
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Square D D-series NEMA 3R illustration is the same generic raster that disagrees with the listed sizes, the indoor fused D221N is already 26-discf.",
+   "prior_hold": "Square D D-series NEMA 3R illustration is the same generic raster that disagrees with the listed sizes, the indoor fused D221N is already 26-discf."
   },
   "26-gbus": {
    "id": "26-gbus",
    "name": "Ground bus",
    "status": "skip",
-   "hold": "nVent ERICO, Harger and Panduit give bar size and overall height only; insulators and brackets are not dimensioned."
+   "hold": "no published envelope: the Harger GBI14412TMGB drawing on file gives the bar 12 x 4 x 0.25 and a 1.88 standoff but no overall height with the 6.63 brackets, the full model 27-tmgb of that bar could be reused for this symbol instead. Earlier reason: nVent ERICO, Harger and Panduit give bar size and overall height only, insulators and brackets are not dimensioned.",
+   "prior_hold": "nVent ERICO, Harger and Panduit give bar size and overall height only, insulators and brackets are not dimensioned."
   },
   "26-welderrecep": {
    "id": "26-welderrecep",
    "name": "Welder recept.",
    "class": "physical",
-   "status": "skip",
-   "hold": "Leviton 5374 (CATSTD-05374-XXX-D, 1:1): the face drawn has two vertical slots of different length, not the two horizontal 6-50R slots named for 5374 (Leviton also links a 5373 drawing to this family), so the face cannot be confirmed from the source",
-   "round": 2
+   "status": "ready",
+   "hold": "",
+   "round": 2,
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (2.42 W x 1.57 D x 3.75 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Leviton 5374 (CATSTD-05374-XXX-D, 1:1): the face drawn has two vertical slots of different length, not the two horizontal 6-50R slots named for 5374 (Leviton also links a 5373 drawing to this family), so the face cannot be confirmed from the source",
+   "product": [
+    "Leviton 5374 50 A 250 V receptacle"
+   ],
+   "sources": [
+    "https://www.leviton.com"
+   ],
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "27-cp": {
    "id": "27-cp",
@@ -5072,7 +5297,9 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "Steel City 54151 octagon box: ABB catalogue and spec sheets give only 4 in size and 1-1/2 in depth, no drawing of the octagon side length, ears or knockout positions (envelope only)"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Steel City 54151 octagon box: ABB catalogue and spec sheets give only 4 in size and 1-1/2 in depth, no drawing of the octagon side length, ears or knockout positions (envelope only)",
+   "refetch_envelope": true,
+   "prior_hold": "Steel City 54151 octagon box: ABB catalogue and spec sheets give only 4 in size and 1-1/2 in depth, no drawing of the octagon side length, ears or knockout positions (envelope only)"
   },
   "26-encl": {
    "id": "26-encl",
@@ -5138,9 +5365,19 @@
    "id": "26-cb",
    "name": "Circuit breaker",
    "class": "physical",
-   "status": "skip",
+   "status": "ready",
    "round": 2,
-   "hold": "Square D QO120 data sheets carry no drawing; the only QO drawing found is the QO-PCAFI dual function version, marked all dimensions approximate, and its stepped plug-in body is not dimensioned beyond the envelope"
+   "hold": "",
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (0.7 W x 2.9 D x 3 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Square D QO120 data sheets carry no drawing, the only QO drawing found is the QO-PCAFI dual function version, marked all dimensions approximate, and its stepped plug-in body is not dimensioned beyond the envelope",
+   "product": [
+    "Square D QO120 1 pole 20 A plug-in breaker"
+   ],
+   "sources": [
+    "https://www.se.com"
+   ],
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "26-handhole": {
    "id": "26-handhole",
@@ -5192,96 +5429,123 @@
    "name": "Key switch",
    "class": "physical",
    "status": "skip",
-   "hold": "Leviton 1221-2KL: the only dimensional drawing on the product page is a 307 x 212 px thumbnail (LC_IMG_PNG_KEYLOCKSW.png), too small to measure the lock cylinder face",
-   "round": 2
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Leviton 1221-2KL: the only dimensional drawing on the product page is a 307 x 212 px thumbnail (LC_IMG_PNG_KEYLOCKSW.png), too small to measure the lock cylinder face",
+   "round": 2,
+   "prior_hold": "Leviton 1221-2KL: the only dimensional drawing on the product page is a 307 x 212 px thumbnail (LC_IMG_PNG_KEYLOCKSW.png), too small to measure the lock cylinder face"
   },
   "26-pilotsw": {
    "id": "26-pilotsw",
    "name": "Pilot switch",
    "class": "physical",
    "status": "skip",
-   "hold": "Leviton 1221-PLR: the dimensional data JPG on the product page is 200 x 250 px, too small to measure the toggle and pilot lens",
-   "round": 2
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Leviton 1221-PLR: the dimensional data JPG on the product page is 200 x 250 px, too small to measure the toggle and pilot lens",
+   "round": 2,
+   "prior_hold": "Leviton 1221-PLR: the dimensional data JPG on the product page is 200 x 250 px, too small to measure the toggle and pilot lens"
   },
   "26-timesw": {
    "id": "26-timesw",
    "name": "Timer switch",
    "class": "physical",
    "status": "skip",
-   "hold": "Leviton VPT24 (G-8264D sheet): face projection printed as .038 in beside 9.7 mm and the face is a tilted rocker with no profile dimensions, LTB30 views give envelopes only",
-   "round": 2
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Leviton VPT24 (G-8264D sheet): face projection printed as .038 in beside 9.7 mm and the face is a tilted rocker with no profile dimensions, LTB30 views give envelopes only",
+   "round": 2,
+   "prior_hold": "Leviton VPT24 (G-8264D sheet): face projection printed as .038 in beside 9.7 mm and the face is a tilted rocker with no profile dimensions, LTB30 views give envelopes only"
   },
   "26-photocell": {
    "id": "26-photocell",
    "name": "Photocell",
    "class": "physical",
    "status": "skip",
-   "hold": "Intermatic K4121C: technical data sheet and spec sheet give only the 1-9/16 x 1-9/16 x 3 in envelope and a photo, no drawing of the shaped housing",
-   "round": 2
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Intermatic K4121C: technical data sheet and spec sheet give only the 1-9/16 x 1-9/16 x 3 in envelope and a photo, no drawing of the shaped housing",
+   "round": 2,
+   "refetch_envelope": true,
+   "prior_hold": "Intermatic K4121C: technical data sheet and spec sheet give only the 1-9/16 x 1-9/16 x 3 in envelope and a photo, no drawing of the shaped housing"
   },
   "26-occw": {
    "id": "26-occw",
    "name": "Occupancy (wall)",
    "class": "physical",
    "status": "skip",
-   "hold": "Leviton ODS15-IDW data sheet: side view dimension leaders (0.43, 0.15, 0.95 in) are displaced from the outline and labels are doubled, so the face projection cannot be assigned",
-   "round": 2
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Leviton ODS15-IDW data sheet: side view dimension leaders (0.43, 0.15, 0.95 in) are displaced from the outline and labels are doubled, so the face projection cannot be assigned",
+   "round": 2,
+   "prior_hold": "Leviton ODS15-IDW data sheet: side view dimension leaders (0.43, 0.15, 0.95 in) are displaced from the outline and labels are doubled, so the face projection cannot be assigned"
   },
   "26-roomctrl": {
    "id": "26-roomctrl",
    "name": "Room controller",
    "class": "physical",
-   "status": "skip",
-   "hold": "Wattstopper LMRC-212(-347) cutsheet gives only 6.5 x 6.5 x 2.625 in on an isometric of a stepped-lid housing, an envelope for a shaped housing",
-   "round": 2
+   "status": "ready",
+   "hold": "",
+   "round": 2,
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (6.5 W x 6.5 D x 2.625 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Wattstopper LMRC-212(-347) cutsheet gives only 6.5 x 6.5 x 2.625 in on an isometric of a stepped-lid housing, an envelope for a shaped housing",
+   "product": [
+    "Legrand Wattstopper LMRC-212 room controller"
+   ],
+   "sources": [
+    "https://www.legrand.us/wattstopper"
+   ],
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "26-dimctrl": {
    "id": "26-dimctrl",
    "name": "Dimming control",
    "class": "physical",
    "status": "skip",
-   "hold": "Wattstopper LMDM-101 data sheet gives only the 4.1 x 1.7 x 1.3 in envelope, decora face and paddle not dimensioned",
-   "round": 2
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Wattstopper LMDM-101 data sheet gives only the 4.1 x 1.7 x 1.3 in envelope, decora face and paddle not dimensioned",
+   "round": 2,
+   "refetch_envelope": true,
+   "prior_hold": "Wattstopper LMDM-101 data sheet gives only the 4.1 x 1.7 x 1.3 in envelope, decora face and paddle not dimensioned"
   },
   "26-lgateway": {
    "id": "26-lgateway",
    "name": "NLC gateway",
    "class": "physical",
    "status": "skip",
-   "hold": "Wattstopper LMBC-300 cutsheet gives only a 2.5 x 1.6 x 2.0 in envelope on an isometric of a rounded housing (the Legrand page lists 3.1 x 2.0 x 1.7 in, conflicting)",
-   "round": 2
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Wattstopper LMBC-300 cutsheet gives only a 2.5 x 1.6 x 2.0 in envelope on an isometric of a rounded housing (the Legrand page lists 3.1 x 2.0 x 1.7 in, conflicting)",
+   "round": 2,
+   "refetch_envelope": true,
+   "prior_hold": "Wattstopper LMBC-300 cutsheet gives only a 2.5 x 1.6 x 2.0 in envelope on an isometric of a rounded housing (the Legrand page lists 3.1 x 2.0 x 1.7 in, conflicting)"
   },
   "26-undercab": {
    "id": "26-undercab",
    "name": "Under-cabinet",
    "class": "physical",
    "status": "skip",
-   "hold": "Lithonia UCEL spec sheet gives only length, width 2.83 and height 1.03 in with photos, no profile drawing of the shaped housing and diffuser",
-   "round": 2
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Lithonia UCEL spec sheet gives only length, width 2.83 and height 1.03 in with photos, no profile drawing of the shaped housing and diffuser",
+   "round": 2,
+   "refetch_envelope": true,
+   "prior_hold": "Lithonia UCEL spec sheet gives only length, width 2.83 and height 1.03 in with photos, no profile drawing of the shaped housing and diffuser"
   },
   "26-bollard": {
    "id": "26-bollard",
    "name": "Bollard",
    "class": "physical",
    "status": "skip",
-   "hold": "Lithonia KBR8 LED prints height 40 in in the table and 42 in in the text with an unscaled H/D sketch, DSXB LED dome sits on an open optic band the sketch does not dimension",
-   "round": 2
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Lithonia KBR8 LED prints height 40 in in the table and 42 in in the text with an unscaled H/D sketch, DSXB LED dome sits on an open optic band the sketch does not dimension",
+   "round": 2,
+   "prior_hold": "Lithonia KBR8 LED prints height 40 in in the table and 42 in in the text with an unscaled H/D sketch, DSXB LED dome sits on an open optic band the sketch does not dimension"
   },
   "26-canopy": {
    "id": "26-canopy",
    "name": "Canopy light",
    "class": "physical",
    "status": "skip",
-   "hold": "Retry with other makers 2026-12-08: Cooper Lumark RPGC (PS51529425EN Feb 2026) gives only 12 in diameter and 3-3/8 in height for a finned round die-cast housing, Stanpro IFC and RAB VAN give only A x B x C envelopes, Acuity VCPG refused to scripts",
-   "round": 2
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Retry with other makers 2026-12-08: Cooper Lumark RPGC (PS51529425EN Feb 2026) gives only 12 in diameter and 3-3/8 in height for a finned round die-cast housing, Stanpro IFC and RAB VAN give only A x B x C envelopes, Acuity VCPG refused to scripts",
+   "round": 2,
+   "refetch_envelope": true,
+   "prior_hold": "Retry with other makers 2026-12-08: Cooper Lumark RPGC (PS51529425EN Feb 2026) gives only 12 in diameter and 3-3/8 in height for a finned round die-cast housing, Stanpro IFC and RAB VAN give only A x B x C envelopes, Acuity VCPG refused to scripts"
   },
   "26-area2": {
    "id": "26-area2",
    "name": "Area (2-head)",
    "class": "physical",
    "status": "skip",
-   "hold": "Retry 2026-12-08: Stanpro AIRA sheet (V09-09-2026) gives only an A x B x C envelope (20 x 10-5/8 x 4-3/8 in) for a shaped die-cast head and no pole or arm dimensions, Acuity DSX0 refused to scripts",
-   "round": 2
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Retry 2026-12-08: Stanpro AIRA sheet (V09-09-2026) gives only an A x B x C envelope (20 x 10-5/8 x 4-3/8 in) for a shaped die-cast head and no pole or arm dimensions, Acuity DSX0 refused to scripts",
+   "round": 2,
+   "refetch_envelope": true,
+   "prior_hold": "Retry 2026-12-08: Stanpro AIRA sheet (V09-09-2026) gives only an A x B x C envelope (20 x 10-5/8 x 4-3/8 in) for a shaped die-cast head and no pole or arm dimensions, Acuity DSX0 refused to scripts"
   },
   "26-steplt": {
    "id": "26-steplt",
@@ -5318,7 +5582,8 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "WAC FM-11RN (current Nov 2026 sheet) side view prints 1/2 in disc and 1-1/4 in overall depth but draws them at 54 and 45 px/in (17 percent apart), and retailers list 0.6 in height, so the depth cannot be taken without inventing"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: WAC FM-11RN (current Nov 2026 sheet) side view prints 1/2 in disc and 1-1/4 in overall depth but draws them at 54 and 45 px/in (17 percent apart), and retailers list 0.6 in height, so the depth cannot be taken without inventing",
+   "prior_hold": "WAC FM-11RN (current Nov 2026 sheet) side view prints 1/2 in disc and 1-1/4 in overall depth but draws them at 54 and 45 px/in (17 percent apart), and retailers list 0.6 in height, so the depth cannot be taken without inventing"
   },
   "26-powermon": {
    "id": "26-powermon",
@@ -5341,7 +5606,8 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "WAC Tube WS-W2604/2605 (Nov 2026 sheet): the printed 4-1/2 in diameter spans 98 px but the drawn tube is 88 px (10 percent off at 21.7 px/in from the 6-1/2 in height), the table lists the size as 5 in, and the wall bracket is not dimensioned"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: WAC Tube WS-W2604/2605 (Nov 2026 sheet): the printed 4-1/2 in diameter spans 98 px but the drawn tube is 88 px (10 percent off at 21.7 px/in from the 6-1/2 in height), the table lists the size as 5 in, and the wall bracket is not dimensioned",
+   "prior_hold": "WAC Tube WS-W2604/2605 (Nov 2026 sheet): the printed 4-1/2 in diameter spans 98 px but the drawn tube is 88 px (10 percent off at 21.7 px/in from the 6-1/2 in height), the table lists the size as 5 in, and the wall bracket is not dimensioned"
   },
   "26-pendant": {
    "id": "26-pendant",
@@ -5349,7 +5615,8 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "WAC PD-W2605 Tube pendant: only a retailer copy found (HTML wrapped around the PDF, May 2020), canopy height and stem diameter not dimensioned, drawn cylinder height 9 percent off the printed 5 in at the width scale"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: WAC PD-W2605 Tube pendant: only a retailer copy found (HTML wrapped around the PDF, May 2020), canopy height and stem diameter not dimensioned, drawn cylinder height 9 percent off the printed 5 in at the width scale",
+   "prior_hold": "WAC PD-W2605 Tube pendant: only a retailer copy found (HTML wrapped around the PDF, May 2020), canopy height and stem diameter not dimensioned, drawn cylinder height 9 percent off the printed 5 in at the width scale"
   },
   "26-flood": {
    "id": "26-flood",
@@ -5357,7 +5624,9 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "Stanpro FLM, FLB and BFL sheets give only an A x B x C envelope (BFL 7.74 x 4.79 x 4.08 in) for a shaped die-cast head with knuckle, so the housing cannot be built without inventing"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Stanpro FLM, FLB and BFL sheets give only an A x B x C envelope (BFL 7.74 x 4.79 x 4.08 in) for a shaped die-cast head with knuckle, so the housing cannot be built without inventing",
+   "refetch_envelope": true,
+   "prior_hold": "Stanpro FLM, FLB and BFL sheets give only an A x B x C envelope (BFL 7.74 x 4.79 x 4.08 in) for a shaped die-cast head with knuckle, so the housing cannot be built without inventing"
   },
   "26-mccb": {
    "id": "26-mccb",
@@ -5409,7 +5678,9 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Littelfuse SE-701 datasheet gives only an H x W x D envelope for a shaped module and littelfuse.com refused the script download of the manual outline drawing"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Littelfuse SE-701 datasheet gives only an H x W x D envelope for a shaped module and littelfuse.com refused the script download of the manual outline drawing",
+   "refetch_envelope": true,
+   "prior_hold": "Littelfuse SE-701 datasheet gives only an H x W x D envelope for a shaped module and littelfuse.com refused the script download of the manual outline drawing"
   },
   "26-ct": {
    "id": "26-ct",
@@ -5417,7 +5688,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Schneider METSECT5 drawings only on se.com, which refuses script downloads, no other to-scale CT drawing found in two tries"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Schneider METSECT5 drawings only on se.com, which refuses script downloads, no other to-scale CT drawing found in two tries",
+   "prior_hold": "Schneider METSECT5 drawings only on se.com, which refuses script downloads, no other to-scale CT drawing found in two tries"
   },
   "26-spd": {
    "id": "26-spd",
@@ -5425,7 +5697,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Leviton 51120 panel SPD (the one with a dimensioned drawing) is discontinued, no current Leviton drawing reachable in two tries"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Leviton 51120 panel SPD (the one with a dimensioned drawing) is discontinued, no current Leviton drawing reachable in two tries",
+   "prior_hold": "Leviton 51120 panel SPD (the one with a dimensioned drawing) is discontinued, no current Leviton drawing reachable in two tries"
   },
   "26-meter": {
    "id": "26-meter",
@@ -5433,7 +5706,9 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Microlectric BS2-TCVBC and Eaton meter sockets list only an envelope, the sales drawing link is not exposed and the revenue meter itself has no drawing"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Microlectric BS2-TCVBC and Eaton meter sockets list only an envelope, the sales drawing link is not exposed and the revenue meter itself has no drawing",
+   "refetch_envelope": true,
+   "prior_hold": "Microlectric BS2-TCVBC and Eaton meter sockets list only an envelope, the sales drawing link is not exposed and the revenue meter itself has no drawing"
   },
   "26-hanger": {
    "id": "26-hanger",
@@ -5441,7 +5716,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "B-Line B3100 and Anvil Fig 260 tables give rod size and B, C, D heights but not strap width, thickness or yoke shape, so the clevis cannot be built"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: B-Line B3100 and Anvil Fig 260 tables give rod size and B, C, D heights but not strap width, thickness or yoke shape, so the clevis cannot be built",
+   "prior_hold": "B-Line B3100 and Anvil Fig 260 tables give rod size and B, C, D heights but not strap width, thickness or yoke shape, so the clevis cannot be built"
   },
   "26-sign": {
    "id": "26-sign",
@@ -5456,7 +5732,8 @@
    "status": "skip",
    "round": 2,
    "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): black cabinet with the lit face centred, back face lit, cables and feet left off",
-   "hold": "Building signs are custom-built per job. The only dimensioned stock product found is a portable plug-in lightbox not confirmed for sale in Canada, which would misrepresent the item. Skipped by the coordinator."
+   "hold": "Building signs are custom-built per job. The only dimensioned stock product found is a portable plug-in lightbox not confirmed for sale in Canada, which would misrepresent the item. Skipped by the coordinator.",
+   "taskC": "task C 2026-12-08: an envelope is published (spec entry, Keystone KT-SCLED100-24A-DS-865-B) but the coordinator skipped it because the stock lightbox would misrepresent a custom building sign, left skipped for the coordinator to decide."
   },
   "26-pole": {
    "id": "26-pole",
@@ -5473,7 +5750,9 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "AimLite C4L-L (rev 2024-02-13) gives only 23.6 x 5 x 7.6 in overall with an undimensioned driver box and lens profile, Eaton Crouse-Hinds Champ MLLA2-M2 (catalogue p78, 2023) dimensions the plan but not the cast end profile or lens bowls, both shaped housings with envelope-only sections"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: AimLite C4L-L (rev 2024-02-13) gives only 23.6 x 5 x 7.6 in overall with an undimensioned driver box and lens profile, Eaton Crouse-Hinds Champ MLLA2-M2 (catalogue p78, 2023) dimensions the plan but not the cast end profile or lens bowls, both shaped housings with envelope-only sections",
+   "refetch_envelope": true,
+   "prior_hold": "AimLite C4L-L (rev 2024-02-13) gives only 23.6 x 5 x 7.6 in overall with an undimensioned driver box and lens profile, Eaton Crouse-Hinds Champ MLLA2-M2 (catalogue p78, 2023) dimensions the plan but not the cast end profile or lens bowls, both shaped housings with envelope-only sections"
   },
   "26-poollight": {
    "id": "26-poollight",
@@ -5481,7 +5760,9 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "Pentair 2025-2026 lighting catalogue: IntelliBrite 5G has no drawing, Amerlite gives only 10.12 in diameter x 7.72 in for a conical housing and the stainless face ring profile is not dimensioned, MicroBrite gives only 1.83 in and 3.0 in, envelope only for a shaped face ring"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Pentair 2025-2026 lighting catalogue: IntelliBrite 5G has no drawing, Amerlite gives only 10.12 in diameter x 7.72 in for a conical housing and the stainless face ring profile is not dimensioned, MicroBrite gives only 1.83 in and 3.0 in, envelope only for a shaped face ring",
+   "refetch_envelope": true,
+   "prior_hold": "Pentair 2025-2026 lighting catalogue: IntelliBrite 5G has no drawing, Amerlite gives only 10.12 in diameter x 7.72 in for a conical housing and the stainless face ring profile is not dimensioned, MicroBrite gives only 1.83 in and 3.0 in, envelope only for a shaped face ring"
   },
   "26-mts": {
    "id": "26-mts",
@@ -5497,7 +5778,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Ouellet ODHx, Stelpro SDHx and Thermolec SC duct heaters are built to order per duct size: the approval drawings carry letters (A, B, C, H, W, P) with no values, so no box or frame size can be read"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Ouellet ODHx, Stelpro SDHx and Thermolec SC duct heaters are built to order per duct size: the approval drawings carry letters (A, B, C, H, W, P) with no values, so no box or frame size can be read",
+   "prior_hold": "Ouellet ODHx, Stelpro SDHx and Thermolec SC duct heaters are built to order per duct size: the approval drawings carry letters (A, B, C, H, W, P) with no values, so no box or frame size can be read"
   },
   "26-busplug": {
    "id": "26-busplug",
@@ -5505,7 +5787,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Eaton Pow-R-Way III design guide (table 24.1-68) is not reachable as a PDF by script, and the Siemens Sentron fusible bus plug sheet BWDS-FSBP-0722 gives wall clearances (A to M) whose figure is too small to tie each letter to an enclosure edge, so the shaped plug body cannot be built"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Eaton Pow-R-Way III design guide (table 24.1-68) is not reachable as a PDF by script, and the Siemens Sentron fusible bus plug sheet BWDS-FSBP-0722 gives wall clearances (A to M) whose figure is too small to tie each letter to an enclosure edge, so the shaped plug body cannot be built",
+   "prior_hold": "Eaton Pow-R-Way III design guide (table 24.1-68) is not reachable as a PDF by script, and the Siemens Sentron fusible bus plug sheet BWDS-FSBP-0722 gives wall clearances (A to M) whose figure is too small to tie each letter to an enclosure edge, so the shaped plug body cannot be built"
   },
   "26-shunttrip": {
    "id": "26-shunttrip",
@@ -5513,7 +5796,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Square D QOB1201021 data sheet dimensions the 1-pole QO breaker body but draws the shunt trip housing only as a dashed 0.75 in outline in front view with no side profile or depth, so the part that makes it a shunt trip cannot be built"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Square D QOB1201021 data sheet dimensions the 1-pole QO breaker body but draws the shunt trip housing only as a dashed 0.75 in outline in front view with no side profile or depth, so the part that makes it a shunt trip cannot be built",
+   "prior_hold": "Square D QOB1201021 data sheet dimensions the 1-pole QO breaker body but draws the shunt trip housing only as a dashed 0.75 in outline in front view with no side profile or depth, so the part that makes it a shunt trip cannot be built"
   },
   "26-seismic": {
    "id": "26-seismic",
@@ -5521,7 +5805,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Gripple TecLoc and Tolco cable brace kits are cable assemblies whose fasteners and brackets are given only as A, B, C envelopes of shaped castings and bent plates, so no brace part can be built without invented shape"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Gripple TecLoc and Tolco cable brace kits are cable assemblies whose fasteners and brackets are given only as A, B, C envelopes of shaped castings and bent plates, so no brace part can be built without invented shape",
+   "prior_hold": "Gripple TecLoc and Tolco cable brace kits are cable assemblies whose fasteners and brackets are given only as A, B, C envelopes of shaped castings and bent plates, so no brace part can be built without invented shape"
   },
   "26-vibration": {
    "id": "26-vibration",
@@ -5529,7 +5814,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Kinetics RD data sheet is not reachable as a PDF by script (HTML returned) and the Mason ND drawings are CAD only, so no dimensioned isolator drawing could be kept"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Kinetics RD data sheet is not reachable as a PDF by script (HTML returned) and the Mason ND drawings are CAD only, so no dimensioned isolator drawing could be kept",
+   "prior_hold": "Kinetics RD data sheet is not reachable as a PDF by script (HTML returned) and the Mason ND drawings are CAD only, so no dimensioned isolator drawing could be kept"
   },
   "26-motor": {
    "id": "26-motor",
@@ -5537,19 +5823,23 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "WEG W01 .2536ES3E56C-S 56 frame drawing gives frame letters (P, O, C, D, 2E, 2F, BA, U, N-W, LL, LM, AK, BD) but not the fan cover, end bell or base profiles, so the shaped housing is only an envelope and cannot be built without invented shape"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: WEG W01 .2536ES3E56C-S 56 frame drawing gives frame letters (P, O, C, D, 2E, 2F, BA, U, N-W, LL, LM, AK, BD) but not the fan cover, end bell or base profiles, so the shaped housing is only an envelope and cannot be built without invented shape",
+   "refetch_envelope": true,
+   "prior_hold": "WEG W01 .2536ES3E56C-S 56 frame drawing gives frame letters (P, O, C, D, 2E, 2F, BA, U, N-W, LL, LM, AK, BD) but not the fan cover, end bell or base profiles, so the shaped housing is only an envelope and cannot be built without invented shape"
   },
   "26-nameplate": {
    "id": "26-nameplate",
    "name": "Equipment label",
    "status": "skip",
-   "hold": "Printed label, not a manufactured 3D product; its takeoff symbol stays 2D. Skipped by the coordinator."
+   "hold": "no published envelope: printed label, not a manufactured 3D product, no maker envelope. Earlier reason: Printed label, not a manufactured 3D product, its takeoff symbol stays 2D. Skipped by the coordinator.",
+   "prior_hold": "Printed label, not a manufactured 3D product, its takeoff symbol stays 2D. Skipped by the coordinator."
   },
   "26-arcflash": {
    "id": "26-arcflash",
    "name": "Arc-flash label",
    "status": "skip",
-   "hold": "Printed label, not a manufactured 3D product; its takeoff symbol stays 2D. Skipped by the coordinator."
+   "hold": "no published envelope: printed label, not a manufactured 3D product, no maker envelope. Earlier reason: Printed label, not a manufactured 3D product, its takeoff symbol stays 2D. Skipped by the coordinator.",
+   "prior_hold": "Printed label, not a manufactured 3D product, its takeoff symbol stays 2D. Skipped by the coordinator."
   },
   "26-pvcombiner": {
    "id": "26-pvcombiner",
@@ -5615,7 +5905,9 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Packaged magnesium anode: Corrpro and MESA data sheets could not be fetched as PDFs by script, the EEI sheet (17D3, package 4.75 x 29.5 in) draws a cloth bag gathered and tied at the top with no dimension for the neck, so a cylinder would change its shape, and the BK Corrosion table lists a 17 in 17D3 anode that conflicts with every other maker"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Packaged magnesium anode: Corrpro and MESA data sheets could not be fetched as PDFs by script, the EEI sheet (17D3, package 4.75 x 29.5 in) draws a cloth bag gathered and tied at the top with no dimension for the neck, so a cylinder would change its shape, and the BK Corrosion table lists a 17 in 17D3 anode that conflicts with every other maker",
+   "refetch_envelope": true,
+   "prior_hold": "Packaged magnesium anode: Corrpro and MESA data sheets could not be fetched as PDFs by script, the EEI sheet (17D3, package 4.75 x 29.5 in) draws a cloth bag gathered and tied at the top with no dimension for the neck, so a cylinder would change its shape, and the BK Corrosion table lists a 17 in 17D3 anode that conflicts with every other maker"
   },
   "26-dcdisc": {
    "id": "26-dcdisc",
@@ -5623,7 +5915,9 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Square D HU361RB (600 VDC, drawing 2229S) is discontinued (2023-06-23), its replacement VHU361RB data sheet gives only the overall envelope 6.62 x 5.106 x 14.843 in for a 3R switch with a rain hood and side handle, and se.com data sheets return HTML to scripts"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Square D HU361RB (600 VDC, drawing 2229S) is discontinued (2023-06-23), its replacement VHU361RB data sheet gives only the overall envelope 6.62 x 5.106 x 14.843 in for a 3R switch with a rain hood and side handle, and se.com data sheets return HTML to scripts",
+   "refetch_envelope": true,
+   "prior_hold": "Square D HU361RB (600 VDC, drawing 2229S) is discontinued (2023-06-23), its replacement VHU361RB data sheet gives only the overall envelope 6.62 x 5.106 x 14.843 in for a 3R switch with a rain hood and side handle, and se.com data sheets return HTML to scripts"
   },
   "26-elevdisc": {
    "id": "26-elevdisc",
@@ -5631,7 +5925,9 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Square D H361RB is discontinued (2023-07-21), replacement VH361RBGL publishes only the envelope (shaped 3R housing with hood and handle), and the Bussmann Power Module PS data sheet 1145 could not be fetched as a PDF from eaton.com"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Square D H361RB is discontinued (2023-07-21), replacement VH361RBGL publishes only the envelope (shaped 3R housing with hood and handle), and the Bussmann Power Module PS data sheet 1145 could not be fetched as a PDF from eaton.com",
+   "refetch_envelope": true,
+   "prior_hold": "Square D H361RB is discontinued (2023-07-21), replacement VH361RBGL publishes only the envelope (shaped 3R housing with hood and handle), and the Bussmann Power Module PS data sheet 1145 could not be fetched as a PDF from eaton.com"
   },
   "26-rapidshut": {
    "id": "26-rapidshut",
@@ -5639,7 +5935,9 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Tigo TS4-A-F 725W data sheet 002-00222-00 gives only the envelope 139.7 x 138.4 x 22.9 mm for a shaped housing with clips and cable exits, no profile drawing"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Tigo TS4-A-F 725W data sheet 002-00222-00 gives only the envelope 139.7 x 138.4 x 22.9 mm for a shaped housing with clips and cable exits, no profile drawing",
+   "refetch_envelope": true,
+   "prior_hold": "Tigo TS4-A-F 725W data sheet 002-00222-00 gives only the envelope 139.7 x 138.4 x 22.9 mm for a shaped housing with clips and cable exits, no profile drawing"
   },
   "26-padxfmr": {
    "id": "26-padxfmr",
@@ -5647,7 +5945,9 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Eaton CA202003EN (three-phase pad-mount dimension table) returns HTML to scripts, the only fetched alternative (PDM LLC, US only, 300 kVA and up) gives approximate dimensions for a tank with radiators, not buildable without invented shape"
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Eaton CA202003EN (three-phase pad-mount dimension table) returns HTML to scripts, the only fetched alternative (PDM LLC, US only, 300 kVA and up) gives approximate dimensions for a tank with radiators, not buildable without invented shape",
+   "refetch_envelope": true,
+   "prior_hold": "Eaton CA202003EN (three-phase pad-mount dimension table) returns HTML to scripts, the only fetched alternative (PDM LLC, US only, 300 kVA and up) gives approximate dimensions for a tank with radiators, not buildable without invented shape"
   },
   "26-shoreinlet": {
    "id": "26-shoreinlet",
@@ -5655,7 +5955,8 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Hubbell HBL303SS marine inlet sheet W-5 (Sonepar Canada copy) gives only the 2.38 in mounting hole spacing, no body, flange or cap dimensions"
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Hubbell HBL303SS marine inlet sheet W-5 (Sonepar Canada copy) gives only the 2.38 in mounting hole spacing, no body, flange or cap dimensions",
+   "prior_hold": "Hubbell HBL303SS marine inlet sheet W-5 (Sonepar Canada copy) gives only the 2.38 in mounting hole spacing, no body, flange or cap dimensions"
   },
   "26-evdcfc": {
    "id": "26-evdcfc",
@@ -5678,33 +5979,36 @@
    "name": "EV charger (L2)",
    "class": "physical",
    "round": 2,
-   "status": "skip",
-   "hold": "Envelope-only sources for shaped cast housings: FLO publishes only 432 x 193 x 175 mm and its installation guide drawing is not to scale with dimensions that disagree with their own inch values (406 mm marked 16.96 in, 178 mm marked 7.62 in), Grizzl-E publishes only 10.25 x 6.25 x 3.75 in.",
+   "status": "ready",
+   "hold": "",
    "product": [
-    "FLO Home X5 HOX50001-FL-P09 (considered)",
-    "United Chargers Grizzl-E Classic (considered)"
+    "FLO Home X5 HOX50001-FL-P09"
    ],
    "sources": [
-    "https://www.flo.com/en-ca/wp-content/uploads/sites/2/2023/05/FLO-Home-X5-Spec-Sheet_230417_01_CMYK_CA_EN-1.pdf",
-    "https://chargehub.com/img/FLO-X5-guide-installation.pdf",
-    "https://grizzl-e.com/products-overview/grizzl-e-classic"
-   ]
+    "https://www.flo.com/en-ca/wp-content/uploads/sites/2/2023/05/FLO-Home-X5-Spec-Sheet_230417_01_CMYK_CA_EN-1.pdf"
+   ],
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (7.598 W x 6.89 D x 17.008 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Envelope-only sources for shaped cast housings: FLO publishes only 432 x 193 x 175 mm and its installation guide drawing is not to scale with dimensions that disagree with their own inch values (406 mm marked 16.96 in, 178 mm marked 7.62 in), Grizzl-E publishes only 10.25 x 6.25 x 3.75 in.",
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "26-genencl": {
    "id": "26-genencl",
    "name": "Generator (pkg)",
    "class": "physical",
    "round": 2,
-   "status": "skip",
-   "hold": "Generac marks its spec sheet dimensions approximate (do not use for installation) and dimensions only the envelope of a sloped-roof enclosure, Cummins lists only an envelope, so the roof and louvre shapes would be estimated.",
+   "status": "ready",
+   "hold": "",
    "product": [
-    "Generac Guardian 22 kW G007042-10 (considered)",
-    "Cummins QuietConnect RS20A (considered)"
+    "Generac Guardian 22 kW G007042-10"
    ],
    "sources": [
-    "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/20-24kw-guardian-standby-generator-specsheet.pdf",
-    "https://mart.cummins.com/imagelibrary/data/assetfiles/0058679.pdf"
-   ]
+    "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/20-24kw-guardian-standby-generator-specsheet.pdf"
+   ],
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (48 W x 25 D x 29 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Generac marks its spec sheet dimensions approximate (do not use for installation) and dimensions only the envelope of a sloped-roof enclosure, Cummins lists only an envelope, so the roof and louvre shapes would be estimated.",
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "26-inverter": {
    "id": "26-inverter",
@@ -5727,13 +6031,15 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "S&C Specification Bulletin 351-31 tables give only overall cutout dimensions (M, N, Q, R, S, T, W, X) and bracket details, the porcelain insulator sheds, hinge and fuse-tube fittings are not dimensioned, so the shaped insulator would be invented.",
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: S&C Specification Bulletin 351-31 tables give only overall cutout dimensions (M, N, Q, R, S, T, W, X) and bracket details, the porcelain insulator sheds, hinge and fuse-tube fittings are not dimensioned, so the shaped insulator would be invented.",
    "product": [
     "S&C Type XS fuse cutout 89021R10 (considered)"
    ],
    "sources": [
     "https://www.sandc.com/globalassets/sac-electric/documents/public---documents/sales-manual-library---external-view/specification-bulletin-351-31.pdf"
-   ]
+   ],
+   "refetch_envelope": true,
+   "prior_hold": "S&C Specification Bulletin 351-31 tables give only overall cutout dimensions (M, N, Q, R, S, T, W, X) and bracket details, the porcelain insulator sheds, hinge and fuse-tube fittings are not dimensioned, so the shaped insulator would be invented."
   },
   "26-mvterm": {
    "id": "26-mvterm",
@@ -5741,13 +6047,14 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "3M data sheet gives only a maximum installed length (dimension A), creepage and arcing distance and the cable insulation range: skirt diameters, skirt spacing and body diameter are not dimensioned, so the skirted shape would be invented.",
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: 3M data sheet gives only a maximum installed length (dimension A), creepage and arcing distance and the cable insulation range: skirt diameters, skirt spacing and body diameter are not dimensioned, so the skirted shape would be invented.",
    "product": [
     "3M Cold Shrink QT-III 7622-S-2 skirted termination (considered)"
    ],
    "sources": [
     "https://multimedia.3m.com/mws/media/41526O/3m-qt-iii-termination-kits-7620-s-7680-s-7690-s-series.pdf"
-   ]
+   ],
+   "prior_hold": "3M data sheet gives only a maximum installed length (dimension A), creepage and arcing distance and the cable insulation range: skirt diameters, skirt spacing and body diameter are not dimensioned, so the skirted shape would be invented."
   },
   "26-recloser": {
    "id": "26-recloser",
@@ -5755,7 +6062,7 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "Both makers mark every recloser dimension as approximate (Eaton CA280003EN: dimensions shown are approximate, G&W: approximate, do not use for construction) and neither dimensions the skirted bushing sheds, so the shapes would be estimated.",
+   "hold": "no published envelope on file: the earlier worker reports a maker envelope but kept no copy under specs/ and the item has no spec entry, so nothing can be read here (refetch the maker sheet to make it generic). Earlier reason: Both makers mark every recloser dimension as approximate (Eaton CA280003EN: dimensions shown are approximate, G&W: approximate, do not use for construction) and neither dimensions the skirted bushing sheds, so the shapes would be estimated.",
    "product": [
     "Eaton Cooper Power NOVA 15 three-phase recloser (considered)",
     "G&W Viper-ST (considered)"
@@ -5763,7 +6070,9 @@
    "sources": [
     "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/reclosers/nova-three-phase-recloser-catalog-ca280003en.pdf",
     "https://www.gwelectric.com/wp-content/uploads/2024/12/GW-Viper-ST-Recloser-Brochure.pdf"
-   ]
+   ],
+   "refetch_envelope": true,
+   "prior_hold": "Both makers mark every recloser dimension as approximate (Eaton CA280003EN: dimensions shown are approximate, G&W: approximate, do not use for construction) and neither dimensions the skirted bushing sheds, so the shapes would be estimated."
   },
   "26-servicepole": {
    "id": "26-servicepole",
@@ -5771,14 +6080,15 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "No maker dimension sheet: Stella-Jones publishes none, and CSA O15 / ANSI O5.1 tables give only minimum circumferences at the top and 6 ft from the butt, so the pole taper between them and the actual size would be estimated.",
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: No maker dimension sheet: Stella-Jones publishes none, and CSA O15 / ANSI O5.1 tables give only minimum circumferences at the top and 6 ft from the butt, so the pole taper between them and the actual size would be estimated.",
    "product": [
     "Stella-Jones treated wood distribution pole, Class 4 40 ft (considered)"
    ],
    "sources": [
     "https://www.stella-jones.com/en/products/utility-poles",
     "https://draftech.com/tools/utility-pole-charts"
-   ]
+   ],
+   "prior_hold": "No maker dimension sheet: Stella-Jones publishes none, and CSA O15 / ANSI O5.1 tables give only minimum circumferences at the top and 6 ft from the butt, so the pole taper between them and the actual size would be estimated."
   },
   "26-servmast": {
    "id": "26-servmast",
@@ -5786,31 +6096,32 @@
    "class": "physical",
    "round": 2,
    "status": "skip",
-   "hold": "The RACO drawing gives only overall A to D sizes for a cast hood with an angled cover and clamp body (isometric, not to scale), and no source dimensions the mast assembly (roof flashing, guy, clamps), so the head shape would be invented.",
+   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: The RACO drawing gives only overall A to D sizes for a cast hood with an angled cover and clamp body (isometric, not to scale), and no source dimensions the mast assembly (roof flashing, guy, clamps), so the head shape would be invented.",
    "product": [
     "RACO (Hubbell) 2408 2 in service entrance head on 2 in rigid conduit mast (considered)"
    ],
    "sources": [
     "https://hubbellcdn.com/salesdrawings/SERVICE%20ENTRANCE%20CAP.pdf"
-   ]
+   ],
+   "prior_hold": "The RACO drawing gives only overall A to D sizes for a cast hood with an angled cover and clamp body (isometric, not to scale), and no source dimensions the mast assembly (roof flashing, guy, clamps), so the head shape would be invented."
   },
   "26-shorepower": {
    "id": "26-shorepower",
    "name": "Shore-power pedestal",
    "class": "physical",
    "round": 2,
-   "status": "skip",
-   "hold": "Envelope-only sources for shaped pedestals: Eaton Lighthouse gives 44 x 13.67 x 13.75 in plus the base plate for a contoured resin housing with a lamp head, Hubbell MARPED gives 15.75 x 15.75 x 55 in only, IDP SPC-36 gives 6 x 6 x 36 in with an undimensioned pyramid cap.",
+   "status": "ready",
+   "hold": "",
    "product": [
-    "Eaton Marina Power Lighthouse pedestal (considered)",
-    "Hubbell MARPED30 (considered)",
-    "International Dock Products SPC-36 (considered)"
+    "Hubbell MARPED30 dockside power pedestal"
    ],
    "sources": [
-    "https://bluewaterlife.com.mx/wp-content/uploads/2023/03/Ficha-tecnica-Torre-Eaton-Lighthouse.pdf",
-    "https://hubbellcdn.com/literature/EP_MEP_INTELLIGENTDOCKSIDEPOWERPEDESTALS_2022_SF_EN_00135.pdf",
-    "https://dockproducts.com/wp-content/uploads/2021/10/International-Dock-Products-Catalog.pdf"
-   ]
+    "https://hubbellcdn.com/literature/EP_MEP_INTELLIGENTDOCKSIDEPOWERPEDESTALS_2022_SF_EN_00135.pdf"
+   ],
+   "generic": true,
+   "note": "generic: form sized to the maker's published envelope (15.75 W x 15.75 D x 55 H in.), not the product shape (task C 2026-12-08)",
+   "prior_hold": "Envelope-only sources for shaped pedestals: Eaton Lighthouse gives 44 x 13.67 x 13.75 in plus the base plate for a contoured resin housing with a lamp head, Hubbell MARPED gives 15.75 x 15.75 x 55 in only, IDP SPC-36 gives 6 x 6 x 36 in with an undimensioned pyramid cap.",
+   "check": "quick 512 px still 2026-12-08 (2 to 4 spp, under 10 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   }
  }
 }

@@ -2353,6 +2353,11 @@ BUILD["d26f_proc"] = d26f_build_proc
 
 
 BUILD[SPEC["builder"]]()
+if SPEC.get("generic"):  # task C 2026-12-08: generic form sized to a published envelope, labelled in the render metadata
+    scn.render.use_stamp_note = True
+    scn.render.stamp_note_text = "GENERIC FORM sized to the published envelope " + SPEC["generic"].get("envelope_text", "")
+    ROOT["generic"] = True
+    print("GENERIC", KEY, SPEC["generic"].get("envelope_text", ""))
 
 # ---------------------------------------------------------------- framing
 bpy.context.view_layer.update()

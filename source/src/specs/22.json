@@ -3541,8 +3541,20 @@
   }
  },
  "22-drinkingfountain": {
-  "builder": "d22c_proc",
-  "name": "Wall mount ADA refrigerated water cooler (drinking fountain), single station, non-filtered, 8 GPH",
+  "builder": "d3233_site",
+  "name": "Wall mount ADA refrigerated water cooler, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 18.375,
+    "d": 19.0,
+    "h": 19.8125
+   },
+   "envelope_text": "18.375 W x 19 D x 19.8125 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
   "products": [
    {
     "mfr": "Elkay (Zurn Elkay Water Solutions)",
@@ -3557,388 +3569,431 @@
     "note": "Elkay specification sheet EZS8L_spec.pdf REV 04022026, 3 pages, checked to be a PDF. elkayfiles.com returns an HTML page to scripts, so the copy is the identical Elkay document from the distributor prodrinkingfountains.com. Page 3 front and side rough-in views are dimensioned and drawn to scale"
    }
   ],
-  "materials": {
-   "granite": {
-    "rgb": [
-     0.7682,
-     0.7529,
-     0.7084
-    ],
-    "rough": 0.5,
-    "finish": "plastic",
-    "noise": 0.06,
-    "noise_scale": 60
-   },
-   "bubbler": {
-    "rgb": [
-     0.7682,
-     0.7529,
-     0.7084
-    ],
-    "rough": 0.35,
-    "finish": "plastic"
-   },
-   "pad": {
-    "rgb": [
-     0.0075,
-     0.0065,
-     0.0086
-    ],
-    "rough": 0.45,
-    "finish": "plastic"
-   },
-   "contact_shadow": {
-    "rgb": [
-     0.012,
-     0.012,
-     0.012
-    ],
-    "rough": 0.9
-   }
-  },
   "dims": {
    "site": {
-    "extx": [
+    "boxes": [
      {
-      "name": "shroud",
-      "pts": [
-       [
-        -18.79,
-        27.0
-       ],
-       [
-        -18.79,
-        31.33
-       ],
-       [
-        0.0,
-        32.31
-       ],
-       [
-        0.0,
-        26.02
-       ],
-       [
-        -10.58,
-        26.02
-       ],
-       [
-        -10.86,
-        26.6
-       ],
-       [
-        -11.0,
-        27.0
-       ]
-      ],
-      "len": 18.375,
-      "x0": 0.0,
-      "mat": "granite",
-      "bevel": 0.25
-     },
-     {
-      "name": "cabinet",
-      "pts": [
-       [
-        0.0,
-        12.48
-       ],
-       [
-        -6.11,
-        12.48
-       ],
-       [
-        -10.69,
-        26.1
-       ],
-       [
-        0.0,
-        26.1
-       ]
-      ],
-      "len": 17.62,
-      "x0": 0.0,
-      "mat": "granite",
-      "bevel": 0.15
-     },
-     {
-      "name": "sidepad",
-      "pts": [
-       [
-        -12.955,
-        29.75
-       ],
-       [
-        -13.233,
-        29.713
-       ],
-       [
-        -13.492,
-        29.606
-       ],
-       [
-        -13.715,
-        29.435
-       ],
-       [
-        -13.886,
-        29.213
-       ],
-       [
-        -13.993,
-        28.953
-       ],
-       [
-        -14.03,
-        28.675
-       ],
-       [
-        -13.993,
-        28.397
-       ],
-       [
-        -13.886,
-        28.138
-       ],
-       [
-        -13.715,
-        27.915
-       ],
-       [
-        -13.492,
-        27.744
-       ],
-       [
-        -13.233,
-        27.637
-       ],
-       [
-        -12.955,
-        27.6
-       ],
-       [
-        -10.215,
-        27.6
-       ],
-       [
-        -9.937,
-        27.637
-       ],
-       [
-        -9.678,
-        27.744
-       ],
-       [
-        -9.455,
-        27.915
-       ],
-       [
-        -9.284,
-        28.137
-       ],
-       [
-        -9.177,
-        28.397
-       ],
-       [
-        -9.14,
-        28.675
-       ],
-       [
-        -9.177,
-        28.953
-       ],
-       [
-        -9.284,
-        29.213
-       ],
-       [
-        -9.455,
-        29.435
-       ],
-       [
-        -9.678,
-        29.606
-       ],
-       [
-        -9.937,
-        29.713
-       ],
-       [
-        -10.215,
-        29.75
-       ]
-      ],
-      "len": 0.08,
-      "x0s": [
-       -9.2275,
-       9.2275
-      ],
-      "mat": "pad",
-      "bevel": 0.02
-     }
-    ],
-    "slathe": [
-     {
-      "name": "bubbler",
-      "profile": [
-       [
-        0,
-        31.3
-       ],
-       [
-        0.95,
-        31.3
-       ],
-       [
-        0.8,
-        32.4
-       ],
-       [
-        0.55,
-        33.4
-       ],
-       [
-        0.3,
-        33.85
-       ],
-       [
-        0,
-        33.92
-       ]
-      ],
-      "x": 5.2,
-      "y": -16.31,
-      "sx": 0.9,
-      "mat": "bubbler",
-      "bevel": 0.03
-     }
-    ],
-    "cuts": [
-     {
-      "part": "shroud_0",
+      "name": "generic_envelope",
       "size": [
+       18.375,
        19.0,
-       6.51,
-       0.2
+       19.8125
       ],
       "loc": [
-       0,
-       -4.355,
-       29.65
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
+       0.0,
+       -9.5,
+       9.9062
       ],
-      "loc": [
-       0,
-       -4.355,
-       29.29
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
-      ],
-      "loc": [
-       0,
-       -4.355,
-       28.88
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
-      ],
-      "loc": [
-       0,
-       -4.355,
-       28.46
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
-      ],
-      "loc": [
-       0,
-       -4.355,
-       28.1
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
-      ],
-      "loc": [
-       0,
-       -4.355,
-       27.74
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
-      ],
-      "loc": [
-       0,
-       -4.355,
-       27.38
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
-      ],
-      "loc": [
-       0,
-       -4.355,
-       26.97
-      ]
-     },
-     {
-      "part": "shroud_0",
-      "size": [
-       19.0,
-       6.51,
-       0.2
-      ],
-      "loc": [
-       0,
-       -4.355,
-       26.59
-      ]
+      "mat": "generic_neutral",
+      "bevel": 0.12
      }
     ]
    }
   },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
   "dim_sources": {
-   "read": "Elkay EZS8L sheet page 1: L x W x H 18-3/8 x 19 x 19-13/16 in., finish Light Gray Granite (L), Flexi-Guard Safety Bubbler, electronic front bubbler pushbar. Page 3: overall width 18-3/8, depth 19 from the wall, bubbler 16-5/16 from the wall and 2-11/16 behind the front, orifice height 32-7/8, rim height 31-5/16, 27 to the underside of the basin shroud (ADA knee clearance), 8-1/16 knee clearance depth, cabinet bottom 12-1/2, mounting holes 6-3/8 either side of centre",
-   "measured": "page 3 rendered at 400 dpi, side view 34.7 px/in from 19 (660 px), checked against 31-5/16 (1087 px, 31.33), 27 (937 px, 27.0), 12-1/2 (433 px, 12.48), 32-7/8 (1139 px, 32.82), 8-1/16 (283 px, 8.16), 16-5/16 (562 px, 16.2), front view 34.8 px/in from 18-3/8 (640 px), values +/-0.06: shroud front face 18.79 from the wall, top sloping from 31.33 at the front to 32.31 at the wall, shroud underside 26.02 behind the cabinet, cabinet 17.62 wide, its front sloping from 6.11 from the wall at 12.48 to 10.69 at 26.1, side push pad (stadium) 9.14 to 14.03 from the wall and 27.60 to 29.75 high, nine louvre slots 1.10 to 7.61 from the wall at 29.65, 29.29, 28.88, 28.46, 28.10, 27.74, 27.38, 26.97 and 26.58 high, about 0.2 tall, bubbler base 1.9 deep (side) and 1.72 wide (front) on the top at x +5.2 from the centre line, inner bubbler outline top 33.92",
-   "NOT SOURCED": "the drinking basin bowl in the top of the shroud is not dimensioned on any Elkay sheet (no plan view), so the top is modelled closed, the front pushbar (about 0.2 proud of the shroud front in the side view, width not shown) is not modelled, the Flexi-Guard mouth guard outline (dashed) not modelled, bubbler drawn as a smooth oval solid of revolution through the measured base, height and setback. Shroud and cabinet corner radii are rendering bevels (0.25 and 0.15). The louvre centre bar (0.1 wide) not modelled. Light Gray Granite is named by Elkay with no colour value, so the named-finish rule gives the nearest JZ palette tone for a light grey, opal (JZ Electric house palette (jzelectric.ca --opal)), FLAGGED with the maker's finish name Light Gray Granite, the speckle noise is a rendering choice. Bubbler colour not named so JZ house palette opal, side pad colour not named so JZ house palette ink (JZ Electric house palette (jzelectric.ca --opal, --ink)). Wall at y 0, front toward -y, z is height above the finished floor in inches. Alternative forms: bi-level cooler (EZSTL8), cooler with bottle filler (LZS8WSLK), non-refrigerated fountain, this single-station refrigerated cooler is modelled"
+   "read": "Elkay EZS8L sheet REV 04022026 page 1: L x W x H 18-3/8 x 19 x 19-13/16 in. Page 3: overall width 18-3/8, depth 19 from the wall",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 18.375 W x 19 D x 19.8125 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: basin bowl, bubbler, pushbar, side push pad, louvres, sloped cabinet and shroud shapes, mounting height above the floor (the box stands on z 0). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  },
+  "held_model": {
+   "builder": "d22c_proc",
+   "name": "Wall mount ADA refrigerated water cooler (drinking fountain), single station, non-filtered, 8 GPH",
+   "dims": {
+    "site": {
+     "extx": [
+      {
+       "name": "shroud",
+       "pts": [
+        [
+         -18.79,
+         27.0
+        ],
+        [
+         -18.79,
+         31.33
+        ],
+        [
+         0.0,
+         32.31
+        ],
+        [
+         0.0,
+         26.02
+        ],
+        [
+         -10.58,
+         26.02
+        ],
+        [
+         -10.86,
+         26.6
+        ],
+        [
+         -11.0,
+         27.0
+        ]
+       ],
+       "len": 18.375,
+       "x0": 0.0,
+       "mat": "granite",
+       "bevel": 0.25
+      },
+      {
+       "name": "cabinet",
+       "pts": [
+        [
+         0.0,
+         12.48
+        ],
+        [
+         -6.11,
+         12.48
+        ],
+        [
+         -10.69,
+         26.1
+        ],
+        [
+         0.0,
+         26.1
+        ]
+       ],
+       "len": 17.62,
+       "x0": 0.0,
+       "mat": "granite",
+       "bevel": 0.15
+      },
+      {
+       "name": "sidepad",
+       "pts": [
+        [
+         -12.955,
+         29.75
+        ],
+        [
+         -13.233,
+         29.713
+        ],
+        [
+         -13.492,
+         29.606
+        ],
+        [
+         -13.715,
+         29.435
+        ],
+        [
+         -13.886,
+         29.213
+        ],
+        [
+         -13.993,
+         28.953
+        ],
+        [
+         -14.03,
+         28.675
+        ],
+        [
+         -13.993,
+         28.397
+        ],
+        [
+         -13.886,
+         28.138
+        ],
+        [
+         -13.715,
+         27.915
+        ],
+        [
+         -13.492,
+         27.744
+        ],
+        [
+         -13.233,
+         27.637
+        ],
+        [
+         -12.955,
+         27.6
+        ],
+        [
+         -10.215,
+         27.6
+        ],
+        [
+         -9.937,
+         27.637
+        ],
+        [
+         -9.678,
+         27.744
+        ],
+        [
+         -9.455,
+         27.915
+        ],
+        [
+         -9.284,
+         28.137
+        ],
+        [
+         -9.177,
+         28.397
+        ],
+        [
+         -9.14,
+         28.675
+        ],
+        [
+         -9.177,
+         28.953
+        ],
+        [
+         -9.284,
+         29.213
+        ],
+        [
+         -9.455,
+         29.435
+        ],
+        [
+         -9.678,
+         29.606
+        ],
+        [
+         -9.937,
+         29.713
+        ],
+        [
+         -10.215,
+         29.75
+        ]
+       ],
+       "len": 0.08,
+       "x0s": [
+        -9.2275,
+        9.2275
+       ],
+       "mat": "pad",
+       "bevel": 0.02
+      }
+     ],
+     "slathe": [
+      {
+       "name": "bubbler",
+       "profile": [
+        [
+         0,
+         31.3
+        ],
+        [
+         0.95,
+         31.3
+        ],
+        [
+         0.8,
+         32.4
+        ],
+        [
+         0.55,
+         33.4
+        ],
+        [
+         0.3,
+         33.85
+        ],
+        [
+         0,
+         33.92
+        ]
+       ],
+       "x": 5.2,
+       "y": -16.31,
+       "sx": 0.9,
+       "mat": "bubbler",
+       "bevel": 0.03
+      }
+     ],
+     "cuts": [
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        29.65
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        29.29
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        28.88
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        28.46
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        28.1
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        27.74
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        27.38
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        26.97
+       ]
+      },
+      {
+       "part": "shroud_0",
+       "size": [
+        19.0,
+        6.51,
+        0.2
+       ],
+       "loc": [
+        0,
+        -4.355,
+        26.59
+       ]
+      }
+     ]
+    }
+   },
+   "materials": {
+    "granite": {
+     "rgb": [
+      0.7682,
+      0.7529,
+      0.7084
+     ],
+     "rough": 0.5,
+     "finish": "plastic",
+     "noise": 0.06,
+     "noise_scale": 60
+    },
+    "bubbler": {
+     "rgb": [
+      0.7682,
+      0.7529,
+      0.7084
+     ],
+     "rough": 0.35,
+     "finish": "plastic"
+    },
+    "pad": {
+     "rgb": [
+      0.0075,
+      0.0065,
+      0.0086
+     ],
+     "rough": 0.45,
+     "finish": "plastic"
+    },
+    "contact_shadow": {
+     "rgb": [
+      0.012,
+      0.012,
+      0.012
+     ],
+     "rough": 0.9
+    }
+   },
+   "dim_sources": {
+    "read": "Elkay EZS8L sheet page 1: L x W x H 18-3/8 x 19 x 19-13/16 in., finish Light Gray Granite (L), Flexi-Guard Safety Bubbler, electronic front bubbler pushbar. Page 3: overall width 18-3/8, depth 19 from the wall, bubbler 16-5/16 from the wall and 2-11/16 behind the front, orifice height 32-7/8, rim height 31-5/16, 27 to the underside of the basin shroud (ADA knee clearance), 8-1/16 knee clearance depth, cabinet bottom 12-1/2, mounting holes 6-3/8 either side of centre",
+    "measured": "page 3 rendered at 400 dpi, side view 34.7 px/in from 19 (660 px), checked against 31-5/16 (1087 px, 31.33), 27 (937 px, 27.0), 12-1/2 (433 px, 12.48), 32-7/8 (1139 px, 32.82), 8-1/16 (283 px, 8.16), 16-5/16 (562 px, 16.2), front view 34.8 px/in from 18-3/8 (640 px), values +/-0.06: shroud front face 18.79 from the wall, top sloping from 31.33 at the front to 32.31 at the wall, shroud underside 26.02 behind the cabinet, cabinet 17.62 wide, its front sloping from 6.11 from the wall at 12.48 to 10.69 at 26.1, side push pad (stadium) 9.14 to 14.03 from the wall and 27.60 to 29.75 high, nine louvre slots 1.10 to 7.61 from the wall at 29.65, 29.29, 28.88, 28.46, 28.10, 27.74, 27.38, 26.97 and 26.58 high, about 0.2 tall, bubbler base 1.9 deep (side) and 1.72 wide (front) on the top at x +5.2 from the centre line, inner bubbler outline top 33.92",
+    "NOT SOURCED": "the drinking basin bowl in the top of the shroud is not dimensioned on any Elkay sheet (no plan view), so the top is modelled closed, the front pushbar (about 0.2 proud of the shroud front in the side view, width not shown) is not modelled, the Flexi-Guard mouth guard outline (dashed) not modelled, bubbler drawn as a smooth oval solid of revolution through the measured base, height and setback. Shroud and cabinet corner radii are rendering bevels (0.25 and 0.15). The louvre centre bar (0.1 wide) not modelled. Light Gray Granite is named by Elkay with no colour value, so the named-finish rule gives the nearest JZ palette tone for a light grey, opal (JZ Electric house palette (jzelectric.ca --opal)), FLAGGED with the maker's finish name Light Gray Granite, the speckle noise is a rendering choice. Bubbler colour not named so JZ house palette opal, side pad colour not named so JZ house palette ink (JZ Electric house palette (jzelectric.ca --opal, --ink)). Wall at y 0, front toward -y, z is height above the finished floor in inches. Alternative forms: bi-level cooler (EZSTL8), cooler with bottle filler (LZS8WSLK), non-refrigerated fountain, this single-station refrigerated cooler is modelled"
+   },
+   "_note": "shaped model held back by the earlier skip, kept unchanged for reference, not built"
   }
  },
  "22-bottlefiller": {
@@ -5470,8 +5525,19 @@
   }
  },
  "22-od": {
-  "builder": "d22c_proc",
-  "name": "Roof overflow drain, 15 in. cast iron body, low silhouette dome, 2 in. internal water dam, 4 in. no-hub outlet",
+  "builder": "d3233_site",
+  "name": "Roof overflow drain, 15 in. body, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 15.0,
+    "len": 9.9375
+   },
+   "envelope_text": "15 dia x 9.9375 in. (axis z)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
   "products": [
    {
     "mfr": "Zurn Industries (Zurn Elkay Water Solutions), Canada: Zurn Industries Limited, Brampton, Ontario",
@@ -5485,208 +5551,250 @@
     "note": "Zurn Z100 specification sheet Rev. U 03/19/26, 1 page, checked to be a PDF, sectional drawing to scale. The Z100-89 external water dam sheet came back as an HTML page twice, so the overflow form modelled is the -W2 internal dam listed on the Z100 sheet"
    }
   ],
-  "materials": {
-   "dci": {
-    "rgb": [
-     0.0075,
-     0.0065,
-     0.0086
-    ],
-    "rough": 0.55,
-    "finish": "plastic",
-    "noise": 0.05,
-    "noise_scale": 30
-   },
-   "dome": {
-    "rgb": [
-     0.0075,
-     0.0065,
-     0.0086
-    ],
-    "rough": 0.45,
-    "finish": "plastic"
-   },
-   "clamp": {
-    "rgb": [
-     0.5841,
-     0.3712,
-     0.0685
-    ],
-    "rough": 0.5,
-    "metal": 0.0,
-    "noise": 0.05,
-    "noise_scale": 30
-   },
-   "contact_shadow": {
-    "rgb": [
-     0.012,
-     0.012,
-     0.012
-    ],
-    "rough": 0.9
-   }
-  },
   "dims": {
    "site": {
-    "lathe": [
+    "cyls": [
      {
-      "name": "body",
-      "profile": [
-       [
-        0,
-        -2.53
-       ],
-       [
-        5.2,
-        -2.53
-       ],
-       [
-        5.76,
-        -2.0
-       ],
-       [
-        5.76,
-        -0.45
-       ],
-       [
-        7.5,
-        -0.42
-       ],
-       [
-        7.5,
-        0.0
-       ],
-       [
-        0,
-        0.0
-       ]
+      "name": "generic_envelope",
+      "d": 15.0,
+      "len": 9.9375,
+      "loc": [
+       0.0,
+       0.0,
+       -0.2812
       ],
-      "mat": "dci"
-     },
-     {
-      "name": "hub",
-      "profile": [
-       [
-        0,
-        -5.25
-       ],
-       [
-        2.65,
-        -5.25
-       ],
-       [
-        2.65,
-        -2.4
-       ],
-       [
-        0,
-        -2.4
-       ]
-      ],
-      "mat": "dci"
-     },
-     {
-      "name": "clamp",
-      "profile": [
-       [
-        5.7,
-        0.0
-       ],
-       [
-        6.3,
-        0.0
-       ],
-       [
-        6.3,
-        0.72
-       ],
-       [
-        6.05,
-        0.72
-       ],
-       [
-        5.7,
-        0.2
-       ]
-      ],
-      "mat": "clamp"
-     },
-     {
-      "name": "domecap",
-      "profile": [
-       [
-        0,
-        3.4
-       ],
-       [
-        5.6,
-        3.4
-       ],
-       [
-        5.6,
-        3.45
-       ],
-       [
-        5.03,
-        3.74
-       ],
-       [
-        4.0,
-        4.12
-       ],
-       [
-        2.0,
-        4.5
-       ],
-       [
-        0,
-        4.67
-       ]
-      ],
-      "mat": "dome"
-     },
-     {
-      "name": "sump_dark",
-      "profile": [
-       [
-        0,
-        0.05
-       ],
-       [
-        5.4,
-        0.05
-       ],
-       [
-        5.4,
-        0.1
-       ],
-       [
-        0,
-        0.1
-       ]
-      ],
-      "mat": "contact_shadow"
-     }
-    ],
-    "perf": [
-     {
-      "name": "domeside",
-      "r": 5.7,
-      "z0": 0.3,
-      "z1": 3.45,
-      "nu": 32,
-      "nv": 1,
-      "a": 0.2,
-      "mat": "dome",
-      "t": 0.15
+      "axis": "z",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.12
      }
     ]
    }
   },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
   "dim_sources": {
-   "read": "Zurn Z100 Rev. U: flange 15 dia, dome 12-1/2 dia at the base, sump 11-1/2 dia, 4-11/16 flange top to dome top, E body height 5-1/4 for no-hub outlets, 4 in. pipe size, dome open area 103 sq. in., -W2 2 in. internal water dam, Dura-Coated cast iron body, Poly-Dome",
-   "measured": "sheet rendered at 400 dpi and scaled to 52.9 px/in from the 15 dia (793 px), checked against 12-1/2 (662 px, 12.51), 11-1/2 (610 px, 11.53), 4-11/16 (247 px, 4.67) and E 5-1/4 (278 px, 5.26), values +/-0.05: flange 0.42 thick, sump wall to 2.0 below the flange top, sump floor 2.53 below, outlet hub 5.3 across, clamp ring 5.7 to 6.3 radius rising 0.72, dome side slots about 0.66 wide and 2.0 tall, dome shoulder 5.6 radius at 3.4 to 3.45, dome top 4.67 at the centre, 4.50 at radius 2.0, 4.12 at 4.0 and 3.74 at 5.03",
-   "NOT SOURCED": "the dome side is drawn as a straight perforated cylinder of radius 5.7 (mean of the 6.25 base and 5.2 shoulder, the drawn side tapers inward) with 32 square-ended slots, cell fraction 0.2, rather than the tapered rounded slots, the dome ribs and bolts under the dome, the clamp bolt heads, the 2 in. internal water dam standpipe (inside the sump, hidden by the dome) and the no-hub gasket are not modelled, body solid with a dark disc for the sump floor seen through the slots. Body coating, dome and clamp colours are not named, so JZ house palette ink for the body and dome and gold for the clamp ring trim (JZ Electric house palette (jzelectric.ca --ink, --gold)). Flange top on z 0, axis vertical. Alternatives: -89 external 2 in. dam (sheet not retrievable), combination primary/overflow drains (Z165), this Z100 with an internal dam is modelled"
+   "read": "Zurn Z100 Rev. U (2026-03-19): flange 15 dia, 4-11/16 flange top to dome top, E body height 5-1/4 below the flange top for no-hub outlets (envelope 15 dia x 9-15/16 from the outlet bottom to the dome top, the sum of the two printed heights)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 15 dia x 9.9375 in. (axis z). axis vertical, flange top on z 0",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: dome taper and slots, clamp ring, sump, outlet hub, internal water dam. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  },
+  "held_model": {
+   "builder": "d22c_proc",
+   "name": "Roof overflow drain, 15 in. cast iron body, low silhouette dome, 2 in. internal water dam, 4 in. no-hub outlet",
+   "dims": {
+    "site": {
+     "lathe": [
+      {
+       "name": "body",
+       "profile": [
+        [
+         0,
+         -2.53
+        ],
+        [
+         5.2,
+         -2.53
+        ],
+        [
+         5.76,
+         -2.0
+        ],
+        [
+         5.76,
+         -0.45
+        ],
+        [
+         7.5,
+         -0.42
+        ],
+        [
+         7.5,
+         0.0
+        ],
+        [
+         0,
+         0.0
+        ]
+       ],
+       "mat": "dci"
+      },
+      {
+       "name": "hub",
+       "profile": [
+        [
+         0,
+         -5.25
+        ],
+        [
+         2.65,
+         -5.25
+        ],
+        [
+         2.65,
+         -2.4
+        ],
+        [
+         0,
+         -2.4
+        ]
+       ],
+       "mat": "dci"
+      },
+      {
+       "name": "clamp",
+       "profile": [
+        [
+         5.7,
+         0.0
+        ],
+        [
+         6.3,
+         0.0
+        ],
+        [
+         6.3,
+         0.72
+        ],
+        [
+         6.05,
+         0.72
+        ],
+        [
+         5.7,
+         0.2
+        ]
+       ],
+       "mat": "clamp"
+      },
+      {
+       "name": "domecap",
+       "profile": [
+        [
+         0,
+         3.4
+        ],
+        [
+         5.6,
+         3.4
+        ],
+        [
+         5.6,
+         3.45
+        ],
+        [
+         5.03,
+         3.74
+        ],
+        [
+         4.0,
+         4.12
+        ],
+        [
+         2.0,
+         4.5
+        ],
+        [
+         0,
+         4.67
+        ]
+       ],
+       "mat": "dome"
+      },
+      {
+       "name": "sump_dark",
+       "profile": [
+        [
+         0,
+         0.05
+        ],
+        [
+         5.4,
+         0.05
+        ],
+        [
+         5.4,
+         0.1
+        ],
+        [
+         0,
+         0.1
+        ]
+       ],
+       "mat": "contact_shadow"
+      }
+     ],
+     "perf": [
+      {
+       "name": "domeside",
+       "r": 5.7,
+       "z0": 0.3,
+       "z1": 3.45,
+       "nu": 32,
+       "nv": 1,
+       "a": 0.2,
+       "mat": "dome",
+       "t": 0.15
+      }
+     ]
+    }
+   },
+   "materials": {
+    "dci": {
+     "rgb": [
+      0.0075,
+      0.0065,
+      0.0086
+     ],
+     "rough": 0.55,
+     "finish": "plastic",
+     "noise": 0.05,
+     "noise_scale": 30
+    },
+    "dome": {
+     "rgb": [
+      0.0075,
+      0.0065,
+      0.0086
+     ],
+     "rough": 0.45,
+     "finish": "plastic"
+    },
+    "clamp": {
+     "rgb": [
+      0.5841,
+      0.3712,
+      0.0685
+     ],
+     "rough": 0.5,
+     "metal": 0.0,
+     "noise": 0.05,
+     "noise_scale": 30
+    },
+    "contact_shadow": {
+     "rgb": [
+      0.012,
+      0.012,
+      0.012
+     ],
+     "rough": 0.9
+    }
+   },
+   "dim_sources": {
+    "read": "Zurn Z100 Rev. U: flange 15 dia, dome 12-1/2 dia at the base, sump 11-1/2 dia, 4-11/16 flange top to dome top, E body height 5-1/4 for no-hub outlets, 4 in. pipe size, dome open area 103 sq. in., -W2 2 in. internal water dam, Dura-Coated cast iron body, Poly-Dome",
+    "measured": "sheet rendered at 400 dpi and scaled to 52.9 px/in from the 15 dia (793 px), checked against 12-1/2 (662 px, 12.51), 11-1/2 (610 px, 11.53), 4-11/16 (247 px, 4.67) and E 5-1/4 (278 px, 5.26), values +/-0.05: flange 0.42 thick, sump wall to 2.0 below the flange top, sump floor 2.53 below, outlet hub 5.3 across, clamp ring 5.7 to 6.3 radius rising 0.72, dome side slots about 0.66 wide and 2.0 tall, dome shoulder 5.6 radius at 3.4 to 3.45, dome top 4.67 at the centre, 4.50 at radius 2.0, 4.12 at 4.0 and 3.74 at 5.03",
+    "NOT SOURCED": "the dome side is drawn as a straight perforated cylinder of radius 5.7 (mean of the 6.25 base and 5.2 shoulder, the drawn side tapers inward) with 32 square-ended slots, cell fraction 0.2, rather than the tapered rounded slots, the dome ribs and bolts under the dome, the clamp bolt heads, the 2 in. internal water dam standpipe (inside the sump, hidden by the dome) and the no-hub gasket are not modelled, body solid with a dark disc for the sump floor seen through the slots. Body coating, dome and clamp colours are not named, so JZ house palette ink for the body and dome and gold for the clamp ring trim (JZ Electric house palette (jzelectric.ca --ink, --gold)). Flange top on z 0, axis vertical. Alternatives: -89 external 2 in. dam (sheet not retrievable), combination primary/overflow drains (Z165), this Z100 with an internal dam is modelled"
+   },
+   "_note": "shaped model held back by the earlier skip, kept unchanged for reference, not built"
   }
  },
  "22-watersoftener": {
@@ -6196,6 +6304,203 @@
    "read": "Kohler K-2210 sheet page 3: overall 19-3/8 x 16-3/16, overall height 7-1/2, flange 1/2, plan dimensions 2-1/2, 2-9/16 and 5-1/8 to the fitting centre line. Page 2: basin 17 x 14, basin depth 4-7/16, drain hole 1-3/4, vitreous china, colour 0 White",
    "measured": "page 3 rendered at 400 dpi, front elevation per-axis scale (flagged): 19.28 px/in across from 19-3/8 (373.5 px) and 19.2 px/in down from 7-1/2 (144 px), flange 0.58 thick (1/2 printed), outer bowl half widths read every 4 px row from 8.87 under the flange to the bowl floor at 5.47 below the rim, drain boss radius 1.53 from the floor to 7-1/2, values +/-0.06",
    "NOT SOURCED": "the plan is an ellipse, so the elevation profile is turned about the drain axis and scaled front to back by 16-3/16 over 19-3/8, the inner basin is not drawn on any Kohler sheet, it is cut as the drawn outer bowl curve scaled to the printed basin 17 long and 4-7/16 deep and 14 wide (parts placed by ratio, FLAGGED). Drain centred in the basin (the plan offset of the drain from the rim centre is not applied), the overflow opening, the unglazed underside and the clamps are not modelled, the drain fitting is not modelled (dark-free 1-3/4 pocket only), the drawn drain boss below the bowl is taken as china. White is named by Kohler with no colour value, so the named-finish rule gives JZ palette opal (JZ Electric house palette (jzelectric.ca --opal)), FLAGGED with the maker's colour name White, gloss is a rendering choice. Rim top on z 0, front toward -y. Alternatives: drop-in and wall-hung lavatories, the undermount oval is modelled"
+  }
+ },
+ "22-rd": {
+  "builder": "d3233_site",
+  "name": "Roof drain, 15 in. body, 4 in. no-hub outlet, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 15.0,
+    "len": 9.9375
+   },
+   "envelope_text": "15 dia x 9.9375 in. (axis z)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Zurn Industries (Zurn Elkay Water Solutions), Canada: Zurn Industries Limited, Brampton, Ontario",
+    "cat": "Z100-NH, 4 in.",
+    "desc": "Z100 15 in. diameter main roof drain, Dura-Coated cast iron body with combination membrane flashing clamp/gravel guard and low silhouette Poly-Dome, no-hub outlet (E 5-1/4)",
+    "urls": [
+     "https://www.zurn.com/tools/options-specials?productNumber=Z-100&type=options",
+     "https://files.zurn.com/spec-sheets/z100.pdf"
+    ],
+    "file": "specs/zurn_Z100_roof_drain_spec_RevU_2026-03-19.pdf",
+    "note": "Same Zurn Z100 sheet Rev. U as 22-od, checked to be a PDF, 1 page"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 15.0,
+      "len": 9.9375,
+      "loc": [
+       0.0,
+       0.0,
+       -0.2812
+      ],
+      "axis": "z",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Zurn Z100 Rev. U (2026-03-19): flange 15 dia, 4-11/16 flange top to dome top, E body height 5-1/4 below the flange top for no-hub outlets (envelope 15 dia x 9-15/16 from the outlet bottom to the dome top, the sum of the two printed heights)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 15 dia x 9.9375 in. (axis z). axis vertical, flange top on z 0",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: dome taper and slots, clamp ring, sump, outlet hub. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-sinkservice": {
+  "builder": "d3233_site",
+  "name": "Wall mount enameled cast iron service sink, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 24.0,
+    "d": 20.25,
+    "h": 23.0
+   },
+   "envelope_text": "24 W x 20.25 D x 23 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Kohler Co.",
+    "cat": "K-6716 Bannon",
+    "desc": "24 in. x 20-1/4 in. wall-mount or P-trap mount service sink with rim guard and back drilled on 8 in. centers, enameled cast iron, ASME A112.19.1/CSA B45.2",
+    "urls": [
+     "https://www.kohler.ca"
+    ],
+    "file": "specs/kohler_K-6716_bannon_service_sink_spec_US-CA_2026-11-20.pdf",
+    "note": "Kohler spec sheet K-6716 US-CA 11-20-2026, 3 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       24.0,
+       20.25,
+       23.0
+      ],
+      "loc": [
+       0.0,
+       -10.125,
+       11.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "K-6716 sheet page 1: 24 in. (610 mm) x 20-1/4 in. (514 mm). Page 3 front view: 10 in. (254 mm) from the top of the back to the rim line and 13 in. (330 mm) from the rim line to the bottom of the bowl, chained, so the overall height is 23 in. (the sum of the two printed dimensions)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 24 W x 20.25 D x 23 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: back, rim guard, basin, rounded corners, trap and strainer. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-showerp": {
+  "builder": "d3233_site",
+  "name": "Molded stone shower floor 36 x 36, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 36.0,
+    "d": 36.0,
+    "h": 5.875
+   },
+   "envelope_text": "36 W x 36 D x 5.875 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "FIAT Products",
+    "cat": "36WL Cascade",
+    "desc": "Cascade shower floor, WL series, molded stone, 36 in. x 36 in. nominal, integral drain",
+    "urls": [
+     "https://www.fiatproducts.com"
+    ],
+    "file": "specs/fiat_WL_WLC_WLD_cascade_shower_floor_rev06-2024.pdf",
+    "note": "FIAT Cascade WL / WLC / WLD sheet, Revised 06/2024, 2 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       36.0,
+       36.0,
+       5.875
+      ],
+      "loc": [
+       0.0,
+       -18.0,
+       2.9375
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "FIAT WL sheet page 2: 36WL actual size A x B 36 x 36 (+/-1/16), table (see Fig. 1) A 5-7/8 for 36WL, Fig. 1 A is the overall height from the floor to the top of the threshold and tiling flange",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 36 W x 36 D x 5.875 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: threshold, tiling flange, floor slope, drain and strainer. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
   }
  }
 }

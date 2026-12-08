@@ -14579,5 +14579,533 @@
    "measured": "page 2 rendered at 300 dpi, line centres. Per axis scale (flagged): horizontal 10.52 px/in from the 34.3 in sign (361 px) and 10.50 px/in from the 35.3 in side dimension, vertical 10.61 px/in from 105.3 in (1117.5 px) and 79.1 in (840 px), the two axes differ by 1 percent. Front: base width 32.03 in, cabinet width 32.32 in, fascia width 36.26 in, roof top width 31.92 in. Side: base depth 23.24 in, cabinet depth 24.48 in, fascia depth 28.24 in, roof top depth 23.72 in, sign thickness 2.86 in, sign centred on the cabinet. Heights: base top 9.38 in, fascia bottom 73.66 in, roof slope start 75.59 in, roof top 79.1 in (printed), sign 79.1 to 105.3 in (printed)",
    "NOT SOURCED": "parts are bevelled boxes and a hipped roof frustum as drawn. Left off because not dimensioned or operators: door outline and handle, display bezel and buttons, connector holster, charging cables and connectors, roof fitting, sign brackets, rear heat exchanger and louvre panels (rear only, width not dimensioned), sign artwork. Colour JZ opal for every part (no colour published). Alternatives: FLO Ultra 320 kW, ABB Terra 54, BTC Power"
   }
+ },
+ "26-roomctrl": {
+  "builder": "d3233_site",
+  "name": "Two relay 0-10 V dimming room controller, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 6.5,
+    "d": 6.5,
+    "h": 2.625
+   },
+   "envelope_text": "6.5 W x 6.5 D x 2.625 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Legrand Wattstopper",
+    "cat": "LMRC-212",
+    "desc": "2 Relay Room Controller, 0-10V dimming, plenum rated, 4 RJ45 ports, mounts to a 4 in. 2-1/8 in. deep electrical box",
+    "urls": [
+     "https://www.legrand.us/wattstopper"
+    ],
+    "file": "specs/wattstopper_LMRC-210_series_room_controllers_cutsheet_27389r6_2025-12.pdf",
+    "note": "Wattstopper LMRC-210 series cutsheet 27389r6 (2025-12), checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       6.5,
+       6.5,
+       2.625
+      ],
+      "loc": [
+       0.0,
+       -3.25,
+       1.3125
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.079
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "LMRC-210 series cutsheet page 2 Dimensions: 6.5 in. (165 mm) x 6.5 in. (165 mm) x 2.625 in. (67 mm) on an isometric",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 6.5 W x 6.5 D x 2.625 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.079 in. (rendering choice), not modelled: stepped lid, configuration and load buttons, LEDs, RJ45 ports, terminals and the 1/2 in. nipple. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-cb": {
+  "builder": "d3233_site",
+  "name": "Miniature circuit breaker, 1 pole 20 A plug-in, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 0.7,
+    "d": 2.9,
+    "h": 3.0
+   },
+   "envelope_text": "0.7 W x 2.9 D x 3 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Schneider Electric (Square D)",
+    "cat": "QO120",
+    "desc": "Mini circuit breaker, QO, 20A, 1 pole, 120/240VAC, 10kA, plug in",
+    "urls": [
+     "https://www.se.com"
+    ],
+    "file": "specs/schneider_QO120_data_sheet_2025-10-22.pdf",
+    "note": "Schneider product data sheet QO120 (created 2025-10-22), 4 pages, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       0.7,
+       2.9,
+       3.0
+      ],
+      "loc": [
+       0.0,
+       -1.45,
+       1.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.021
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "QO120 data sheet: Height 3.0 in (76 mm), Width 0.7 in (19 mm), Depth 2.9 in (74 mm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 0.7 W x 2.9 D x 3 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.021 in. (rendering choice), not modelled: stepped plug-in body, handle, jaws, lug and label. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-floorbox": {
+  "builder": "d3233_site",
+  "name": "Cast iron single gang floor box, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 5.5,
+    "d": 4.0,
+    "h": 3.625
+   },
+   "envelope_text": "5.5 W x 4 D x 3.625 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "ABB Installation Products (Steel City)",
+    "cat": "641",
+    "desc": "Cast-iron single-gang floor box with 3/4 in. conduit hubs, fully adjustable, use P64 series covers",
+    "urls": [
+     "https://new.abb.com"
+    ],
+    "file": "specs/abb_steelcity_floor_boxes_catalog_2025-08_p28_p29.pdf",
+    "note": "ABB Steel City / Carlon floor electrical boxes catalogue (2025-08), pages 28 and 29 extracted from the 115 page PDF kept by the Division 26 worker (dl26f/tnb_floor.pdf), checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       5.5,
+       4.0,
+       3.625
+      ],
+      "loc": [
+       0.0,
+       -2.0,
+       1.8125
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.109
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Steel City catalogue page 28, 640 and 840SC series engineering data, 641: A 3-5/8 (height, side view), B 4 (plan, grows with the gang count), C 5-1/2 (plan)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 5.5 W x 4 D x 3.625 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.109 in. (rendering choice), not modelled: hubs, leveling lugs, cover and plugs. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-floorrecep": {
+  "builder": "d3233_site",
+  "name": "Cast iron floor box for a floor receptacle, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 4.69,
+    "d": 4.69,
+    "h": 3.2
+   },
+   "envelope_text": "4.69 W x 4.69 D x 3.2 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Hubbell Wiring Device-Kellems",
+    "cat": "B2436 (with S3825 duplex flap cover)",
+    "desc": "Flush rectangular cast iron floor box, 1-gang deep, fully adjustable, brass collar",
+    "urls": [
+     "https://www.hubbell-wiring.com"
+    ],
+    "file": "specs/hubbell_section_O_floor_boxes_2018_p26.pdf",
+    "note": "Hubbell catalogue section O (2018), page O-26 extracted from the 58 page PDF kept by the Division 26 worker (dl26f/hub_O.pdf), checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       4.69,
+       4.69,
+       3.2
+      ],
+      "loc": [
+       0.0,
+       -2.345,
+       1.6
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.096
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Hubbell section O page O-26, cast iron 1-gang deep (B2436): Dimensions A 3.20 in. (81.3), B 4.69 in. (119.1), C 4.69 in. (119.1). S3825 cover 4.15 in. x 2.99 in. in plan with no thickness, so the cover is not modelled",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 4.69 W x 4.69 D x 3.2 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.096 in. (rendering choice), not modelled: collar, cover, flaps, receptacle and threaded access holes. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-welderrecep": {
+  "builder": "d3233_site",
+  "name": "Welder receptacle, 50 A 250 V, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 2.42,
+    "d": 1.57,
+    "h": 3.75
+   },
+   "envelope_text": "2.42 W x 1.57 D x 3.75 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Leviton",
+    "cat": "5374",
+    "desc": "50 A 250 V NEMA 6-50R power receptacle, flush mount",
+    "urls": [
+     "https://www.leviton.com"
+    ],
+    "file": "specs/leviton_5374_dimensional_CATSTD-05374-XXX-D.pdf",
+    "note": "Leviton drawing CATSTD-05374-XXX-D (title 05374, 2014-07-24, scale 1:1), 1 page, checked to be a PDF, maker site printed on the document, the exact download URL was not recorded by the worker who fetched it"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       2.42,
+       1.57,
+       3.75
+      ],
+      "loc": [
+       0.0,
+       -0.785,
+       1.875
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.047
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "CATSTD-05374-XXX-D: strap 2.42 in. wide x 3.75 in. tall, overall depth 1.57 in. (side view, face to back of the body), face 2.10 dia, 0.51 face projection and 1.0 body behind the strap. CONFLICT FLAGGED: the face drawn shows slots that do not match a 6-50R, the printed envelope is used as titled",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 2.42 W x 1.57 D x 3.75 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.047 in. (rendering choice), not modelled: strap, face, slots and terminals. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-evse": {
+  "builder": "d3233_site",
+  "name": "Level 2 EV charger, wall mount, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 7.598,
+    "d": 6.89,
+    "h": 17.008
+   },
+   "envelope_text": "7.598 W x 6.89 D x 17.008 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "FLO",
+    "cat": "Home X5 HOX50001-FL-P09",
+    "desc": "FLO Home X5 Level 2 residential charging station, 7.62 m (25 ft) cable",
+    "urls": [
+     "https://www.flo.com/en-ca/wp-content/uploads/sites/2/2023/05/FLO-Home-X5-Spec-Sheet_230417_01_CMYK_CA_EN-1.pdf"
+    ],
+    "file": "specs/flo_home_X5_spec_sheet_CA_EN_2023-04.pdf",
+    "note": "FLO Home X5 spec sheet (CA EN, created 2023-04-19), 2 pages, fetched by the task C worker on 2026-12-08 from the URL listed, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       7.598,
+       6.89,
+       17.008
+      ],
+      "loc": [
+       0.0,
+       -3.445,
+       8.504
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "FLO Home X5 spec sheet: Dimensions (H x W x D) 432 mm x 193 mm x 175 mm (17 in. x 7.6 in. x 6.9 in.), the millimetre values are used (17.008 x 7.598 x 6.890 in.)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 7.598 W x 6.89 D x 17.008 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: cast housing shape, holster, cable and LED band. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-shorepower": {
+  "builder": "d3233_site",
+  "name": "Marina shore power pedestal, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 15.75,
+    "d": 15.75,
+    "h": 55.0
+   },
+   "envelope_text": "15.75 W x 15.75 D x 55 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Hubbell (Hubbell Marine)",
+    "cat": "MARPED30",
+    "desc": "Intelligent dockside power pedestal, stainless steel 304 base, aluminum 5052 body and lightbox, NEMA 3R",
+    "urls": [
+     "https://hubbellcdn.com/literature/EP_MEP_INTELLIGENTDOCKSIDEPOWERPEDESTALS_2022_SF_EN_00135.pdf"
+    ],
+    "file": "specs/hubbell_MARPED_dockside_power_pedestals_2022_00135.pdf",
+    "note": "Hubbell MARPED30 / MARPED50 sheet (2022, created 2023-01-20), 2 pages, fetched by the task C worker on 2026-12-08 from the URL listed, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       15.75,
+       15.75,
+       55.0
+      ],
+      "loc": [
+       0.0,
+       -7.875,
+       27.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Hubbell MARPED30 / MARPED50 specifications: Dimensions 15.75 in. L x 15.75 in. W x 55 in. H",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 15.75 W x 15.75 D x 55 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: body profile, lightbox, door, receptacles and base plate. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "26-genencl": {
+  "builder": "d3233_site",
+  "name": "Residential standby generator in its enclosure, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 48.0,
+    "d": 25.0,
+    "h": 29.0
+   },
+   "envelope_text": "48 W x 25 D x 29 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "C 2026-12-08"
+  },
+  "products": [
+   {
+    "mfr": "Generac Power Systems",
+    "cat": "Guardian 22 kW G007042-10",
+    "desc": "Guardian series 20/22/24 kW residential standby generator, air-cooled gas engine, aluminum enclosure",
+    "urls": [
+     "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/20-24kw-guardian-standby-generator-specsheet.pdf"
+    ],
+    "file": "specs/generac_guardian_20-24kW_spec_sheet_2024-05.pdf",
+    "note": "Generac Guardian 20/22/24 kW spec sheet (created 2024-05-09), 6 pages, fetched by the task C worker on 2026-12-08 from the URL listed, checked to be a PDF. The download stopped at 1 MiB twice (zero padded tail), all 6 pages open and the copy kept is the same document re-saved by PyMuPDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       48.0,
+       25.0,
+       29.0
+      ],
+      "loc": [
+       0.0,
+       -12.5,
+       14.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Generac Guardian 20/22/24 kW spec sheet page 4: Dimensions (L x W x H) in / cm 48 x 25 x 29 / 121.9 x 63.5 x 73.7 for G007042-10 (22 kW). The maker marks its drawing dimensions approximate (do not use for installation), FLAGGED as an approximate envelope",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 48 W x 25 D x 29 H in.. front toward the camera (-Y), back face on y 0, up +Z",
+   "NOT SOURCED": "edge round 0.120 in. (rendering choice), not modelled: sloped roof, louvres, base and lid seams. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
  }
 }
