@@ -23,6 +23,16 @@ fallback when it cannot.
   sweep (round 2 renders on). Optional: a render without it is still complete.
 - `catalog.json`: one record per symbol with every file's path, size and sha256, and for each render
   its product-source record. SlipCurve reads this file.
+- Since format version 2 the catalogue is split, because one file grew past the 1 MiB cap.
+  `catalog.json` is the index: format, repository, site, raw, styles, svgWrap, importedFrom, licence,
+  `rigs` (each studio rig once, its id `rig-` plus the first 12 hex of the sha256 of its content) and
+  `divisions`, where each division also lists `files`: the path, bytes and sha256 of
+  `svg/<division>/symbols.json`. That file holds the division's symbol records, one per line, and each
+  render names its rig by id (`"rig": "rig-9fd0c562a58e"`) instead of repeating it. A division that
+  outgrows one file goes on in `symbols-2.json` and so on; the save does that on its own.
+- `tools/common.py` reads the split into the old single-dict form and writes it back, so the tools
+  work on one dict. `tools/catalog_v1.py --against <commit>` rebuilds the old single file from the split
+  and compares it with that commit's catalog.json, as JSON and as bytes.
 - `tools/`: the import, build and check scripts. Python 3, Pillow for render imports, Node for the
   SlipCurve comparison. No GitHub Actions.
 - `.nojekyll`: GitHub Pages serves every file as it is.
@@ -49,6 +59,10 @@ Nothing in this repository is typed from memory or guessed.
 2. SlipCurve's `engine/mc-symbols-funnel.js` reads `catalog.json` from that site, and from
    https://raw.githubusercontent.com/GOSTROGIS/SVG_FUNNEL/main/ when the site does not answer. Every
    request goes through SlipCurve's network layer with no credentials.
+   With format version 2 it reads the index, then the symbols files of the divisions it needs (all of
+   them by default), and writes each render's rig back in from the rigs table. If any of those files
+   cannot be read, that source counts as unread and the next one is tried. It still reads a version 1
+   single file.
 3. Each render record is handed to `MCSYM.attachRender()`, which refuses a render with no source, a path
    outside `svg/` or a style other than trades or layperson. The SVG sanitiser is unchanged and no image
    is ever put inside an SVG.
@@ -69,6 +83,12 @@ python3 tools/catalog.py build      # refresh sizes, hashes and redrawn marks af
 python3 tools/catalog.py check      # exit 1 on any failure
 python3 tools/catalog.py check --slipcurve ../slipcurve   # also compare the art with SlipCurve's packs
 ```
+
+Never edit `catalog.json` or a `symbols.json` by hand: change the files, then run build, which rewrites
+both, their sizes and hashes. Commit `catalog.json` and `svg/` together (`git add -A catalog.json svg`
+takes the symbols files too). The check fails on a symbols file the index does not name, a hash that
+does not match, a rig id that is not made from its content, a rig no render names, or a rig written out
+in a symbols file.
 
 Redraw a symbol: edit `svg/<division>/<key>-<style>.svg` and keep the frame (`viewBox="0 0 54 48"`, the
 svgWrap prefix and suffix). Run build, then check. Engineer art draws in `currentColor`.

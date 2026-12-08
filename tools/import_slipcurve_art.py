@@ -8,7 +8,8 @@ What it does:
   * writes svg/<div>/<key>-<style>.svg for every style of every symbol. A file is the catalogue's
     svgWrap prefix, then the artwork string unchanged, then the suffix. The sha256 of the artwork string
     is recorded as importedSha256, so the check can prove the middle of the file is the pack's string;
-  * writes the symbol records into catalog.json and keeps any render record already there.
+  * writes the symbol records into the catalogue (catalog.json and svg/<div>/symbols.json, through
+    common.save_catalog) and keeps any render record already there.
 
 It keeps any SVG that was redrawn in this repository (the artwork in the file no longer matches
 importedSha256) unless --force is given, so a redrawing is never lost to a re-import.
@@ -20,7 +21,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from common import ROOT, STYLES, KEY_RE, CATALOG, sha256, load_catalog, save_catalog, inner_art
+from common import ROOT, STYLES, KEY_RE, CATALOG, FORMAT, FORMAT_VERSION, sha256, load_catalog, save_catalog, inner_art
 
 PREFIX = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 48">'
 SUFFIX = "</svg>\n"
@@ -89,8 +90,8 @@ def main():
     head = git(sc, "rev-parse", "HEAD")
     packs_commit = git(sc, "log", "-1", "--format=%H", "--", "engine/symbols")
     cat_out = {
-        "format": "slipcurve-svg-funnel",
-        "formatVersion": 1,
+        "format": FORMAT,
+        "formatVersion": FORMAT_VERSION,
         "repository": "GOSTROGIS/SVG_FUNNEL",
         "site": "https://gostrogis.github.io/SVG_FUNNEL/",
         "raw": "https://raw.githubusercontent.com/GOSTROGIS/SVG_FUNNEL/main/",

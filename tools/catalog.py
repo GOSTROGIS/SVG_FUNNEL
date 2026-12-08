@@ -1,10 +1,19 @@
-"""Build and check catalog.json against the files. No GitHub Actions: run it before every push.
+"""Build and check the catalogue against the files. No GitHub Actions: run it before every push.
+
+The catalogue is split (format version 2): catalog.json is a small index (the rigs table once, and per
+division the path, bytes and sha256 of its symbols file), and svg/<div>/symbols.json holds that division's
+symbol records, each render naming its rig by id. tools/common.py reads and writes the split; the tools
+below work on the whole catalogue as one dict, as before.
 
     python3 tools/catalog.py check                       # exit 1 on any failure
     python3 tools/catalog.py check --slipcurve ../slipcurve   # also prove the art equals SlipCurve's packs
     python3 tools/catalog.py build                       # refresh bytes, sha256 and pixel sizes after an edit
 
 check proves:
+  * catalog.json is format version 2, every division's symbols file exists with the bytes and sha256 the index
+    gives, names its own division, and no other symbols file lies in svg/;
+  * every rig in the rigs table is named by its content (rig- and the first 12 hex of its sha256), every rig id
+    a render names is in the table, and every rig in the table is used;
   * every symbol key is NN-token or an-token, sits in its division's folder, and each division's count holds;
   * every SVG exists, its bytes and sha256 match, and it is framed by svgWrap;
   * every render file (still, small, turntable, and the hero when there is one) exists, its bytes, sha256, pixel size and frame count match,
@@ -20,7 +29,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-from common import ROOT, STYLES, KEY_RE, SAFE_PATH, sha256, load_catalog, save_catalog, webp_info, inner_art
+from common import (ROOT, CATALOG, STYLES, KEY_RE, SAFE_PATH, FORMAT, FORMAT_VERSION, DIVISION_FORMAT, DIV_FILE_RE,
+                    sha256, rig_id, load_catalog, save_catalog, webp_info, inner_art)
 
 MAX_FILE = 1024 * 1024      # one file; the 1024 px PNG masters are what this keeps out
 SKIP_DIRS = {".git"}
@@ -79,21 +89,84 @@ def is_redrawn(cat, rec):
     return sha256(inner) != rec.get("importedSha256")
 
 
-def check(cat, slipcurve=None):
+def check_layout():
+    """The split files themselves, read raw. Returns (failures, division file paths named by the index)."""
+    fails, named = [], set()
+    try:
+        index = json.loads(CATALOG.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        return ["catalog.json cannot be read: %s" % e], named
+    if index.get("format") != FORMAT or index.get("formatVersion") != FORMAT_VERSION:
+        return ["catalog.json must be %s version %d" % (FORMAT, FORMAT_VERSION)], named
+    if "symbols" in index:
+        fails.append("catalog.json is the index and must not hold symbols")
+    rigs = index.get("rigs")
+    if not isinstance(rigs, dict):
+        return fails + ["catalog.json has no rigs table"], named
+    for rid, rig in rigs.items():
+        if rid != rig_id(rig):
+            fails.append("rig %s: the id is not made from its content (it would be %s)" % (rid, rig_id(rig)))
+    used = set()
+    for div, d in (index.get("divisions") or {}).items():
+        files = d.get("files")
+        if not isinstance(files, list) or not files:
+            fails.append("division %s: no files record" % div)
+            continue
+        for f in files:
+            path = f.get("path", "")
+            m = DIV_FILE_RE.match(path)
+            if not m or m.group(1) != div:
+                fails.append("division %s: %r is not one of its symbols files" % (div, path))
+                continue
+            named.add(path)
+            try:
+                data = (ROOT / path).read_bytes()
+            except OSError:
+                fails.append("division %s: %s is missing" % (div, path))
+                continue
+            if len(data) != f.get("bytes") or sha256(data) != f.get("sha256"):
+                fails.append("division %s: %s bytes or sha256 do not match the index (run tools/catalog.py build)" % (div, path))
+            try:
+                part = json.loads(data.decode("utf-8"))
+            except ValueError:
+                fails.append("%s is not JSON" % path)
+                continue
+            if part.get("format") != DIVISION_FORMAT or part.get("formatVersion") != FORMAT_VERSION or part.get("division") != div:
+                fails.append("%s: must be %s version %d of division %s" % (path, DIVISION_FORMAT, FORMAT_VERSION, div))
+            for key, sym in (part.get("symbols") or {}).items():
+                r = (sym or {}).get("render") or {}
+                if isinstance(r.get("rig"), dict):
+                    fails.append("%s: the rig is written out, not named by id" % key)
+                elif isinstance(r.get("rig"), str):
+                    used.add(r["rig"])
+                    if r["rig"] not in rigs:
+                        fails.append("%s: rig %s is not in the rigs table" % (key, r["rig"]))
+    for rid in sorted(set(rigs) - used):
+        fails.append("rig %s: in the rigs table, named by no render" % rid)
+    for f in (ROOT / "svg").glob("*/symbols*.json"):
+        rel = f.relative_to(ROOT).as_posix()
+        if rel not in named:
+            fails.append("%s: a symbols file the index does not name" % rel)
+    return fails, named
+
+
+def check(cat, slipcurve=None, layout=None):
     fails, notes = [], []
 
     def fail(msg):
         fails.append(msg)
 
+    layout_fails, div_files = layout if layout else ([], set())
+    fails.extend(layout_fails)
     for field in ("format", "formatVersion", "styles", "svgWrap", "divisions", "symbols", "site", "raw"):
         if field not in cat:
             fail("catalog.json has no %r" % field)
-    if cat.get("format") != "slipcurve-svg-funnel" or cat.get("formatVersion") != 1:
-        fail("format must be slipcurve-svg-funnel version 1")
+    if cat.get("format") != FORMAT or cat.get("formatVersion") != FORMAT_VERSION:
+        fail("format must be %s version %d" % (FORMAT, FORMAT_VERSION))
     if fails:
         return fails, notes
     prefix, suffix = cat["svgWrap"]["prefix"], cat["svgWrap"]["suffix"]
-    named = set()
+    named = set(div_files)
     per_div = {}
 
     for key, sym in cat["symbols"].items():
@@ -227,6 +300,10 @@ def check(cat, slipcurve=None):
 
     notes.append("symbols %d, SVG files %d (redrawn here since import: %d), renders %d"
                  % (len(cat["symbols"]), sum(1 for _ in art_records(cat)), redrawn, renders))
+    sizes = sorted(((ROOT / p).stat().st_size, p) for p in div_files if (ROOT / p).is_file())
+    if sizes:
+        notes.append("catalog.json %d bytes, %d symbols files, largest %s %d bytes (cap %d)"
+                     % (CATALOG.stat().st_size, len(sizes), sizes[-1][1], sizes[-1][0], MAX_FILE))
     return fails, notes
 
 
@@ -235,11 +312,16 @@ def main():
     ap.add_argument("command", choices=("check", "build"))
     ap.add_argument("--slipcurve", help="a SlipCurve checkout to compare the artwork with (needs Node)")
     a = ap.parse_args()
-    cat = load_catalog()
+    try:
+        cat = load_catalog()
+    except (OSError, ValueError, KeyError) as e:
+        print("FAIL  the catalogue cannot be read: %s" % e)
+        print("1 failure(s)")
+        sys.exit(1)
     if a.command == "build":
         build(cat)
         cat = load_catalog()
-    fails, notes = check(cat, a.slipcurve)
+    fails, notes = check(cat, a.slipcurve, check_layout())
     for n in notes:
         print("note  " + n)
     for f in fails:

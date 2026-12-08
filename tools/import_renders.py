@@ -18,6 +18,8 @@ With --layout r2 (the round 2 batch runner in renders/) it expects instead
 and in --specs the pipeline's record for the key (products, dim_sources). A key without a products list
 with at least one URL, or without dim_sources, is refused: every render must carry its source.
 Pixel sizes, frame counts and frame durations are read from the files, not typed.
+The record goes into svg/<div>/symbols.json with its rig named by id; the rig itself is kept once in the
+rigs table of catalog.json (common.save_catalog), so a render adds its own record and nothing more.
 """
 import argparse
 import json

@@ -1,0 +1,9 @@
+{
+ "format": "slipcurve-svg-funnel-division",
+ "formatVersion": 2,
+ "division": "45",
+ "symbols": {
+  "45-machinecell": {"div":"45","name":"Machine cell","artSrc":{"engineer":"kit-wave2","trades":"derived","layperson":"derived"},"art":{"engineer":{"path":"svg/45/45-machinecell-engineer.svg","bytes":469,"sha256":"ed70947a76d274f08f99efdee3ddd54a213f66aee52a114ab0ab07487b2292f0","importedSha256":"c9f9f5c160164ad9901cbdbfae50ebf34bc76eab3cbcb8215b8deab893be38d2"},"trades":{"path":"svg/45/45-machinecell-trades.svg","bytes":909,"sha256":"e8c37ff3ecdceeca17880e2fa9095dcb3e4237bd4122ff8e3d3b048033c190af","importedSha256":"cbe2375c1d3eb0f4637ad76ed1c528dc4dd110e61435f74b216d77978ab49f63"},"layperson":{"path":"svg/45/45-machinecell-layperson.svg","bytes":750,"sha256":"e1960e3f25be0bce4d1ce7833fcf679368ef70a15779afde3c0611e95109c550","importedSha256":"613e7433391bd7a1c90f4c333768aa1b67880d1a018bb26993975310715d4fe1"}},"render":null},
+  "45-robotarm": {"div":"45","name":"Robot","artSrc":{"engineer":"kit-wave2","trades":"drawn","layperson":"drawn"},"art":{"engineer":{"path":"svg/45/45-robotarm-engineer.svg","bytes":465,"sha256":"e99640faecd35972d03b83eb876d35d9eba5f5983a4e8b288eb73392dec2ddf7","importedSha256":"b4d2a526d66e745cbd4c3e16145062368e96bb2986816aba7e1a8d9af125738e"},"trades":{"path":"svg/45/45-robotarm-trades.svg","bytes":1668,"sha256":"c4f11bc124d616e901955963eb56a48873cf22e55835d49bfe8ccb70e5e00ba7","importedSha256":"d8a677ebdd10d33ae41578e106728e14fd185940046e97ed713e3d1112dbda2e"},"layperson":{"path":"svg/45/45-robotarm-layperson.svg","bytes":813,"sha256":"2ae10a7d008c4ec8a7e70efbeea552c280f11db8d8efe73378e042a93583eb0e","importedSha256":"961d7a465425d792708fd15f06e7c442de3338e5022f05c5743410dba006e38d"}},"render":null}
+ }
+}
