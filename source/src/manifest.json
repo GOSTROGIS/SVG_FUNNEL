@@ -1,0 +1,3405 @@
+{
+ "_doc": "See src/batch.py docstring. status: todo | ready | done | failed | skip",
+ "items": {
+  "26-recep": {
+   "id": "26-recep",
+   "name": "Duplex recept.",
+   "class": "physical",
+   "product": [
+    "Leviton T5320-W",
+    "Leviton 80703-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/t5320-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-67435-Dimensional%20Data.JPG",
+    "https://leviton.com/products/80703-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-29988-Dimensional%20Data.JPG"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-recep.png",
+    "web": "renders/26-recep-240.webp",
+    "hero": "renders/26-recep-hero.png",
+    "heroweb": "renders/26-recep-hero-960.webp",
+    "turn": "renders/26-recep-turn.webp"
+   },
+   "bytes": {
+    "still": 535731,
+    "web": 6224,
+    "hero": 646353,
+    "heroweb": 10748,
+    "turn": 242042
+   },
+   "rendered": "2026-12-07 13:53:20",
+   "times": {
+    "still_s": 291.7,
+    "hero_s": 288.3,
+    "turn_s": 175.8
+   }
+  },
+  "26-gfci": {
+   "id": "26-gfci",
+   "name": "GFCI recept.",
+   "class": "physical",
+   "product": [
+    "Leviton GFNT1-W",
+    "Leviton 80401-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/gfnt1-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/dimensional_drawing/CATSTD-GFNT1-000-D01.PDF",
+    "https://leviton.com/products/80401-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/LC_DOC_DDG_PNG_80401.png"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-gfci.png",
+    "web": "renders/26-gfci-240.webp",
+    "hero": "renders/26-gfci-hero.png",
+    "heroweb": "renders/26-gfci-hero-960.webp",
+    "turn": "renders/26-gfci-turn.webp"
+   },
+   "bytes": {
+    "still": 530100,
+    "web": 6224,
+    "hero": 640549,
+    "heroweb": 11000,
+    "turn": 223686
+   },
+   "rendered": "2026-12-07 14:07:05",
+   "times": {
+    "still_s": 278.5,
+    "hero_s": 281.2,
+    "turn_s": 187.0
+   }
+  },
+  "26-sw1": {
+   "id": "26-sw1",
+   "name": "Switch 1-pole",
+   "class": "physical",
+   "product": [
+    "Leviton 1451-2W",
+    "Leviton 80701-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/1451-2w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-31474-Dimensional%20Data.jpg",
+    "https://leviton.com/products/80701-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-29985-Dimensional%20Data.gif"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-sw1.png",
+    "web": "renders/26-sw1-240.webp",
+    "hero": "renders/26-sw1-hero.png",
+    "heroweb": "renders/26-sw1-hero-960.webp",
+    "turn": "renders/26-sw1-turn.webp"
+   },
+   "bytes": {
+    "still": 503330,
+    "web": 5824,
+    "hero": 622585,
+    "heroweb": 8294,
+    "turn": 239880
+   },
+   "rendered": "2026-12-07 14:19:55",
+   "times": {
+    "still_s": 243.1,
+    "hero_s": 273.5,
+    "turn_s": 167.9
+   }
+  },
+  "26-discf": {
+   "id": "26-discf",
+   "name": "Disc (fused)",
+   "class": "physical",
+   "product": [
+    "Schneider Electric (Square D) D221N",
+    "Schneider Electric (Square D) Digest 178 sec. 3"
+   ],
+   "sources": [
+    "https://www.se.com/us/en/product/D221N",
+    "https://econtent.adhq.com/dam/Original/1092/Square_D_D221N_Specification_Sheet.pdf",
+    "https://iportal.se.com/Contents/docs/DIGEST_SAFETY%20SWITCHES_CATALOG.PDF"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-discf.png",
+    "web": "renders/26-discf-240.webp",
+    "hero": "renders/26-discf-hero.png",
+    "heroweb": "renders/26-discf-hero-960.webp",
+    "turn": "renders/26-discf-turn.webp"
+   },
+   "bytes": {
+    "still": 577517,
+    "web": 8042,
+    "hero": 626364,
+    "heroweb": 10328,
+    "turn": 255574
+   },
+   "rendered": "2026-12-07 14:32:47",
+   "times": {
+    "still_s": 252.7,
+    "hero_s": 245.7,
+    "turn_s": 180.2
+   }
+  },
+  "26-panel": {
+   "id": "26-panel",
+   "name": "Panelboard",
+   "class": "physical",
+   "product": [
+    "Schneider Electric (Square D) MH26",
+    "Schneider Electric (Square D) NC26S",
+    "Schneider Electric (Square D) 1640CT0801"
+   ],
+   "sources": [
+    "https://www.se.com/us/en/product/MH26",
+    "https://www.crescentelectric.com/globalassets/catalogs/enterprise-catalog/resources/77709_square_d_mh26_specification_sheet.pdf",
+    "https://images.salsify.com/image/upload/s--j2GctCsG--/7724cae37fd6ec3935e2ee08f5bda55adcd48d06.pdf",
+    "https://www.crescentelectric.com/globalassets/catalogs/enterprise-catalog/resources/76785_square_d_ssp01bia24pbq1_catalog.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-panel.png",
+    "web": "renders/26-panel-240.webp",
+    "hero": "renders/26-panel-hero.png",
+    "heroweb": "renders/26-panel-hero-960.webp",
+    "turn": "renders/26-panel-turn.webp"
+   },
+   "bytes": {
+    "still": 615324,
+    "web": 8676,
+    "hero": 652684,
+    "heroweb": 13396,
+    "turn": 278612
+   },
+   "rendered": "2026-12-07 14:44:49",
+   "times": {
+    "still_s": 228.2,
+    "hero_s": 249.3,
+    "turn_s": 150.3
+   }
+  },
+  "26-troffer": {
+   "id": "26-troffer",
+   "name": "2\u00d74 troffer",
+   "class": "physical",
+   "product": [
+    "Lithonia Lighting (Acuity Brands) 2BLT4 (BLT series)"
+   ],
+   "sources": [
+    "https://img.acuitybrands.com/public-assets/catalog/456337/blt.pdf?DOC_Type=SPEC_SHEET&abl_version=10%2f30%2f2025+09%3a14%3a03"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-troffer.png",
+    "web": "renders/26-troffer-240.webp",
+    "hero": "renders/26-troffer-hero.png",
+    "heroweb": "renders/26-troffer-hero-960.webp",
+    "turn": "renders/26-troffer-turn.webp"
+   },
+   "bytes": {
+    "still": 502624,
+    "web": 5796,
+    "hero": 617498,
+    "heroweb": 9130,
+    "turn": 194240
+   },
+   "rendered": "2026-12-07 14:57:35",
+   "times": {
+    "still_s": 255.0,
+    "hero_s": 282.0,
+    "turn_s": 161.1
+   }
+  },
+  "26-sw3": {
+   "id": "26-sw3",
+   "name": "Switch 3-way",
+   "class": "physical",
+   "product": [
+    "Leviton 1453-2W",
+    "Leviton 80701-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/1453-2w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-31691-Dimensional%20Data.jpg",
+    "https://leviton.com/products/80701-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-29985-Dimensional%20Data.gif"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-sw3.png",
+    "web": "renders/26-sw3-240.webp",
+    "hero": "renders/26-sw3-hero.png",
+    "heroweb": "renders/26-sw3-hero-960.webp",
+    "turn": "renders/26-sw3-turn.webp"
+   },
+   "bytes": {
+    "still": 503012,
+    "web": 5768,
+    "hero": 622518,
+    "heroweb": 8646,
+    "turn": 239846
+   },
+   "rendered": "2026-12-07 15:10:44",
+   "times": {
+    "still_s": 262.6,
+    "hero_s": 267.8,
+    "turn_s": 171.7
+   }
+  },
+  "26-lum2x2": {
+   "id": "26-lum2x2",
+   "name": "2\u00d72 fixture",
+   "class": "physical",
+   "product": [
+    "Lithonia Lighting (Acuity Brands) 2BLT2 33L ADP LP840"
+   ],
+   "sources": [
+    "https://www.acuitybrands.com/products/detail/456337/lithonia-lighting/blt-series/low-profile-recessed-led-luminaire",
+    "https://img.acuitybrands.com/public-assets/catalog/456337/blt-2-x2.pdf?DOC_Type=SPEC_SHEET&abl_version=07%2f01%2f2025+08%3a05%3a41"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders/26-lum2x2.png",
+    "web": "renders/26-lum2x2-240.webp",
+    "hero": "renders/26-lum2x2-hero.png",
+    "heroweb": "renders/26-lum2x2-hero-960.webp",
+    "turn": "renders/26-lum2x2-turn.webp"
+   },
+   "bytes": {
+    "still": 528692,
+    "web": 7554,
+    "hero": 621763,
+    "heroweb": 10970,
+    "turn": 227030
+   },
+   "rendered": "2026-12-07 15:24:04",
+   "times": {
+    "still_s": 272.1,
+    "hero_s": 284.5,
+    "turn_s": 165.7
+   }
+  },
+  "26-sw4": {
+   "id": "26-sw4",
+   "name": "Switch 4-way",
+   "class": "physical",
+   "product": [
+    "Leviton 1224-2W",
+    "Leviton 80701-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/1224-2w",
+    "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/dimensional_drawing/CATSTD-01224-000-D01.PDF",
+    "https://leviton.com/products/80701-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-29985-Dimensional%20Data.gif"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders\\26-sw4.png",
+    "web": "renders\\26-sw4-240.webp",
+    "hero": "renders\\26-sw4-hero.png",
+    "heroweb": "renders\\26-sw4-hero-960.webp",
+    "turn": "renders\\26-sw4-turn.webp"
+   },
+   "bytes": {
+    "still": 507049,
+    "web": 5736,
+    "hero": 622596,
+    "heroweb": 8316,
+    "turn": 234360
+   },
+   "rendered": "2026-12-07 15:20:56",
+   "times": {
+    "still_s": 48.0,
+    "hero_s": 52.3,
+    "turn_s": 45.7
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-sw2": {
+   "id": "26-sw2",
+   "name": "Switch, 2-pole",
+   "class": "physical",
+   "product": [
+    "Leviton 1222-2W",
+    "Leviton 80701-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/1222-2w",
+    "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/dimensional_drawing/CATSTD-01222-000-D01.PDF",
+    "https://leviton.com/products/80701-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-29985-Dimensional%20Data.gif"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders\\26-sw2.png",
+    "web": "renders\\26-sw2-240.webp",
+    "hero": "renders\\26-sw2-hero.png",
+    "heroweb": "renders\\26-sw2-hero-960.webp",
+    "turn": "renders\\26-sw2-turn.webp"
+   },
+   "bytes": {
+    "still": 506613,
+    "web": 5742,
+    "hero": 622473,
+    "heroweb": 8366,
+    "turn": 234302
+   },
+   "rendered": "2026-12-07 15:24:48",
+   "times": {
+    "still_s": 48.0,
+    "hero_s": 55.2,
+    "turn_s": 49.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-discnf": {
+   "id": "26-discnf",
+   "name": "Disc (non-fused)",
+   "class": "physical",
+   "product": [
+    "Schneider Electric (Square D) DU321"
+   ],
+   "sources": [
+    "https://www.se.com/us/en/product/DU321",
+    "https://econtent.adhq.com/dam/Original/174/Square_D_DU321_Specification_Sheet.pdf",
+    "https://iportal.se.com/Contents/docs/DIGEST_SAFETY%20SWITCHES_CATALOG.PDF"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders\\26-discnf.png",
+    "web": "renders\\26-discnf-240.webp",
+    "hero": "renders\\26-discnf-hero.png",
+    "heroweb": "renders\\26-discnf-hero-960.webp",
+    "turn": "renders\\26-discnf-turn.webp"
+   },
+   "bytes": {
+    "still": 577603,
+    "web": 8040,
+    "hero": 626385,
+    "heroweb": 10322,
+    "turn": 255622
+   },
+   "rendered": "2026-12-07 15:29:28",
+   "times": {
+    "still_s": 49.3,
+    "hero_s": 52.8,
+    "turn_s": 85.8
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-lum1x4": {
+   "id": "26-lum1x4",
+   "name": "1\u00d74 fixture",
+   "class": "physical",
+   "product": [
+    "Lithonia Lighting (Acuity Brands) BLT4 40L ADP LP840"
+   ],
+   "sources": [
+    "https://www.acuitybrands.com/products/detail/456337/lithonia-lighting/blt-series/low-profile-recessed-led-luminaire",
+    "https://d14aeh40s5zf9b.cloudfront.net/userfiles/productdocuments/LITHBLT440LADPLP840/56047501_SpecificationSheet.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "outputs": {
+    "still": "renders\\26-lum1x4.png",
+    "web": "renders\\26-lum1x4-240.webp",
+    "hero": "renders\\26-lum1x4-hero.png",
+    "heroweb": "renders\\26-lum1x4-hero-960.webp",
+    "turn": "renders\\26-lum1x4-turn.webp"
+   },
+   "bytes": {
+    "still": 451593,
+    "web": 4692,
+    "hero": 608829,
+    "heroweb": 7416,
+    "turn": 184826
+   },
+   "rendered": "2026-12-07 15:33:11",
+   "times": {
+    "still_s": 50.9,
+    "hero_s": 55.4,
+    "turn_s": 42.0
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-jbox": {
+   "id": "26-jbox",
+   "name": "Junction box",
+   "class": "physical",
+   "product": [
+    "ABB Installation Products (Steel City) 52151 1/2 3/4"
+   ],
+   "sources": [
+    "https://library.e.abb.com/public/5f7dd320248944ca82c55ea67d148281/TDS000855_en_A_Steel%20City%20-%20Steel%20Square%20Boxes%20-%20Technical%20Data%20Sheet%20-%20ME.pdf?x-sign=UvESHSoKT5fvyCAqjAKUYHB2f7Ly4wh9PFO%2bUU1CrADczEm3%2ftvyEegQjFByc6gG",
+    "https://res.cloudinary.com/wernerelectric/image/upload/f_pdf,q_auto:good/ABB/Steel_City_52151_3_4_Specification_Sheet_CA.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07: builds and renders; interior floor shows soft reflections of the knockouts, review on the full render",
+   "outputs": {
+    "still": "renders\\26-jbox.png",
+    "web": "renders\\26-jbox-240.webp",
+    "hero": "renders\\26-jbox-hero.png",
+    "heroweb": "renders\\26-jbox-hero-960.webp",
+    "turn": "renders\\26-jbox-turn.webp"
+   },
+   "bytes": {
+    "still": 735322,
+    "web": 12672,
+    "hero": 750626,
+    "heroweb": 28708,
+    "turn": 361194
+   },
+   "rendered": "2026-12-07 15:39:31",
+   "times": {
+    "still_s": 54.2,
+    "hero_s": 54.0,
+    "turn_s": 100.9
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-safety": {
+   "id": "26-safety",
+   "name": "Safety switch",
+   "class": "physical",
+   "product": [
+    "Schneider Electric (Square D) H221N"
+   ],
+   "sources": [
+    "https://www.se.com/us/en/product/H221N/safety-switch-heavy-duty-fusible-30a-3-wire-2-pole-1-neutral-7-5hp-240vac-250vdc-nema-1",
+    "https://assets.alliedelec.com/image/upload/v1584619661/Datasheets/ee93d81931f536780ec0058f50d4e2b4.pdf",
+    "https://iportal.se.com/Contents/docs/DIGEST_SAFETY%20SWITCHES_CATALOG.PDF"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07: builds and renders",
+   "outputs": {
+    "still": "renders\\26-safety.png",
+    "web": "renders\\26-safety-240.webp",
+    "hero": "renders\\26-safety-hero.png",
+    "heroweb": "renders\\26-safety-hero-960.webp",
+    "turn": "renders\\26-safety-turn.webp"
+   },
+   "bytes": {
+    "still": 571060,
+    "web": 8454,
+    "hero": 624326,
+    "heroweb": 9184,
+    "turn": 260898
+   },
+   "rendered": "2026-12-07 15:43:52",
+   "times": {
+    "still_s": 46.0,
+    "hero_s": 47.9,
+    "turn_s": 79.0
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-igrecep": {
+   "id": "26-igrecep",
+   "name": "Isolated gnd",
+   "class": "physical",
+   "product": [
+    "Leviton 5262-IG",
+    "Leviton 80703-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/5262-ig",
+    "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/5262-IG-STYLE-5-FF.pdf",
+    "https://leviton.com/products/80703-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-29988-Dimensional%20Data.JPG"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, faces sit in the plate openings",
+   "outputs": {
+    "still": "renders\\26-igrecep.png",
+    "web": "renders\\26-igrecep-240.webp",
+    "hero": "renders\\26-igrecep-hero.png",
+    "heroweb": "renders\\26-igrecep-hero-960.webp",
+    "turn": "renders\\26-igrecep-turn.webp"
+   },
+   "bytes": {
+    "still": 549176,
+    "web": 6968,
+    "hero": 653708,
+    "heroweb": 13826,
+    "turn": 273718
+   },
+   "rendered": "2026-12-07 15:57:55",
+   "times": {
+    "still_s": 55.2,
+    "hero_s": 54.4,
+    "turn_s": 49.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-recep1": {
+   "id": "26-recep1",
+   "name": "Single recept.",
+   "class": "physical",
+   "product": [
+    "Leviton 5261-W",
+    "Leviton 80704-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/5261-w",
+    "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/Document-32241-Dimensional%20Data.jpg",
+    "https://leviton.com/products/80704-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-30014-Dimensional%20Data.gif"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, faces sit in the plate openings",
+   "outputs": {
+    "still": "renders\\26-recep1.png",
+    "web": "renders\\26-recep1-240.webp",
+    "hero": "renders\\26-recep1-hero.png",
+    "heroweb": "renders\\26-recep1-hero-960.webp",
+    "turn": "renders\\26-recep1-turn.webp"
+   },
+   "bytes": {
+    "still": 526766,
+    "web": 6040,
+    "hero": 634897,
+    "heroweb": 9628,
+    "turn": 235616
+   },
+   "rendered": "2026-12-07 16:01:44",
+   "times": {
+    "still_s": 49.4,
+    "hero_s": 54.5,
+    "turn_s": 48.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-quad": {
+   "id": "26-quad",
+   "name": "Quad recept.",
+   "class": "physical",
+   "product": [
+    "Leviton T5320-W",
+    "Leviton 80716-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/t5320-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-67435-Dimensional%20Data.JPG",
+    "https://leviton.com/products/80716-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/LC_DOC_DDG_PNG_80716.png"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, faces sit in the plate openings",
+   "outputs": {
+    "still": "renders\\26-quad.png",
+    "web": "renders\\26-quad-240.webp",
+    "hero": "renders\\26-quad-hero.png",
+    "heroweb": "renders\\26-quad-hero-960.webp",
+    "turn": "renders\\26-quad-turn.webp"
+   },
+   "bytes": {
+    "still": 560403,
+    "web": 7520,
+    "hero": 662581,
+    "heroweb": 13748,
+    "turn": 266722
+   },
+   "rendered": "2026-12-07 16:05:56",
+   "times": {
+    "still_s": 54.6,
+    "hero_s": 57.5,
+    "turn_s": 58.3
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-data": {
+   "id": "26-data",
+   "name": "Data / telecom",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-2WP",
+    "Leviton 61110-RW6"
+   ],
+   "sources": [
+    "https://leviton.com/products/41080-2wp",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-2xP.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf",
+    "https://leviton.com/products/61110-rw6",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-61110-EXTREME-Cat-6-UTP-Jacks.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, jacks sit in the port openings",
+   "outputs": {
+    "still": "renders\\26-data.png",
+    "web": "renders\\26-data-240.webp",
+    "hero": "renders\\26-data-hero.png",
+    "heroweb": "renders\\26-data-hero-960.webp",
+    "turn": "renders\\26-data-turn.webp"
+   },
+   "bytes": {
+    "still": 538377,
+    "web": 7876,
+    "hero": 646668,
+    "heroweb": 11638,
+    "turn": 281490
+   },
+   "rendered": "2026-12-07 16:09:59",
+   "times": {
+    "still_s": 49.9,
+    "hero_s": 56.4,
+    "turn_s": 51.3
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-tel": {
+   "id": "26-tel",
+   "name": "Telephone",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-1WP",
+    "Leviton 61110-RW6"
+   ],
+   "sources": [
+    "https://leviton.com/products/41080-1wp",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-1xP.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf",
+    "https://leviton.com/products/61110-rw6",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-61110-EXTREME-Cat-6-UTP-Jacks.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, jacks sit in the port openings",
+   "outputs": {
+    "still": "renders\\26-tel.png",
+    "web": "renders\\26-tel-240.webp",
+    "hero": "renders\\26-tel-hero.png",
+    "heroweb": "renders\\26-tel-hero-960.webp",
+    "turn": "renders\\26-tel-turn.webp"
+   },
+   "bytes": {
+    "still": 530586,
+    "web": 7632,
+    "hero": 640857,
+    "heroweb": 11042,
+    "turn": 280626
+   },
+   "rendered": "2026-12-07 16:13:45",
+   "times": {
+    "still_s": 47.8,
+    "hero_s": 51.8,
+    "turn_s": 48.2
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-pbox": {
+   "id": "26-pbox",
+   "name": "Pull box",
+   "class": "physical",
+   "product": [
+    "Hammond Manufacturing CS664"
+   ],
+   "sources": [
+    "https://www.hammfg.com/pdf/CBox_noKO.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, cover screws on the corners as in the catalogue photo",
+   "outputs": {
+    "still": "renders\\26-pbox.png",
+    "web": "renders\\26-pbox-240.webp",
+    "hero": "renders\\26-pbox-hero.png",
+    "heroweb": "renders\\26-pbox-hero-960.webp",
+    "turn": "renders\\26-pbox-turn.webp"
+   },
+   "bytes": {
+    "still": 544477,
+    "web": 7382,
+    "hero": 611015,
+    "heroweb": 10260,
+    "turn": 243752
+   },
+   "rendered": "2026-12-07 16:17:03",
+   "times": {
+    "still_s": 41.2,
+    "hero_s": 43.7,
+    "turn_s": 40.8
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-recessed": {
+   "id": "26-recessed",
+   "name": "Recessed downlight",
+   "class": "physical",
+   "product": [
+    "Lithonia Lighting (Acuity Brands) WF6 LED 30K40K50K 90CRI MW"
+   ],
+   "sources": [
+    "https://econtent.adhq.com/dam/Original/10000/Lithonia_Lighting_WF4_LED_30K40K50K_MVOLT_90CRI_MW_M6_Specification_Sheet.pdf",
+    "https://img.acuitybrands.com/public-assets/catalog/579430/wf6-led---switchable-white.pdf?DOC_Type=SPEC_SHEET&abl_version=01%2f13%2f2024+05%3a00%3a47"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, body sits behind the ceiling plane",
+   "outputs": {
+    "still": "renders\\26-recessed.png",
+    "web": "renders\\26-recessed-240.webp",
+    "hero": "renders\\26-recessed-hero.png",
+    "heroweb": "renders\\26-recessed-hero-960.webp",
+    "turn": "renders\\26-recessed-turn.webp"
+   },
+   "bytes": {
+    "still": 469726,
+    "web": 6888,
+    "hero": 609693,
+    "heroweb": 10422,
+    "turn": 235714
+   },
+   "rendered": "2026-12-07 16:21:07",
+   "times": {
+    "still_s": 58.5,
+    "hero_s": 63.9,
+    "turn_s": 45.3
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-strip": {
+   "id": "26-strip",
+   "name": "Strip / linear",
+   "class": "physical",
+   "product": [
+    "Lithonia Lighting (Acuity Brands) ZL1N L48 3000LM FST MVOLT 40K 80CRI WH"
+   ],
+   "sources": [
+    "https://lithonia.acuitybrands.com/products/detail/396354/lithonia-lighting/zl1n/zl-series-led-strip-light-with-narrow-lens",
+    "https://border-states-assets.azureedge.net/SKU_3387642_ATT_ItemSpecSheetURL_1.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders. At the shared framing the 48 x 2 in strip reads as a thin bar, details are small",
+   "outputs": {
+    "still": "renders\\26-strip.png",
+    "web": "renders\\26-strip-240.webp",
+    "hero": "renders\\26-strip-hero.png",
+    "heroweb": "renders\\26-strip-hero-960.webp",
+    "turn": "renders\\26-strip-turn.webp"
+   },
+   "bytes": {
+    "still": 369588,
+    "web": 2690,
+    "hero": 598123,
+    "heroweb": 5824,
+    "turn": 164254
+   },
+   "rendered": "2026-12-07 16:25:18",
+   "times": {
+    "still_s": 41.4,
+    "hero_s": 49.6,
+    "turn_s": 37.9
+   },
+   "machine": "gabriel-pc"
+  },
+  "27-dataout": {
+   "id": "27-dataout",
+   "name": "Data outlet",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-4WP",
+    "Leviton 61110-RW6"
+   ],
+   "sources": [
+    "https://leviton.com/products/41080-4wp",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-4xP.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf",
+    "https://leviton.com/products/61110-rw6",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-61110-EXTREME-Cat-6-UTP-Jacks.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 14 s): builds and renders, four jacks sit in the 2 x 2 port openings",
+   "outputs": {
+    "still": "renders\\27-dataout.png",
+    "web": "renders\\27-dataout-240.webp",
+    "hero": "renders\\27-dataout-hero.png",
+    "heroweb": "renders\\27-dataout-hero-960.webp",
+    "turn": "renders\\27-dataout-turn.webp"
+   },
+   "bytes": {
+    "still": 548381,
+    "web": 8600,
+    "hero": 655426,
+    "heroweb": 12718,
+    "turn": 290538
+   },
+   "rendered": "2026-12-07 16:29:00",
+   "times": {
+    "still_s": 46.5,
+    "hero_s": 50.2,
+    "turn_s": 45.7
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-emerg": {
+   "id": "26-emerg",
+   "name": "Emergency light",
+   "class": "physical",
+   "product": [
+    "Stanpro (Standard Products Inc.) SLG-2L"
+   ],
+   "sources": [
+    "https://www.emergencylighting.ca/resources/documents/technical-specs/SLG-2L-en.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, heads face forward, cabinet profile as drawn",
+   "outputs": {
+    "still": "renders\\26-emerg.png",
+    "web": "renders\\26-emerg-240.webp",
+    "hero": "renders\\26-emerg-hero.png",
+    "heroweb": "renders\\26-emerg-hero-960.webp",
+    "turn": "renders\\26-emerg-turn.webp"
+   },
+   "bytes": {
+    "still": 484229,
+    "web": 9460,
+    "hero": 650577,
+    "heroweb": 14324,
+    "turn": 304620
+   },
+   "rendered": "2026-12-07 16:32:54",
+   "times": {
+    "still_s": 53.4,
+    "hero_s": 53.6,
+    "turn_s": 42.3
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-diffusersq": {
+   "id": "23-diffusersq",
+   "name": "Square ceiling diffuser",
+   "class": "physical",
+   "product": [
+    "Price Industries SCD-1-2//I/6//24/24/31//3C/RC/////B12"
+   ],
+   "sources": [
+    "https://priceindustries.com/product/scd-square-cone-diffuser",
+    "https://use1-admin.rhyl.inforcloudsuite.com/assets/data/HOFFMANHOFFMAN_PRD/docs/PISCD-6_2540.pdf",
+    "https://www.connols-air.com/wp-content/uploads/2025/11/scd-square-cone-diffuser-submittal.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, backpan visible through the frame, cones step down toward the camera",
+   "outputs": {
+    "still": "renders\\23-diffusersq.png",
+    "web": "renders\\23-diffusersq-240.webp",
+    "hero": "renders\\23-diffusersq-hero.png",
+    "heroweb": "renders\\23-diffusersq-hero-960.webp",
+    "turn": "renders\\23-diffusersq-turn.webp"
+   },
+   "bytes": {
+    "still": 551417,
+    "web": 8134,
+    "hero": 645505,
+    "heroweb": 13186,
+    "turn": 255144
+   },
+   "rendered": "2026-12-07 16:36:20",
+   "times": {
+    "still_s": 42.3,
+    "hero_s": 45.0,
+    "turn_s": 41.0
+   },
+   "machine": "gabriel-pc"
+  },
+  "22-fd": {
+   "id": "22-fd",
+   "name": "Floor drain",
+   "class": "physical",
+   "product": [
+    "Zurn ZN415-3NH-6B (Z415B floor drain, 6 in Type B nickel bronze strainer)"
+   ],
+   "sources": [
+    "https://files.zurn.com/spec-sheets/z415b.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, 145 strainer openings = 9.06 sq in, bore shaded dark",
+   "outputs": {
+    "still": "renders\\22-fd.png",
+    "web": "renders\\22-fd-240.webp",
+    "hero": "renders\\22-fd-hero.png",
+    "heroweb": "renders\\22-fd-hero-960.webp",
+    "turn": "renders\\22-fd-turn.webp"
+   },
+   "bytes": {
+    "still": 642025,
+    "web": 11990,
+    "hero": 706905,
+    "heroweb": 25086,
+    "turn": 336944
+   },
+   "rendered": "2026-12-07 16:40:26",
+   "times": {
+    "still_s": 45.5,
+    "hero_s": 47.3,
+    "turn_s": 59.8
+   },
+   "machine": "gabriel-pc"
+  },
+  "28-hornstrobe": {
+   "id": "28-hornstrobe",
+   "name": "Horn / strobe",
+   "class": "physical",
+   "product": [
+    "System Sensor (Honeywell) P2RLA"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/AVDS884_Wall_HornStrobe.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 19 s): builds and renders, grille slots and lens read correctly. Lens reads as a grey block at low samples, review on the full render",
+   "outputs": {
+    "still": "renders\\28-hornstrobe.png",
+    "web": "renders\\28-hornstrobe-240.webp",
+    "hero": "renders\\28-hornstrobe-hero.png",
+    "heroweb": "renders\\28-hornstrobe-hero-960.webp",
+    "turn": "renders\\28-hornstrobe-turn.webp"
+   },
+   "bytes": {
+    "still": 608970,
+    "web": 10050,
+    "hero": 672280,
+    "heroweb": 20794,
+    "turn": 305716
+   },
+   "rendered": "2026-12-07 16:45:00",
+   "times": {
+    "still_s": 52.1,
+    "hero_s": 54.7,
+    "turn_s": 83.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "28-strobe": {
+   "id": "28-strobe",
+   "name": "Strobe",
+   "class": "physical",
+   "product": [
+    "System Sensor (Honeywell) SRLA"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/AVDS884_Wall_HornStrobe.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 20 s): builds and renders, same geometry as 28-hornstrobe (one drawing covers both)",
+   "outputs": {
+    "still": "renders\\28-strobe.png",
+    "web": "renders\\28-strobe-240.webp",
+    "hero": "renders\\28-strobe-hero.png",
+    "heroweb": "renders\\28-strobe-hero-960.webp",
+    "turn": "renders\\28-strobe-turn.webp"
+   },
+   "bytes": {
+    "still": 608970,
+    "web": 10050,
+    "hero": 672280,
+    "heroweb": 20794,
+    "turn": 305716
+   },
+   "rendered": "2026-12-07 16:49:30",
+   "times": {
+    "still_s": 52.0,
+    "hero_s": 54.0,
+    "turn_s": 80.6
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-grilleret": {
+   "id": "23-grilleret",
+   "name": "Return grille",
+   "class": "physical",
+   "product": [
+    "Price Industries 530//I/10.000/10.000/F/L////A//SW/B12"
+   ],
+   "sources": [
+    "https://buckleyonline.com/product-media/newsub/53010x10.pdf",
+    "https://use1-admin.rhyl.inforcloudsuite.com/assets/data/HOFFMANHOFFMAN_PRD/docs/Price%20530%20Submittal_3836.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, 12 blades sloping down toward the room, mullions behind the blades",
+   "outputs": {
+    "still": "renders\\23-grilleret.png",
+    "web": "renders\\23-grilleret-240.webp",
+    "hero": "renders\\23-grilleret-hero.png",
+    "heroweb": "renders\\23-grilleret-hero-960.webp",
+    "turn": "renders\\23-grilleret-turn.webp"
+   },
+   "bytes": {
+    "still": 678724,
+    "web": 14044,
+    "hero": 722870,
+    "heroweb": 24698,
+    "turn": 383668
+   },
+   "rendered": "2026-12-07 16:53:21",
+   "times": {
+    "still_s": 43.3,
+    "hero_s": 45.0,
+    "turn_s": 41.7
+   },
+   "machine": "gabriel-pc"
+  },
+  "10-grabbar": {
+   "id": "10-grabbar",
+   "name": "Grab bar",
+   "class": "physical",
+   "product": [
+    "Bobrick Washroom Equipment B-6806x36"
+   ],
+   "sources": [
+    "https://www.bobrick.com/wp-content/uploads/B-6806_td.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, sits against the wall plane",
+   "outputs": {
+    "still": "renders\\10-grabbar.png",
+    "web": "renders\\10-grabbar-240.webp",
+    "hero": "renders\\10-grabbar-hero.png",
+    "heroweb": "renders\\10-grabbar-hero-960.webp",
+    "turn": "renders\\10-grabbar-turn.webp"
+   },
+   "bytes": {
+    "still": 322292,
+    "web": 6298,
+    "hero": 610438,
+    "heroweb": 9076,
+    "turn": 229622
+   },
+   "rendered": "2026-12-07 16:56:39",
+   "times": {
+    "still_s": 37.3,
+    "hero_s": 44.3,
+    "turn_s": 38.8
+   },
+   "machine": "gabriel-pc"
+  },
+  "10-papertowel": {
+   "id": "10-papertowel",
+   "name": "Paper towel dispenser",
+   "class": "physical",
+   "product": [
+    "Bobrick Washroom Equipment B-262"
+   ],
+   "sources": [
+    "https://www.bobrick.com/wp-content/uploads/B-262_td.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, sits against the wall plane",
+   "outputs": {
+    "still": "renders\\10-papertowel.png",
+    "web": "renders\\10-papertowel-240.webp",
+    "hero": "renders\\10-papertowel-hero.png",
+    "heroweb": "renders\\10-papertowel-hero-960.webp",
+    "turn": "renders\\10-papertowel-turn.webp"
+   },
+   "bytes": {
+    "still": 575593,
+    "web": 8574,
+    "hero": 631696,
+    "heroweb": 12848,
+    "turn": 276490
+   },
+   "rendered": "2026-12-07 17:00:02",
+   "times": {
+    "still_s": 38.2,
+    "hero_s": 46.5,
+    "turn_s": 36.9
+   },
+   "machine": "gabriel-pc"
+  },
+  "10-soapdisp": {
+   "id": "10-soapdisp",
+   "name": "Soap dispenser",
+   "class": "physical",
+   "product": [
+    "Bobrick Washroom Equipment B-2111"
+   ],
+   "sources": [
+    "https://www.bobrick.com/wp-content/uploads/B-2111_td.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, sits against the wall plane",
+   "outputs": {
+    "still": "renders\\10-soapdisp.png",
+    "web": "renders\\10-soapdisp-240.webp",
+    "hero": "renders\\10-soapdisp-hero.png",
+    "heroweb": "renders\\10-soapdisp-hero-960.webp",
+    "turn": "renders\\10-soapdisp-turn.webp"
+   },
+   "bytes": {
+    "still": 570772,
+    "web": 8886,
+    "hero": 637701,
+    "heroweb": 12982,
+    "turn": 281932
+   },
+   "rendered": "2026-12-07 17:03:26",
+   "times": {
+    "still_s": 40.3,
+    "hero_s": 46.0,
+    "turn_s": 36.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "10-mirror": {
+   "id": "10-mirror",
+   "name": "Mirror",
+   "class": "physical",
+   "product": [
+    "Bobrick Washroom Equipment B-165 1824"
+   ],
+   "sources": [
+    "https://www.bobrick.com/wp-content/uploads/B-165_td.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, sits against the wall plane",
+   "outputs": {
+    "still": "renders\\10-mirror.png",
+    "web": "renders\\10-mirror-240.webp",
+    "hero": "renders\\10-mirror-hero.png",
+    "heroweb": "renders\\10-mirror-hero-960.webp",
+    "turn": "renders\\10-mirror-turn.webp"
+   },
+   "bytes": {
+    "still": 529536,
+    "web": 6728,
+    "hero": 607342,
+    "heroweb": 9314,
+    "turn": 280030
+   },
+   "rendered": "2026-12-07 17:06:43",
+   "times": {
+    "still_s": 34.5,
+    "hero_s": 43.3,
+    "turn_s": 35.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "22-cofloor": {
+   "id": "22-cofloor",
+   "name": "Floor cleanout",
+   "class": "physical",
+   "product": [
+    "Zurn Z1400-4NH (Level-Trol adjustable floor cleanout, round scoriated cast iron top)"
+   ],
+   "sources": [
+    "https://files.zurn.com/spec-sheets/z1400.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, scoriated top and 2 cover screws visible",
+   "outputs": {
+    "still": "renders\\22-cofloor.png",
+    "web": "renders\\22-cofloor-240.webp",
+    "hero": "renders\\22-cofloor-hero.png",
+    "heroweb": "renders\\22-cofloor-hero-960.webp",
+    "turn": "renders\\22-cofloor-turn.webp"
+   },
+   "bytes": {
+    "still": 577954,
+    "web": 10512,
+    "hero": 645035,
+    "heroweb": 16378,
+    "turn": 311516
+   },
+   "rendered": "2026-12-07 17:10:26",
+   "times": {
+    "still_s": 42.1,
+    "hero_s": 44.7,
+    "turn_s": 47.6
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-grilleexh": {
+   "id": "23-grilleexh",
+   "name": "Exhaust grille",
+   "class": "physical",
+   "product": [
+    "Price Industries 535 (10 in. x 10 in. / 535 / F / L / A / B12)"
+   ],
+   "sources": [
+    "https://priceindustries.com/product/500-supply-return",
+    "https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20d/500_600_return.pdf",
+    "https://legacy.priceindustries.com/content/uploads/assets/literature/specifications/section%20d/grillesandregisters-louveredface.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, 18 blades on 1/2 in pitch, reuses the grille builder",
+   "outputs": {
+    "still": "renders\\23-grilleexh.png",
+    "web": "renders\\23-grilleexh-240.webp",
+    "hero": "renders\\23-grilleexh-hero.png",
+    "heroweb": "renders\\23-grilleexh-hero-960.webp",
+    "turn": "renders\\23-grilleexh-turn.webp"
+   },
+   "bytes": {
+    "still": 626901,
+    "web": 9480,
+    "hero": 696745,
+    "heroweb": 20904,
+    "turn": 342130
+   },
+   "rendered": "2026-12-07 17:14:08",
+   "times": {
+    "still_s": 43.6,
+    "hero_s": 45.8,
+    "turn_s": 44.1
+   },
+   "machine": "gabriel-pc"
+  },
+  "21-sprpendent": {
+   "id": "21-sprpendent",
+   "name": "Pendent sprinkler",
+   "class": "physical",
+   "product": [
+    "Johnson Controls (TYCO) TY3231 (Series TY-FRB)"
+   ],
+   "sources": [
+    "https://docs.jci.com/tycofire/tfp171",
+    "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/JXGj~rL_f_FBVCY52uMTJw/content"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 28 s): builds and renders, frame, bulb and slotted deflector read. Shown on the shared rig with the ceiling as the back plane (axis horizontal), as for the wafer downlight",
+   "outputs": {
+    "still": "renders\\21-sprpendent.png",
+    "web": "renders\\21-sprpendent-240.webp",
+    "hero": "renders\\21-sprpendent-hero.png",
+    "heroweb": "renders\\21-sprpendent-hero-960.webp",
+    "turn": "renders\\21-sprpendent-turn.webp"
+   },
+   "bytes": {
+    "still": 591427,
+    "web": 12860,
+    "hero": 722946,
+    "heroweb": 25552,
+    "turn": 403940
+   },
+   "rendered": "2026-12-07 17:18:09",
+   "times": {
+    "still_s": 41.1,
+    "hero_s": 47.2,
+    "turn_s": 47.7
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-usb": {
+   "id": "26-usb",
+   "name": "USB recept.",
+   "class": "physical",
+   "product": [
+    "Leviton T5633-W",
+    "Leviton 80401-W"
+   ],
+   "sources": [
+    "https://leviton.com/products/t5633-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/CATSTD-T5633-XXX-D01.PDF",
+    "https://leviton.com/products/80401-w",
+    "https://leviton.com/content/dam/leviton/residential/product_documents/none/LC_DOC_DDG_PNG_80401.png"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, slots, grounds and USB-A/USB-C ports where the drawing puts them",
+   "outputs": {
+    "still": "renders\\26-usb.png",
+    "web": "renders\\26-usb-240.webp",
+    "hero": "renders\\26-usb-hero.png",
+    "heroweb": "renders\\26-usb-hero-960.webp",
+    "turn": "renders\\26-usb-turn.webp"
+   },
+   "bytes": {
+    "still": 519387,
+    "web": 6028,
+    "hero": 632166,
+    "heroweb": 9804,
+    "turn": 235734
+   },
+   "rendered": "2026-12-07 17:21:49",
+   "times": {
+    "still_s": 46.8,
+    "hero_s": 51.9,
+    "turn_s": 47.2
+   },
+   "machine": "gabriel-pc"
+  },
+  "10-firecabinet": {
+   "id": "10-firecabinet",
+   "name": "Extinguisher cabinet",
+   "class": "physical",
+   "product": [
+    "JL Industries (Activar Construction Products Group) C1015F10"
+   ],
+   "sources": [
+    "https://www.activarcpg.com/wp-content/uploads/C1015F10-SUBMITTAL.pdf",
+    "https://www.activarcpg.com/product/ambassador-series-steel/"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, tub shows behind the trim as in the maker's isometric",
+   "outputs": {
+    "still": "renders\\10-firecabinet.png",
+    "web": "renders\\10-firecabinet-240.webp",
+    "hero": "renders\\10-firecabinet-hero.png",
+    "heroweb": "renders\\10-firecabinet-hero-960.webp",
+    "turn": "renders\\10-firecabinet-turn.webp"
+   },
+   "bytes": {
+    "still": 538797,
+    "web": 8004,
+    "hero": 624111,
+    "heroweb": 9796,
+    "turn": 222234
+   },
+   "rendered": "2026-12-07 17:25:09",
+   "times": {
+    "still_s": 44.6,
+    "hero_s": 46.0,
+    "turn_s": 38.2
+   },
+   "machine": "gabriel-pc"
+  },
+  "22-valveballp": {
+   "id": "22-valveballp",
+   "name": "Ball valve",
+   "class": "physical",
+   "product": [
+    "Apollo 77CLF-204-01A (3/4 in lead free bronze full port ball valve, solder)"
+   ],
+   "sources": [
+    "https://aalberts.compano.com/Data/Environments/000001/Attachment/Bijlage/PRD/ProductGroup/Apollo/Submittal_Tech_Sheets/SS_77CLFA.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, handle along the pipe, white grip",
+   "outputs": {
+    "still": "renders\\22-valveballp.png",
+    "web": "renders\\22-valveballp-240.webp",
+    "hero": "renders\\22-valveballp-hero.png",
+    "heroweb": "renders\\22-valveballp-hero-960.webp",
+    "turn": "renders\\22-valveballp-turn.webp"
+   },
+   "bytes": {
+    "still": 477571,
+    "web": 10900,
+    "hero": 645359,
+    "heroweb": 15082,
+    "turn": 336684
+   },
+   "rendered": "2026-12-07 17:29:18",
+   "times": {
+    "still_s": 42.7,
+    "hero_s": 50.2,
+    "turn_s": 42.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "21-sprupright": {
+   "id": "21-sprupright",
+   "name": "Upright sprinkler",
+   "class": "physical",
+   "product": [
+    "Johnson Controls (TYCO) TY3131 (Series TY-FRB)"
+   ],
+   "sources": [
+    "https://docs.jci.com/tycofire/tfp171",
+    "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/JXGj~rL_f_FBVCY52uMTJw/content"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 25 s): builds and renders. On the shared rig the deflector faces the camera and hides most of the frame and bulb, review on the full render",
+   "outputs": {
+    "still": "renders\\21-sprupright.png",
+    "web": "renders\\21-sprupright-240.webp",
+    "hero": "renders\\21-sprupright-hero.png",
+    "heroweb": "renders\\21-sprupright-hero-960.webp",
+    "turn": "renders\\21-sprupright-turn.webp"
+   },
+   "bytes": {
+    "still": 622255,
+    "web": 13828,
+    "hero": 721039,
+    "heroweb": 26338,
+    "turn": 416540
+   },
+   "rendered": "2026-12-07 17:33:45",
+   "times": {
+    "still_s": 42.7,
+    "hero_s": 47.6,
+    "turn_s": 53.7
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-registersup": {
+   "id": "23-registersup",
+   "name": "Supply register",
+   "class": "physical",
+   "product": [
+    "Price Industries 520D (10 in. x 6 in. / 520D / F / S / A / B12)"
+   ],
+   "sources": [
+    "https://priceindustries.com/product/500-supply-return",
+    "https://use1-admin.rhyl.inforcloudsuite.com/assets/data/HOFFMANHOFFMAN_PRD/docs/Price%20520D%20Submittal_3835.pdf",
+    "https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/complete-sections/section%20a/section-d---grilles-and-registers.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, vertical front blades, horizontal rear blades, damper box behind the sleeve shows at the side in the 3/4 view",
+   "outputs": {
+    "still": "renders\\23-registersup.png",
+    "web": "renders\\23-registersup-240.webp",
+    "hero": "renders\\23-registersup-hero.png",
+    "heroweb": "renders\\23-registersup-hero-960.webp",
+    "turn": "renders\\23-registersup-turn.webp"
+   },
+   "bytes": {
+    "still": 574757,
+    "web": 9828,
+    "hero": 685099,
+    "heroweb": 19800,
+    "turn": 327742
+   },
+   "rendered": "2026-12-07 17:37:39",
+   "times": {
+    "still_s": 46.8,
+    "hero_s": 48.5,
+    "turn_s": 42.9
+   },
+   "machine": "gabriel-pc"
+  },
+  "08-accesspanel": {
+   "id": "08-accesspanel",
+   "name": "Access panel",
+   "class": "physical",
+   "product": [
+    "Acudor Products UF-5000 12 x 12"
+   ],
+   "sources": [
+    "https://www.acudor.com/images/products/flush/UF5000/UF-5000_Submittals.pdf",
+    "https://acudor.com/products/flush-access-doors/uf-5000"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, frame sleeve sits behind the wall plane",
+   "outputs": {
+    "still": "renders\\08-accesspanel.png",
+    "web": "renders\\08-accesspanel-240.webp",
+    "hero": "renders\\08-accesspanel-hero.png",
+    "heroweb": "renders\\08-accesspanel-hero-960.webp",
+    "turn": "renders\\08-accesspanel-turn.webp"
+   },
+   "bytes": {
+    "still": 509861,
+    "web": 7360,
+    "hero": 615349,
+    "heroweb": 9490,
+    "turn": 256356
+   },
+   "rendered": "2026-12-07 17:41:13",
+   "times": {
+    "still_s": 39.1,
+    "hero_s": 44.3,
+    "turn_s": 39.3
+   },
+   "machine": "gabriel-pc"
+  },
+  "27-wao": {
+   "id": "27-wao",
+   "name": "Work-area outlet",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-6WP",
+    "Leviton 61110-RW6"
+   ],
+   "sources": [
+    "https://leviton.com/products/41080-6wp",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-6xP.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf",
+    "https://leviton.com/products/61110-rw6",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-61110-EXTREME-Cat-6-UTP-Jacks.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 28 s): builds and renders, six jacks sit in the 2 x 3 port openings",
+   "outputs": {
+    "still": "renders\\27-wao.png",
+    "web": "renders\\27-wao-240.webp",
+    "hero": "renders\\27-wao-hero.png",
+    "heroweb": "renders\\27-wao-hero-960.webp",
+    "turn": "renders\\27-wao-turn.webp"
+   },
+   "bytes": {
+    "still": 557575,
+    "web": 9180,
+    "hero": 663885,
+    "heroweb": 13618,
+    "turn": 282414
+   },
+   "rendered": "2026-12-07 17:45:09",
+   "times": {
+    "still_s": 49.1,
+    "hero_s": 52.5,
+    "turn_s": 51.0
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-tv": {
+   "id": "26-tv",
+   "name": "TV / coax",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-1WP",
+    "Leviton 41084-FWF"
+   ],
+   "sources": [
+    "https://leviton.com/products/41080-1wp",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-1xP.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf",
+    "https://leviton.com/products/41084-fwf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/none/Document-135270-Dimensional%20Data.gif",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41084-FxF.DXF",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41084-FxF_40831-0Bx_Feedthrough_QuickPort_F-Connectors.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, F barrel projects 0.45 with a dark bore. The nickel barrel reads light under the studio rig",
+   "outputs": {
+    "still": "renders\\26-tv.png",
+    "web": "renders\\26-tv-240.webp",
+    "hero": "renders\\26-tv-hero.png",
+    "heroweb": "renders\\26-tv-hero-960.webp",
+    "turn": "renders\\26-tv-turn.webp"
+   },
+   "bytes": {
+    "still": 535061,
+    "web": 7622,
+    "hero": 644447,
+    "heroweb": 11618,
+    "turn": 282578
+   },
+   "rendered": "2026-12-07 17:49:01",
+   "times": {
+    "still_s": 46.6,
+    "hero_s": 50.0,
+    "turn_s": 46.6
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-diffuserround": {
+   "id": "23-diffuserround",
+   "name": "Round diffuser",
+   "class": "physical",
+   "product": [
+    "Price Industries RCD//I/8/////////B12"
+   ],
+   "sources": [
+    "https://priceindustries.com/product/rcd-round-cone-diffuser",
+    "https://legacy.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/rcd--rcda-round-cone-diffuser-4-cone-submittal.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, four nested cones, neck behind the ceiling plane",
+   "outputs": {
+    "still": "renders\\23-diffuserround.png",
+    "web": "renders\\23-diffuserround-240.webp",
+    "hero": "renders\\23-diffuserround-hero.png",
+    "heroweb": "renders\\23-diffuserround-hero-960.webp",
+    "turn": "renders\\23-diffuserround-turn.webp"
+   },
+   "bytes": {
+    "still": 510020,
+    "web": 8720,
+    "hero": 628896,
+    "heroweb": 13502,
+    "turn": 289868
+   },
+   "rendered": "2026-12-08 01:19:50",
+   "times": {
+    "still_s": 50.5,
+    "hero_s": 48.1,
+    "turn_s": 43.8
+   },
+   "machine": "gabriel-pc"
+  },
+  "28-spkstrobe": {
+   "id": "28-spkstrobe",
+   "name": "Speaker / strobe",
+   "class": "physical",
+   "product": [
+    "System Sensor (Honeywell) SPSRLA"
+   ],
+   "sources": [
+    "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/AVDS894_Speakers_Strobes_Wall_DataSheet_Canada_web.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 17 s): builds and renders with the avwall builder, perforations show through the frosted lens, review on the full render",
+   "outputs": {
+    "still": "renders\\28-spkstrobe.png",
+    "web": "renders\\28-spkstrobe-240.webp",
+    "hero": "renders\\28-spkstrobe-hero.png",
+    "heroweb": "renders\\28-spkstrobe-hero-960.webp",
+    "turn": "renders\\28-spkstrobe-turn.webp"
+   },
+   "bytes": {
+    "still": 633089,
+    "web": 11436,
+    "hero": 687873,
+    "heroweb": 24814,
+    "turn": 324404
+   },
+   "rendered": "2026-12-08 01:25:50",
+   "times": {
+    "still_s": 56.4,
+    "hero_s": 59.4,
+    "turn_s": 158.6
+   },
+   "machine": "gabriel-pc"
+  },
+  "08-closer": {
+   "id": "08-closer",
+   "name": "Door closer",
+   "class": "physical",
+   "product": [
+    "LCN (Allegion) 4040XP REG (4040XP-3077 regular arm, 4040XP-72 plastic cover)"
+   ],
+   "sources": [
+    "https://us.allegion.com/content/dam/allegion-us-2/web-files/lcn/information-documents/LCN_4040XP_Cut_Sheet_113110.pdf",
+    "https://spadinasecurity.com/wp-content/uploads/2026/08/LCN_4040XP_Cut_Sheet_Toronto.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, body on the door plane, shoe above",
+   "outputs": {
+    "still": "renders\\08-closer.png",
+    "web": "renders\\08-closer-240.webp",
+    "hero": "renders\\08-closer-hero.png",
+    "heroweb": "renders\\08-closer-hero-960.webp",
+    "turn": "renders\\08-closer-turn.webp"
+   },
+   "bytes": {
+    "still": 432460,
+    "web": 7558,
+    "hero": 616035,
+    "heroweb": 11150,
+    "turn": 275896
+   },
+   "rendered": "2026-12-08 01:30:01",
+   "times": {
+    "still_s": 46.5,
+    "hero_s": 54.0,
+    "turn_s": 46.8
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-highbay": {
+   "id": "26-highbay",
+   "name": "High bay",
+   "class": "physical",
+   "product": [
+    "Lithonia Lighting (Acuity Brands) JEBL 18L 50K 80CRI WH"
+   ],
+   "sources": [
+    "https://lithonia.acuitybrands.com/products/detail/831421/Lithonia-Lighting/Contractor-Select-JEBL-LED-High-Bay/Most-popular-and-readily-available-JEBL-configurations-for-your-everyday-lighting-needs",
+    "https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Lithonia_Lighting_JEBL_18L_50K_80CRI_WH_Specification_Sheet.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders lens-on (shared rig), housing and eye bolt behind the disc show in the turntable. Fins not modelled, the fin ring reads plain",
+   "outputs": {
+    "still": "renders\\26-highbay.png",
+    "web": "renders\\26-highbay-240.webp",
+    "hero": "renders\\26-highbay-hero.png",
+    "heroweb": "renders\\26-highbay-hero-960.webp",
+    "turn": "renders\\26-highbay-turn.webp"
+   },
+   "bytes": {
+    "still": 487913,
+    "web": 8122,
+    "hero": 619583,
+    "heroweb": 11298,
+    "turn": 260854
+   },
+   "rendered": "2026-12-08 02:00:37",
+   "times": {
+    "still_s": 58.8,
+    "hero_s": 57.8,
+    "turn_s": 1.0
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-damperbd": {
+   "id": "23-damperbd",
+   "name": "Balancing damper",
+   "class": "physical",
+   "product": [
+    "Nailor Industries 1890, 6 in dia."
+   ],
+   "sources": [
+    "https://nailor.com/products/dampers-control-balancing-backdraft-dampers/manual-balancing-dampers/models-1810-1820-1870-and-1890",
+    "https://nailor.com/sites/default/files/documents/1800-3_B_0_0.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp): builds and renders, blade visible 60 deg open through the end, quadrant faces the camera; flat quadrant plate stands off the curved sleeve at its top and bottom edges",
+   "outputs": {
+    "still": "renders\\23-damperbd.png",
+    "web": "renders\\23-damperbd-240.webp",
+    "hero": "renders\\23-damperbd-hero.png",
+    "heroweb": "renders\\23-damperbd-hero-960.webp",
+    "turn": "renders\\23-damperbd-turn.webp"
+   },
+   "bytes": {
+    "still": 599880,
+    "web": 11392,
+    "hero": 684363,
+    "heroweb": 20984,
+    "turn": 354258
+   },
+   "rendered": "2026-12-08 02:04:21",
+   "times": {
+    "still_s": 46.8,
+    "hero_s": 44.6,
+    "turn_s": 42.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "22-wh": {
+   "id": "22-wh",
+   "name": "Water heater",
+   "class": "physical",
+   "product": [
+    "GSW G640S40N-AV (40 USG atmospheric vent natural gas water heater)"
+   ],
+   "sources": [
+    "https://gsw-wh.com/wp-content/uploads/2024/06/gsw-residential-gas-av-spec-sheet-english.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, drafthood, T&P, gas valve and access door visible",
+   "outputs": {
+    "still": "renders\\22-wh.png",
+    "web": "renders\\22-wh-240.webp",
+    "hero": "renders\\22-wh-hero.png",
+    "heroweb": "renders\\22-wh-hero-960.webp",
+    "turn": "renders\\22-wh-turn.webp"
+   },
+   "bytes": {
+    "still": 509496,
+    "web": 7402,
+    "hero": 623600,
+    "heroweb": 9624,
+    "turn": 214566
+   },
+   "rendered": "2026-12-08 02:07:34",
+   "times": {
+    "still_s": 42.0,
+    "hero_s": 45.4,
+    "turn_s": 36.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "28-doorcontact": {
+   "id": "28-doorcontact",
+   "name": "Door / window contact",
+   "class": "physical",
+   "product": [
+    "George Risk Industries (GRI) 180-12"
+   ],
+   "sources": [
+    "https://www.grisk.com/wp-content/uploads/mdocs/180%20184%208080-T%20Series_.75%20and%201%20In.%20Steel%20Door%20Recessed.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (8 spp, 15 s): builds and renders. Recessed, so the still shows only the 0.92 in flange (body is behind the wall plane), the turntable will show the body",
+   "outputs": {
+    "still": "renders\\28-doorcontact.png",
+    "web": "renders\\28-doorcontact-240.webp",
+    "hero": "renders\\28-doorcontact-hero.png",
+    "heroweb": "renders\\28-doorcontact-hero-960.webp",
+    "turn": "renders\\28-doorcontact-turn.webp"
+   },
+   "bytes": {
+    "still": 462480,
+    "web": 7026,
+    "hero": 605734,
+    "heroweb": 9766,
+    "turn": 263556
+   },
+   "rendered": "2026-12-08 02:11:21",
+   "times": {
+    "still_s": 47.2,
+    "hero_s": 53.4,
+    "turn_s": 42.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "26-wallpack": {
+   "id": "26-wallpack",
+   "name": "Wall pack",
+   "class": "physical",
+   "product": [
+    "Lithonia Lighting (Acuity Brands) WPX1 LED P1 40K MVOLT DDBXD"
+   ],
+   "sources": [
+    "https://img.acuitybrands.com/public-assets/catalog/1154983/wpx-led---specification-sheet_0720.pdf",
+    "http://www.pembroke-ma.gov/DocumentCenter/View/7512/WPX-LED-Additional-Application-Documents-8425"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-07 (12 spp): builds and renders, stepped profile as drawn. Plain front: the underside lens and corner features are not sourced, Gabriel may prefer to hold this one",
+   "outputs": {
+    "still": "renders\\26-wallpack.png",
+    "web": "renders\\26-wallpack-240.webp",
+    "hero": "renders\\26-wallpack-hero.png",
+    "heroweb": "renders\\26-wallpack-hero-960.webp",
+    "turn": "renders\\26-wallpack-turn.webp"
+   },
+   "bytes": {
+    "still": 526012,
+    "web": 7616,
+    "hero": 611362,
+    "heroweb": 10430,
+    "turn": 270798
+   },
+   "rendered": "2026-12-08 04:48:45",
+   "times": {
+    "still_s": 41.1,
+    "hero_s": 46.4,
+    "turn_s": 36.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "08-elecstrike": {
+   "id": "08-elecstrike",
+   "name": "Electric strike",
+   "class": "physical",
+   "product": [
+    "HES (ASSA ABLOY) 1006-630 with DB faceplate"
+   ],
+   "sources": [
+    "https://www.hesinnovations.com/content/dam/assa-abloy/americas/ems/hes/document/AADSS1203080.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, body and drum sit behind the jamb plane",
+   "outputs": {
+    "still": "renders\\08-elecstrike.png",
+    "web": "renders\\08-elecstrike-240.webp",
+    "hero": "renders\\08-elecstrike-hero.png",
+    "heroweb": "renders\\08-elecstrike-hero-960.webp",
+    "turn": "renders\\08-elecstrike-turn.webp"
+   },
+   "bytes": {
+    "still": 502068,
+    "web": 5770,
+    "hero": 644064,
+    "heroweb": 13194,
+    "turn": 292898
+   },
+   "rendered": "2026-12-08 04:14:03",
+   "times": {},
+   "machine": "gabriel-pc"
+  },
+  "23-fanexh": {
+   "id": "23-fanexh",
+   "name": "Exhaust fan",
+   "class": "physical",
+   "product": [
+    "Panasonic FV-0511VQ1"
+   ],
+   "sources": [
+    "https://na.panasonic.ca/indoor-air-quality/ventilation/fans/whisperceiling-dc-50-80-110-cfm",
+    "https://na.panasonic.ca/hubfs/PCI%20-%20Panasonic%20North%20America%20Canada/Resources/WhisperCeiling_FV-0511VQ1_spec_sub_data_en.pdf?hsLang=en-ca",
+    "https://na.panasonic.ca/hubfs/PCI%20-%20Panasonic%20North%20America%20Canada/IAQ/Ventilation%20Resources%20and%20Images/Ventilation%20Fans/English%20Resources/Installation-Manual_Ventilation_CeillingDCFan_FV0511VQ1_FV0511VQC1_FV1115VQ1_English_Dec_2025_Bill29.pdf?hsLang=en-ca"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, grille toward the camera, housing and stepped 6/4 in adapter behind; grille drawn as a plain slab",
+   "outputs": {
+    "still": "renders\\23-fanexh.png",
+    "web": "renders\\23-fanexh-240.webp",
+    "hero": "renders\\23-fanexh-hero.png",
+    "heroweb": "renders\\23-fanexh-hero-960.webp",
+    "turn": "renders\\23-fanexh-turn.webp"
+   },
+   "bytes": {
+    "still": 548427,
+    "web": 8778,
+    "hero": 650201,
+    "heroweb": 12616,
+    "turn": 292384
+   },
+   "rendered": "2026-12-08 04:14:04",
+   "times": {},
+   "machine": "gabriel-pc"
+  },
+  "23-damperfire": {
+   "id": "23-damperfire",
+   "name": "Fire damper",
+   "class": "physical",
+   "product": [
+    "Nailor Industries 0120V (Type B), 12 x 12"
+   ],
+   "sources": [
+    "https://nailor.com/sites/default/files/documents/0100-2_B_0_0.pdf",
+    "https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-CurtainFireDamperDynamic3Hour4.25FrameD0500.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, channel frame with flanges, high hat closed at the front, fusible link under the hat; curtain pack sits inside the hat and is not visible from the front",
+   "outputs": {
+    "still": "renders\\23-damperfire.png",
+    "web": "renders\\23-damperfire-240.webp",
+    "hero": "renders\\23-damperfire-hero.png",
+    "heroweb": "renders\\23-damperfire-hero-960.webp",
+    "turn": "renders\\23-damperfire-turn.webp"
+   },
+   "bytes": {
+    "still": 567834,
+    "web": 11220,
+    "hero": 638011,
+    "heroweb": 13234,
+    "turn": 347304
+   },
+   "rendered": "2026-12-08 04:14:04",
+   "times": {},
+   "machine": "gabriel-pc"
+  },
+  "23-accessdoor": {
+   "id": "23-accessdoor",
+   "name": "Duct access door",
+   "class": "physical",
+   "product": [
+    "Nailor Industries 08SH, 12 x 12"
+   ],
+   "sources": [
+    "https://nailor.com/products/dampers-access-doors/squarerectangular-access-doors/models-08sh-and-08scl",
+    "https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-AccessDoorSquareRectangularDuctSeries08S_0_5.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, door panel proud of the frame, hinge left, camlock right",
+   "outputs": {
+    "still": "renders\\23-accessdoor.png",
+    "web": "renders\\23-accessdoor-240.webp",
+    "hero": "renders\\23-accessdoor-hero.png",
+    "heroweb": "renders\\23-accessdoor-hero-960.webp",
+    "turn": "renders\\23-accessdoor-turn.webp"
+   },
+   "bytes": {
+    "still": 576839,
+    "web": 8628,
+    "hero": 644114,
+    "heroweb": 14388,
+    "turn": 296826
+   },
+   "rendered": "2026-12-08 04:14:04",
+   "times": {},
+   "machine": "gabriel-pc"
+  },
+  "23-flexconn": {
+   "id": "23-flexconn",
+   "name": "Flexible connection",
+   "class": "physical",
+   "product": [
+    "Duro Dyne MFN-100 (item 10003), Metal-Fab 3x3x3 neoprene"
+   ],
+   "sources": [
+    "https://www.durodynecanada.com/wp-content/uploads/2018/11/Connector-Ordering-Information-121321.pdf",
+    "https://s3.amazonaws.com/fam.s3.2/damprod/Original/10149/Duro_Dyne_10003_Specification_Sheet.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, metal, black fabric and metal bands around a 12 x 12 duct opening",
+   "outputs": {
+    "still": "renders\\23-flexconn.png",
+    "web": "renders\\23-flexconn-240.webp",
+    "hero": "renders\\23-flexconn-hero.png",
+    "heroweb": "renders\\23-flexconn-hero-960.webp",
+    "turn": "renders\\23-flexconn-turn.webp"
+   },
+   "bytes": {
+    "still": 613295,
+    "web": 12012,
+    "hero": 669700,
+    "heroweb": 20024,
+    "turn": 361708
+   },
+   "rendered": "2026-12-08 02:50:37",
+   "times": {
+    "still_s": 37.1,
+    "hero_s": 43.0,
+    "turn_s": 36.1
+   },
+   "machine": "gabriel-pc"
+  },
+  "22-expansiontankp": {
+   "id": "22-expansiontankp",
+   "name": "Expansion tank",
+   "class": "physical",
+   "product": [
+    "Amtrol Therm-X-Trol ST-5 (2.0 gal in-line thermal expansion tank)"
+   ],
+   "sources": [
+    "https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-34.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, domes, seam groove, system connection and charging valve",
+   "outputs": {
+    "still": "renders\\22-expansiontankp.png",
+    "web": "renders\\22-expansiontankp-240.webp",
+    "hero": "renders\\22-expansiontankp-hero.png",
+    "heroweb": "renders\\22-expansiontankp-hero-960.webp",
+    "turn": "renders\\22-expansiontankp-turn.webp"
+   },
+   "bytes": {
+    "still": 483456,
+    "web": 8060,
+    "hero": 612971,
+    "heroweb": 10084,
+    "turn": 253710
+   },
+   "rendered": "2026-12-08 02:54:08",
+   "times": {
+    "still_s": 43.5,
+    "hero_s": 48.4,
+    "turn_s": 37.8
+   },
+   "machine": "gabriel-pc"
+  },
+  "22-cowall": {
+   "id": "22-cowall",
+   "name": "Wall cleanout",
+   "class": "physical",
+   "product": [
+    "Zurn Z1446-4NH (cleanout tee with round smooth stainless steel wall access cover)"
+   ],
+   "sources": [
+    "https://files.zurn.com/spec-sheets/ss-z1446.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, cover, securing screw and tee body behind",
+   "outputs": {
+    "still": "renders\\22-cowall.png",
+    "web": "renders\\22-cowall-240.webp",
+    "hero": "renders\\22-cowall-hero.png",
+    "heroweb": "renders\\22-cowall-hero-960.webp",
+    "turn": "renders\\22-cowall-turn.webp"
+   },
+   "bytes": {
+    "still": 547108,
+    "web": 9324,
+    "hero": 626630,
+    "heroweb": 10612,
+    "turn": 313230
+   },
+   "rendered": "2026-12-08 02:57:39",
+   "times": {
+    "still_s": 41.1,
+    "hero_s": 44.4,
+    "turn_s": 36.9
+   },
+   "machine": "gabriel-pc"
+  },
+  "27-tmgb": {
+   "id": "27-tmgb",
+   "name": "Telecom ground busbar",
+   "class": "physical",
+   "product": [
+    "Harger Lightning & Grounding GBI14412TMGB"
+   ],
+   "sources": [
+    "https://www.harger.com/product/tmgb-hole-pattern",
+    "https://www.harger.com/download-product-file/GBI14412TMGB.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp, 7 s): builds and renders, hole pattern, insulators, brackets and screws read. Copper reads dark at low samples, review on the full render",
+   "outputs": {
+    "still": "renders\\27-tmgb.png",
+    "web": "renders\\27-tmgb-240.webp",
+    "hero": "renders\\27-tmgb-hero.png",
+    "heroweb": "renders\\27-tmgb-hero-960.webp",
+    "turn": "renders\\27-tmgb-turn.webp"
+   },
+   "bytes": {
+    "still": 567591,
+    "web": 12854,
+    "hero": 690399,
+    "heroweb": 20288,
+    "turn": 411768
+   },
+   "rendered": "2026-12-08 04:14:04",
+   "times": {},
+   "machine": "gabriel-pc"
+  },
+  "11-fridge": {
+   "id": "11-fridge",
+   "name": "Refrigerator",
+   "class": "physical",
+   "product": [
+    "Frigidaire (Electrolux Major Appliances, Canada) FFTR1835VW"
+   ],
+   "sources": [
+    "https://frigidaire.bynder.com/m/1b203daa54b09211/original/FFTR1835V_CA-pdf.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, freestanding against the back wall",
+   "outputs": {
+    "still": "renders\\11-fridge.png",
+    "web": "renders\\11-fridge-240.webp",
+    "hero": "renders\\11-fridge-hero.png",
+    "heroweb": "renders\\11-fridge-hero-960.webp",
+    "turn": "renders\\11-fridge-turn.webp"
+   },
+   "bytes": {
+    "still": 544022,
+    "web": 7818,
+    "hero": 618624,
+    "heroweb": 9982,
+    "turn": 201646
+   },
+   "rendered": "2026-12-08 04:15:07",
+   "times": {
+    "turn_s": 0.6
+   },
+   "machine": "gabriel-pc"
+  },
+  "11-range": {
+   "id": "11-range",
+   "name": "Range",
+   "class": "physical",
+   "product": [
+    "Frigidaire (Electrolux Major Appliances, Canada) FCRE306CAS"
+   ],
+   "sources": [
+    "https://frigidaire.bynder.com/asset/a28532df-8354-4714-9d34-e1f0ee1cb08d/FCRE306CA_CA-pdf.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, freestanding against the back wall",
+   "outputs": {
+    "still": "renders\\11-range.png",
+    "web": "renders\\11-range-240.webp",
+    "hero": "renders\\11-range-hero.png",
+    "heroweb": "renders\\11-range-hero-960.webp",
+    "turn": "renders\\11-range-turn.webp"
+   },
+   "bytes": {
+    "still": 606130,
+    "web": 9574,
+    "hero": 663315,
+    "heroweb": 16094,
+    "turn": 288544
+   },
+   "rendered": "2026-12-08 03:30:46",
+   "times": {
+    "still_s": 42.4,
+    "hero_s": 47.7,
+    "turn_s": 44.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "11-dishwasher": {
+   "id": "11-dishwasher",
+   "name": "Dishwasher",
+   "class": "physical",
+   "product": [
+    "Frigidaire (Electrolux Major Appliances, Canada) FFCD2413US"
+   ],
+   "sources": [
+    "https://frigidaire.bynder.com/asset/edcfe632-5fc7-44d3-b581-5a10ccb24df1/FFCD2413U_CA-pdf.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, freestanding against the back wall",
+   "outputs": {
+    "still": "renders\\11-dishwasher.png",
+    "web": "renders\\11-dishwasher-240.webp",
+    "hero": "renders\\11-dishwasher-hero.png",
+    "heroweb": "renders\\11-dishwasher-hero-960.webp",
+    "turn": "renders\\11-dishwasher-turn.webp"
+   },
+   "bytes": {
+    "still": 570020,
+    "web": 8252,
+    "hero": 627736,
+    "heroweb": 12780,
+    "turn": 252358
+   },
+   "rendered": "2026-12-08 04:16:20",
+   "times": {
+    "still_s": 41.0,
+    "hero_s": 48.6,
+    "turn_s": 0.6
+   },
+   "machine": "gabriel-pc"
+  },
+  "11-washer": {
+   "id": "11-washer",
+   "name": "Washer",
+   "class": "physical",
+   "product": [
+    "Electrolux (Electrolux Major Appliances, Canada) ELFW7337A"
+   ],
+   "sources": [
+    "https://frigidaire.bynder.com/asset/6405c85a-9166-4715-9566-fa3027370d83/ELFW7337A_CA-pdf.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, freestanding against the back wall",
+   "outputs": {
+    "still": "renders\\11-washer.png",
+    "web": "renders\\11-washer-240.webp",
+    "hero": "renders\\11-washer-hero.png",
+    "heroweb": "renders\\11-washer-hero-960.webp",
+    "turn": "renders\\11-washer-turn.webp"
+   },
+   "bytes": {
+    "still": 568448,
+    "web": 8324,
+    "hero": 642337,
+    "heroweb": 13586,
+    "turn": 235422
+   },
+   "rendered": "2026-12-08 04:19:42",
+   "times": {
+    "still_s": 44.5,
+    "hero_s": 48.1,
+    "turn_s": 40.2
+   },
+   "machine": "gabriel-pc"
+  },
+  "11-dryer": {
+   "id": "11-dryer",
+   "name": "Dryer",
+   "class": "physical",
+   "product": [
+    "Electrolux (Electrolux Major Appliances, Canada) ELFE733CAW"
+   ],
+   "sources": [
+    "https://frigidaire.bynder.com/m/66503c06b77de2ae/original/ELFE733CA_CA-pdf.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders with the fwasher builder, freestanding against the back wall",
+   "outputs": {
+    "still": "renders\\11-dryer.png",
+    "web": "renders\\11-dryer-240.webp",
+    "hero": "renders\\11-dryer-hero.png",
+    "heroweb": "renders\\11-dryer-hero-960.webp",
+    "turn": "renders\\11-dryer-turn.webp"
+   },
+   "bytes": {
+    "still": 558506,
+    "web": 8090,
+    "hero": 639890,
+    "heroweb": 13342,
+    "turn": 237900
+   },
+   "rendered": "2026-12-08 04:23:05",
+   "times": {
+    "still_s": 44.1,
+    "hero_s": 48.0,
+    "turn_s": 39.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-damperbackdraft": {
+   "id": "23-damperbackdraft",
+   "name": "Backdraft damper",
+   "class": "physical",
+   "product": [
+    "Nailor 1370 VM CF, 18 x 18"
+   ],
+   "sources": [
+    "https://nailor.com/sites/default/files/documents/1370_B_3.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, channel frame with four aluminum blades swung 35 deg open toward the camera",
+   "outputs": {
+    "still": "renders\\23-damperbackdraft.png",
+    "web": "renders\\23-damperbackdraft-240.webp",
+    "hero": "renders\\23-damperbackdraft-hero.png",
+    "heroweb": "renders\\23-damperbackdraft-hero-960.webp",
+    "turn": "renders\\23-damperbackdraft-turn.webp"
+   },
+   "bytes": {
+    "still": 659662,
+    "web": 11484,
+    "hero": 711220,
+    "heroweb": 22684,
+    "turn": 362862
+   },
+   "rendered": "2026-12-08 04:26:50",
+   "times": {
+    "still_s": 43.7,
+    "hero_s": 49.4,
+    "turn_s": 39.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-vavbox": {
+   "id": "23-vavbox",
+   "name": "VAV terminal",
+   "class": "physical",
+   "product": [
+    "Nailor D3001 size 8"
+   ],
+   "sources": [
+    "https://nailor.com/products/terminal-units-single-duct-terminal-units/supply/model-series-3000-and-3100",
+    "https://nailor.com/sites/default/files/images/product/catalog/NailorCatalog-TerminalUnitsSingleDuctSupply3000-3100_5.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, casing, round inlet collar with diamond flow sensor and taps, controls enclosure on the right",
+   "outputs": {
+    "still": "renders\\23-vavbox.png",
+    "web": "renders\\23-vavbox-240.webp",
+    "hero": "renders\\23-vavbox-hero.png",
+    "heroweb": "renders\\23-vavbox-hero-960.webp",
+    "turn": "renders\\23-vavbox-turn.webp"
+   },
+   "bytes": {
+    "still": 564331,
+    "web": 10020,
+    "hero": 667926,
+    "heroweb": 16754,
+    "turn": 313944
+   },
+   "rendered": "2026-12-08 04:30:22",
+   "times": {
+    "still_s": 39.5,
+    "hero_s": 44.8,
+    "turn_s": 39.4
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-fanroof": {
+   "id": "23-fanroof",
+   "name": "Roof-mounted fan",
+   "class": "physical",
+   "product": [
+    "Greenheck G-090-DGE117XQD"
+   ],
+   "sources": [
+    "https://www.greenheck.com/shop/roof-mounted-fans/centrifugal-downblast-exhaust-fans/g/g-090-dge117xqd",
+    "https://www.greenheck.com/shop/CutSheet/978"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, square base, venturi, windband shroud with bead, domed motor cover",
+   "outputs": {
+    "still": "renders\\23-fanroof.png",
+    "web": "renders\\23-fanroof-240.webp",
+    "hero": "renders\\23-fanroof-hero.png",
+    "heroweb": "renders\\23-fanroof-hero-960.webp",
+    "turn": "renders\\23-fanroof-turn.webp"
+   },
+   "bytes": {
+    "still": 590714,
+    "web": 10424,
+    "hero": 706671,
+    "heroweb": 21852,
+    "turn": 332802
+   },
+   "rendered": "2026-12-08 04:34:04",
+   "times": {
+    "still_s": 41.9,
+    "hero_s": 49.3,
+    "turn_s": 40.1
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-louvre": {
+   "id": "23-louvre",
+   "name": "Louvre",
+   "class": "physical",
+   "product": [
+    "Greenheck ESD-435, 24 x 24"
+   ],
+   "sources": [
+    "https://www.greenheck.com/products/louvers/conventional-stationary/esd-435",
+    "https://content.greenheck.com/public/DAMProd/Original/10014/ESD_435_details.pdf",
+    "https://content.greenheck.com/public/DAMProd/Original/10002/esd435_submittal.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, 4 in channel frame with seven drainable blades sloping to the exterior face",
+   "outputs": {
+    "still": "renders\\23-louvre.png",
+    "web": "renders\\23-louvre-240.webp",
+    "hero": "renders\\23-louvre-hero.png",
+    "heroweb": "renders\\23-louvre-hero-960.webp",
+    "turn": "renders\\23-louvre-turn.webp"
+   },
+   "bytes": {
+    "still": 734849,
+    "web": 11926,
+    "hero": 768346,
+    "heroweb": 29666,
+    "turn": 387684
+   },
+   "rendered": "2026-12-08 04:37:52",
+   "times": {
+    "still_s": 45.1,
+    "hero_s": 47.9,
+    "turn_s": 40.0
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-damperoa": {
+   "id": "23-damperoa",
+   "name": "Outdoor air damper",
+   "class": "physical",
+   "product": [
+    "Nailor 1020, 24 x 24"
+   ],
+   "sources": [
+    "https://nailor.com/sites/default/files/documents/1000-1_A_5.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, channel frame, four opposed vee groove blades, drive shaft out of the right jamb",
+   "outputs": {
+    "still": "renders\\23-damperoa.png",
+    "web": "renders\\23-damperoa-240.webp",
+    "hero": "renders\\23-damperoa-hero.png",
+    "heroweb": "renders\\23-damperoa-hero-960.webp",
+    "turn": "renders\\23-damperoa-turn.webp"
+   },
+   "bytes": {
+    "still": 653834,
+    "web": 13846,
+    "hero": 723722,
+    "heroweb": 27298,
+    "turn": 416762
+   },
+   "rendered": "2026-12-08 04:41:37",
+   "times": {
+    "still_s": 39.1,
+    "hero_s": 43.6,
+    "turn_s": 38.5
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-damperfiresmoke": {
+   "id": "23-damperfiresmoke",
+   "name": "Combination fire/smoke damper",
+   "class": "physical",
+   "product": [
+    "Nailor 1221, 24 x 24, 16 in sleeve"
+   ],
+   "sources": [
+    "https://nailor.com/sites/default/files/documents/1220-1_B_2.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, 16 in sleeve, damper frame with open airfoil blades 8 in inside, side actuator and link",
+   "outputs": {
+    "still": "renders\\23-damperfiresmoke.png",
+    "web": "renders\\23-damperfiresmoke-240.webp",
+    "hero": "renders\\23-damperfiresmoke-hero.png",
+    "heroweb": "renders\\23-damperfiresmoke-hero-960.webp",
+    "turn": "renders\\23-damperfiresmoke-turn.webp"
+   },
+   "bytes": {
+    "still": 628127,
+    "web": 12146,
+    "hero": 685026,
+    "heroweb": 20096,
+    "turn": 364034
+   },
+   "rendered": "2026-12-08 04:45:18",
+   "times": {
+    "still_s": 41.8,
+    "hero_s": 49.4,
+    "turn_s": 37.9
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-dampersmoke": {
+   "id": "23-dampersmoke",
+   "name": "Smoke damper",
+   "class": "physical",
+   "product": [
+    "Nailor 1261, 24 x 24, 16 in Type A sleeve"
+   ],
+   "sources": [
+    "https://nailor.com/sites/default/files/documents/1260-1_B.pdf"
+   ],
+   "status": "done",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, 16 in sleeve, damper frame with open vee blades 8 in inside, jackshaft with crank out through the +X side",
+   "outputs": {
+    "still": "renders\\23-dampersmoke.png",
+    "web": "renders\\23-dampersmoke-240.webp",
+    "hero": "renders\\23-dampersmoke-hero.png",
+    "heroweb": "renders\\23-dampersmoke-hero-960.webp",
+    "turn": "renders\\23-dampersmoke-turn.webp"
+   },
+   "bytes": {
+    "still": 663690,
+    "web": 12380,
+    "hero": 716470,
+    "heroweb": 25328,
+    "turn": 377424
+   },
+   "rendered": "2026-12-08 04:52:29",
+   "times": {
+    "still_s": 40.8,
+    "hero_s": 47.1,
+    "turn_s": 38.9
+   },
+   "machine": "gabriel-pc"
+  },
+  "23-ductelbow": {
+   "id": "23-ductelbow",
+   "name": "Elbow",
+   "class": "physical",
+   "product": [
+    "Imperial GV0296, 6 in 90 deg adjustable elbow"
+   ],
+   "sources": [
+    "https://imperialgroup.s3.amazonaws.com/site/GV0296-6in-90deg-Elbow.PDF"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, four mitred pieces with beads, crimped end, proportions match the 90 deg view"
+  },
+  "23-ducttee": {
+   "id": "23-ducttee",
+   "name": "Tee / branch",
+   "class": "physical",
+   "product": [
+    "Imperial GV0893, 6 x 6 x 6 in tee"
+   ],
+   "sources": [
+    "https://imperialgroup.s3.amazonaws.com/site/GV0893-6in-x-6in-x-6in-Tee.PDF"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, run with crimped end, beads and 6 in branch dropping 3 in below the run"
+  },
+  "23-ducttransition": {
+   "id": "23-ducttransition",
+   "name": "Transition",
+   "class": "physical",
+   "product": [
+    "Imperial GV0811, 6 in to 4 in short reducer"
+   ],
+   "sources": [
+    "https://imperialgroup.s3.amazonaws.com/site/GV0811-6in-to-4in-Short-Reducer-30ga.PDF"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, 6 in collar, cone, beads and crimped 3 7/8 in small end"
+  },
+  "23-turningvane": {
+   "id": "23-turningvane",
+   "name": "Turning vanes",
+   "class": "physical",
+   "product": [
+    "Duro Dyne HTV2-2610 2 in hollow turning vane on DHVR2- 2 in vane rail"
+   ],
+   "sources": [
+    "https://www.durodynecanada.com/wp-content/uploads/D-MATE_Pdf/vaneandrail_submittal.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, five double wall vanes at 2 1/8 in spacing between flat rails with embossed pockets"
+  },
+  "23-hrv": {
+   "id": "23-hrv",
+   "name": "Heat recovery ventilator",
+   "class": "physical",
+   "product": [
+    "vanEE V150H75NT HRV, 150 CFM, top ports"
+   ],
+   "sources": [
+    "https://broan-nutone.com/getmedia/2cdeba47-b9c0-470b-9107-8902dba64d9b/Spec_Sheet_V150H75NT_V150H75NS.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, galvanized cabinet, four 5 in top collars at the drawn centres, control box on the front face"
+  },
+  "23-erv": {
+   "id": "23-erv",
+   "name": "Energy recovery ventilator",
+   "class": "physical",
+   "product": [
+    "vanEE V150E75NT ERV, top ports"
+   ],
+   "sources": [
+    "https://gasexperts.ca/wp-content/uploads/2021/03/vanEE-AI-Series-V150E-spec-sheet-English.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, same cabinet model as 23-hrv (shared platform)"
+  },
+  "23-fancab": {
+   "id": "23-fancab",
+   "name": "Cabinet fan",
+   "class": "physical",
+   "product": [
+    "Greenheck CSP-A410 inline cabinet fan"
+   ],
+   "sources": [
+    "https://content.greenheck.com/public/DAMProd/Original/10002/SPCSP_catalog.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 3 s): builds and renders, 18 x 14 3/8 x 14 1/2 in housing, 8 x 8 in side outlet collar, bottom inlet collar"
+  },
+  "23-expansiontankh": {
+   "id": "23-expansiontankh",
+   "name": "Expansion tank",
+   "class": "physical",
+   "product": [
+    "Amtrol Extrol EX-15, 2.0 gal in-line"
+   ],
+   "sources": [
+    "https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-37.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, 8 x 13 in tank with domes, groove, top connection and bottom air valve"
+  },
+  "23-pumphydronic": {
+   "id": "23-pumphydronic",
+   "name": "Hydronic pump",
+   "class": "physical",
+   "product": [
+    "Taco 007-F5 cartridge circulator"
+   ],
+   "sources": [
+    "https://www.tacocomfort.com/documents/FileLibrary/Model-007-Cartridge-Circulator_Submittal_101-029.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, flanges 6 3/8 in apart, volute, stator housing toward the camera, terminal box on the side. Casing colour is a rendering choice"
+  },
+  "23-heatex": {
+   "id": "23-heatex",
+   "name": "Heat exchanger",
+   "class": "physical",
+   "product": [
+    "SWEP B8T brazed plate heat exchanger, 20 plates"
+   ],
+   "sources": [
+    "https://sweppim.azurewebsites.net/pdf/GetProductSheet?languageCode=en&productnumber=100000296"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, 12.48 x 2.99 in plate pack 1.92 in deep, four front connections on 10.94 x 1.57 in centres"
+  },
+  "23-boiler": {
+   "id": "23-boiler",
+   "name": "Boiler",
+   "class": "physical",
+   "product": [
+    "IBC SL 10-85 G3 wall-hung condensing boiler, 85 MBH"
+   ],
+   "sources": [
+    "https://res.cloudinary.com/dzhpkjoqj/IBC/SL_10-85_G3_Submittal_Sheet_kx5p63.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders, white cabinet, two top collars right of centre, brass water stubs both sides, display lower right, trap below"
+  },
+  "23-fcu": {
+   "id": "23-fcu",
+   "name": "Fan coil unit",
+   "class": "physical",
+   "product": [
+    "Daikin ThinLine FCHH size 04 horizontal hideaway fan coil, 400 cfm"
+   ],
+   "sources": [
+    "https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19160-1.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, galvanized chassis with coil face in the discharge opening, control box on the left end, two scrolls and motor behind, two copper coil stubs on the right end, drain pan extension"
+  },
+  "23-vrfindoor": {
+   "id": "23-vrfindoor",
+   "name": "VRF indoor unit",
+   "class": "physical",
+   "product": [
+    "Mitsubishi CITY MULTI PLFY-EP12NEMU-ER1 4-way ceiling cassette, 12 MBH"
+   ],
+   "sources": [
+    "https://bellsimons.com/ASSETS/DOCUMENTS/ITEMS/EN/plfy-ep12nemu-er1-submittal-25010.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 5 s): builds and renders face-on, white 950 mm grille with 20 in intake grille and four dark outlet slots, galvanized body behind"
+  },
+  "23-coilhw": {
+   "id": "23-coilhw",
+   "name": "Heating coil",
+   "class": "physical",
+   "product": [
+    "Nailor V30HWC208 2-row hot water reheat coil, 12 x 12-1/2 in"
+   ],
+   "sources": [
+    "https://nailor.com/sites/default/files/documents/D30HWC-1_B_4.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, aluminium fin face between galvanized top and bottom plates, tube sheets with drive edges, copper tube ends both sides, two 7/8 in stubs on the left"
+  },
+  "23-coilchw": {
+   "id": "23-coilchw",
+   "name": "Cooling coil",
+   "class": "physical",
+   "product": [
+    "Heatcraft 5WS1404B 4-row chilled water coil, 31.5 x 27 in face (FloAire CWC1-4)"
+   ],
+   "sources": [
+    "https://floaire.com/documents/catalog/coils/chilled-water-module/docs/cwc1-4.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, aluminium fin face framed by 1.5 in galvanized members, two 2.5 in connections on the right end"
+  },
+  "26-xfmr": {
+   "id": "26-xfmr",
+   "name": "Dry-type xfmr",
+   "class": "physical",
+   "product": [
+    "Hammond Power Solutions (HPS) EDBSG3A0045PB sheet 2 rev 4",
+    "Hammond Power Solutions (HPS) SG3A0045PB",
+    "Hammond Power Solutions (HPS) HPS Sentinel selection guide, Enclosure Drawings DH Series p. 30",
+    "Eaton DG043001EN"
+   ],
+   "sources": [
+    "https://engprd01.hammondpowersolutions.com/info/en/pn/SG3A0045PB",
+    "https://assets.gordonelectricsupply.com/datasheets/ts/HammondPowerSolutions_00441_1-7_14_CAT.pdf",
+    "https://www.gescan.com/products/20-power-distribution/13-transformers/08-power-distribution-transformers/p-SEFNU0czQTAwNDVQQg%3D%3D-hps-sg3a0045pb-45kva-600v-208y120v-60hz-3-phase-aluminum-wound-hps-sentinel-g-energy-efficient-general-purpose-distribution-transformer",
+    "https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Sentinel-Energy-Efficient-Low-Voltage-Distribution-Selection-Guide.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/design-guides---consultant-audience/eaton-low-voltage-mcc-design-guide-dg043001en.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, DH2 body, top cap with drip lips, rear wall brackets, side runners and knockouts. Proportions beyond the DH2 table come from the generic DH drawing, no vent openings or nameplate"
+  },
+  "26-vfd": {
+   "id": "26-vfd",
+   "name": "VFD / drive",
+   "class": "physical",
+   "product": [
+    "ABB ACH580-01-07A5-2"
+   ],
+   "sources": [
+    "https://library.e.abb.com/public/38b241dcc2b9485dbfb9558aea9c6b2a/3AXD50000044839_en_1_G_ACH580-01%20drives%200.75%20to%20250%20kW%2C%201%20to%20350%20hp%20hardware%20manual%20for%20frames%20R1-R9.pdf",
+    "https://library.e.abb.com/public/78fcb6312ebb425ca254e1d68243aea6/ACH580_Catalog_RevG.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, R1 heatsink body with 27 side slots, front cover, cable box, keypad and display window as drawn. Colours not sourced, keypad drawn as a plain dark bezel"
+  },
+  "26-starter": {
+   "id": "26-starter",
+   "name": "Motor starter",
+   "class": "physical",
+   "product": [
+    "Rockwell Automation (Allen-Bradley) 509-AAC-901",
+    "Rockwell Automation (Allen-Bradley) 500-TD014C-EN-P (March 2017)"
+   ],
+   "sources": [
+    "https://configurator.rockwellautomation.com/api/Product/509-AAC-901/cutsheet",
+    "https://www.rockwellautomation.com/en-us/products/details.509-AAC-1-901.html",
+    "https://gesrepair.com/wp-content/uploads/2026/01/document/Allen%20Bradley_509-BOD.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, lift-off cover and base, three cover knockouts, top, bottom and side knockouts, nameplate. Depth taken from the scaled drawing (5.39 in) because the table depth 2.81 does not fit it; colour not sourced"
+  },
+  "26-combstarter": {
+   "id": "26-combstarter",
+   "name": "Combo starter",
+   "class": "physical",
+   "product": [
+    "Rockwell Automation (Allen-Bradley) 512-BFH-24R",
+    "Rockwell Automation (Allen-Bradley) 500-TD014C-EN-P (March 2017)"
+   ],
+   "sources": [
+    "https://www.rockwellautomation.com/en-us/products/details.512-BFH-24R.html",
+    "https://gesrepair.com/wp-content/uploads/2026/01/document/Allen%20Bradley_509-BOD.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, enclosure, door, flange strip with handle lever reaching the tabulated 5.56 in, mounting tabs. Layout proportions come from a generic drawing that is not to scale for this size, Gabriel may prefer to hold this one"
+  },
+  "26-buckboost": {
+   "id": "26-buckboost",
+   "name": "Buck-boost",
+   "class": "physical",
+   "product": [
+    "Hammond Power Solutions (HPS) Q003DTCF"
+   ],
+   "sources": [
+    "https://engprd01.hammondpowersolutions.com/info/en/pn/Q003DTCF",
+    "https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Standard-Product-Catalog-Buck-Boost-Transformers-(Section-2-of-HTP-16).pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, NQ5 case with rear top tabs and slots, hinged lower panel seam, side knockout. Drawing is NTS so the seam height is a drawn proportion"
+  },
+  "26-pbstation": {
+   "id": "26-pbstation",
+   "name": "Pushbutton stn",
+   "class": "physical",
+   "product": [
+    "Rockwell Automation (Allen-Bradley) 800T-2TA",
+    "Rockwell Automation (Allen-Bradley) 800-TD009L-EN-P (September 2025)"
+   ],
+   "sources": [
+    "https://www.rockwellautomation.com/en-us/products/details.800T-2TA.html",
+    "https://omansevenstar.com/wp-content/uploads/2026/10/allen-bradley-800t-800h-push-button-technical-data-800-td009.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, die cast enclosure with cover and raised panel, flush green START and extended red STOP in bezel rings, legend plates, four cover screws, bottom 3/4 in hub. Colour, cap diameter and legend plates not sourced"
+  },
+  "26-mmstarter": {
+   "id": "26-mmstarter",
+   "name": "Manual starter",
+   "class": "physical",
+   "product": [
+    "Schneider Electric (Square D) 2510FG2"
+   ],
+   "sources": [
+    "https://d35yacua9reot7.cloudfront.net/userfiles/ad/documents/idw_document_1453ef5fa9994928a06f4f3ac6672aee4efba2373c67529b605258b00e7ab591.pdf",
+    "https://www.se.com/us/en/product/2510FG1/manual-starter-fractional-horsepower-16a-1-pole-1-hp-at-277-vac-toggle-operated-no-indicator-nema-1-enclosure"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, plastic NEMA 1 enclosure, raised cover plate, toggle in its slot from the measured side outline, two cover screws, top and bottom knockouts. Colours not sourced"
+  },
+  "26-contactor": {
+   "id": "26-contactor",
+   "name": "Contactor",
+   "class": "physical",
+   "product": [
+    "Schneider Electric (Square D) LC1D18G7"
+   ],
+   "sources": [
+    "https://d35yacua9reot7.cloudfront.net/userfiles/ad/documents/schneider_electric_lc1d18g7_full_engineering_drawing.pdf",
+    "https://media.distributordatasolutions.com/schneider_synd_rework/2024q1/documents/25476e073c129cc4a22e101454ea82507efc1c15.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, stepped open IEC contactor body from the scaled side view, power and aux terminal screws, label window, rear base with diagonal ears. Colours not sourced, arched base ends not modelled"
+  },
+  "26-lcontactor": {
+   "id": "26-lcontactor",
+   "name": "Lighting contactor",
+   "class": "physical",
+   "product": [
+    "Schneider Electric (Square D) 8903SMG2V02",
+    "Schneider Electric (Square D) 8903CT9701 (10/2016)"
+   ],
+   "sources": [
+    "https://d35yacua9reot7.cloudfront.net/userfiles/ad/documents/idw_document_c925581c5afd1e0752af22b706fd73a3068ae86185219fd55f2cb0dd5b4067fa.pdf",
+    "https://www.se.com/us/en/product/8903SMG2V02",
+    "https://d1ooohe1jqfe9s.cloudfront.net/userfiles/images/products/documents/square_d_8903lo0012v02_catalog.pdf",
+    "https://www.se.com/us/en/download/document/8903CT9701"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (8 spp): builds and renders, base box, cover flange, cover with rounded top and sloped bottom from the scaled generic Figure 4, raised cover rib, nameplate. Generic figure scaled per axis, colour and knockouts not sourced"
+  },
+  "32-signpost": {
+   "id": "32-signpost",
+   "name": "Sign post",
+   "class": "physical",
+   "product": [
+    "Franklin Industries U Channel Sign Post 2.00 lb/ft galvanized"
+   ],
+   "sources": [
+    "http://franklinindustriesco.com/wp-content/uploads/2018/12/Brochure_UPost_FI_2018.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, U section from the read A B C D, 35 holes on the back centre line. Thickness derived from the read area, 36 in top segment only, length and corner radii not sourced"
+  },
+  "32-bikerack": {
+   "id": "32-bikerack",
+   "name": "Bike rack",
+   "class": "physical",
+   "product": [
+    "Reliance Foundry R-8238-FL"
+   ],
+   "sources": [
+    "https://www.reliance-foundry.com/bike-parking/all-bike-parking/r-8238-u-rack",
+    "https://www.reliance-foundry.com/wp-content/uploads/r-8238-bike-parking-product-drawing.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, 2-3/8 OD inverted U with half circle top, two \u00d86 flanges, 3 washers and button heads each. Flange thickness and bolt head size not sourced"
+  },
+  "32-trashrecept": {
+   "id": "32-trashrecept",
+   "name": "Waste receptacle",
+   "class": "physical",
+   "product": [
+    "Reliance Foundry R-5002"
+   ],
+   "sources": [
+    "https://www.reliance-foundry.com/wp-content/uploads/r-5002-litter-receptacle-product-drawing.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, lid, solid bands, perforated band (42 x 90 holes), bucket, two posts and half ellipse arm, base plates and anchors. Lid top opening not modelled, drawing not to scale"
+  },
+  "33-hydrant": {
+   "id": "33-hydrant",
+   "name": "Fire hydrant",
+   "class": "physical",
+   "product": [
+    "Clow Canada M67B Brigadier 2H1P (McM-067076)"
+   ],
+   "sources": [
+    "https://clowcanada.com/products/catalog/hydrants-2/",
+    "https://clowcanada.com/upl/downloads/library/m67-brigadier-specification.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, lathed body and bonnet, two hose nozzles, Storz pumper, flange pair with 8 bolts, intermediate stub to grade. Colour, pumper projection and bolt circle not sourced"
+  },
+  "33-handholesite": {
+   "id": "33-handholesite",
+   "name": "Handhole",
+   "class": "physical",
+   "product": [
+    "Hubbell Quazite PG1324BA12 box",
+    "Hubbell Quazite PG1324HA00 cover"
+   ],
+   "sources": [
+    "https://hubbellcdn.com/specsheet/QUAZ-PG1324BA12-SPEC-EN.pdf",
+    "https://images.salsify.com/image/upload/s--9_GWCSg0--/8e8bf2f75b06564b1e4d035cea185eac16fe66e2.pdf",
+    "https://hubbellcdn.com/salesdrawings/PG1324BA18.pdf",
+    "https://hubbellcdn.com/salesdrawings/PG1324HA00.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp): builds and renders, body, collar, rim, flush cover with counterbored bolts and two pull slots. Plan from the 18 in deep box drawing with the read 12 in depth, logo panel not modelled"
+  },
+  "33-valvebox": {
+   "id": "33-valvebox",
+   "name": "Valve box",
+   "class": "physical",
+   "product": [
+    "Star Pipe Canada VB-5007 screw type valve box (VBDHDTD 28 in top, VBDHDB 30 in bottom, VBBASE#6, VBDF514LID)"
+   ],
+   "sources": [
+    "https://www.starpipeproducts.com/wp-content/uploads/vb_can.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, No. 6 base, 30 in bottom, ribbed 28 in top screwed 12 in over it, bell and flush lid. Lettering and thread lugs not modelled"
+  },
+  "32-bench": {
+   "id": "32-bench",
+   "name": "Bench",
+   "class": "physical",
+   "product": [
+    "Reliance Foundry R-5526 St. Louis Bench, 6 ft"
+   ],
+   "sources": [
+    "https://www.reliance-foundry.com/wp-content/uploads/r-5526-bench-product-drawing.pdf",
+    "https://www.reliance-foundry.com/shop/park-benches/r-552x-st-louis"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, two cast end frames with arm bands, 5 seat and 3 back slats, centre brackets. Drawing marked not to scale, measured where both views agree on scale"
+  },
+  "32-gatepedestrian": {
+   "id": "32-gatepedestrian",
+   "name": "Pedestrian gate",
+   "class": "physical",
+   "product": [
+    "Omega Fence Systems single swing gate 4 ft x 5 ft 1 in (drawing 2-07, Phoenix Fence)"
+   ],
+   "sources": [
+    "https://phoenixfence.ca/wp-content/uploads/2018/03/Omega-Welded-Wire-Single-Swing-Gate.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, two 3 x 3 posts, 2 x 2 frame, folded welded wire panel, 2 hinges and latch. Drawing view is not uniformly scaled, mesh pitch measured per axis and flagged"
+  },
+  "33-cleanoutsite": {
+   "id": "33-cleanoutsite",
+   "name": "Site cleanout",
+   "class": "physical",
+   "product": [
+    "Star Pipe Canada VB-5030 8 in D14A cleanout (CLEANOUTD14A)"
+   ],
+   "sources": [
+    "https://www.starpipeproducts.com/wp-content/uploads/vb_can.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, flanged frame, barrel, recessed cover with bolt head, lock bar and lugs under the cover. Lettering not modelled"
+  },
+  "40-flange": {
+   "id": "40-flange",
+   "name": "Flange",
+   "class": "physical",
+   "product": [
+    "Trans Am Piping Products Ltd. (Edmonton, AB) NOT PUBLISHED (ordered by size, class, facing, bore and material)",
+    "Coastal Flange, Inc. NOT PUBLISHED (ANSI B16.5 Class 150 welding neck, standard bore)"
+   ],
+   "sources": [
+    "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf",
+    "https://catalog.coastalflange.com/Asset/150-WN.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, raised face toward +X, tapered hub, 4 bolt holes, bore through. Weld bevel and serrations not modelled"
+  },
+  "40-blind": {
+   "id": "40-blind",
+   "name": "Blind / spade",
+   "class": "physical",
+   "product": [
+    "Trans Am Piping Products Ltd. (Edmonton, AB) NOT PUBLISHED (ordered by size, class, facing, bore and material)"
+   ],
+   "sources": [
+    "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, raised face toward +X, 4 bolt holes. Serrations not modelled"
+  },
+  "40-valveballp4": {
+   "id": "40-valveballp4",
+   "name": "Ball valve",
+   "class": "physical",
+   "product": [
+    "NIBCO Inc. F-510-CS-R-66-FS (2 in)",
+    "Trans Am Piping Products Ltd. (Edmonton, AB) NOT PUBLISHED (ordered by size, class, facing, bore and material)"
+   ],
+   "sources": [
+    "https://media.nibco.com/asset/77f6bbf7-4056-4f46-aaa7-81406dadb531/F-510-CS-R-66-FS-Spec-Sheet.pdf",
+    "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, flanged body with raised faces and bolt holes, neck, mounting pad with 4 bolts, stem, nuts, round lever at G 9.13. Stop plate and lettering not modelled"
+  },
+  "40-valvegatep4": {
+   "id": "40-valvegatep4",
+   "name": "Gate valve",
+   "class": "physical",
+   "product": [
+    "NIBCO Inc. F-617-O (2 in)",
+    "NIBCO Inc. LD-2000 / WD-2000 (2 in table, flange drilling only)",
+    "Trans Am Piping Products Ltd. (Edmonton, AB) NOT PUBLISHED (B16.5 Class 150 table, bolt hole size only)"
+   ],
+   "sources": [
+    "https://catalog.nibco.com/Asset/FT617OBI.pdf",
+    "https://catalog.nibco.com/Asset/LDWD2000BF.pdf",
+    "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, flanged barrel with bolt holes, neck, bonnet flange with 4 bolts, bonnet, gland, yoke arms and head, brass stem, 8 in handwheel with 4 spokes. Generic drawing, proportions approximate"
+  },
+  "40-valvebutterfly": {
+   "id": "40-valvebutterfly",
+   "name": "Butterfly valve",
+   "class": "physical",
+   "product": [
+    "NIBCO Inc. LD-2000 (2 in)"
+   ],
+   "sources": [
+    "https://catalog.nibco.com/Asset/LDWD2000BF.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, ring body with 4 drilled lugs, EPDM liner, bronze disc closed, neck, 3.25 top plate, stem. Bare shaft, no lever"
+  },
+  "40-valvecheckp4": {
+   "id": "40-valvecheckp4",
+   "name": "Check valve",
+   "class": "physical",
+   "product": [
+    "NIBCO Inc. F-918-B (2 in)"
+   ],
+   "sources": [
+    "https://catalog.nibco.com/Asset/FT918BBI.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, swing check body with bottom bulge, round bolted bonnet with 6 bolts and nuts under the flange, 4-hole flanges"
+  },
+  "40-valveglobe": {
+   "id": "40-valveglobe",
+   "name": "Globe valve",
+   "class": "physical",
+   "product": [
+    "NIBCO Inc. F-718-B (2 in)"
+   ],
+   "sources": [
+    "https://catalog.nibco.com/Asset/F718BBI.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): builds and renders, globe body with bottom bulge, round bolted bonnet with 6 bolts, stuffing box, gland follower, U yoke, brass stem, 4-spoke handwheel raised to the open B height"
+  },
+  "40-reducer": {
+   "id": "40-reducer",
+   "name": "Reducer",
+   "class": "physical",
+   "product": [
+    "Trans Am Piping Products NPS 3 x 2 STD concentric reducer (ASME B16.9)"
+   ],
+   "sources": [
+    "https://www.transampiping.com/assets/pdfcatalogue/P46-47-Reducers-%20B16.9.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, hollow bell reducer 3.50 to 2.38 OD over 3.50, wall visible at the small end"
+  },
+  "40-valverelief": {
+   "id": "40-valverelief",
+   "name": "Relief / safety valve",
+   "class": "physical",
+   "product": [
+    "Emerson Kunkle 6010, 60**ED# (3/4 x 1 in)"
+   ],
+   "sources": [
+    "https://www.emerson.com/is/content/emerson/en/final-control/pressure-management/documents/data-sheets-kunkle-series-6000-safety-valves-kunkle-valve-en.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, bronze body, wide hex nozzle, side outlet with bore facing the camera, spring housing, cap, lift lever"
+  },
+  "40-valvecontrol": {
+   "id": "40-valvecontrol",
+   "name": "Control valve body",
+   "class": "physical",
+   "product": [
+    "Belimo G220S-K (3/4 in, body only)"
+   ],
+   "sources": [
+    "https://www.cecutah.com/customer/docs/skudocs/belg220s-k-tech.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, bronze waisted globe body, hex NPT ends with openings, top collar and stem stub, front plate. Actuator not shown"
+  },
+  "40-orifice": {
+   "id": "40-orifice",
+   "name": "Orifice plate",
+   "class": "physical",
+   "product": [
+    "Aircom Instrumentation OFC-316-2-C-150-A (2 in Class 150 paddle, bore per order)"
+   ],
+   "sources": [
+    "https://files.aircominstrumentation.com/assets/Orifice-Plate-Flow-Paddle-OFC-2.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, 4.125 plate with 1.00 example bore and 45 deg outlet bevel, 1 x 4 handle, satin stainless"
+  },
+  "40-actuatorsolenoid": {
+   "id": "40-actuatorsolenoid",
+   "name": "Solenoid actuator",
+   "class": "physical",
+   "product": [
+    "Emerson ASCO 8210G002 (1/2 in, Const. Ref. 6)"
+   ],
+   "sources": [
+    "https://lit.stromquist.com/docs/ASCO/8210catalog.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, brass body with round NPT hubs and openings, bonnet with 4 screws, core tube nut, black coil housing with top nut, side conduit hub and leads"
+  },
+  "40-pumpp": {
+   "id": "40-pumpp",
+   "name": "Pump",
+   "class": "physical",
+   "product": [
+    "Bell & Gossett e-1510 2.5BB (182T motor, base mounted)"
+   ],
+   "sources": [
+    "https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.20a.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, baseplate with bolt holes, volute with tangential top discharge flange, suction flange, bearing frame and foot, coupling guard, motor on riser with terminal box"
+  },
+  "40-actuatordia": {
+   "id": "40-actuatordia",
+   "name": "Diaphragm actuator",
+   "class": "physical",
+   "product": [
+    "Fisher 667 size 30 (no handwheel)"
+   ],
+   "sources": [
+    "https://acdamerica.net/downloads/fisher-657-667-bulletin.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, domed diaphragm casings with 16 bolt flange, hub, round neck, open yoke with legs and base. Stem connector sits at table K inside the yoke cross bar (see dim_sources conflict)"
+  },
+  "40-positioner": {
+   "id": "40-positioner",
+   "name": "Valve positioner",
+   "class": "physical",
+   "product": [
+    "Fisher FIELDVUE DVC6200 (no 67CFR regulator)"
+   ],
+   "sources": [
+    "https://www.emerson.com/documents/automation/product-bulletin-fieldvue-dvc6200-series-digital-valve-controller-dimensions-en-en-11301204.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, housing with back block, cover with raised panel, nameplate and three round buttons, side terminal box cap on its mount"
+  },
+  "40-instrfield": {
+   "id": "40-instrfield",
+   "name": "Discrete field instrument",
+   "class": "physical",
+   "product": [
+    "Rosemount 3051TG in-line pressure transmitter (no display)"
+   ],
+   "sources": [
+    "https://www.emerson.com/documents/automation/type-1-drawing-rosemount-3051t-pressure-products-2d-pdf-en-73874.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, hex process adapter, SST sensor module with ring, housing with front and back covers, conduit bosses with openings, nameplate"
+  },
+  "40-heatexp": {
+   "id": "40-heatexp",
+   "name": "Heat exchanger",
+   "class": "physical",
+   "product": [
+    "Bell & Gossett SU84-2 U-tube shell and tube"
+   ],
+   "sources": [
+    "https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/c-121.2b.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, 8 in shell with dished end, head flange, tube sheet and shell flange, cast iron head with two 3 NPT bosses, top steam inlet, bottom drain, side tapping. No legs, no flange bolts"
+  },
+  "40-vessel": {
+   "id": "40-vessel",
+   "name": "Vessel",
+   "class": "physical",
+   "product": [
+    "Manchester Tank 302414 vertical air receiver 80 gal"
+   ],
+   "sources": [
+    "https://mantank.com/upl/downloads/library/302414.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, 2:1 elliptical heads, shell, base ring with 4 feet and gussets, radial and top bosses with bores, ASME plate bracket"
+  },
+  "40-rotameter": {
+   "id": "40-rotameter",
+   "name": "Rotameter",
+   "class": "physical",
+   "product": [
+    "Brooks GT1600 (1020, 127 mm low flow, NPT)"
+   ],
+   "sources": [
+    "https://www.brooksinstrument.com/hubfs/Data-Sheet-GT1600-EN.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, SS end fittings with side ports, end rings with O-ring bands, frame side walls and back, glass tube with float, scale plate, clear shield. Glass noisy at 6 spp as expected"
+  },
+  "40-actuatormotor": {
+   "id": "40-actuatormotor",
+   "name": "Motor actuator",
+   "class": "physical",
+   "product": [
+    "Bray Series 70 S70-008 quarter turn electric actuator"
+   ],
+   "sources": [
+    "https://www.bray.com/docs/default-source/specifications/weights-dimensions/electric-actuators-series-70-wd-en-us.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, gearbox body, round cover, indicator dome, conduit pad with two entries, override handwheel on stem. Simplified (no cover lugs)"
+  },
+  "40-actuatorpiston": {
+   "id": "40-actuatorpiston",
+   "name": "Piston actuator",
+   "class": "physical",
+   "product": [
+    "Bray Series 92-83 rack and pinion pneumatic actuator"
+   ],
+   "sources": [
+    "https://www.bray.com/docs/default-source/drawings-models/drawings/series-92-93.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, extruded anodized body, two end caps, output boss and NAMUR shaft, position indicator wing, air port"
+  },
+  "40-compressorp": {
+   "id": "40-compressorp",
+   "name": "Compressor",
+   "class": "physical",
+   "product": [
+    "Ingersoll Rand 2475N5/N7.5 on 80 gal vertical receiver"
+   ],
+   "sources": [
+    "https://www.portlandcompressor.com/docs/compressors/2475N5-and-2475N7.5-Value-Package-Dimensional-Drawing.pdf"
+   ],
+   "status": "todo",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, vertical receiver with skirt and feet, pump platform, crankcase with two tilted cylinder blocks, motor, beltguard, inlet filter, outlet valve, ASME plate. Pump detail simplified to blocks",
+   "hold": "motor length and cylinder depth were estimated, not read from a source. Held by the coordinator under the skip-rather-than-invent rule until a dimensioned motor and pump drawing is found."
+  }
+ }
+}

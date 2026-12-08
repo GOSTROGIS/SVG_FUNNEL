@@ -1,0 +1,11 @@
+Render sync job for Gabriel Ostrowidzki's photoreal symbol pipeline. Gabriel's Windows PC renders symbols in C:\Users\GabrielOstrowidzki\OneDrive - ACCESS\Desktop\WORK\svg-render-kit (batch runner in watch mode). You reach it with the mcp__remote-devices__ device tools (load them with ToolSearch: device_stage_files, device_commit_files, device_list_dir). The cloud workspace is /tmp/symbols-pilot, the public repo clone is /home/claude/svg_funnel.
+
+Steps:
+1. Stage the PC's src\manifest.json (it lands at /mnt/user-data/uploads/WORK/svg-render-kit/src/manifest.json; wait a few seconds before reading). List items with status "done" on the PC that are not "done" in /tmp/symbols-pilot/src/manifest.json. Report any "failed" items with their error text.
+2. Stage each such item's 5 files from the PC renders folder: <key>.png, <key>-240.webp, <key>-hero.png, <key>-hero-960.webp, <key>-turn.webp (at most 50 paths per device_stage_files call). Do not paste the tool results back in your report.
+3. `cd /tmp/symbols-pilot && flock .edit.lock python3 /tmp/pckit/sync.py pull`
+4. Push to SVG_FUNNEL in batches of about 10 keys by division: `/tmp/pckit/funnel_push.sh "Add <short description> renders" <keys>`. NEVER include 26-safety or 26-wallpack (held for Gabriel's decision). Check each run prints ok and a commit line. The subject has no semicolons and never the word "prose".
+5. `cd /tmp/symbols-pilot && flock .edit.lock python3 /tmp/pckit/sync.py push`, then device_commit_files ONLY these three from /mnt/user-data/outputs/kit/src to the PC's src folder: manifest-add.json, specs.json, build.py. Never commit manifest.json (the PC runner owns it).
+6. device_list_dir the PC renders folder: if the newest file is older than 45 minutes while the PC manifest still has "ready" items, say so in the report (do not try to fix it yourself).
+7. Delete the staged copies under /mnt/user-data/uploads/WORK/svg-render-kit/renders to save disk.
+Final report (under 120 words): keys pushed with SVG_FUNNEL commit hashes, keys queued to the PC, failed items, whether the PC runner looks alive.

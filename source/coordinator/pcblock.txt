@@ -1,0 +1,13 @@
+# PC kit: use the GPU when Blender finds one (OptiX, CUDA, HIP or oneAPI), otherwise every CPU thread
+if os.environ.get("SVG_KIT_GPU", "1") == "1":
+    try:
+        _cp = bpy.context.preferences.addons["cycles"].preferences
+        for _t in ("OPTIX", "CUDA", "HIP", "ONEAPI"):
+            try:
+                _cp.compute_device_type = _t; _cp.get_devices()
+                _gpus = [d for d in _cp.devices if d.type == _t]
+                if _gpus:
+                    for d in _cp.devices: d.use = d.type == _t
+                    c.device = "GPU"; print("KIT device", _t, [d.name for d in _gpus]); break
+            except Exception: pass
+    except Exception as _e: print("KIT gpu probe failed", _e)
