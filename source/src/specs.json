@@ -56214,7 +56214,7 @@
  "26-termcab": {
   "builder": "d26f_proc",
   "mount": "box",
-  "name": "Type 1 hinged door steel cabinet with knockouts, 12 x 12 x 6 in, ANSI 61 grey, door closed",
+  "name": "Type 1 hinged door steel cabinet, 12 x 12 x 6 in, ANSI 61 grey, door closed, knockouts not modelled",
   "products": [
    {
     "mfr": "Hammond Manufacturing",
@@ -56246,528 +56246,6 @@
       "mat": "ansi61_enamel",
       "bevel": 0.05
      }
-    ],
-    "cyls": [
-     {
-      "name": "ko_L0_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       -6.005,
-       -3.0,
-       -3.5
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_L0_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       -6.015,
-       -3.0,
-       -3.5
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_L1_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       -6.005,
-       -3.0,
-       -1.88
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_L1_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       -6.015,
-       -3.0,
-       -1.88
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_L2_1.75",
-      "d": 1.75,
-      "len": 0.03,
-      "loc": [
-       -6.005,
-       -3.0,
-       0.0
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_L2_1.38",
-      "d": 1.38,
-      "len": 0.05,
-      "loc": [
-       -6.015,
-       -3.0,
-       0.0
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_L3_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       -6.005,
-       -3.0,
-       1.88
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_L3_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       -6.015,
-       -3.0,
-       1.88
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_L4_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       -6.005,
-       -3.0,
-       3.5
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_L4_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       -6.015,
-       -3.0,
-       3.5
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_R0_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       6.005,
-       -3.0,
-       -3.5
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_R0_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       6.015,
-       -3.0,
-       -3.5
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_R1_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       6.005,
-       -3.0,
-       -1.88
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_R1_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       6.015,
-       -3.0,
-       -1.88
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_R2_1.75",
-      "d": 1.75,
-      "len": 0.03,
-      "loc": [
-       6.005,
-       -3.0,
-       0.0
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_R2_1.38",
-      "d": 1.38,
-      "len": 0.05,
-      "loc": [
-       6.015,
-       -3.0,
-       0.0
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_R3_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       6.005,
-       -3.0,
-       1.88
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_R3_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       6.015,
-       -3.0,
-       1.88
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_R4_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       6.005,
-       -3.0,
-       3.5
-      ],
-      "axis": "x",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_R4_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       6.015,
-       -3.0,
-       3.5
-      ],
-      "axis": "x",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_T0_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       -3.5,
-       -3.0,
-       6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_T0_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       -3.5,
-       -3.0,
-       6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_T1_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       -1.88,
-       -3.0,
-       6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_T1_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       -1.88,
-       -3.0,
-       6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_T2_1.75",
-      "d": 1.75,
-      "len": 0.03,
-      "loc": [
-       0.0,
-       -3.0,
-       6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_T2_1.38",
-      "d": 1.38,
-      "len": 0.05,
-      "loc": [
-       0.0,
-       -3.0,
-       6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_T3_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       1.88,
-       -3.0,
-       6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_T3_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       1.88,
-       -3.0,
-       6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_T4_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       3.5,
-       -3.0,
-       6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_T4_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       3.5,
-       -3.0,
-       6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_B0_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       -3.5,
-       -3.0,
-       -6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_B0_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       -3.5,
-       -3.0,
-       -6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_B1_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       -1.88,
-       -3.0,
-       -6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_B1_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       -1.88,
-       -3.0,
-       -6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_B2_1.75",
-      "d": 1.75,
-      "len": 0.03,
-      "loc": [
-       0.0,
-       -3.0,
-       -6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_B2_1.38",
-      "d": 1.38,
-      "len": 0.05,
-      "loc": [
-       0.0,
-       -3.0,
-       -6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_B3_1.13",
-      "d": 1.13,
-      "len": 0.03,
-      "loc": [
-       1.88,
-       -3.0,
-       -6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_B3_0.88",
-      "d": 0.88,
-      "len": 0.05,
-      "loc": [
-       1.88,
-       -3.0,
-       -6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     },
-     {
-      "name": "ko_B4_1.38",
-      "d": 1.38,
-      "len": 0.03,
-      "loc": [
-       3.5,
-       -3.0,
-       -6.005
-      ],
-      "axis": "z",
-      "mat": "ko_ring",
-      "verts": 40
-     },
-     {
-      "name": "ko_B4_1.13",
-      "d": 1.13,
-      "len": 0.05,
-      "loc": [
-       3.5,
-       -3.0,
-       -6.015
-      ],
-      "axis": "z",
-      "mat": "ansi61_enamel",
-      "verts": 40
-     }
     ]
    }
   },
@@ -56783,15 +56261,6 @@
     "noise": 0.03,
     "noise_scale": 30
    },
-   "ko_ring": {
-    "rgb": [
-     0.26,
-     0.28,
-     0.27
-    ],
-    "rough": 0.42,
-    "finish": "enamel"
-   },
    "contact_shadow": {
     "rgb": [
      0.012,
@@ -56802,16 +56271,15 @@
    }
   },
   "dim_sources": {
-   "read": "table for CHKO12126: A 12 height, B 12 width, C 6 depth, rear mounting holes D 9.00 x E 11.00 centres, F 0.50, G 0.28 dia (on the back, not modelled), knockout pattern C-D-E-F-G on the sides and on the top and bottom. Pattern detail: E on the centre line, D and F 1.88 either side, C and G a further 1.62 out (3.50 from centre), conduit sizes C 3/4 and 1, D 1/2 and 3/4, E 1 and 1-1/4, F 1/2 and 3/4, G 3/4 and 1",
-   "knockouts": "ring diameters 0.88 (1/2), 1.13 (3/4), 1.38 (1), 1.75 (1-1/4) borrowed from the Square D knockout table used for 26-safety (same trade sizes, Hammond prints none). Knockouts placed at mid depth: the side and bottom views draw them centred in C, not dimensioned",
+   "read": "table for CHKO12126: A 12 height, B 12 width, C 6 depth, rear mounting holes D 9.00 x E 11.00 centres, F 0.50, G 0.28 dia (on the back, not modelled) (knockout pattern C-D-E-F-G on the sides and on the top and bottom. Pattern detail: E on the centre line, D and F 1.88 either side, C and G a further 1.62 out (3.50 from centre), conduit sizes C 3/4 and 1, D 1/2 and 3/4, E 1 and 1-1/4, F 1/2 and 3/4, G 3/4 and 1, not modelled)",
    "colour": "read: ANSI 61 gray powder coating (Hammond); same value as 26-buckboost and 26-xfmr (Munsell 8.3G 6.10/0.54 per Eaton DG043001EN, approximate RGB)",
-   "NOT SOURCED": "door seam, door hinge (butt hinge in the drawing, integral hinge since 2020) and slotted quarter turn latch not modelled (not dimensioned), grounding emboss, rear holes, edge radii, knockout ring relief depth. Alternatives: Hammond N1J and 1420 hinged wallmount enclosures, CSKO screw cover box"
+   "NOT SOURCED": "door seam, door hinge (butt hinge in the drawing, integral hinge since 2020) and slotted quarter turn latch not modelled (not dimensioned), grounding emboss, rear holes, edge radii. Alternatives: Hammond N1J and 1420 hinged wallmount enclosures, CSKO screw cover box. Knockouts left off: Hammond prints positions and conduit trade sizes but no knockout diameters (an earlier version borrowed Square D diameters, removed)"
   }
  },
  "26-occc": {
   "builder": "d26f_proc",
   "mount": "plate",
-  "name": "Multi-technology (PIR and ultrasonic) ceiling occupancy sensor, 2000 sq ft, line voltage, off-white, shown face-on with the ceiling plane at y 0",
+  "name": "Multi-technology (PIR and ultrasonic) ceiling occupancy sensor, 2000 sq ft, line voltage, off-white, PIR lens left off, shown face-on with the ceiling plane at y 0",
   "products": [
    {
     "mfr": "Leviton",
@@ -56903,42 +56371,6 @@
        ]
       ],
       "mat": "housing_white"
-     },
-     {
-      "name": "lens",
-      "axis": "y",
-      "c": [
-       0,
-       0
-      ],
-      "steps": 128,
-      "profile": [
-       [
-        0.0,
-        -1.339
-       ],
-       [
-        0.6139,
-        -1.339
-       ],
-       [
-        0.5887,
-        -1.4343
-       ],
-       [
-        0.4624,
-        -1.5196
-       ],
-       [
-        0.336,
-        -1.5647
-       ],
-       [
-        0.0,
-        -1.5647
-       ]
-      ],
-      "mat": "lens_white"
      }
     ]
    }
@@ -56954,23 +56386,12 @@
     "metal": 0.0,
     "finish": "plastic",
     "src": "Off-white (W) named by Leviton, value NOT SOURCED, JZ Electric house palette (jzelectric.ca --opal) under the named-finish rule"
-   },
-   "lens_white": {
-    "rgb": [
-     0.7682,
-     0.7529,
-     0.7084
-    ],
-    "rough": 0.3,
-    "metal": 0.0,
-    "finish": "plastic",
-    "src": "PIR lens colour not named by Leviton, JZ Electric house palette (jzelectric.ca --opal)"
    }
   },
   "dim_sources": {
-   "read": "data sheet page 2: diameter 4.20 in, depth 1.57 in (lens tip to mounting face)",
-   "measured": "vector side view rasterised at 600 dpi, drawing not 1:1: per-axis scale (flagged) 199.4 px/in along the depth (1.57 = 313 px) and 197.9 px/in across (4.20 = 831 px), the two agree within 0.8 percent: housing silhouette traced at 13 points (flat back rim 0.19 in deep, dome front face 1.34 in out at the centre ring), PIR lens 1.22 in diameter standing 0.23 in proud with its tip 1.57 in out (+/-0.01 in)",
-   "NOT SOURCED": "housing and lens revolved from the side silhouette (the lens is faceted on the drawing and is drawn smooth, the housing is assumed round as the front view shows), ultrasonic transducer ovals, lens band, seam lines, LED and threaded mounting nipple left off, colour values as listed in materials",
+   "read": "data sheet page 2: diameter 4.20 in, depth 1.57 in (lens tip to mounting face, the lens itself is left off so the model stops at the housing face 1.34 in out)",
+   "measured": "vector side view rasterised at 600 dpi, drawing not 1:1: per-axis scale (flagged) 199.4 px/in along the depth (1.57 = 313 px) and 197.9 px/in across (4.20 = 831 px), the two agree within 0.8 percent: housing silhouette traced at 13 points (flat back rim 0.19 in deep, dome front face 1.34 in out at the centre ring, flat 1.23 in seat where the lens sits)",
+   "NOT SOURCED": "PIR lens left off: the drawing shows it faceted but dimensions no facet (count, pitch or depth), and a smooth dome would change its shape, so it is not modelled (fix 2026-12-08, earlier entry drew it smooth). Housing revolved from the side silhouette (assumed round as the front view shows), ultrasonic transducer ovals, lens band, seam lines, LED and threaded mounting nipple left off, colour values as listed in materials",
    "orientation": "sensor face toward the camera (-Y), ceiling plane at y 0 (shown face-on like the troffer)"
   }
  },
@@ -57078,5 +56499,2410 @@
    "voice/data": "same product set and geometry as 26-data: Leviton 41080-2WP with two 61110-RW6 jacks, upper port voice and lower port data, the jacks are identical. No 3-port drawing could be downloaded (41080-3xP.dxf returns a Leviton HTML error page to scripts), so the common 2-port form is modelled. Alternatives: 41080-3WP and 41080-4WP plates, a different jack colour for voice (colour not sourced)"
   },
   "mount": "plate"
+ },
+ "26-handhole": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "Polymer concrete handhole box 13 x 24 x 12 in, straight wall, with Quazite PG1324HA00 Tier 15 cover in place",
+  "products": [
+   {
+    "mfr": "Hubbell (Quazite)",
+    "cat": "PG1324BA12",
+    "desc": "Quazite PG style 13 x 24 x 12 in polymer concrete box, open bottom, stackable, ANSI/SCTE 77 Tier 22, UL listed, two 3/8-7 stainless EZ-Nut bolt inserts, 51 lb",
+    "urls": [
+     "https://www.hubbell.com/hubbellpowersystems/en/products/box-polymer-concrete-13-x24-x12/p/355366",
+     "https://d1ooohe1jqfe9s.cloudfront.net/userfiles/images/products/documents/quazite_pg1324ba12_full_engineering_drawing.pdf"
+    ],
+    "file": "specs/quazite_PG1324BA12_box_drawing_revF.pdf",
+    "note": "Distributor copy of Hubbell drawing PG1324BA12 rev F (3/12), scale 1-1/2 in = 1 ft, checked to be a PDF. Cover sold separately, see the PG1324HA00 record"
+   },
+   {
+    "mfr": "Hubbell (Quazite)",
+    "cat": "PG1324HA00",
+    "desc": "Cover, polymer concrete, Tier 15 heavy duty, 2 x 3/8-7 x 3.50 stainless hex bolts with stainless flat washers, two 1/2 x 4 in pull slots, skid resistant surface, blank (no logo code), 51 lb",
+    "urls": [
+     "https://hubbellcdn.com/salesdrawings/PG1324HA00.pdf"
+    ],
+    "file": "specs/quazite_PG1324HA00_drawing.pdf",
+    "note": "Drawing PG1324HA00 rev K, checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "zext": [
+     {
+      "name": "collar",
+      "pts": [
+       [
+        12.47,
+        5.72
+       ],
+       [
+        12.4316,
+        6.1102
+       ],
+       [
+        12.3178,
+        6.4854
+       ],
+       [
+        12.1329,
+        6.8311
+       ],
+       [
+        11.8842,
+        7.1342
+       ],
+       [
+        11.5811,
+        7.3829
+       ],
+       [
+        11.2354,
+        7.5678
+       ],
+       [
+        10.8602,
+        7.6816
+       ],
+       [
+        10.47,
+        7.72
+       ],
+       [
+        -10.47,
+        7.72
+       ],
+       [
+        -10.8602,
+        7.6816
+       ],
+       [
+        -11.2354,
+        7.5678
+       ],
+       [
+        -11.5811,
+        7.3829
+       ],
+       [
+        -11.8842,
+        7.1342
+       ],
+       [
+        -12.1329,
+        6.8311
+       ],
+       [
+        -12.3178,
+        6.4854
+       ],
+       [
+        -12.4316,
+        6.1102
+       ],
+       [
+        -12.47,
+        5.72
+       ],
+       [
+        -12.47,
+        -5.72
+       ],
+       [
+        -12.4316,
+        -6.1102
+       ],
+       [
+        -12.3178,
+        -6.4854
+       ],
+       [
+        -12.1329,
+        -6.8311
+       ],
+       [
+        -11.8842,
+        -7.1342
+       ],
+       [
+        -11.5811,
+        -7.3829
+       ],
+       [
+        -11.2354,
+        -7.5678
+       ],
+       [
+        -10.8602,
+        -7.6816
+       ],
+       [
+        -10.47,
+        -7.72
+       ],
+       [
+        10.47,
+        -7.72
+       ],
+       [
+        10.8602,
+        -7.6816
+       ],
+       [
+        11.2354,
+        -7.5678
+       ],
+       [
+        11.5811,
+        -7.3829
+       ],
+       [
+        11.8842,
+        -7.1342
+       ],
+       [
+        12.1329,
+        -6.8311
+       ],
+       [
+        12.3178,
+        -6.4854
+       ],
+       [
+        12.4316,
+        -6.1102
+       ],
+       [
+        12.47,
+        -5.72
+       ]
+      ],
+      "z0": 9.51,
+      "z1": 12.0,
+      "mat": "polymer",
+      "bevel": 0.06
+     },
+     {
+      "name": "cover",
+      "pts": [
+       [
+        11.625,
+        5.475
+       ],
+       [
+        11.5981,
+        5.7481
+       ],
+       [
+        11.5184,
+        6.0108
+       ],
+       [
+        11.3891,
+        6.2528
+       ],
+       [
+        11.2149,
+        6.4649
+       ],
+       [
+        11.0028,
+        6.6391
+       ],
+       [
+        10.7608,
+        6.7684
+       ],
+       [
+        10.4981,
+        6.8481
+       ],
+       [
+        10.225,
+        6.875
+       ],
+       [
+        -10.225,
+        6.875
+       ],
+       [
+        -10.4981,
+        6.8481
+       ],
+       [
+        -10.7608,
+        6.7684
+       ],
+       [
+        -11.0028,
+        6.6391
+       ],
+       [
+        -11.2149,
+        6.4649
+       ],
+       [
+        -11.3891,
+        6.2528
+       ],
+       [
+        -11.5184,
+        6.0108
+       ],
+       [
+        -11.5981,
+        5.7481
+       ],
+       [
+        -11.625,
+        5.475
+       ],
+       [
+        -11.625,
+        -5.475
+       ],
+       [
+        -11.5981,
+        -5.7481
+       ],
+       [
+        -11.5184,
+        -6.0108
+       ],
+       [
+        -11.3891,
+        -6.2528
+       ],
+       [
+        -11.2149,
+        -6.4649
+       ],
+       [
+        -11.0028,
+        -6.6391
+       ],
+       [
+        -10.7608,
+        -6.7684
+       ],
+       [
+        -10.4981,
+        -6.8481
+       ],
+       [
+        -10.225,
+        -6.875
+       ],
+       [
+        10.225,
+        -6.875
+       ],
+       [
+        10.4981,
+        -6.8481
+       ],
+       [
+        10.7608,
+        -6.7684
+       ],
+       [
+        11.0028,
+        -6.6391
+       ],
+       [
+        11.2149,
+        -6.4649
+       ],
+       [
+        11.3891,
+        -6.2528
+       ],
+       [
+        11.5184,
+        -6.0108
+       ],
+       [
+        11.5981,
+        -5.7481
+       ],
+       [
+        11.625,
+        -5.475
+       ]
+      ],
+      "z0": 10.0,
+      "z1": 12.0,
+      "mat": "polymer",
+      "bevel": 0.04
+     }
+    ],
+    "frustums": [
+     {
+      "name": "body",
+      "w0": 21.75,
+      "d0": 12.25,
+      "z0": 0.0,
+      "w1": 21.95,
+      "d1": 12.45,
+      "z1": 9.6,
+      "mat": "polymer",
+      "bevel": 0.05
+     }
+    ],
+    "fcuts": [
+     {
+      "part": "collar",
+      "zpts": [
+       [
+        11.75,
+        5.53
+       ],
+       [
+        11.7218,
+        5.8168
+       ],
+       [
+        11.6381,
+        6.0925
+       ],
+       [
+        11.5023,
+        6.3467
+       ],
+       [
+        11.3194,
+        6.5694
+       ],
+       [
+        11.0967,
+        6.7523
+       ],
+       [
+        10.8425,
+        6.8881
+       ],
+       [
+        10.5668,
+        6.9718
+       ],
+       [
+        10.28,
+        7.0
+       ],
+       [
+        -10.28,
+        7.0
+       ],
+       [
+        -10.5668,
+        6.9718
+       ],
+       [
+        -10.8425,
+        6.8881
+       ],
+       [
+        -11.0967,
+        6.7523
+       ],
+       [
+        -11.3194,
+        6.5694
+       ],
+       [
+        -11.5023,
+        6.3467
+       ],
+       [
+        -11.6381,
+        6.0925
+       ],
+       [
+        -11.7218,
+        5.8168
+       ],
+       [
+        -11.75,
+        5.53
+       ],
+       [
+        -11.75,
+        -5.53
+       ],
+       [
+        -11.7218,
+        -5.8168
+       ],
+       [
+        -11.6381,
+        -6.0925
+       ],
+       [
+        -11.5023,
+        -6.3467
+       ],
+       [
+        -11.3194,
+        -6.5694
+       ],
+       [
+        -11.0967,
+        -6.7523
+       ],
+       [
+        -10.8425,
+        -6.8881
+       ],
+       [
+        -10.5668,
+        -6.9718
+       ],
+       [
+        -10.28,
+        -7.0
+       ],
+       [
+        10.28,
+        -7.0
+       ],
+       [
+        10.5668,
+        -6.9718
+       ],
+       [
+        10.8425,
+        -6.8881
+       ],
+       [
+        11.0967,
+        -6.7523
+       ],
+       [
+        11.3194,
+        -6.5694
+       ],
+       [
+        11.5023,
+        -6.3467
+       ],
+       [
+        11.6381,
+        -6.0925
+       ],
+       [
+        11.7218,
+        -5.8168
+       ],
+       [
+        11.75,
+        -5.53
+       ]
+      ],
+      "z0": 10.0,
+      "z1": 12.2,
+      "mat": "polymer"
+     }
+    ],
+    "holes": [
+     {
+      "part": "cover",
+      "axis": "z",
+      "d": 1.25,
+      "len": 0.6,
+      "c": 11.8,
+      "pts": [
+       [
+        -9.875,
+        5.125
+       ],
+       [
+        9.875,
+        -5.125
+       ]
+      ],
+      "verts": 32
+     },
+     {
+      "part": "cover",
+      "axis": "z",
+      "d": 0.625,
+      "len": 2.4,
+      "c": 11.0,
+      "pts": [
+       [
+        -9.875,
+        5.125
+       ],
+       [
+        9.875,
+        -5.125
+       ]
+      ],
+      "verts": 24
+     }
+    ]
+   }
+  },
+  "materials": {
+   "polymer": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.75,
+    "metal": 0.0,
+    "finish": "polymer concrete",
+    "noise": 0.04,
+    "noise_scale": 40,
+    "src": "JZ Electric house palette (jzelectric.ca --opal), Quazite names no colour for the polymer concrete"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "PG1324BA12 rev F: top 24 15/16 x 15 7/16, cover opening 23 1/2 x 14 (3/4 rim each side), bottom 21 3/4 x 12 1/4 (1 5/8 in from the top edge each side), depth 12, bearing ledge 5/8, bottom opening 19 3/4 x 10 1/4, wall 1 1/4 at the bottom",
+   "measured": "drawing rendered at 300 dpi, 40.8 px/in from the 24 15/16 top (the 12 in depth checks at 40.5 px/in): collar 2.49 deep, body 21.9 across just below the collar (21.8 at the bottom, read 21 3/4), so the body is a slight frustum 21.75 to 21.95, the 12.25 direction given the same 0.2 in draft (flagged), outer corner radius 2.0, cover opening corner radius 1.47 (+/-0.05)",
+   "NOT SOURCED": "cover bolts (head size not dimensioned) and the 0.38 x 1.0 x 0.08 washers that sit under them left off, pull slots (1/2 x 4, depth not dimensioned) left off, logo and tier marks, skid surface, EZ-Nut inserts, body corners drawn square below the collar (not shown in plan), interior not visible with the cover in place, colour (JZ palette opal). Alternatives: PG1730 17 x 30 box, PenCell HDPE boxes",
+   "cover": "read (PG1324HA00 rev K, as recorded for 33-handholesite): cover 23 1/4 x 13 3/4 x 2, bolts at 19 3/4 x 10 1/4 on opposite corners, counterbore 1 1/4 dia x 1/2 deep over a 5/8 hole. Measured there at 100 dpi (20.0 px/in): corner radius about 1.4. Cover sits flush in the 23 1/2 x 14 opening, so the opening is cut 2 in deep (z 10 to 12) in the collar"
+  }
+ },
+ "26-lcp": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "EZ-MAX H 24-circuit lighting control relay panel, NEMA 1 surface enclosure, closed door, dimensioned box only",
+  "products": [
+   {
+    "mfr": "Leviton",
+    "cat": "R24BD-H00",
+    "desc": "EZ-MAX H Relay Control Panel, 24-relay size, NEMA 1 surface mount enclosure with hinged locking door and door-mounted LCD keypad, relays sold separately, cUL listed",
+    "urls": [
+     "https://leviton.com/products/r24bd-h00",
+     "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/product_specification/EZ-MAX-H-Relay-Control-Panels-RxxBD-RELAY-xxx-English-Data-Sheet.pdf"
+    ],
+    "file": "specs/leviton_EZ-MAX_H_relay_control_panels_RxxBD_data_sheet_2026-03.pdf",
+    "note": "Leviton data sheet (PDF dated 2026-03-06), checked to be a PDF, page 1 Dimensions Diagrams (isometric sketch with an A, B, C table)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "cabinet",
+      "size": [
+       20.0,
+       4.0,
+       24.0
+      ],
+      "loc": [
+       0.0,
+       -2.0,
+       0.0
+      ],
+      "mat": "enclosure",
+      "bevel": 0.05
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "enclosure colour not named on the EZ-MAX H data sheet, JZ Electric house palette (jzelectric.ca --opal) for a light housing"
+   }
+  },
+  "dim_sources": {
+   "read": "Dimensions Diagrams table, R24BD-H00: A 20 in (508 mm) wide, B 24 in (609.6 mm) high, C 4 in (101.6 mm) deep",
+   "NOT SOURCED": "door-mounted keypad, ventilation louvres, lock, hinges and knockouts are drawn on the isometric sketch but not dimensioned, so they are left off (only the dimensioned box is modelled), edge radius 0.05 in, colour value as listed in materials. R08BD-H00 not used because its table gives 14.5 in beside 383.3 mm (14.5 in is 368.3 mm), a conflict the sketch cannot settle. Alternatives: GreenMAX R16TC-100 networked cabinets",
+   "orientation": "door toward the camera (-Y), wall at y 0"
+  }
+ },
+ "26-airterm": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "Lightning protection air terminal, aluminium, 1/2 in x 24 in, gently tapered rounded point, standing upright (base not included)",
+  "products": [
+   {
+    "mfr": "Harger Lightning & Grounding",
+    "cat": "1224ALAT",
+    "desc": "Class I aluminum air terminal, 1/2 in diameter, 24 in, gently tapered tip with rounded point, 1/2-13 UNC thread, cULus listed 96",
+    "urls": [
+     "https://www.harger.com/product/gently-tapered",
+     "https://www.harger.com/download-product-file/1224ALAT.pdf"
+    ],
+    "file": "specs/harger_1224ALAT_aluminum_air_terminal_drawing_revB.pdf",
+    "note": "Harger customer drawing 1224ALAT rev B, scale 3/4, checked to be a PDF. The shank is drawn with a break, the tip and diameter are to scale"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "rod",
+      "profile": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        0
+       ],
+       [
+        0.25,
+        23.48
+       ],
+       [
+        0.075,
+        23.9
+       ],
+       [
+        0.0724,
+        23.9104
+       ],
+       [
+        0.065,
+        23.92
+       ],
+       [
+        0.053,
+        23.9283
+       ],
+       [
+        0.0375,
+        23.9346
+       ],
+       [
+        0.0194,
+        23.9386
+       ],
+       [
+        0.0,
+        23.94
+       ]
+      ],
+      "mat": "aluminium",
+      "axis": "z",
+      "c": [
+       0.0,
+       0.0
+      ],
+      "steps": 64
+     }
+    ]
+   }
+  },
+  "materials": {
+   "aluminium": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "bare aluminium",
+    "src": "JZ Electric house palette (jzelectric.ca --opal) as a metal, Harger publishes no colour value for bare aluminium"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "1224ALAT: overall length 23.94, diameter 0.500, thread 1/2-13 2A, 6 full threads",
+   "measured": "drawing rendered at 400 dpi, scale 3/4 so 300 px/in (the 0.500 diameter spans 151 px between line centres, checks): taper starts 0.46 from the point end, cone down to 0.15 in across 0.04 from the end, then a rounded end (+/-0.02 in)",
+   "NOT SOURCED": "thread grooves not modelled (the 6 threads, 0.46 in at the base, drawn as plain shank), UL lettering, air terminal base and brace not modelled, colour (JZ palette opal as metal). Alternatives: copper 3/8 in Class I terminals (3824CUAT), safety tipped and sharp point nVent ERICO LPC205"
+  }
+ },
+ "26-steplt": {
+  "builder": "d26f_proc",
+  "mount": "plate",
+  "name": "LED step light, horizontal rectangle faceplate, 120 V, 3000 K, white on aluminum, faceplate only, shown face-on with the wall at y 0",
+  "products": [
+   {
+    "mfr": "WAC Lighting",
+    "cat": "WL-LED100-30-WT",
+    "desc": "Endurance Step Light WL-LED100, 120 V, 3000 K, White on Aluminum",
+    "urls": [
+     "https://waclighting.com/storage/waclighting-images/specsheet_pdf/WL-LED100_SPSHT.pdf"
+    ],
+    "file": "specs/wac_WL-LED100_endurance_step_light_spec_OCT2025.pdf",
+    "note": "WAC Lighting spec sheet, checked to be a PDF (Illustrator, created 2021-12-14, modified 2025-12-17, footer OCT 2025), front, side and back views with dimensions, catalogue number composed from the order table (WL-LED100, 30, WT)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "faceplate",
+      "size": [
+       5.0,
+       0.1875,
+       3.0
+      ],
+      "loc": [
+       0.0,
+       -0.0938,
+       0.0
+      ],
+      "mat": "plate_white",
+      "bevel": 0.03
+     }
+    ],
+    "ycuts": [
+     {
+      "part": "faceplate",
+      "size": [
+       2.375,
+       0.6,
+       1.125
+      ],
+      "loc": [
+       0.0,
+       -0.09375,
+       -0.38
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "plate_white": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "White on Aluminum (WT) named by WAC, value NOT SOURCED, JZ Electric house palette (jzelectric.ca --opal) under the named-finish rule"
+   }
+  },
+  "dim_sources": {
+   "read": "spec sheet front view: faceplate 5 in wide x 3 in high, aperture 2-3/8 in wide x 1-1/8 in high, side view: faceplate 3/16 in thick",
+   "measured": "front view rasterised at 600 dpi, drawing not 1:1, per-axis scale (flagged): 135.0 px/in across (5 in = 675 px) and 139.3 px/in up (3 in = 418 px), aperture width 322 px = 2.39 in agrees with the printed 2-3/8, aperture drawn 161 px = 1.16 in high against the printed 1-1/8 (within 3 percent, printed value used), aperture centred across and its centre 0.38 in below the plate centre (53.5 px)",
+   "NOT SOURCED": "aperture cut straight through the 3/16 in faceplate: the louvre hood and light engine behind it are not dimensioned and are left off, so the wall shows through. Rear housing left off (back view 2-1/2 x 1-7/8 in and side view 2 in disagree, and it sits inside the wall). Faceplate edge bevel 0.03 in is a rendering choice (the drawing shows an edge band of about 0.06 in, not dimensioned). Colour as listed in materials",
+   "orientation": "faceplate toward the camera (-Y), wall plane at y 0, long side horizontal"
+  }
+ },
+ "26-unitheater": {
+  "builder": "d21b_proc",
+  "mount": "box",
+  "name": "Electric suspended unit heater, 5 kW 240 V, housing only (louvres, fan guard and bracket not modelled)",
+  "products": [
+   {
+    "mfr": "Ouellet Canada",
+    "cat": "OAS05000AM",
+    "desc": "OAS commercial industrial suspended unit heater, 5.0 kW (17060 BTU/hr), 240 V 1 phase, 700 cfm, 1/30 HP 1550 rpm motor, 2 to 10 kW cabinet, standard colour almond",
+    "urls": [
+     "https://www.ouellet.com/en-ca/products/oas.aspx",
+     "https://www.ouellet.com/ouellet.com/files/1c/1c7b5fb0-75f3-47aa-be31-6f01f2492870.pdf"
+    ],
+    "file": "specs/ouellet_OAS_unit_heater_product_sheet_FC_OAS_EN_0826.pdf",
+    "note": "Ouellet product sheet FC_OAS_EN_0826 (3 pages, models table, dimension drawing and table on page 3), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "exty": [
+     {
+      "name": "housing",
+      "pts": [
+       [
+        8.25,
+        4.8925
+       ],
+       [
+        8.2289,
+        5.1208
+       ],
+       [
+        8.1663,
+        5.3402
+       ],
+       [
+        8.0646,
+        5.5425
+       ],
+       [
+        7.9278,
+        5.7198
+       ],
+       [
+        7.7611,
+        5.8653
+       ],
+       [
+        7.571,
+        5.9734
+       ],
+       [
+        7.3646,
+        6.04
+       ],
+       [
+        7.15,
+        6.0625
+       ],
+       [
+        -7.15,
+        6.0625
+       ],
+       [
+        -7.3646,
+        6.04
+       ],
+       [
+        -7.571,
+        5.9734
+       ],
+       [
+        -7.7611,
+        5.8653
+       ],
+       [
+        -7.9278,
+        5.7198
+       ],
+       [
+        -8.0646,
+        5.5425
+       ],
+       [
+        -8.1663,
+        5.3402
+       ],
+       [
+        -8.2289,
+        5.1208
+       ],
+       [
+        -8.25,
+        4.8925
+       ],
+       [
+        -8.25,
+        -4.8925
+       ],
+       [
+        -8.2289,
+        -5.1208
+       ],
+       [
+        -8.1663,
+        -5.3402
+       ],
+       [
+        -8.0646,
+        -5.5425
+       ],
+       [
+        -7.9278,
+        -5.7198
+       ],
+       [
+        -7.7611,
+        -5.8653
+       ],
+       [
+        -7.571,
+        -5.9734
+       ],
+       [
+        -7.3646,
+        -6.04
+       ],
+       [
+        -7.15,
+        -6.0625
+       ],
+       [
+        7.15,
+        -6.0625
+       ],
+       [
+        7.3646,
+        -6.04
+       ],
+       [
+        7.571,
+        -5.9734
+       ],
+       [
+        7.7611,
+        -5.8653
+       ],
+       [
+        7.9278,
+        -5.7198
+       ],
+       [
+        8.0646,
+        -5.5425
+       ],
+       [
+        8.1663,
+        -5.3402
+       ],
+       [
+        8.2289,
+        -5.1208
+       ],
+       [
+        8.25,
+        -4.8925
+       ]
+      ],
+      "y0": -8.5,
+      "y1": 8.5,
+      "mat": "almond_enamel",
+      "bevel": 0.06
+     }
+    ]
+   }
+  },
+  "materials": {
+   "almond_enamel": {
+    "rgb": [
+     0.9047,
+     0.8469,
+     0.7157
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --jz-ivory), nearest tone to the maker's named finish almond (Ouellet: Standard color is almond, no colour value published)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 3 table, 2 to 10 kW column: A 12 1/8 housing height (side view), B 16 1/2 housing width (front view), C 17 housing depth (side view). D 14 1/16, E 11 7/16 and H 4 7/8 place the wall or ceiling bracket, F, G and I are vertical mounting and overall heights (not used)",
+   "measured": "front view rendered at 300 dpi: housing 241 px wide for B 16 1/2 (14.61 px/in) and 187 px tall for A 12 1/8 (15.42 px/in), the figure is not to one scale so each axis is scaled to its own printed dimension (flagged). Front outline corner radius 16 px across (1.10 in) and 18 px down (1.17 in), modelled as elliptical corners extruded through the 17 in depth (the side view draws the housing as a plain rectangle)",
+   "conflict": "front view I 16 7/8 minus H 4 7/8 gives a 12 in housing against A 12 1/8 in the side view, A used",
+   "NOT SOURCED": "front louvre grille and side caps (drawn, not dimensioned), rear fan guard, swivel bracket (only its offsets D, E, H are given, not its shape), junction box and controls, edge bevel. Colour: almond named, nearest JZ palette tone jz-ivory used and flagged. Alternatives: Ouellet OAS 15 to 30 kW cabinet, Stelpro, Dimplex and Chromalox unit heaters, vertical mounting with diffuser cone"
+  }
+ },
+ "26-powermon": {
+  "builder": "d21b_proc",
+  "mount": "plate",
+  "name": "Panel mount power and energy meter, 96 x 96 mm DIN cut-out, front bezel with display window, body behind the panel",
+  "products": [
+   {
+    "mfr": "Schneider Electric",
+    "cat": "METSEPM5560",
+    "desc": "PowerLogic PM5560 power and energy meter, front panel mount, integrated display, 96 x 96 mm form factor, fits a 1/4 DIN cut-out (92 x 92 mm)",
+    "urls": [
+     "https://www.se.com/ca/en/product/METSEPM5560/",
+     "https://fra-connect.mo.cloudinary.net/PRODUCT/DOCUMENT/1887/METSEPM5560_NOTICE_1.pdf?ts=1734134670775",
+     "https://docs.rs-online.com/b9c1/0900766b81372111.pdf"
+    ],
+    "file": "specs/schneider_PM5560_installation_sheet_HRB14027-04.pdf",
+    "note": "Schneider installation sheet HRB14027-04 (06/2014, 18 pages, section 3 Dimensions on page 1), checked to be a PDF. Newer revision GDE41422-04 (05/2022) prints the same 96, 77, 90 and 92 values; se.com download refused scripts. Datasheet PLSED310052EN (distributor copy of the Schneider document) gives protrusion from the panel 13 mm and viewable area 67 x 62.5 mm"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "bezel",
+      "size": [
+       3.7795,
+       0.5118,
+       3.7795
+      ],
+      "loc": [
+       0.0,
+       -0.2559,
+       0.0
+      ],
+      "mat": "bezel",
+      "bevel": 0.02
+     },
+     {
+      "name": "body",
+      "size": [
+       3.622,
+       3.0315,
+       3.622
+      ],
+      "loc": [
+       0.0,
+       1.5157,
+       0.0
+      ],
+      "mat": "bezel",
+      "bevel": 0.02
+     },
+     {
+      "name": "display",
+      "size": [
+       2.3931,
+       0.02,
+       2.129
+      ],
+      "loc": [
+       -0.0083,
+       -0.5018,
+       0.1073
+      ],
+      "mat": "lcd",
+      "bevel": 0.0
+     }
+    ],
+    "cuts": [
+     {
+      "part": "bezel",
+      "size": [
+       2.3931,
+       0.04,
+       2.129
+      ],
+      "loc": [
+       -0.0083,
+       -0.5118,
+       0.1073
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "bezel": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink), Schneider names no bezel colour"
+   },
+   "lcd": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.25,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), display colour not published"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "HRB14027-04 section 3: bezel 96 x 96 mm, body 92 x 92 mm (3.62 in), body depth behind the bezel 77 mm, overall depth 90 mm (so the bezel is 13 mm, matching the 13 mm protrusion in PLSED310052EN), height over the rear connectors 110 mm (connectors not modelled), panel cut-out 92.0 +0.8 mm",
+   "measured": "front view rendered at 600 dpi, bezel 458 px for 96 mm both ways (4.771 px/mm, the figure is square to scale): display window 290 x 258 px = 60.8 x 54.1 mm, from 30.6 mm left to 30.2 mm right of centre and 29.8 mm above to 24.3 mm below centre, modelled as a flush window in the bezel face",
+   "conflict": "datasheet viewable area 67 x 62.5 mm is larger than the window drawn in the installation sheet (60.8 x 54.1 mm), the drawn figure is used",
+   "NOT SOURCED": "four buttons, two LEDs, the raised inner frame around the display and the side mounting clips (drawn, not dimensioned, same colour), display legend, rear connectors and terminal covers, edge bevels. Colours: bezel JZ ink, display JZ opal (no colours published). Alternatives: PM5340, Eaton Power Xpert PXM2000, Siemens SENTRON PAC3200"
+  }
+ },
+ "26-mccb": {
+  "builder": "d21b_proc",
+  "mount": "box",
+  "name": "Molded case circuit breaker, F-frame, three pole, 225 A, handle ON as drawn, terminals and lugs not modelled",
+  "products": [
+   {
+    "mfr": "Eaton",
+    "cat": "FD3225",
+    "desc": "Series C complete molded case circuit breaker, F-frame, FD, fixed thermal fixed magnetic trip, three pole, 225 A, 600 Vac, 4.13 W x 6 H x 3.38 D in",
+    "urls": [
+     "https://www.eaton.com/ca/en-gb/skuPage.FD3225.html",
+     "https://assets.usesi.com/product-media/technical-drawings/USESI_71722_technical_drawings.pdf"
+    ],
+    "file": "specs/eaton_FD3_three_pole_series_C_drawing_rev003_2014-08-21.pdf",
+    "note": "Eaton drawing FD3_ rev 003 (2014-08-21, Type FD thermal magnetic three pole Series C, scale N/A, mm [in]), distributor copy hosted by US Electrical Services, checked to be a PDF. eaton.com refused the script download of TD01203013E"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "case",
+      "size": [
+       4.0944,
+       3.189,
+       5.9842
+      ],
+      "loc": [
+       0.0,
+       -1.5945,
+       0.0
+      ],
+      "mat": "case",
+      "bevel": 0.03
+     }
+    ],
+    "exty": [
+     {
+      "name": "cover",
+      "pts": [
+       [
+        2.0472,
+        1.8071
+       ],
+       [
+        2.0415,
+        1.8509
+       ],
+       [
+        2.0246,
+        1.8917
+       ],
+       [
+        1.9977,
+        1.9268
+       ],
+       [
+        1.9626,
+        1.9537
+       ],
+       [
+        1.9218,
+        1.9706
+       ],
+       [
+        1.878,
+        1.9764
+       ],
+       [
+        -1.878,
+        1.9764
+       ],
+       [
+        -1.9218,
+        1.9706
+       ],
+       [
+        -1.9626,
+        1.9537
+       ],
+       [
+        -1.9977,
+        1.9268
+       ],
+       [
+        -2.0246,
+        1.8917
+       ],
+       [
+        -2.0415,
+        1.8509
+       ],
+       [
+        -2.0472,
+        1.8071
+       ],
+       [
+        -2.0472,
+        -1.8701
+       ],
+       [
+        -2.0415,
+        -1.9139
+       ],
+       [
+        -2.0246,
+        -1.9547
+       ],
+       [
+        -1.9977,
+        -1.9898
+       ],
+       [
+        -1.9626,
+        -2.0167
+       ],
+       [
+        -1.9218,
+        -2.0336
+       ],
+       [
+        -1.878,
+        -2.0394
+       ],
+       [
+        1.878,
+        -2.0394
+       ],
+       [
+        1.9218,
+        -2.0336
+       ],
+       [
+        1.9626,
+        -2.0167
+       ],
+       [
+        1.9977,
+        -1.9898
+       ],
+       [
+        2.0246,
+        -1.9547
+       ],
+       [
+        2.0415,
+        -1.9139
+       ],
+       [
+        2.0472,
+        -1.8701
+       ]
+      ],
+      "y0": -3.3976,
+      "y1": -2.7559,
+      "mat": "case",
+      "bevel": 0.02
+     },
+     {
+      "name": "hframe",
+      "pts": [
+       [
+        0.5059,
+        1.4055
+       ],
+       [
+        0.4996,
+        1.4534
+       ],
+       [
+        0.4811,
+        1.498
+       ],
+       [
+        0.4517,
+        1.5364
+       ],
+       [
+        0.4134,
+        1.5658
+       ],
+       [
+        0.3688,
+        1.5842
+       ],
+       [
+        0.3209,
+        1.5906
+       ],
+       [
+        -0.3209,
+        1.5906
+       ],
+       [
+        -0.3688,
+        1.5842
+       ],
+       [
+        -0.4134,
+        1.5658
+       ],
+       [
+        -0.4517,
+        1.5364
+       ],
+       [
+        -0.4811,
+        1.498
+       ],
+       [
+        -0.4996,
+        1.4534
+       ],
+       [
+        -0.5059,
+        1.4055
+       ],
+       [
+        -0.5059,
+        -0.9409
+       ],
+       [
+        -0.4996,
+        -0.9888
+       ],
+       [
+        -0.4811,
+        -1.0335
+       ],
+       [
+        -0.4517,
+        -1.0718
+       ],
+       [
+        -0.4134,
+        -1.1012
+       ],
+       [
+        -0.3688,
+        -1.1197
+       ],
+       [
+        -0.3209,
+        -1.126
+       ],
+       [
+        0.3209,
+        -1.126
+       ],
+       [
+        0.3688,
+        -1.1197
+       ],
+       [
+        0.4134,
+        -1.1012
+       ],
+       [
+        0.4517,
+        -1.0718
+       ],
+       [
+        0.4811,
+        -1.0335
+       ],
+       [
+        0.4996,
+        -0.9888
+       ],
+       [
+        0.5059,
+        -0.9409
+       ]
+      ],
+      "y0": -3.5039,
+      "y1": -3.3465,
+      "mat": "case",
+      "bevel": 0.015
+     }
+    ],
+    "extx": [
+     {
+      "name": "handle",
+      "pts": [
+       [
+        -3.5198,
+        -0.5364
+       ],
+       [
+        -3.9854,
+        -0.7114
+       ],
+       [
+        -3.9184,
+        -1.0094
+       ],
+       [
+        -3.8662,
+        -1.028
+       ],
+       [
+        -3.5198,
+        -0.9461
+       ]
+      ],
+      "len": 0.3622,
+      "x0": 0.0,
+      "mat": "case",
+      "bevel": 0.01
+     }
+    ]
+   }
+  },
+  "materials": {
+   "case": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink), Eaton names no case colour"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "FD3_ rev 003: width 104 [4.10], height 152 [6.00], depth 81 [3.19] at the terminal ends, 89 [3.50] to the handle frame, 101 [3.96] to the handle tip, cover section 102 [4.00] tall, handle frame 69 [2.72] tall, mounting 35 [1.38] and 114 [4.50]. Eaton product page FD3225: 4.13 W x 6 H x 3.38 D in",
+   "measured": "drawing rendered at 300 dpi, 10.57 px/mm from the 152 height (the 104 width, 102 and 69 check within 1 percent, so the figure is to scale): cover section front 86.3 from the back, centred 0.8 below the breaker centre, front corner radius 4.3; handle frame 25.7 wide, corner radius 4.7, centred 5.9 above centre; handle traced from the side view (ON position as drawn, tip 101 from the back) and extruded across its measured 9.2 width",
+   "NOT SOURCED": "terminal lugs, lug and screw holes, end notches and barriers, rear lip, label panels, ON/OFF arrows and trip button, the cross-shaped handle guard (drawn, not dimensioned, left off), edge bevels. Colour JZ ink (no colour published). Alternatives: Schneider PowerPact H-frame, Siemens FXD6, ABB Tmax XT"
+  }
+ },
+ "26-ctcab": {
+  "builder": "d21b_proc",
+  "mount": "box",
+  "name": "CT cabinet for instrument-rated metering, galvanized steel, screw cover, 30 x 16.5 x 8 in, BC Hydro up to 400 A single phase",
+  "products": [
+   {
+    "mfr": "Code Electric Products Ltd.",
+    "cat": "CT-G-301608",
+    "desc": "CT current transformer cabinet, galvanized steel, CSA Type 1, indoor, screw cover, sealing provision, back panel 23 x 14.5, BC Hydro use up to 400 A single phase, H 30 x W 16.5 x D 8 in, 49 lb",
+    "urls": [
+     "https://codeelectric.com/wp-content/uploads/2020/06/45-CT-Cabinet-Galvanized-Steel-CSA-1-Up-to-600amp.pdf"
+    ],
+    "file": "specs/code_electric_CT-G_ct_cabinet_galvanized_CSA1_catalog_p40.pdf",
+    "note": "Code Electric catalogue page 40 (Surrey BC maker), table and front, plan and side outline figures, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "cabinet",
+      "size": [
+       16.5,
+       8.0,
+       30.0
+      ],
+      "loc": [
+       0.0,
+       -4.0,
+       0.0
+      ],
+      "mat": "galvanized",
+      "bevel": 0.04
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "galv",
+    "src": "JZ Electric house palette (jzelectric.ca --opal) used as the metal colour for galvanized steel, no colour published (flagged)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "catalogue page 40 table, CT-G-301608: H 30, W 16.5, D 8 (back panel A 23 x B 14.5 inside, not visible with the cover on)",
+   "NOT SOURCED": "screw cover seam and screws, sealing provision, grounding studs and mounting holes (drawn as outlines, not dimensioned, left off), edge bevel. Colour: galvanized, JZ opal as a metal (flagged). Alternatives: Valid Manufacturing CTCG30-16-8, Hammond HCT Type 3R CT cabinets with hinged doors"
+  }
+ },
+ "26-ats": {
+  "builder": "d21b_proc",
+  "mount": "box",
+  "name": "Automatic transfer switch, 200 A 120/240 V single phase, NEMA 3R enclosure, door closed",
+  "products": [
+   {
+    "mfr": "Generac Power Systems",
+    "cat": "RXSC200A3",
+    "desc": "200 A 120/240 V single phase open transition automatic transfer switch, non-service rated, NEMA 3R steel enclosure with baked powder paint, cETLus, for Evolution and Nexus controlled generators",
+    "urls": [
+     "https://susacdn.azureedge.net/specsheets/Generac/RXSW200A3.pdf",
+     "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=21896116-b6a4-4947-9c12-62958049e204"
+    ],
+    "file": "specs/generac_RXS_100-200A_automatic_transfer_switch_spec_10000013459_RevD_2021-03-05.pdf",
+    "note": "Generac spec sheet part no. 10000013459 rev D (03/05/2021, 3 pages, dimension table and outline figures on page 3), distributor-hosted copy, checked to be a PDF. RXSC200A3 is the cETLus (Canadian) 200 A model"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "enclosure",
+      "size": [
+       14.6,
+       7.1,
+       20.0
+      ],
+      "loc": [
+       0.0,
+       -3.55,
+       0.0
+      ],
+      "mat": "enclosure",
+      "bevel": 0.05
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), Generac gives baked powder paint with no colour"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 3 table, RXSC200A3: H2 20.0 overall height, W2 14.6 overall width, depth 7.1, H1 17.2 x W1 12.5 mounting hole centres (holes not modelled)",
+   "NOT SOURCED": "top rain hood lip (drawn slightly proud of the box, not dimensioned, left off so the box is the full H2 x W2 x depth envelope), door seam, hinge, latch, mounting holes, edge bevel. Colour JZ opal (no colour published). Alternatives: RXSW200A3 service rated (26.8 x 10.5 body), Kohler RXT, Eaton EGSX, ASCO 300 for commercial work"
+  }
+ },
+ "26-sign": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "Illuminated sign cabinet, double sided LED, 6500 K, matte black aluminum, horizontal (ceiling hung) position, cabinet and lit faces only",
+  "products": [
+   {
+    "mfr": "Keystone Technologies",
+    "cat": "KT-SCLED100-24A-DS-865-B",
+    "desc": "SignChamp portable LED sign cabinet, double sided illumination, 100 W, 6500 K, matte black, 120 V",
+    "urls": [
+     "https://www.emergencylighting.com/productpdfs/kt-scled100-24a-ds-865-b.pdf"
+    ],
+    "file": "specs/keystone_KT-SCLED100-24A-DS-865-B_signchamp_spec_2024-02-08.pdf",
+    "note": "Keystone Technologies spec sheet (footer: Keystone Technologies, Philadelphia PA, last revised 02.08.24), distributor copy of the maker's own document, checked to be a PDF (InDesign, created 2024-02-12, 4 pages), page 2 physical specifications with pedestal, horizontal mount and graphics views. Canadian availability not confirmed"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "cabinet",
+      "size": [
+       48.85,
+       4.04,
+       24.05
+      ],
+      "loc": [
+       0.0,
+       -2.02,
+       0.0
+      ],
+      "mat": "cabinet_black",
+      "bevel": 0.04
+     },
+     {
+      "name": "face_front",
+      "size": [
+       45.5,
+       0.01,
+       21.5
+      ],
+      "loc": [
+       0.0,
+       -4.045,
+       0.0
+      ],
+      "mat": "face_lit",
+      "bevel": 0.0
+     },
+     {
+      "name": "face_back",
+      "size": [
+       45.5,
+       0.01,
+       21.5
+      ],
+      "loc": [
+       0.0,
+       0.005,
+       0.0
+      ],
+      "mat": "face_lit",
+      "bevel": 0.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "cabinet_black": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.6,
+    "metal": 0.0,
+    "finish": "powder coat",
+    "src": "Matte Black finish named by Keystone, value NOT SOURCED, JZ Electric house palette (jzelectric.ca --ink) under the named-finish rule"
+   },
+   "face_lit": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "acrylic",
+    "src": "lit face: graphics panel not included and no colour published, JZ Electric house palette (jzelectric.ca --opal) for the light face, emission white for the stated 6500 K and strength 1.0 are rendering choices (NOT SOURCED)",
+    "emit": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emit_str": 1.0
+   }
+  },
+  "dim_sources": {
+   "read": "page 2 horizontal mount view: cabinet 48.85 in long x 24.05 in high, side view 4.04 in deep. Page 1: illuminated dimensions 21.5 x 45.5 in per side. Page 2 graphics view: 47.71 x 23.85 in graphic with 1.12 in (sides) and 1.18 in (top and bottom) covered by the frame, leaving 45.47 x 21.49 in, agreeing with the printed illuminated size, so the lit face is centred on each side",
+   "measured": "horizontal mount view rasterised at 300 dpi, drawing not 1:1, per-axis check only (printed values used): 460 px across for 48.85 in (9.42 px/in), 231 px up for 24.05 in (9.60 px/in), side view 37 px for 4.04 in (9.16 px/in), all within 3 percent of each other",
+   "NOT SOURCED": "lit faces drawn as 0.01 in panels on the cabinet faces: the face recess and frame profile are not dimensioned. Cabinet edge bevel 0.04 in is a rendering choice. Hanging cables and carabiners (39.37 in, 2.04 x 0.94 in) left off as mounting hardware, cord left off, small feet seen under the cabinet not dimensioned and left off. Pedestal floor stand form (60.90 in) not modelled. Pedestal view prints 3.93 in post width and 24.21 in stand width against 4.04 and 24.05 in for the cabinet, the horizontal view values are used. Colours as listed in materials",
+   "orientation": "one lit face toward the camera (-Y), long side horizontal, back face at y 0.01",
+   "alternatives": "building signs are usually custom fabricated by a sign shop, so this catalogue double sided LED lightbox stands for the common box sign form"
+  }
+ },
+ "26-pole": {
+  "builder": "d26f_proc",
+  "name": "Square straight steel light pole, 20 ft, 4 in square 11 gauge shaft, base plate, bare pole (luminaire, tenon, top cap and base cover left off)",
+  "products": [
+   {
+    "mfr": "RAB Design Lighting Inc.",
+    "cat": "SSSP4-20-BRZ-G11",
+    "desc": "SSSP square straight steel pole, 20 ft, 4 in square, 11 gauge (0.119 in), dark bronze polyester powder coat over galvanized steel, 11 in BCD, 3/4 x 30 x 4 in anchor bolts, hand hole 5.3 x 3.3 in, CSA C22.2 No. 206, stock code 083970",
+    "urls": [
+     "https://rabdesign.ca/product/sssp",
+     "https://rabdesign.ca/wp-content/uploads/2026/07/RAB_2026_SSSP-Steel-Poles_SpecSheet_EN_2.1.pdf"
+    ],
+    "file": "specs/rab_SSSP_steel_poles_spec_sheet_EN_2.1_2026.pdf",
+    "note": "RAB Design (Toronto) SSSP spec sheet EN 2.1 (7 pages, construction table page 1, dimension drawing and table page 4), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "base_plate",
+      "size": [
+       11.0,
+       11.0,
+       1.0
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       0.5
+      ],
+      "mat": "bronze",
+      "bevel": 0.04
+     },
+     {
+      "name": "shaft",
+      "size": [
+       4.0,
+       4.0,
+       239.0
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       120.5
+      ],
+      "mat": "bronze",
+      "bevel": 0.03
+     }
+    ],
+    "fcuts": [
+     {
+      "part": "shaft",
+      "zpts": [
+       [
+        -1.881,
+        -1.881
+       ],
+       [
+        1.881,
+        -1.881
+       ],
+       [
+        1.881,
+        1.881
+       ],
+       [
+        -1.881,
+        1.881
+       ]
+      ],
+      "z0": 228.0,
+      "z1": 241.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "bronze": {
+    "rgb": [
+     0.1329,
+     0.0704,
+     0.0075
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "powder",
+    "src": "JZ Electric house palette (jzelectric.ca --gold-deep), nearest tone to the maker's named finish dark bronze (RAB: polyester powder-coat dark bronze, no colour value published, flagged)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 4 table, SSSP4-20: A 20 ft (240 in, drawn from the underside of the base plate to the pole top), B 4 in square shaft, C 1 in base plate thickness, gauge 11. Base plate drawing: 11.00 in square, 11.00 in BCD, 7.78 in BSD. Page 1 table: wall 0.119 in, hand hole 5.3 x 3.3 in",
+   "derived": "shaft 4 x 4 in from the top of the 1 in plate to 240 in. Open top: inside square 4 - 2 x 0.119 = 3.762 in, cut 12 in deep (depth of the cut is a rendering choice, the tube is hollow its full length)",
+   "NOT SOURCED": "luminaire head (no dimensioned drawing, left off by coordinator decision), tenon, bullhorn, top cap and base cover (separate accessories, left off), hand hole and its cover (detail B gives 5.30 x 3.29 and the 18 in height but not the end radii, left off), four bolt slots in the plate (0.82 and 1.15 in printed but the slot length does not match the 10.6 to 11.4 BCD range, left off), drill pattern holes (plugged with the included silicone plugs, left off), anchor bolts and nuts, weld fillet, edge bevels. Colour: dark bronze named, nearest JZ tone gold-deep, flagged. Alternatives: Lithonia SSS 4 in 11 gauge, RAB (US) PS4-11-20D2, round tapered poles"
+  }
+ },
+ "26-mts": {
+  "builder": "d21b_proc",
+  "mount": "box",
+  "name": "Manual transfer switch, 30 A 240 V pre-wired 8 to 10 circuit, NEMA 1 indoor enclosure, cover closed",
+  "products": [
+   {
+    "mfr": "Generac Power Systems",
+    "cat": "6852",
+    "desc": "HomeLink upgradeable manual transfer switch for portable generators, 30 A at 240 V, pre-wired, 8 circuits provided, 10 max, NEMA 1 indoor enclosure, switch dimensions 15.4 L x 15.8 H x 4 D in",
+    "urls": [
+     "https://www.generac.com/globalassets/products/residential/transfer-switches/homelink-manual-transfer-switches/spec-sheets/6852-6853-6854-9854-9855-homelink-transfer-switch-specsheet.pdf"
+    ],
+    "file": "specs/generac_homelink_manual_transfer_switch_spec_0L1648-G_2019-09-06.pdf",
+    "note": "Generac bulletin 0L1648-G 09/06/19 (2 pages, specifications table page 2), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "enclosure",
+      "size": [
+       15.4,
+       4.0,
+       15.8
+      ],
+      "loc": [
+       0.0,
+       -2.0,
+       0.0
+      ],
+      "mat": "enclosure",
+      "bevel": 0.05
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), Generac publishes no enclosure colour"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 2 specifications table, model 6852: switch dimensions 15.4 L x 15.8 H x 4 D in (L taken as width)",
+   "NOT SOURCED": "the table gives only the box envelope: cover seam, rocker switch window, indicator lights, breaker door, knockouts, ENT conduit whip and flush-mount trim are not dimensioned and left off, edge bevel. Colour JZ opal (no colour published). Alternatives: Eaton Canada CPL112G6 generator panel (CSA, 16.75 x 14.375 x 3.875 in, its catalogue could not be fetched as a PDF by script), Reliance Controls ProTran, Generac 9854 50 A"
+  }
+ },
+ "26-pvcombiner": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "PV combiner box, 3R rainproof aluminum enclosure, six 150 VDC breakers or four 600 VDC fuse holders, lid closed",
+  "products": [
+   {
+    "mfr": "MidNite Solar Inc.",
+    "cat": "MNPV6",
+    "desc": "MNPV6 PV combiner, enclosure only, gray aluminum type 3R rainproof enclosure with insulating dead front, ETL listed to UL1741 for US and Canada",
+    "urls": [
+     "https://www.midnitesolar.com/productPhoto.php?product_ID=77&productCat_ID=16&sortOrder=1&act=p",
+     "https://midnitesolar.com/pdfs/MNPV6_dimensions.pdf"
+    ],
+    "file": "specs/midnite_MNPV6_dimensions_drawing.pdf",
+    "note": "MidNite dimensional drawing MNPV6 dimensions (1 page, letter, side view and front view with lid removed, bottom view with knockouts), checked to be a PDF. Product page 2026-12 lists MNPV6 as current (size 13.5 x 8 x 3.5 in rounded)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "hood",
+      "size": [
+       7.892,
+       3.39,
+       1.481
+      ],
+      "loc": [
+       0.006,
+       -1.695,
+       11.9525
+      ],
+      "mat": "enclosure",
+      "bevel": 0.04
+     },
+     {
+      "name": "body",
+      "size": [
+       7.51,
+       3.123,
+       10.507
+      ],
+      "loc": [
+       0.006,
+       -1.7555,
+       5.9465
+      ],
+      "mat": "enclosure",
+      "bevel": 0.04
+     },
+     {
+      "name": "base",
+      "size": [
+       7.38,
+       3.342,
+       0.681
+      ],
+      "loc": [
+       0.0,
+       -1.719,
+       0.3405
+      ],
+      "mat": "enclosure",
+      "bevel": 0.04
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), nearest tone to the maker's finish name gray (powder coated aluminum), no colour value published"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "overall width 7.89, overall height 12.70, overall depth 3.39 (side view), mounting holes 4.02 x 10.00 (not modelled)",
+   "measured": "drawing rendered at 200 dpi, front view 83.75 px per in on both axes (7.89 in = 661 px, 12.70 in = 1063 px, uniform so drawn to scale). Hood (lid top) 7.89 wide x 1.48 tall, body 7.51 wide from 1.48 to 12.01 below the top, bottom band 7.38 wide x 0.69 tall. Side view depth axis scaled to the printed 3.39 (280 px, 82.6 px per in): hood 3.39 deep, bottom band 3.34 deep (0.05 in from the back), body 3.12 deep, inset 0.19 from the back and 0.07 from the front. Per-axis scale rule, flagged",
+   "NOT SOURCED": "front view is drawn with the lid removed, so the lid seam and its side skirt are read only from the side view outline and the closed lid is modelled as the three stacked boxes. Knockouts (1/2 in and 1 1/4 in, dimensioned on the bottom view) are punched knockouts not holes and are left off, labels, screws, mounting holes and the rounded corners of the bottom band left off, edge bevel 0.04. Colour JZ opal for the maker's named finish gray, flagged. Alternatives: MNPV3, MNPV12, SolarBOS or Eaton combiners for larger arrays"
+  }
+ },
+ "26-evems": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "EV energy management system (EVEMS) with splitter box and EV charger breaker, indoor enclosure, cover closed",
+  "products": [
+   {
+    "mfr": "RVE (Recharge Vehicule Electrique) / DCC Electric",
+    "cat": "DCC-9-40A",
+    "desc": "DCC-9 Generation 3 electric vehicle energy management system, splitter box max 125 A, EV charger breaker 40 A, 2 pre-wired CTs, dimensions 12 x 12 x 7.5 in (H x W x D, approximate), ULC-ORD-3141 certified",
+    "urls": [
+     "https://rve.ca/en/dcc-solution/dcc-9",
+     "https://rve.ca/wp-content/uploads/2023/11/DCC_RVE_Specification-Sheet_DCC-9_long_V13.5-VF.pdf"
+    ],
+    "file": "specs/rve_DCC-9_EVEMS_spec_sheet_V13.5.pdf",
+    "note": "RVE specification sheet DCC-9 V13.5 (5 pages, dimensions table page 1), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "enclosure",
+      "size": [
+       12.0,
+       7.5,
+       12.0
+      ],
+      "loc": [
+       0.0,
+       -3.75,
+       0.0
+      ],
+      "mat": "enclosure",
+      "bevel": 0.06
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), RVE publishes no enclosure colour"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 1 table, DCC-9 indoor enclosure: dimensions 12 x 12 x 7.5 in (H x W x D), marked approximative by the maker (NEMA 3R version 14 x 13 x 8 in not modelled)",
+   "NOT SOURCED": "the table gives only the box envelope: cover flange, cover screws, knockouts, labels and the 3R hood are not dimensioned and left off, edge bevel. Colour JZ opal (no colour published). Alternatives: DCC-10 (single family, 11 x 10 x 5 in 3R), DCC-12, Siemens or Eaton EVEMS load managers"
+  }
+ },
+ "26-gendock": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "Generator docking station, cam-lock quick connect, 70 to 400 A up to 600 VAC, Type 3R steel wall-mount enclosure, door closed",
+  "products": [
+   {
+    "mfr": "ESL Power Systems, Inc.",
+    "cat": "Series 3640 (TempTap, configured to order)",
+    "desc": "TempTap generator docking station 70 - 400 A, up to 600 VAC, Type 3R double coated cold-rolled steel, RAL 7035 gray powder coat standard, UL/cUL 1008 listed, wall mountable",
+    "urls": [
+     "https://catalog.eslpwr.com/wp-content/pdfs/s_3640-00.pdf"
+    ],
+    "file": "specs/esl_TempTap_3640_generator_docking_station_3640-00_220628.pdf",
+    "note": "ESL bulletin 3640-00 220628 (2 pages, drawing page 1: front view 17.6 x 24.0, side view 13.3), checked to be a PDF. ESL publishes no single catalogue number, the series is built to order"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "enclosure",
+      "size": [
+       17.6,
+       11.8453,
+       24.0
+      ],
+      "loc": [
+       0.0,
+       -5.9227,
+       12.0
+      ],
+      "mat": "enclosure",
+      "bevel": 0.06
+     },
+     {
+      "name": "door",
+      "size": [
+       15.2952,
+       1.2988,
+       22.6667
+      ],
+      "loc": [
+       0.0524,
+       -12.4947,
+       11.7067
+      ],
+      "mat": "enclosure",
+      "bevel": 0.06
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.55,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), nearest tone to the maker's standard finish RAL-7035 Wrinkle Light Gray (RAL value not taken, flagged)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 1 drawing: enclosure width 17.6, body height 24.0 (dimension lines at the body top and bottom, mounting ears outside it), overall depth 13.3 door front to back flange",
+   "measured": "page 1 rendered at 400 dpi, each axis scaled to its own printed dimension (width 336 px over 17.6 in, height 450 px over 24.0 in, depth 256 px over 13.3 in, the axes differ by 1.8 per cent, per-axis scale rule, flagged). Body 17.6 x 11.84 deep x 24.0, door 15.3 wide x 22.6 tall x 1.30 thick, centred on the body within 0.05 in as drawn",
+   "NOT SOURCED": "mounting ears with holes, back mounting flange, hinges, latch, pilot light, labels, louvres and the conduit entry plates are not dimensioned and left off, edge bevel 0.06. Colour JZ opal for the maker's named RAL-7035 Wrinkle Light Gray (standard value not taken, flagged), wrinkle texture not modelled. Alternatives: Trystar GDS small wall-mount (48 x 30 x 16.5 in), padmount docking stations for larger services"
+  }
+ },
+ "26-rectifier": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "Cathodic protection rectifier, air cooled, single phase, Type 3R steel cabinet with overhanging lid, pole or wall mount",
+  "products": [
+   {
+    "mfr": "Integrated Rectifier Technologies Inc. (IRT, Edmonton AB)",
+    "cat": "Benchmark Air Series, B-1 enclosure (model coded to order, printed example BMASAS 40-16M)",
+    "desc": "Benchmark Series air-cooled CP rectifier, single door cabinet with removable panel, NEMA 3R lockable, 14 gauge polyester powder coated steel, single phase input, pole or wall mounting",
+    "urls": [
+     "https://s3.us-west-2.amazonaws.com/irtrectifier.com/04-Rectifier+Benchmark.pdf"
+    ],
+    "file": "specs/irt_Benchmark_air_series_CP_rectifier_04.pdf",
+    "note": "IRT Benchmark Air Series bulletin (2 pages, enclosure dimension table and isometric drawing page 2), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "body",
+      "size": [
+       16.875,
+       10.0,
+       18.625
+      ],
+      "loc": [
+       0.0,
+       -5.0,
+       9.3125
+      ],
+      "mat": "enclosure",
+      "bevel": 0.05
+     },
+     {
+      "name": "lid",
+      "size": [
+       17.25,
+       10.5,
+       1.625
+      ],
+      "loc": [
+       0.0,
+       -5.25,
+       19.4375
+      ],
+      "mat": "enclosure",
+      "bevel": 0.05
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), IRT names polyester powder coat but no colour"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 2 table, B-1 enclosure: A 18.625 body height, B 17.250 lid width, C 10.500 lid depth, D 16.875 body width, E 10.000 body depth, F 20.250 overall height (lid height F - A = 1.625), G 7.000 keyhole pitch (rails not modelled)",
+   "NOT SOURCED": "the drawing is an isometric (not measurable), so the parts are placed from the table only: body back face on the mounting plane, lid flush with the body back and overhanging the front by C - E = 0.5 and each side by (B - D)/2 = 0.19 (B read as the lid width, its extension lines also meet the rail ends, flagged). Lid skirt modelled as a solid box of the table height (skirt thickness not dimensioned), side louvres, mounting rails with keyholes, latch, hinge and bottom screen not dimensioned and left off, edge bevel 0.05. Colour JZ opal (no colour published). Alternatives: IRT Advantage Air A-2 cabinet, Universal Rectifiers Standard Line hot dip galvanized cabinets"
+  }
+ },
+ "26-inverter": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "Battery inverter/charger, sine wave, wall mounted, NEMA Type 1 indoor enclosure, covers closed",
+  "products": [
+   {
+    "mfr": "Schneider Electric (Solar)",
+    "cat": "XW Pro 6848 NA (part number 865-6848-21)",
+    "desc": "XW Pro 6848 NA hybrid inverter/charger, 6.8 kW, 48 V DC, 120/240 V split phase, NEMA Type 1 indoor, inverter dimensions 23 x 16 x 9 in (586 x 406 x 230 mm, H x W x D), weight 122 lb",
+    "urls": [
+     "https://solar.se.com/us/wp-content/uploads/sites/7/2021/10/XW-Pro-NA-Installation-Guide_990-91228.pdf"
+    ],
+    "file": "specs/schneider_XW_Pro_6848_NA_installation_guide_990-91228E-01.pdf",
+    "note": "XW Pro Installation Guide 990-91228E-01 (January 2023), Table 15 and Figure 73 XW Pro Dimensions on PDF page 136 (printed page 135), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "cover_left_top",
+      "size": [
+       6.106,
+       8.527,
+       1.587
+      ],
+      "loc": [
+       -4.939,
+       -4.2635,
+       20.8435
+      ],
+      "mat": "enclosure",
+      "bevel": 0.04
+     },
+     {
+      "name": "cover_left",
+      "size": [
+       6.106,
+       8.527,
+       20.05
+      ],
+      "loc": [
+       -4.939,
+       -4.2635,
+       10.025
+      ],
+      "mat": "enclosure",
+      "bevel": 0.04
+     },
+     {
+      "name": "body_right",
+      "size": [
+       9.878,
+       8.527,
+       21.637
+      ],
+      "loc": [
+       3.053,
+       -4.2635,
+       10.8185
+      ],
+      "mat": "enclosure",
+      "bevel": 0.04
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), Schneider names no enclosure colour in the guide (light or dark not stated, opal chosen, flagged)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Table 15: inverter dimensions 23 x 16 x 9 in (586 x 406 x 230 mm, H x W x D). Figure 73: 406 mm across the body, 586 mm from the top of the mounting tab to the bottom of the cable fittings, 230 mm from the front cover to the tip of the wall bracket",
+   "measured": "Figure 73 rendered at 300 dpi, scale from the printed dimensions: 406 mm = 534 px and 586 mm = 771 px, both 1.3155 px/mm (the two axes agree). Body 723 px tall = 549.6 mm (21.637 in), width set to the printed 406 mm (15.984 in, drawn 533.5 px = 405.5 mm), body depth front cover to back 285 px = 216.6 mm (8.527 in, side view). Cover seam at 203 px from the left edge = 155.1 mm (6.106 in), right section 250.9 mm (9.878 in). Left section split line 53 px below the top = 40.3 mm (1.587 in). Parts are separate bevelled boxes, so the seams show as drawn",
+   "NOT SOURCED": "seam gaps come from the 0.04 in edge bevel (gap width not dimensioned). Left off because not dimensioned: louvre slots, display bezel and LEDs, cover screws, top mounting tab and angled wall bracket, bottom cable fittings and the front cover offset seen in the side view. Colour JZ opal (no colour published). Alternatives: SMA Sunny Boy string inverter, Schneider Conext SW, Sol-Ark hybrid inverters"
+  }
+ },
+ "26-evdcfc": {
+  "builder": "d26f_proc",
+  "name": "DC fast charging station, 50 or 100 kW, free standing pad mount, aluminum Type 3R cabinet with roof and top sign",
+  "products": [
+   {
+    "mfr": "FLO (AddEnergie Technologies Inc., Quebec)",
+    "cat": "SmartDC 50 kW (DCCH801C series, model coded to order)",
+    "desc": "SmartDC DC fast charging station, aluminum Type 3R enclosure, SAE Combo (CCS1), 480Y/277 V three phase input, dimensions 2024 x 1083 x 896 mm (H x W x D), height with top sign installed 2674 mm",
+    "urls": [
+     "https://www.flo.com/products/hardware/smartdc",
+     "https://www.flo.com/wp-content/uploads/2025/02/flo-smartdc-specsheet-en-d-2025-01-27.pdf"
+    ],
+    "file": "specs/flo_SmartDC_spec_sheet_PRFM0073_2025-01-27.pdf",
+    "note": "FLO SmartDC spec sheet flo-smartdc-specsheet-en-d-2025-01-27 (PRFM0073), page 2 Dimensions (front, side and rear views), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "base",
+      "size": [
+       32.03,
+       23.24,
+       9.38
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       4.69
+      ],
+      "mat": "enclosure",
+      "bevel": 0.08
+     },
+     {
+      "name": "cabinet",
+      "size": [
+       32.32,
+       24.48,
+       64.28
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       41.52
+      ],
+      "mat": "enclosure",
+      "bevel": 0.08
+     },
+     {
+      "name": "fascia",
+      "size": [
+       36.26,
+       28.24,
+       1.93
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       74.625
+      ],
+      "mat": "enclosure",
+      "bevel": 0.05
+     },
+     {
+      "name": "sign",
+      "size": [
+       34.3,
+       2.86,
+       26.2
+      ],
+      "loc": [
+       0.0,
+       0.1,
+       92.2
+      ],
+      "mat": "enclosure",
+      "bevel": 0.06
+     }
+    ],
+    "frustums": [
+     {
+      "name": "roof",
+      "x": 0.0,
+      "y": 0.0,
+      "w0": 36.26,
+      "d0": 28.24,
+      "z0": 75.59,
+      "w1": 31.92,
+      "d1": 23.72,
+      "z1": 79.1,
+      "mat": "enclosure",
+      "bevel": 0.04
+     }
+    ]
+   }
+  },
+  "materials": {
+   "enclosure": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal), FLO names an aluminum Type 3R enclosure but no colour (sign face artwork is customer branding, not modelled)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "page 2 drawing: 105.3 in overall height to the top of the sign, 34.3 in sign width, 79.1 in to the roof top, 79.7 in to the top of the roof fitting, 35.3 in from the holstered connector to the rear heat exchanger, 42.6 in rear view width, 45.9 and 47.9 in holster heights. Table: 2024 x 1083 x 896 mm (H x W x D)",
+   "measured": "page 2 rendered at 300 dpi, line centres. Per axis scale (flagged): horizontal 10.52 px/in from the 34.3 in sign (361 px) and 10.50 px/in from the 35.3 in side dimension, vertical 10.61 px/in from 105.3 in (1117.5 px) and 79.1 in (840 px), the two axes differ by 1 percent. Front: base width 32.03 in, cabinet width 32.32 in, fascia width 36.26 in, roof top width 31.92 in. Side: base depth 23.24 in, cabinet depth 24.48 in, fascia depth 28.24 in, roof top depth 23.72 in, sign thickness 2.86 in, sign centred on the cabinet. Heights: base top 9.38 in, fascia bottom 73.66 in, roof slope start 75.59 in, roof top 79.1 in (printed), sign 79.1 to 105.3 in (printed)",
+   "NOT SOURCED": "parts are bevelled boxes and a hipped roof frustum as drawn. Left off because not dimensioned or operators: door outline and handle, display bezel and buttons, connector holster, charging cables and connectors, roof fitting, sign brackets, rear heat exchanger and louvre panels (rear only, width not dimensioned), sign artwork. Colour JZ opal for every part (no colour published). Alternatives: FLO Ultra 320 kW, ABB Terra 54, BTC Power"
+  }
  }
 }

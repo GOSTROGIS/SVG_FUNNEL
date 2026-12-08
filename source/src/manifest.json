@@ -4996,7 +4996,7 @@
    ],
    "status": "ready",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, grey 12 x 12 x 6 box with concentric knockouts on top, bottom and sides, door seam, hinge and latch left off (not dimensioned), plain front"
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): plain hinged box, knockouts removed (diameters were borrowed from Square D)"
   },
   "26-occc": {
    "id": "26-occc",
@@ -5011,7 +5011,702 @@
    ],
    "status": "ready",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (6 spp, 8 s): builds and renders, 4.20 in off-white domed housing with raised PIR lens, face toward camera"
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s) after the lens fix: builds and renders, 4.20 in off-white domed housing, faceted PIR lens left off (facets not dimensioned)"
+  },
+  "26-vd": {
+   "id": "26-vd",
+   "name": "Voice/data",
+   "class": "physical",
+   "product": [
+    "Leviton 41080-2WP QuickPort 2-port wallplate",
+    "Leviton 61110-RW6 Cat 6 jack (x2, voice and data)"
+   ],
+   "sources": [
+    "https://leviton.com/products/41080-2wp",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-2xP.dxf",
+    "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 8 s): builds and renders, same as 26-data (2-port white plate, two Cat 6 jacks)"
+  },
+  "26-cb": {
+   "id": "26-cb",
+   "name": "Circuit breaker",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "Square D QO120 data sheets carry no drawing; the only QO drawing found is the QO-PCAFI dual function version, marked all dimensions approximate, and its stepped plug-in body is not dimensioned beyond the envelope"
+  },
+  "26-handhole": {
+   "id": "26-handhole",
+   "name": "Handhole",
+   "class": "physical",
+   "product": [
+    "Hubbell Quazite PG1324BA12 13 x 24 x 12 polymer concrete box",
+    "Hubbell Quazite PG1324HA00 Tier 15 cover"
+   ],
+   "sources": [
+    "https://d1ooohe1jqfe9s.cloudfront.net/userfiles/images/products/documents/quazite_pg1324ba12_full_engineering_drawing.pdf",
+    "https://hubbellcdn.com/salesdrawings/PG1324HA00.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): collar and drafted body with the PG1324HA00 2 in cover flush in the opening, two counterbored bolt holes"
+  },
+  "26-lcp": {
+   "id": "26-lcp",
+   "name": "Lighting ctrl panel",
+   "class": "physical",
+   "product": [
+    "Leviton R24BD-H00"
+   ],
+   "sources": [
+    "https://leviton.com/products/r24bd-h00",
+    "https://leviton.com/content/dam/leviton/lighting-controls/controls/product_documents/product_specification/EZ-MAX-H-Relay-Control-Panels-RxxBD-RELAY-xxx-English-Data-Sheet.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, 20 x 24 x 4 in light enclosure box, door details left off as undimensioned"
+  },
+  "26-airterm": {
+   "id": "26-airterm",
+   "name": "Air terminal",
+   "class": "physical",
+   "product": [
+    "Harger 1224ALAT 1/2 x 24 in aluminum air terminal, gently tapered"
+   ],
+   "sources": [
+    "https://www.harger.com/download-product-file/1224ALAT.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, upright 1/2 in rod with tapered rounded tip, very thin in frame (48:1 aspect), base not included"
+  },
+  "26-keysw": {
+   "id": "26-keysw",
+   "name": "Key switch",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Leviton 1221-2KL: the only dimensional drawing on the product page is a 307 x 212 px thumbnail (LC_IMG_PNG_KEYLOCKSW.png), too small to measure the lock cylinder face",
+   "round": 2
+  },
+  "26-pilotsw": {
+   "id": "26-pilotsw",
+   "name": "Pilot switch",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Leviton 1221-PLR: the dimensional data JPG on the product page is 200 x 250 px, too small to measure the toggle and pilot lens",
+   "round": 2
+  },
+  "26-timesw": {
+   "id": "26-timesw",
+   "name": "Timer switch",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Leviton VPT24 (G-8264D sheet): face projection printed as .038 in beside 9.7 mm and the face is a tilted rocker with no profile dimensions, LTB30 views give envelopes only",
+   "round": 2
+  },
+  "26-photocell": {
+   "id": "26-photocell",
+   "name": "Photocell",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Intermatic K4121C: technical data sheet and spec sheet give only the 1-9/16 x 1-9/16 x 3 in envelope and a photo, no drawing of the shaped housing",
+   "round": 2
+  },
+  "26-occw": {
+   "id": "26-occw",
+   "name": "Occupancy (wall)",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Leviton ODS15-IDW data sheet: side view dimension leaders (0.43, 0.15, 0.95 in) are displaced from the outline and labels are doubled, so the face projection cannot be assigned",
+   "round": 2
+  },
+  "26-roomctrl": {
+   "id": "26-roomctrl",
+   "name": "Room controller",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Wattstopper LMRC-212(-347) cutsheet gives only 6.5 x 6.5 x 2.625 in on an isometric of a stepped-lid housing, an envelope for a shaped housing",
+   "round": 2
+  },
+  "26-dimctrl": {
+   "id": "26-dimctrl",
+   "name": "Dimming control",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Wattstopper LMDM-101 data sheet gives only the 4.1 x 1.7 x 1.3 in envelope, decora face and paddle not dimensioned",
+   "round": 2
+  },
+  "26-lgateway": {
+   "id": "26-lgateway",
+   "name": "NLC gateway",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Wattstopper LMBC-300 cutsheet gives only a 2.5 x 1.6 x 2.0 in envelope on an isometric of a rounded housing (the Legrand page lists 3.1 x 2.0 x 1.7 in, conflicting)",
+   "round": 2
+  },
+  "26-undercab": {
+   "id": "26-undercab",
+   "name": "Under-cabinet",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Lithonia UCEL spec sheet gives only length, width 2.83 and height 1.03 in with photos, no profile drawing of the shaped housing and diffuser",
+   "round": 2
+  },
+  "26-bollard": {
+   "id": "26-bollard",
+   "name": "Bollard",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Lithonia KBR8 LED prints height 40 in in the table and 42 in in the text with an unscaled H/D sketch, DSXB LED dome sits on an open optic band the sketch does not dimension",
+   "round": 2
+  },
+  "26-canopy": {
+   "id": "26-canopy",
+   "name": "Canopy light",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Retry with other makers 2026-12-08: Cooper Lumark RPGC (PS51529425EN Feb 2026) gives only 12 in diameter and 3-3/8 in height for a finned round die-cast housing, Stanpro IFC and RAB VAN give only A x B x C envelopes, Acuity VCPG refused to scripts",
+   "round": 2
+  },
+  "26-area2": {
+   "id": "26-area2",
+   "name": "Area (2-head)",
+   "class": "physical",
+   "status": "skip",
+   "hold": "Retry 2026-12-08: Stanpro AIRA sheet (V09-09-2026) gives only an A x B x C envelope (20 x 10-5/8 x 4-3/8 in) for a shaped die-cast head and no pole or arm dimensions, Acuity DSX0 refused to scripts",
+   "round": 2
+  },
+  "26-steplt": {
+   "id": "26-steplt",
+   "name": "Step light",
+   "class": "physical",
+   "product": [
+    "WAC Lighting WL-LED100-30-WT"
+   ],
+   "sources": [
+    "https://waclighting.com/storage/waclighting-images/specsheet_pdf/WL-LED100_SPSHT.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, 5 x 3 in white faceplate with the 2-3/8 x 1-1/8 in aperture cut through, hood and rear housing left off"
+  },
+  "26-unitheater": {
+   "id": "26-unitheater",
+   "name": "Unit heater",
+   "class": "physical",
+   "product": [
+    "Ouellet OAS05000AM 5 kW 240 V suspended unit heater"
+   ],
+   "sources": [
+    "https://www.ouellet.com/en-ca/products/oas.aspx",
+    "https://www.ouellet.com/ouellet.com/files/1c/1c7b5fb0-75f3-47aa-be31-6f01f2492870.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): rounded-corner housing 16 1/2 x 12 1/8 x 17, almond as JZ jz-ivory, louvres and bracket left off (not dimensioned)"
+  },
+  "26-surface": {
+   "id": "26-surface",
+   "name": "Surface fixture",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "WAC FM-11RN (current Nov 2026 sheet) side view prints 1/2 in disc and 1-1/4 in overall depth but draws them at 54 and 45 px/in (17 percent apart), and retailers list 0.6 in height, so the depth cannot be taken without inventing"
+  },
+  "26-powermon": {
+   "id": "26-powermon",
+   "name": "Power monitor",
+   "class": "physical",
+   "product": [
+    "Schneider Electric PowerLogic PM5560 (METSEPM5560)"
+   ],
+   "sources": [
+    "https://www.se.com/ca/en/product/METSEPM5560/",
+    "https://fra-connect.mo.cloudinary.net/PRODUCT/DOCUMENT/1887/METSEPM5560_NOTICE_1.pdf?ts=1734134670775"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 7 s): 96 mm square bezel 13 mm proud of the panel, flush display window as drawn, body hidden behind the panel line"
+  },
+  "26-sconce": {
+   "id": "26-sconce",
+   "name": "Wall sconce",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "WAC Tube WS-W2604/2605 (Nov 2026 sheet): the printed 4-1/2 in diameter spans 98 px but the drawn tube is 88 px (10 percent off at 21.7 px/in from the 6-1/2 in height), the table lists the size as 5 in, and the wall bracket is not dimensioned"
+  },
+  "26-pendant": {
+   "id": "26-pendant",
+   "name": "Pendant",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "WAC PD-W2605 Tube pendant: only a retailer copy found (HTML wrapped around the PDF, May 2020), canopy height and stem diameter not dimensioned, drawn cylinder height 9 percent off the printed 5 in at the width scale"
+  },
+  "26-flood": {
+   "id": "26-flood",
+   "name": "Flood light",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "Stanpro FLM, FLB and BFL sheets give only an A x B x C envelope (BFL 7.74 x 4.79 x 4.08 in) for a shaped die-cast head with knuckle, so the housing cannot be built without inventing"
+  },
+  "26-mccb": {
+   "id": "26-mccb",
+   "name": "Molded-case bkr",
+   "class": "physical",
+   "product": [
+    "Eaton Series C FD3225 three pole 225 A F-frame breaker"
+   ],
+   "sources": [
+    "https://www.eaton.com/ca/en-gb/skuPage.FD3225.html",
+    "https://assets.usesi.com/product-media/technical-drawings/USESI_71722_technical_drawings.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): case, raised cover section, handle frame and lever in the ON position as drawn, lugs and holes left off"
+  },
+  "26-ctcab": {
+   "id": "26-ctcab",
+   "name": "CT cabinet",
+   "class": "physical",
+   "product": [
+    "Code Electric CT-G-301608 galvanized CT cabinet 30 x 16.5 x 8"
+   ],
+   "sources": [
+    "https://codeelectric.com/wp-content/uploads/2020/06/45-CT-Cabinet-Galvanized-Steel-CSA-1-Up-to-600amp.pdf"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): plain galvanized box 30 x 16.5 x 8, spangle grain reads noisy at 6 spp, cover screws left off"
+  },
+  "26-ats": {
+   "id": "26-ats",
+   "name": "Auto transfer (ATS)",
+   "class": "physical",
+   "product": [
+    "Generac RXSC200A3 200 A automatic transfer switch"
+   ],
+   "sources": [
+    "https://susacdn.azureedge.net/specsheets/Generac/RXSW200A3.pdf",
+    "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=21896116-b6a4-4947-9c12-62958049e204"
+   ],
+   "status": "ready",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): plain 14.6 x 20 x 7.1 enclosure, hood lip, holes and latch left off"
+  },
+  "26-gfrelay": {
+   "id": "26-gfrelay",
+   "name": "Ground-fault relay",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Littelfuse SE-701 datasheet gives only an H x W x D envelope for a shaped module and littelfuse.com refused the script download of the manual outline drawing"
+  },
+  "26-ct": {
+   "id": "26-ct",
+   "name": "Current xfmr (CT)",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Schneider METSECT5 drawings only on se.com, which refuses script downloads, no other to-scale CT drawing found in two tries"
+  },
+  "26-spd": {
+   "id": "26-spd",
+   "name": "Surge prot. (SPD)",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Leviton 51120 panel SPD (the one with a dimensioned drawing) is discontinued, no current Leviton drawing reachable in two tries"
+  },
+  "26-meter": {
+   "id": "26-meter",
+   "name": "Utility meter",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Microlectric BS2-TCVBC and Eaton meter sockets list only an envelope, the sales drawing link is not exposed and the revenue meter itself has no drawing"
+  },
+  "26-hanger": {
+   "id": "26-hanger",
+   "name": "Rod hanger",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "B-Line B3100 and Anvil Fig 260 tables give rod size and B, C, D heights but not strap width, thickness or yoke shape, so the clevis cannot be built"
+  },
+  "26-sign": {
+   "id": "26-sign",
+   "name": "Illuminated sign",
+   "class": "physical",
+   "product": [
+    "Keystone Technologies KT-SCLED100-24A-DS-865-B"
+   ],
+   "sources": [
+    "https://www.emergencylighting.com/productpdfs/kt-scled100-24a-ds-865-b.pdf"
+   ],
+   "status": "skip",
+   "round": 2,
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): black cabinet with the lit face centred, back face lit, cables and feet left off",
+   "hold": "Building signs are custom-built per job. The only dimensioned stock product found is a portable plug-in lightbox not confirmed for sale in Canada, which would misrepresent the item. Skipped by the coordinator."
+  },
+  "26-pole": {
+   "id": "26-pole",
+   "name": "Pole light",
+   "class": "physical",
+   "round": 2,
+   "status": "ready",
+   "hold": "bare pole only, luminaire head left off (coordinator decision): no luminaire has a dimensioned drawing",
+   "check": "quick still 512 px 6 spp checked 2026-12-08"
+  },
+  "26-hazlight": {
+   "id": "26-hazlight",
+   "name": "Haz-loc luminaire",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "AimLite C4L-L (rev 2024-02-13) gives only 23.6 x 5 x 7.6 in overall with an undimensioned driver box and lens profile, Eaton Crouse-Hinds Champ MLLA2-M2 (catalogue p78, 2023) dimensions the plan but not the cast end profile or lens bowls, both shaped housings with envelope-only sections"
+  },
+  "26-poollight": {
+   "id": "26-poollight",
+   "name": "Pool / spa luminaire",
+   "class": "physical",
+   "status": "skip",
+   "round": 2,
+   "hold": "Pentair 2025-2026 lighting catalogue: IntelliBrite 5G has no drawing, Amerlite gives only 10.12 in diameter x 7.72 in for a conical housing and the stainless face ring profile is not dimensioned, MicroBrite gives only 1.83 in and 3.0 in, envelope only for a shaped face ring"
+  },
+  "26-mts": {
+   "id": "26-mts",
+   "name": "Manual transfer",
+   "class": "physical",
+   "round": 2,
+   "status": "ready",
+   "check": "quick still 512 px 6 spp checked 2026-12-08"
+  },
+  "26-ductheater": {
+   "id": "26-ductheater",
+   "name": "Duct heater",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Ouellet ODHx, Stelpro SDHx and Thermolec SC duct heaters are built to order per duct size: the approval drawings carry letters (A, B, C, H, W, P) with no values, so no box or frame size can be read"
+  },
+  "26-busplug": {
+   "id": "26-busplug",
+   "name": "Bus plug",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Eaton Pow-R-Way III design guide (table 24.1-68) is not reachable as a PDF by script, and the Siemens Sentron fusible bus plug sheet BWDS-FSBP-0722 gives wall clearances (A to M) whose figure is too small to tie each letter to an enclosure edge, so the shaped plug body cannot be built"
+  },
+  "26-shunttrip": {
+   "id": "26-shunttrip",
+   "name": "Shunt-trip",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Square D QOB1201021 data sheet dimensions the 1-pole QO breaker body but draws the shunt trip housing only as a dashed 0.75 in outline in front view with no side profile or depth, so the part that makes it a shunt trip cannot be built"
+  },
+  "26-seismic": {
+   "id": "26-seismic",
+   "name": "Seismic brace",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Gripple TecLoc and Tolco cable brace kits are cable assemblies whose fasteners and brackets are given only as A, B, C envelopes of shaped castings and bent plates, so no brace part can be built without invented shape"
+  },
+  "26-vibration": {
+   "id": "26-vibration",
+   "name": "Vibration isolator",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Kinetics RD data sheet is not reachable as a PDF by script (HTML returned) and the Mason ND drawings are CAD only, so no dimensioned isolator drawing could be kept"
+  },
+  "26-motor": {
+   "id": "26-motor",
+   "name": "Motor / load",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "WEG W01 .2536ES3E56C-S 56 frame drawing gives frame letters (P, O, C, D, 2E, 2F, BA, U, N-W, LL, LM, AK, BD) but not the fan cover, end bell or base profiles, so the shaped housing is only an envelope and cannot be built without invented shape"
+  },
+  "26-nameplate": {
+   "id": "26-nameplate",
+   "name": "Equipment label",
+   "status": "skip",
+   "hold": "Printed label, not a manufactured 3D product; its takeoff symbol stays 2D. Skipped by the coordinator."
+  },
+  "26-arcflash": {
+   "id": "26-arcflash",
+   "name": "Arc-flash label",
+   "status": "skip",
+   "hold": "Printed label, not a manufactured 3D product; its takeoff symbol stays 2D. Skipped by the coordinator."
+  },
+  "26-pvcombiner": {
+   "id": "26-pvcombiner",
+   "name": "PV combiner",
+   "class": "physical",
+   "round": 2,
+   "product": [
+    "MidNite Solar MNPV6 PV combiner, gray aluminum type 3R enclosure"
+   ],
+   "sources": [
+    "https://www.midnitesolar.com/productPhoto.php?product_ID=77&productCat_ID=16&sortOrder=1&act=p",
+    "https://midnitesolar.com/pdfs/MNPV6_dimensions.pdf"
+   ],
+   "status": "ready",
+   "check": "quick 512 px still 2026-12-08 (6 spp, 8 s): builds and renders, lid hood, body and bottom band in opal, knockouts and labels not modelled"
+  },
+  "26-evems": {
+   "id": "26-evems",
+   "name": "EV mgmt (EVEMS)",
+   "class": "physical",
+   "round": 2,
+   "product": [
+    "RVE DCC-9-40A electric vehicle energy management system (Canadian, ULC-ORD-3141)"
+   ],
+   "sources": [
+    "https://rve.ca/en/dcc-solution/dcc-9",
+    "https://rve.ca/wp-content/uploads/2023/11/DCC_RVE_Specification-Sheet_DCC-9_long_V13.5-VF.pdf"
+   ],
+   "status": "ready",
+   "check": "quick 512 px still 2026-12-08 (6 spp, 9 s): builds and renders, plain opal box at the published envelope (cover flange and screws not dimensioned so not modelled), very plain"
+  },
+  "26-gendock": {
+   "id": "26-gendock",
+   "name": "Gen docking stn",
+   "class": "physical",
+   "round": 2,
+   "product": [
+    "ESL Power Systems TempTap Series 3640 generator docking station, 70 - 400 A, Type 3R, RAL 7035 gray"
+   ],
+   "sources": [
+    "https://catalog.eslpwr.com/wp-content/pdfs/s_3640-00.pdf"
+   ],
+   "status": "ready",
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, body and closed door in opal, ears, hinges, latch and flange not modelled"
+  },
+  "26-rectifier": {
+   "id": "26-rectifier",
+   "name": "CP rectifier",
+   "class": "physical",
+   "round": 2,
+   "product": [
+    "IRT Benchmark Air Series CP rectifier, B-1 enclosure (Canadian maker)"
+   ],
+   "sources": [
+    "https://s3.us-west-2.amazonaws.com/irtrectifier.com/04-Rectifier+Benchmark.pdf"
+   ],
+   "status": "ready",
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, body under the overhanging lid in opal, louvres, rails, latch not modelled"
+  },
+  "26-anode": {
+   "id": "26-anode",
+   "name": "CP anode",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Packaged magnesium anode: Corrpro and MESA data sheets could not be fetched as PDFs by script, the EEI sheet (17D3, package 4.75 x 29.5 in) draws a cloth bag gathered and tied at the top with no dimension for the neck, so a cylinder would change its shape, and the BK Corrosion table lists a 17 in 17D3 anode that conflicts with every other maker"
+  },
+  "26-dcdisc": {
+   "id": "26-dcdisc",
+   "name": "DC disconnect",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Square D HU361RB (600 VDC, drawing 2229S) is discontinued (2023-06-23), its replacement VHU361RB data sheet gives only the overall envelope 6.62 x 5.106 x 14.843 in for a 3R switch with a rain hood and side handle, and se.com data sheets return HTML to scripts"
+  },
+  "26-elevdisc": {
+   "id": "26-elevdisc",
+   "name": "Elevator disconnect",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Square D H361RB is discontinued (2023-07-21), replacement VH361RBGL publishes only the envelope (shaped 3R housing with hood and handle), and the Bussmann Power Module PS data sheet 1145 could not be fetched as a PDF from eaton.com"
+  },
+  "26-rapidshut": {
+   "id": "26-rapidshut",
+   "name": "Rapid shutdown",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Tigo TS4-A-F 725W data sheet 002-00222-00 gives only the envelope 139.7 x 138.4 x 22.9 mm for a shaped housing with clips and cable exits, no profile drawing"
+  },
+  "26-padxfmr": {
+   "id": "26-padxfmr",
+   "name": "Pad-mount xfmr",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Eaton CA202003EN (three-phase pad-mount dimension table) returns HTML to scripts, the only fetched alternative (PDM LLC, US only, 300 kVA and up) gives approximate dimensions for a tank with radiators, not buildable without invented shape"
+  },
+  "26-shoreinlet": {
+   "id": "26-shoreinlet",
+   "name": "Shore inlet",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Hubbell HBL303SS marine inlet sheet W-5 (Sonepar Canada copy) gives only the 2.38 in mounting hole spacing, no body, flange or cap dimensions"
+  },
+  "26-evdcfc": {
+   "id": "26-evdcfc",
+   "name": "DC fast charger",
+   "class": "physical",
+   "round": 2,
+   "status": "ready",
+   "hold": "",
+   "product": [
+    "FLO SmartDC 50 kW DC fast charging station (Canadian maker, AddEnergie)"
+   ],
+   "sources": [
+    "https://www.flo.com/products/hardware/smartdc",
+    "https://www.flo.com/wp-content/uploads/2025/02/flo-smartdc-specsheet-en-d-2025-01-27.pdf"
+   ],
+   "check": "quick 512 px still 2026-12-08 (6 spp, 6 s): builds and renders, opal base, cabinet, fascia, hipped roof and top sign scaled per axis from the drawing, door, holster, cables and rear heat exchanger not modelled"
+  },
+  "26-evse": {
+   "id": "26-evse",
+   "name": "EV charger (L2)",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Envelope-only sources for shaped cast housings: FLO publishes only 432 x 193 x 175 mm and its installation guide drawing is not to scale with dimensions that disagree with their own inch values (406 mm marked 16.96 in, 178 mm marked 7.62 in), Grizzl-E publishes only 10.25 x 6.25 x 3.75 in.",
+   "product": [
+    "FLO Home X5 HOX50001-FL-P09 (considered)",
+    "United Chargers Grizzl-E Classic (considered)"
+   ],
+   "sources": [
+    "https://www.flo.com/en-ca/wp-content/uploads/sites/2/2023/05/FLO-Home-X5-Spec-Sheet_230417_01_CMYK_CA_EN-1.pdf",
+    "https://chargehub.com/img/FLO-X5-guide-installation.pdf",
+    "https://grizzl-e.com/products-overview/grizzl-e-classic"
+   ]
+  },
+  "26-genencl": {
+   "id": "26-genencl",
+   "name": "Generator (pkg)",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Generac marks its spec sheet dimensions approximate (do not use for installation) and dimensions only the envelope of a sloped-roof enclosure, Cummins lists only an envelope, so the roof and louvre shapes would be estimated.",
+   "product": [
+    "Generac Guardian 22 kW G007042-10 (considered)",
+    "Cummins QuietConnect RS20A (considered)"
+   ],
+   "sources": [
+    "https://www.generac.com/globalassets/products/residential/standby-generators/spec-sheets/20-24kw-guardian-standby-generator-specsheet.pdf",
+    "https://mart.cummins.com/imagelibrary/data/assetfiles/0058679.pdf"
+   ]
+  },
+  "26-inverter": {
+   "id": "26-inverter",
+   "name": "Inverter",
+   "class": "physical",
+   "round": 2,
+   "status": "ready",
+   "hold": "",
+   "product": [
+    "Schneider Electric XW Pro 6848 NA inverter/charger (865-6848-21)"
+   ],
+   "sources": [
+    "https://solar.se.com/us/wp-content/uploads/sites/7/2021/10/XW-Pro-NA-Installation-Guide_990-91228.pdf"
+   ],
+   "check": "quick 512 px still 2026-12-08 (6 spp, 5 s): builds and renders, opal body in three cover sections with seams as drawn, louvres, bezel, tab and fittings not modelled, plain"
+  },
+  "26-mvfuse": {
+   "id": "26-mvfuse",
+   "name": "MV fuse / cutout",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "S&C Specification Bulletin 351-31 tables give only overall cutout dimensions (M, N, Q, R, S, T, W, X) and bracket details, the porcelain insulator sheds, hinge and fuse-tube fittings are not dimensioned, so the shaped insulator would be invented.",
+   "product": [
+    "S&C Type XS fuse cutout 89021R10 (considered)"
+   ],
+   "sources": [
+    "https://www.sandc.com/globalassets/sac-electric/documents/public---documents/sales-manual-library---external-view/specification-bulletin-351-31.pdf"
+   ]
+  },
+  "26-mvterm": {
+   "id": "26-mvterm",
+   "name": "MV termination",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "3M data sheet gives only a maximum installed length (dimension A), creepage and arcing distance and the cable insulation range: skirt diameters, skirt spacing and body diameter are not dimensioned, so the skirted shape would be invented.",
+   "product": [
+    "3M Cold Shrink QT-III 7622-S-2 skirted termination (considered)"
+   ],
+   "sources": [
+    "https://multimedia.3m.com/mws/media/41526O/3m-qt-iii-termination-kits-7620-s-7680-s-7690-s-series.pdf"
+   ]
+  },
+  "26-recloser": {
+   "id": "26-recloser",
+   "name": "Recloser",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Both makers mark every recloser dimension as approximate (Eaton CA280003EN: dimensions shown are approximate, G&W: approximate, do not use for construction) and neither dimensions the skirted bushing sheds, so the shapes would be estimated.",
+   "product": [
+    "Eaton Cooper Power NOVA 15 three-phase recloser (considered)",
+    "G&W Viper-ST (considered)"
+   ],
+   "sources": [
+    "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/reclosers/nova-three-phase-recloser-catalog-ca280003en.pdf",
+    "https://www.gwelectric.com/wp-content/uploads/2024/12/GW-Viper-ST-Recloser-Brochure.pdf"
+   ]
+  },
+  "26-servicepole": {
+   "id": "26-servicepole",
+   "name": "Power / service pole",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "No maker dimension sheet: Stella-Jones publishes none, and CSA O15 / ANSI O5.1 tables give only minimum circumferences at the top and 6 ft from the butt, so the pole taper between them and the actual size would be estimated.",
+   "product": [
+    "Stella-Jones treated wood distribution pole, Class 4 40 ft (considered)"
+   ],
+   "sources": [
+    "https://www.stella-jones.com/en/products/utility-poles",
+    "https://draftech.com/tools/utility-pole-charts"
+   ]
+  },
+  "26-servmast": {
+   "id": "26-servmast",
+   "name": "Service mast",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "The RACO drawing gives only overall A to D sizes for a cast hood with an angled cover and clamp body (isometric, not to scale), and no source dimensions the mast assembly (roof flashing, guy, clamps), so the head shape would be invented.",
+   "product": [
+    "RACO (Hubbell) 2408 2 in service entrance head on 2 in rigid conduit mast (considered)"
+   ],
+   "sources": [
+    "https://hubbellcdn.com/salesdrawings/SERVICE%20ENTRANCE%20CAP.pdf"
+   ]
+  },
+  "26-shorepower": {
+   "id": "26-shorepower",
+   "name": "Shore-power pedestal",
+   "class": "physical",
+   "round": 2,
+   "status": "skip",
+   "hold": "Envelope-only sources for shaped pedestals: Eaton Lighthouse gives 44 x 13.67 x 13.75 in plus the base plate for a contoured resin housing with a lamp head, Hubbell MARPED gives 15.75 x 15.75 x 55 in only, IDP SPC-36 gives 6 x 6 x 36 in with an undimensioned pyramid cap.",
+   "product": [
+    "Eaton Marina Power Lighthouse pedestal (considered)",
+    "Hubbell MARPED30 (considered)",
+    "International Dock Products SPC-36 (considered)"
+   ],
+   "sources": [
+    "https://bluewaterlife.com.mx/wp-content/uploads/2023/03/Ficha-tecnica-Torre-Eaton-Lighthouse.pdf",
+    "https://hubbellcdn.com/literature/EP_MEP_INTELLIGENTDOCKSIDEPOWERPEDESTALS_2022_SF_EN_00135.pdf",
+    "https://dockproducts.com/wp-content/uploads/2021/10/International-Dock-Products-Catalog.pdf"
+   ]
   }
  }
 }

@@ -120,3 +120,26 @@ No licence note came with the SVG art. The packs name their source as the owner'
 the renders. Each render names the products it depicts and the public documents its sizes came from.
 The renders are made by the SlipCurve render pipeline (Blender, Cycles). Product names and catalogue
 numbers belong to their manufacturers.
+
+## Memo, 2026-12-08: electrical and mechanical sourcing complete
+
+Every physical symbol in MasterFormat Divisions 21, 22, 23, 25, 26, 27 and 28 (289 symbols) is now
+sourced or skipped with a reason. Symbol sourcing is paused here, as Gabriel asked.
+
+| Division | Symbols | Rendered | Sourced, waiting to render | Skipped |
+|---|---|---|---|---|
+| 21 Fire suppression | 20 | 2 | 16 | 2 |
+| 22 Plumbing | 41 | 6 | 13 | 22 |
+| 23 HVAC | 32 | 17 | 15 | 0 |
+| 25 Integrated automation | 14 | 0 | 13 | 1 |
+| 26 Electrical | 125 | 26 | 40 | 59 |
+| 27 Communications | 24 | 3 | 16 | 5 |
+| 28 Electronic safety and security | 33 | 4 | 12 | 17 |
+| Total | 289 | 58 | 125 | 106 |
+
+- Each sourced symbol is built from one real product's dimensioned drawing. Its source, document number
+  and any flagged value are in `source/src/specs.json`, and its status in `source/src/manifest.json`.
+- A skipped symbol keeps its 2D art. Its reason is under `hold` in the manifest: most makers publish only
+  an overall size for a shaped housing, a drawing disagrees with its own dimensions, or the maker's site
+  refuses script downloads (Eaton, Schneider, Littelfuse, Acuity). A hand-downloaded PDF can reopen one.
+- The 125 sourced symbols render on the PC kit and are pushed here as they finish.
