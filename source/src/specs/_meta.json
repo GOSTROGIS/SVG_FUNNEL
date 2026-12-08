@@ -1,0 +1,200 @@
+{
+ "_rig": {
+  "az_deg": 35,
+  "el_deg": 22,
+  "lens_mm": 85,
+  "fit_margin": 1.1,
+  "fit_margin_turn": 1.02,
+  "key_w": 55,
+  "fill_w": 14,
+  "rim_w": 40,
+  "top_w": 12,
+  "world_str": 0.6,
+  "exposure": 1.15,
+  "still_px": 1024,
+  "still_spp": 40,
+  "turn_px": 320,
+  "turn_spp": 16,
+  "turn_frames": 24
+ },
+ "_rig2": {
+  "az_deg": 32,
+  "el_deg": 16,
+  "lens_mm": 135,
+  "fit_margin": 1.08,
+  "fit_margin_turn": 1.02,
+  "world_str": 0.5,
+  "exposure": 1.9,
+  "still_px": 1024,
+  "still_spp": 64,
+  "turn_px": 320,
+  "turn_spp": 16,
+  "turn_frames": 24,
+  "_note": "Round 2 hero product rig (premium marketing look). Every value is a rendering choice, NOT SOURCED product data. Lights: positions and sizes in multiples of the product bounding radius R, power in multiples of R^2.",
+  "lights": [
+   {
+    "name": "key",
+    "pos": [
+     -3.4,
+     -3.0,
+     2.6
+    ],
+    "size": 3.6,
+    "size_y": 4.6,
+    "w": 170,
+    "color": [
+     1.0,
+     0.96,
+     0.91
+    ]
+   },
+   {
+    "name": "fill",
+    "pos": [
+     3.8,
+     -2.6,
+     0.6
+    ],
+    "size": 5.0,
+    "w": 14,
+    "color": [
+     0.88,
+     0.94,
+     1.0
+    ]
+   },
+   {
+    "name": "rim_r",
+    "pos": [
+     3.0,
+     2.8,
+     1.6
+    ],
+    "size": 0.6,
+    "size_y": 5.0,
+    "w": 130,
+    "color": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "name": "rim_l",
+    "pos": [
+     -3.2,
+     2.4,
+     1.2
+    ],
+    "size": 0.6,
+    "size_y": 5.0,
+    "w": 90,
+    "color": [
+     0.9,
+     0.95,
+     1.0
+    ]
+   },
+   {
+    "name": "top",
+    "pos": [
+     0.0,
+     -0.4,
+     4.4
+    ],
+    "size": 4.0,
+    "w": 22,
+    "color": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "world_ramp": [
+   [
+    0.3,
+    [
+     0.01,
+     0.011,
+     0.013
+    ]
+   ],
+   [
+    0.62,
+    [
+     0.22,
+     0.23,
+     0.25
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.9,
+     0.9,
+     0.92
+    ]
+   ]
+  ],
+  "look": "AgX - Punchy",
+  "dof_coc_px": 2.5,
+  "adaptive": 0.015,
+  "finishes": {
+   "plastic": {
+    "sss": 0.15,
+    "sss_scale": 0.04,
+    "sheen": 0.1,
+    "coat": 0.3,
+    "coat_rough": 0.12,
+    "noise": 0.04,
+    "noise_scale": 60,
+    "bump": 0.015
+   },
+   "enamel": {
+    "coat": 0.35,
+    "coat_rough": 0.14,
+    "noise": 0.05,
+    "noise_scale": 35,
+    "bump": 0.03
+   },
+   "enamel_matte": {
+    "noise": 0.04,
+    "noise_scale": 30,
+    "bump": 0.01
+   },
+   "plated": {
+    "aniso": 0.35,
+    "noise": 0.08,
+    "noise_scale": 30,
+    "brush": 40,
+    "bump": 0.02
+   },
+   "galv": {
+    "noise": 0.1,
+    "spangle": 3.0,
+    "bump": 0.015
+   },
+   "frosted": {
+    "trans": 0.55
+   }
+  },
+  "fit_margin_hero": 1.25,
+  "turn_ease": 0.6,
+  "micro_bevel": 0.012,
+  "sweep": {
+   "rgb": [
+    0.02,
+    0.021,
+    0.024
+   ],
+   "rough": 0.28,
+   "coat": 0.0,
+   "finish": "none"
+  },
+  "sweep_lights": [
+   "top"
+  ],
+  "_exposure_note": "Round 2b true-greys fix (2026-12-07): exposure lowered from 2.6 to 1.9 so the lit front face of the 26-discf enclosure renders at the sRGB value of its linear base colour (0.2 linear = sRGB 124): measured 123 at 1.9 (149 at 2.6) on a 512 px test of the hero rig. Look stays AgX - Punchy. Whites render slightly grey as accepted by Gabriel. The calibration target is the base colour in specs.json, itself NOT SOURCED for ANSI 49 (no published Munsell notation found)."
+ }
+}

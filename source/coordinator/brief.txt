@@ -24,3 +24,4 @@ Design rules Gabriel delegated to the coordinator (2026-12-08). Apply them witho
 - Every skipped item gets status "skip" and a one-line reason in manifest.json (key "hold"), under flock, so the completion check can see it.
 - Parts the source does not dimension (handles, hinges, hasps, labels) are left off: model the dimensioned box and the dimensioned parts only.
 - Galvanized, stainless and plated metals with no published colour use opal as a metal, flagged.
+- Gabriel, 2026-12-08 09:17: the 3D can be generic. Colour no longer needs the JZ palette: where the source names none, use the library's neutral studio materials, flagged. A symbol whose maker gives only an overall envelope may be modelled as a clearly labelled generic form sized to that published envelope (dimensions from the source, shape generic), instead of being skipped.

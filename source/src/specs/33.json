@@ -1,0 +1,2367 @@
+{
+ "33-hydrant": {
+  "builder": "d3233_site",
+  "name": "Dry barrel fire hydrant, 5-1/4 in main valve, two 65 mm hose nozzles and one 100 mm Storz pumper, traffic model (above grade part)",
+  "products": [
+   {
+    "mfr": "Clow Canada (McWane)",
+    "cat": "M67B Brigadier 2H1P (drawing McM-067076, 6 in MJ elbow)",
+    "desc": "AWWA C502 compression type dry barrel hydrant, centre stem, Hydra-lube bronze operating nut, two 65 mm (2.5 in) hose nozzles and one Storz 100 pumper nozzle, traffic model with safety flange segments and stem coupling, 5-1/4 in main valve, ULC/FM, made in Canada",
+    "urls": [
+     "https://clowcanada.com/products/catalog/hydrants-2/",
+     "https://clowcanada.com/upl/downloads/library/m67-brigadier-specification.pdf"
+    ],
+    "file": "specs/clowcanada_M67B_brigadier_specification.pdf",
+    "note": "Clow Canada Brigadier fire hydrant specification, checked to be a PDF (10 pages). Page 7 is drawing McM-067076 rev A (Aug 18 2022), M67B hydrant with 6 in MJ elbow. Only the part above the ground line is modelled"
+   }
+  ],
+  "dims": {
+   "site": {
+    "lathe": [
+     {
+      "name": "body",
+      "mat": "hydrant_paint",
+      "profile": [
+       [
+        0,
+        3.1
+       ],
+       [
+        4.2,
+        3.1
+       ],
+       [
+        4.2,
+        17.6
+       ],
+       [
+        4.66,
+        17.9
+       ],
+       [
+        4.95,
+        18.3
+       ],
+       [
+        5.05,
+        19.3
+       ],
+       [
+        5.05,
+        23.3
+       ],
+       [
+        4.2,
+        23.4
+       ],
+       [
+        4.2,
+        24.9
+       ],
+       [
+        4.53,
+        25.0
+       ],
+       [
+        4.53,
+        27.6
+       ],
+       [
+        4.03,
+        27.9
+       ],
+       [
+        3.66,
+        28.6
+       ],
+       [
+        3.33,
+        29.25
+       ],
+       [
+        2.93,
+        29.9
+       ],
+       [
+        1.62,
+        30.25
+       ],
+       [
+        0.94,
+        30.3
+       ],
+       [
+        0.94,
+        30.9
+       ],
+       [
+        0,
+        30.9
+       ]
+      ]
+     },
+     {
+      "name": "flange_top",
+      "mat": "hydrant_paint",
+      "profile": [
+       [
+        0,
+        3.1
+       ],
+       [
+        5.86,
+        3.1
+       ],
+       [
+        5.86,
+        4.55
+       ],
+       [
+        0,
+        4.55
+       ]
+      ]
+     },
+     {
+      "name": "flange_bot",
+      "mat": "iron_black",
+      "profile": [
+       [
+        0,
+        1.85
+       ],
+       [
+        5.92,
+        1.85
+       ],
+       [
+        5.92,
+        3.05
+       ],
+       [
+        0,
+        3.05
+       ]
+      ]
+     },
+     {
+      "name": "intermediate",
+      "mat": "iron_black",
+      "profile": [
+       [
+        0,
+        0.0
+       ],
+       [
+        4.1,
+        0.0
+       ],
+       [
+        4.1,
+        1.85
+       ],
+       [
+        0,
+        1.85
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "op_nut",
+      "d": 1.2,
+      "len": 1.5,
+      "loc": [
+       0,
+       0,
+       31.65
+      ],
+      "axis": "z",
+      "mat": "bronze",
+      "verts": 5,
+      "bevel": 0.03
+     },
+     {
+      "name": "hose_cap0",
+      "d": 4.12,
+      "len": 1.75,
+      "loc": [
+       -5.875,
+       0,
+       21.43
+      ],
+      "axis": "x",
+      "mat": "hydrant_cap",
+      "verts": 64,
+      "bevel": 0.08
+     },
+     {
+      "name": "hose_neck0",
+      "d": 1.9,
+      "len": 0.5,
+      "loc": [
+       -7.0,
+       0,
+       21.43
+      ],
+      "axis": "x",
+      "mat": "hydrant_cap",
+      "verts": 32,
+      "bevel": 0.04
+     },
+     {
+      "name": "hose_nut0",
+      "d": 1.2,
+      "len": 1.25,
+      "loc": [
+       -7.875,
+       0,
+       21.43
+      ],
+      "axis": "x",
+      "mat": "hydrant_cap",
+      "verts": 5,
+      "bevel": 0.03
+     },
+     {
+      "name": "hose_cap2",
+      "d": 4.12,
+      "len": 1.75,
+      "loc": [
+       5.875,
+       0,
+       21.43
+      ],
+      "axis": "x",
+      "mat": "hydrant_cap",
+      "verts": 64,
+      "bevel": 0.08
+     },
+     {
+      "name": "hose_neck2",
+      "d": 1.9,
+      "len": 0.5,
+      "loc": [
+       7.0,
+       0,
+       21.43
+      ],
+      "axis": "x",
+      "mat": "hydrant_cap",
+      "verts": 32,
+      "bevel": 0.04
+     },
+     {
+      "name": "hose_nut2",
+      "d": 1.2,
+      "len": 1.25,
+      "loc": [
+       7.875,
+       0,
+       21.43
+      ],
+      "axis": "x",
+      "mat": "hydrant_cap",
+      "verts": 5,
+      "bevel": 0.03
+     },
+     {
+      "name": "pumper_boss",
+      "d": 6.32,
+      "len": 1.0,
+      "loc": [
+       0,
+       -4.75,
+       21.43
+      ],
+      "axis": "y",
+      "mat": "hydrant_paint",
+      "verts": 64,
+      "bevel": 0.1
+     },
+     {
+      "name": "pumper_cap",
+      "d": 6.32,
+      "len": 1.5,
+      "loc": [
+       0,
+       -6.0,
+       21.43
+      ],
+      "axis": "y",
+      "mat": "hydrant_cap",
+      "verts": 64,
+      "bevel": 0.12
+     },
+     {
+      "name": "bolt_head0",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       4.573,
+       1.894,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut0",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       4.573,
+       1.894,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_head1",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       1.894,
+       4.573,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut1",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       1.894,
+       4.573,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_head2",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       -1.894,
+       4.573,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut2",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       -1.894,
+       4.573,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_head3",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       -4.573,
+       1.894,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut3",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       -4.573,
+       1.894,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_head4",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       -4.573,
+       -1.894,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut4",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       -4.573,
+       -1.894,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_head5",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       -1.894,
+       -4.573,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut5",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       -1.894,
+       -4.573,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_head6",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       1.894,
+       -4.573,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut6",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       1.894,
+       -4.573,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_head7",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       4.573,
+       -1.894,
+       4.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     },
+     {
+      "name": "bolt_nut7",
+      "d": 0.75,
+      "len": 0.75,
+      "loc": [
+       4.573,
+       -1.894,
+       1.475
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6
+     }
+    ],
+    "boxes": [
+     {
+      "name": "pumper_nut",
+      "size": [
+       1.66,
+       0.8,
+       1.66
+      ],
+      "loc": [
+       0,
+       -7.15,
+       21.43
+      ],
+      "mat": "hydrant_cap",
+      "bevel": 0.05
+     }
+    ]
+   }
+  },
+  "materials": {
+   "hydrant_paint": {
+    "rgb": [
+     0.55,
+     0.04,
+     0.03
+    ],
+    "rough": 0.35,
+    "finish": "enamel"
+   },
+   "hydrant_cap": {
+    "rgb": [
+     0.55,
+     0.04,
+     0.03
+    ],
+    "rough": 0.4,
+    "finish": "enamel"
+   },
+   "iron_black": {
+    "rgb": [
+     0.04,
+     0.04,
+     0.045
+    ],
+    "rough": 0.5,
+    "finish": "enamel_matte"
+   },
+   "bronze": {
+    "rgb": [
+     0.55,
+     0.38,
+     0.2
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.05
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "read": "McM-067076: 17 in across the hose nozzles, 11 in from the top of the operating nut to the nozzle centre line, 18 1/4 in from the nozzle centre line to the flange joint, 8 intersection bolts and nuts (parts list item 24), Storz 100 pumper, hose nozzle caps",
+   "measured": "front elevation rendered at 300 dpi, 48.1 px/in (17 in = 818 px, 11 in = 526 px, 18 1/4 in = 884 px, the three agree within 1.3 percent), heights from the ground line (3.06 in below the joint): radii of the body 4.2, nozzle section 5.05 from 19.3 to 23.3, rim 4.53 from 25.0 to 27.6, bonnet taper 4.03 to 2.93 from 27.9 to 29.9, nut base 0.94, pentagon nut 1.2 across to 32.4, top flange 5.86 (3.1 to 4.55), lower flange 5.92 (1.85 to 3.05), intermediate section 4.1, hose caps 4.1 across from 5.0 to 6.75 out, neck 1.9 across to 7.25, nut 1.2 across to 8.5, pumper circle 6.32 across, pumper nut 1.66 square",
+   "NOT SOURCED": "colour (painted to the municipal standard per the specification, red used here), how far the pumper boss and Storz cap stand out (front view only), bolt circle radius and bolt size (4.95, 0.75), bolt angle, cap chains, lettering and the bonnet ribs not modelled, nozzle caps drawn as plain cylinders, parts below the ground line left out"
+  }
+ },
+ "33-handholesite": {
+  "builder": "d3233_site",
+  "name": "Underground handhole, 13 x 24 x 12 in polymer concrete box, open bottom, Tier 15 bolted cover",
+  "products": [
+   {
+    "mfr": "Hubbell (Quazite)",
+    "cat": "PG1324BA12",
+    "desc": "Box, polymer concrete, Tier 22, 13 x 24 x 12 in, straight wall (PG style, stackable), open bottom, self aligning replaceable stainless EZ-nut 3/8-7 lag inserts (2), 53 lb",
+    "urls": [
+     "https://hubbellcdn.com/specsheet/QUAZ-PG1324BA12-SPEC-EN.pdf",
+     "https://images.salsify.com/image/upload/s--9_GWCSg0--/8e8bf2f75b06564b1e4d035cea185eac16fe66e2.pdf",
+     "https://hubbellcdn.com/salesdrawings/PG1324BA18.pdf"
+    ],
+    "file": "specs/quazite_PG1324BA18_drawing.pdf",
+    "note": "Hubbell has no sales drawing for the 12 in deep box (the URL returns an XML error), so the plan and rim come from drawing PG1324BA18 rev L (same box 18 in deep, checked to be a PDF), the 12 in depth from the 13 x 24 PG catalog page 27 (2019, checked to be a PDF, kept as specs/quazite_13x24_PG_catalog_p27_2019.pdf)"
+   },
+   {
+    "mfr": "Hubbell (Quazite)",
+    "cat": "PG1324HA00",
+    "desc": "Cover, polymer concrete, Tier 15 heavy duty, 2 x 3/8-7 x 3.50 stainless hex bolts with stainless flat washers, two 1/2 x 4 in pull slots, skid resistant surface, blank (no logo code), 51 lb",
+    "urls": [
+     "https://hubbellcdn.com/salesdrawings/PG1324HA00.pdf"
+    ],
+    "file": "specs/quazite_PG1324HA00_drawing.pdf",
+    "note": "Drawing PG1324HA00 rev K, checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "zext": [
+     {
+      "name": "body",
+      "pts": [
+       [
+        10.875,
+        5.1
+       ],
+       [
+        10.8558,
+        5.2951
+       ],
+       [
+        10.7989,
+        5.4827
+       ],
+       [
+        10.7065,
+        5.6556
+       ],
+       [
+        10.5821,
+        5.8071
+       ],
+       [
+        10.4306,
+        5.9315
+       ],
+       [
+        10.2577,
+        6.0239
+       ],
+       [
+        10.0701,
+        6.0808
+       ],
+       [
+        9.875,
+        6.1
+       ],
+       [
+        -9.875,
+        6.1
+       ],
+       [
+        -10.0701,
+        6.0808
+       ],
+       [
+        -10.2577,
+        6.0239
+       ],
+       [
+        -10.4306,
+        5.9315
+       ],
+       [
+        -10.5821,
+        5.8071
+       ],
+       [
+        -10.7065,
+        5.6556
+       ],
+       [
+        -10.7989,
+        5.4827
+       ],
+       [
+        -10.8558,
+        5.2951
+       ],
+       [
+        -10.875,
+        5.1
+       ],
+       [
+        -10.875,
+        -5.1
+       ],
+       [
+        -10.8558,
+        -5.2951
+       ],
+       [
+        -10.7989,
+        -5.4827
+       ],
+       [
+        -10.7065,
+        -5.6556
+       ],
+       [
+        -10.5821,
+        -5.8071
+       ],
+       [
+        -10.4306,
+        -5.9315
+       ],
+       [
+        -10.2577,
+        -6.0239
+       ],
+       [
+        -10.0701,
+        -6.0808
+       ],
+       [
+        -9.875,
+        -6.1
+       ],
+       [
+        9.875,
+        -6.1
+       ],
+       [
+        10.0701,
+        -6.0808
+       ],
+       [
+        10.2577,
+        -6.0239
+       ],
+       [
+        10.4306,
+        -5.9315
+       ],
+       [
+        10.5821,
+        -5.8071
+       ],
+       [
+        10.7065,
+        -5.6556
+       ],
+       [
+        10.7989,
+        -5.4827
+       ],
+       [
+        10.8558,
+        -5.2951
+       ],
+       [
+        10.875,
+        -5.1
+       ]
+      ],
+      "z0": 0.0,
+      "z1": 9.5,
+      "mat": "polycrete",
+      "bevel": 0.06
+     },
+     {
+      "name": "collar",
+      "pts": [
+       [
+        12.4375,
+        6.3875
+       ],
+       [
+        12.4125,
+        6.6411
+       ],
+       [
+        12.3385,
+        6.885
+       ],
+       [
+        12.2184,
+        7.1097
+       ],
+       [
+        12.0567,
+        7.3067
+       ],
+       [
+        11.8597,
+        7.4684
+       ],
+       [
+        11.635,
+        7.5885
+       ],
+       [
+        11.3911,
+        7.6625
+       ],
+       [
+        11.1375,
+        7.6875
+       ],
+       [
+        -11.1375,
+        7.6875
+       ],
+       [
+        -11.3911,
+        7.6625
+       ],
+       [
+        -11.635,
+        7.5885
+       ],
+       [
+        -11.8597,
+        7.4684
+       ],
+       [
+        -12.0567,
+        7.3067
+       ],
+       [
+        -12.2184,
+        7.1097
+       ],
+       [
+        -12.3385,
+        6.885
+       ],
+       [
+        -12.4125,
+        6.6411
+       ],
+       [
+        -12.4375,
+        6.3875
+       ],
+       [
+        -12.4375,
+        -6.3875
+       ],
+       [
+        -12.4125,
+        -6.6411
+       ],
+       [
+        -12.3385,
+        -6.885
+       ],
+       [
+        -12.2184,
+        -7.1097
+       ],
+       [
+        -12.0567,
+        -7.3067
+       ],
+       [
+        -11.8597,
+        -7.4684
+       ],
+       [
+        -11.635,
+        -7.5885
+       ],
+       [
+        -11.3911,
+        -7.6625
+       ],
+       [
+        -11.1375,
+        -7.6875
+       ],
+       [
+        11.1375,
+        -7.6875
+       ],
+       [
+        11.3911,
+        -7.6625
+       ],
+       [
+        11.635,
+        -7.5885
+       ],
+       [
+        11.8597,
+        -7.4684
+       ],
+       [
+        12.0567,
+        -7.3067
+       ],
+       [
+        12.2184,
+        -7.1097
+       ],
+       [
+        12.3385,
+        -6.885
+       ],
+       [
+        12.4125,
+        -6.6411
+       ],
+       [
+        12.4375,
+        -6.3875
+       ]
+      ],
+      "z0": 9.5,
+      "z1": 10.0,
+      "mat": "polycrete",
+      "bevel": 0.06
+     },
+     {
+      "name": "rim",
+      "pts": [
+       [
+        12.0938,
+        6.0438
+       ],
+       [
+        12.0688,
+        6.2974
+       ],
+       [
+        11.9948,
+        6.5412
+       ],
+       [
+        11.8747,
+        6.766
+       ],
+       [
+        11.713,
+        6.963
+       ],
+       [
+        11.516,
+        7.1247
+       ],
+       [
+        11.2912,
+        7.2448
+       ],
+       [
+        11.0474,
+        7.3188
+       ],
+       [
+        10.7937,
+        7.3438
+       ],
+       [
+        -10.7937,
+        7.3438
+       ],
+       [
+        -11.0474,
+        7.3188
+       ],
+       [
+        -11.2912,
+        7.2448
+       ],
+       [
+        -11.516,
+        7.1247
+       ],
+       [
+        -11.713,
+        6.963
+       ],
+       [
+        -11.8747,
+        6.766
+       ],
+       [
+        -11.9948,
+        6.5412
+       ],
+       [
+        -12.0688,
+        6.2974
+       ],
+       [
+        -12.0938,
+        6.0438
+       ],
+       [
+        -12.0938,
+        -6.0438
+       ],
+       [
+        -12.0688,
+        -6.2974
+       ],
+       [
+        -11.9948,
+        -6.5412
+       ],
+       [
+        -11.8747,
+        -6.766
+       ],
+       [
+        -11.713,
+        -6.963
+       ],
+       [
+        -11.516,
+        -7.1247
+       ],
+       [
+        -11.2912,
+        -7.2448
+       ],
+       [
+        -11.0474,
+        -7.3188
+       ],
+       [
+        -10.7937,
+        -7.3438
+       ],
+       [
+        10.7937,
+        -7.3438
+       ],
+       [
+        11.0474,
+        -7.3188
+       ],
+       [
+        11.2912,
+        -7.2448
+       ],
+       [
+        11.516,
+        -7.1247
+       ],
+       [
+        11.713,
+        -6.963
+       ],
+       [
+        11.8747,
+        -6.766
+       ],
+       [
+        11.9948,
+        -6.5412
+       ],
+       [
+        12.0688,
+        -6.2974
+       ],
+       [
+        12.0938,
+        -6.0438
+       ],
+       [
+        12.0938,
+        6.0438
+       ]
+      ],
+      "t": 0.6875,
+      "z0": 10.0,
+      "z1": 12.0,
+      "mat": "polycrete"
+     },
+     {
+      "name": "cover",
+      "pts": [
+       [
+        11.625,
+        5.475
+       ],
+       [
+        11.5981,
+        5.7481
+       ],
+       [
+        11.5184,
+        6.0108
+       ],
+       [
+        11.3891,
+        6.2528
+       ],
+       [
+        11.2149,
+        6.4649
+       ],
+       [
+        11.0028,
+        6.6391
+       ],
+       [
+        10.7608,
+        6.7684
+       ],
+       [
+        10.4981,
+        6.8481
+       ],
+       [
+        10.225,
+        6.875
+       ],
+       [
+        -10.225,
+        6.875
+       ],
+       [
+        -10.4981,
+        6.8481
+       ],
+       [
+        -10.7608,
+        6.7684
+       ],
+       [
+        -11.0028,
+        6.6391
+       ],
+       [
+        -11.2149,
+        6.4649
+       ],
+       [
+        -11.3891,
+        6.2528
+       ],
+       [
+        -11.5184,
+        6.0108
+       ],
+       [
+        -11.5981,
+        5.7481
+       ],
+       [
+        -11.625,
+        5.475
+       ],
+       [
+        -11.625,
+        -5.475
+       ],
+       [
+        -11.5981,
+        -5.7481
+       ],
+       [
+        -11.5184,
+        -6.0108
+       ],
+       [
+        -11.3891,
+        -6.2528
+       ],
+       [
+        -11.2149,
+        -6.4649
+       ],
+       [
+        -11.0028,
+        -6.6391
+       ],
+       [
+        -10.7608,
+        -6.7684
+       ],
+       [
+        -10.4981,
+        -6.8481
+       ],
+       [
+        -10.225,
+        -6.875
+       ],
+       [
+        10.225,
+        -6.875
+       ],
+       [
+        10.4981,
+        -6.8481
+       ],
+       [
+        10.7608,
+        -6.7684
+       ],
+       [
+        11.0028,
+        -6.6391
+       ],
+       [
+        11.2149,
+        -6.4649
+       ],
+       [
+        11.3891,
+        -6.2528
+       ],
+       [
+        11.5184,
+        -6.0108
+       ],
+       [
+        11.5981,
+        -5.7481
+       ],
+       [
+        11.625,
+        -5.475
+       ]
+      ],
+      "z0": 10.0,
+      "z1": 12.0,
+      "mat": "polycrete_cover",
+      "bevel": 0.05
+     }
+    ],
+    "cyls": [
+     {
+      "name": "washer0",
+      "d": 1.0,
+      "len": 0.08,
+      "loc": [
+       -9.875,
+       5.125,
+       11.54
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "bolt_head0",
+      "d": 0.65,
+      "len": 0.24,
+      "loc": [
+       -9.875,
+       5.125,
+       11.7
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 6
+     },
+     {
+      "name": "washer1",
+      "d": 1.0,
+      "len": 0.08,
+      "loc": [
+       9.875,
+       -5.125,
+       11.54
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "bolt_head1",
+      "d": 0.65,
+      "len": 0.24,
+      "loc": [
+       9.875,
+       -5.125,
+       11.7
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 6
+     }
+    ],
+    "holes": [
+     {
+      "part": "cover",
+      "axis": "z",
+      "d": 1.25,
+      "len": 1.0,
+      "c": 12.0,
+      "pts": [
+       [
+        -9.875,
+        5.125
+       ],
+       [
+        9.875,
+        -5.125
+       ]
+      ],
+      "verts": 32
+     },
+     {
+      "part": "cover",
+      "axis": "z",
+      "d": 0.5,
+      "len": 1.0,
+      "c": 12.0,
+      "pts": [
+       [
+        -5.25,
+        0.0
+       ],
+       [
+        -5.5,
+        0.0
+       ],
+       [
+        -5.75,
+        0.0
+       ],
+       [
+        -6.0,
+        0.0
+       ],
+       [
+        -6.25,
+        0.0
+       ],
+       [
+        -6.5,
+        0.0
+       ],
+       [
+        -6.75,
+        0.0
+       ],
+       [
+        -7.0,
+        0.0
+       ],
+       [
+        -7.25,
+        0.0
+       ],
+       [
+        -7.5,
+        0.0
+       ],
+       [
+        -7.75,
+        0.0
+       ],
+       [
+        -8.0,
+        0.0
+       ],
+       [
+        -8.25,
+        0.0
+       ],
+       [
+        -8.5,
+        0.0
+       ],
+       [
+        -8.75,
+        0.0
+       ],
+       [
+        5.25,
+        0.0
+       ],
+       [
+        5.5,
+        0.0
+       ],
+       [
+        5.75,
+        0.0
+       ],
+       [
+        6.0,
+        0.0
+       ],
+       [
+        6.25,
+        0.0
+       ],
+       [
+        6.5,
+        0.0
+       ],
+       [
+        6.75,
+        0.0
+       ],
+       [
+        7.0,
+        0.0
+       ],
+       [
+        7.25,
+        0.0
+       ],
+       [
+        7.5,
+        0.0
+       ],
+       [
+        7.75,
+        0.0
+       ],
+       [
+        8.0,
+        0.0
+       ],
+       [
+        8.25,
+        0.0
+       ],
+       [
+        8.5,
+        0.0
+       ],
+       [
+        8.75,
+        0.0
+       ]
+      ],
+      "verts": 16
+     }
+    ]
+   }
+  },
+  "materials": {
+   "polycrete": {
+    "rgb": [
+     0.42,
+     0.42,
+     0.41
+    ],
+    "rough": 0.8,
+    "noise": 0.12,
+    "noise_scale": 80
+   },
+   "polycrete_cover": {
+    "rgb": [
+     0.38,
+     0.38,
+     0.37
+    ],
+    "rough": 0.85,
+    "noise": 0.15,
+    "noise_scale": 120
+   },
+   "stainless": {
+    "rgb": [
+     0.78,
+     0.78,
+     0.79
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.02,
+    "noise_scale": 40
+   }
+  },
+  "dim_sources": {
+   "box": "read: PG1324BA18 top 24 7/8 x 15 3/8, cover recess 23 1/2 x 14, EZ-nuts at 19 3/4 x 10 1/4. Catalog page 27: PG1324BA12 depth 12, wall 1/2",
+   "box measured": "PG1324BA18 elevations at 100 dpi, 14.3 px/in (24 7/8 = 357 px, 18 = 257 px): rim collar 2.5 deep, body below 21.75 x 12.2 (side taper about 0.1 in over the depth, drawn straight), plan corner radii about 1.3 (rim) and 1.0 (body), rim ring between the read 24 7/8 x 15 3/8 outside and the 23 1/2 x 14 recess, 2 in deep to take the 2 in cover flush",
+   "cover": "read: PG1324HA00 23 1/4 x 13 3/4 x 2, bolts at 19 3/4 x 10 1/4 on opposite corners, counterbore \u00d81 1/4 x 1/2 deep over a \u00d85/8 hole, pull slots 1/2 x 4 (2X), washers .38 ID x 1.0 OD x .08. Measured at 100 dpi (20.0 px/in from 23 1/4 = 465 px): slots from 5.0 to 9.0 either side of centre on the long axis, corner radius about 1.4",
+   "NOT SOURCED": "bolt head size (9/16 hex drawn 0.65 across corners, 0.24 high), pull slot depth (cut 0.5 deep), logo panel and tier marks not modelled, skid surface texture, polymer concrete colour, inner ledge and the box interior (hidden under the cover), the optional mouseholes"
+  }
+ },
+ "33-valvebox": {
+  "builder": "d3233_site",
+  "name": "Adjustable screw type cast iron valve box, 5 1/4 in shaft, 28 in top drilled for tracer wire, 30 in bottom, No. 6 round base, WATER lid",
+  "products": [
+   {
+    "mfr": "Star Pipe Canada, Inc. (Cambridge, ON)",
+    "cat": "VB-5007 (VBDHDTD top, VBDHDB bottom, VBBASE#6 base, VBDF514LID lid)",
+    "desc": "Screw type valve box drilled for tracer wire: 28 in top drilled for tracer wire with rubber grommet, 30 in bottom (36 in VBDDHDB also listed), No. 6 base, lid marked WATER. Cast iron per ASTM A48 Class 30B, dimensions in mm (inches)",
+    "urls": [
+     "https://www.starpipeproducts.com/wp-content/uploads/vb_can.pdf"
+    ],
+    "file": "specs/starpipe_canada_valve_boxes_VB-5007.pdf",
+    "note": "Star Pipe Canada valve box catalogue VER.08.01, 17 pages, checked to be a PDF, drawing on page VB-8 (PDF page 8)"
+   }
+  ],
+  "materials": {
+   "castiron": {
+    "rgb": [
+     0.035,
+     0.035,
+     0.037
+    ],
+    "rough": 0.55,
+    "noise": 0.12,
+    "noise_scale": 60
+   },
+   "rubber": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "rough": 0.8
+   }
+  },
+  "dims": {
+   "site": {
+    "lathe": [
+     {
+      "name": "base6",
+      "mat": "castiron",
+      "profile": [
+       [
+        8.622,
+        0.0
+       ],
+       [
+        8.622,
+        0.5591
+       ],
+       [
+        7.7165,
+        0.8387
+       ],
+       [
+        7.4803,
+        1.3978
+       ],
+       [
+        6.7717,
+        3.7273
+       ],
+       [
+        5.9055,
+        6.0569
+       ],
+       [
+        5.1575,
+        7.9206
+       ],
+       [
+        4.6457,
+        9.5513
+       ],
+       [
+        4.3307,
+        10.7161
+       ],
+       [
+        4.1339,
+        11.4616
+       ],
+       [
+        3.878,
+        11.8343
+       ],
+       [
+        3.878,
+        12.56
+       ],
+       [
+        3.3661,
+        12.56
+       ],
+       [
+        3.3661,
+        11.81
+       ],
+       [
+        3.4055,
+        11.81
+       ],
+       [
+        3.6614,
+        11.4616
+       ],
+       [
+        3.8583,
+        10.7161
+       ],
+       [
+        4.1732,
+        9.5513
+       ],
+       [
+        4.685,
+        7.9206
+       ],
+       [
+        5.4331,
+        6.0569
+       ],
+       [
+        6.2992,
+        3.7273
+       ],
+       [
+        7.0079,
+        1.3978
+       ],
+       [
+        7.2441,
+        0.8387
+       ],
+       [
+        7.3819,
+        0.4
+       ],
+       [
+        7.3819,
+        0.0
+       ]
+      ]
+     },
+     {
+      "name": "bottom30",
+      "mat": "castiron",
+      "profile": [
+       [
+        4.0748,
+        7.56
+       ],
+       [
+        4.0748,
+        8.86
+       ],
+       [
+        2.875,
+        11.81
+       ],
+       [
+        2.875,
+        37.56
+       ],
+       [
+        2.625,
+        37.56
+       ],
+       [
+        2.625,
+        12.01
+       ],
+       [
+        3.5,
+        8.86
+       ],
+       [
+        3.5,
+        7.56
+       ]
+      ]
+     },
+     {
+      "name": "top28",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.625,
+        25.56
+       ],
+       [
+        3.625,
+        52.51
+       ],
+       [
+        4.125,
+        53.01
+       ],
+       [
+        4.125,
+        54.56
+       ],
+       [
+        3.75,
+        54.56
+       ],
+       [
+        3.75,
+        53.06
+       ],
+       [
+        3.125,
+        53.06
+       ],
+       [
+        3.125,
+        52.81
+       ],
+       [
+        3.375,
+        52.66
+       ],
+       [
+        3.375,
+        25.56
+       ]
+      ]
+     },
+     {
+      "name": "lid",
+      "mat": "castiron",
+      "profile": [
+       [
+        0,
+        54.62
+       ],
+       [
+        2.97,
+        54.62
+       ],
+       [
+        2.97,
+        54.56
+       ],
+       [
+        3.625,
+        54.56
+       ],
+       [
+        3.625,
+        54.21
+       ],
+       [
+        2.9,
+        54.21
+       ],
+       [
+        2.62,
+        50.31
+       ],
+       [
+        0,
+        50.31
+       ]
+      ]
+     },
+     {
+      "name": "rib00",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        51.66
+       ],
+       [
+        3.74,
+        51.73
+       ],
+       [
+        3.74,
+        51.89
+       ],
+       [
+        3.6,
+        51.96
+       ]
+      ]
+     },
+     {
+      "name": "rib01",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        50.16
+       ],
+       [
+        3.74,
+        50.23
+       ],
+       [
+        3.74,
+        50.39
+       ],
+       [
+        3.6,
+        50.46
+       ]
+      ]
+     },
+     {
+      "name": "rib02",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        48.66
+       ],
+       [
+        3.74,
+        48.73
+       ],
+       [
+        3.74,
+        48.89
+       ],
+       [
+        3.6,
+        48.96
+       ]
+      ]
+     },
+     {
+      "name": "rib03",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        47.16
+       ],
+       [
+        3.74,
+        47.23
+       ],
+       [
+        3.74,
+        47.39
+       ],
+       [
+        3.6,
+        47.46
+       ]
+      ]
+     },
+     {
+      "name": "rib04",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        45.66
+       ],
+       [
+        3.74,
+        45.73
+       ],
+       [
+        3.74,
+        45.89
+       ],
+       [
+        3.6,
+        45.96
+       ]
+      ]
+     },
+     {
+      "name": "rib05",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        44.16
+       ],
+       [
+        3.74,
+        44.23
+       ],
+       [
+        3.74,
+        44.39
+       ],
+       [
+        3.6,
+        44.46
+       ]
+      ]
+     },
+     {
+      "name": "rib06",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        42.66
+       ],
+       [
+        3.74,
+        42.73
+       ],
+       [
+        3.74,
+        42.89
+       ],
+       [
+        3.6,
+        42.96
+       ]
+      ]
+     },
+     {
+      "name": "rib07",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        41.16
+       ],
+       [
+        3.74,
+        41.23
+       ],
+       [
+        3.74,
+        41.39
+       ],
+       [
+        3.6,
+        41.46
+       ]
+      ]
+     },
+     {
+      "name": "rib08",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        39.66
+       ],
+       [
+        3.74,
+        39.73
+       ],
+       [
+        3.74,
+        39.89
+       ],
+       [
+        3.6,
+        39.96
+       ]
+      ]
+     },
+     {
+      "name": "rib09",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        38.16
+       ],
+       [
+        3.74,
+        38.23
+       ],
+       [
+        3.74,
+        38.39
+       ],
+       [
+        3.6,
+        38.46
+       ]
+      ]
+     },
+     {
+      "name": "rib10",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        36.66
+       ],
+       [
+        3.74,
+        36.73
+       ],
+       [
+        3.74,
+        36.89
+       ],
+       [
+        3.6,
+        36.96
+       ]
+      ]
+     },
+     {
+      "name": "rib11",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        35.16
+       ],
+       [
+        3.74,
+        35.23
+       ],
+       [
+        3.74,
+        35.39
+       ],
+       [
+        3.6,
+        35.46
+       ]
+      ]
+     },
+     {
+      "name": "rib12",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        33.66
+       ],
+       [
+        3.74,
+        33.73
+       ],
+       [
+        3.74,
+        33.89
+       ],
+       [
+        3.6,
+        33.96
+       ]
+      ]
+     },
+     {
+      "name": "rib13",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        32.16
+       ],
+       [
+        3.74,
+        32.23
+       ],
+       [
+        3.74,
+        32.39
+       ],
+       [
+        3.6,
+        32.46
+       ]
+      ]
+     },
+     {
+      "name": "rib14",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        30.66
+       ],
+       [
+        3.74,
+        30.73
+       ],
+       [
+        3.74,
+        30.89
+       ],
+       [
+        3.6,
+        30.96
+       ]
+      ]
+     },
+     {
+      "name": "rib15",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        29.16
+       ],
+       [
+        3.74,
+        29.23
+       ],
+       [
+        3.74,
+        29.39
+       ],
+       [
+        3.6,
+        29.46
+       ]
+      ]
+     },
+     {
+      "name": "rib16",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        27.66
+       ],
+       [
+        3.74,
+        27.73
+       ],
+       [
+        3.74,
+        27.89
+       ],
+       [
+        3.6,
+        27.96
+       ]
+      ]
+     },
+     {
+      "name": "rib17",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.6,
+        26.16
+       ],
+       [
+        3.74,
+        26.23
+       ],
+       [
+        3.74,
+        26.39
+       ],
+       [
+        3.6,
+        26.46
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "grommet",
+      "d": 0.35,
+      "len": 0.5,
+      "axis": "x",
+      "loc": [
+       3.75,
+       0,
+       52.21
+      ],
+      "mat": "rubber",
+      "verts": 24
+     }
+    ]
+   }
+  },
+  "dim_sources": {
+   "read": "VB-5007 page VB-8: lid 184 (7.25) across, 108 (4.25) overall, 43 (1.69). Top section VBDHDTD bell 210 (8.25) OD, 191 (7.5) counterbore, 171 (6.75) shaft ID, 159 (6.25) seat, bell 44 (1.75) high, shaft 184 (7.25) OD, 692 (27.25) below the bell, rib pitch 38 (1.5). Bottom VBDHDB 762 (30) long, 146 (5.75) OD, 133 (5.25) ID, bell 207 (8.13) OD, 178 (7) ID, 108 (4.25) high. Base No. 6 319 (12.56) high, top ring 197 (7.75) OD, 19 (0.75) thick, 171 (6.75) opening, 210 (8.25) inside the shoulder, 375 (14.75) ID and 438 (17.25) OD at the foot",
+   "measured": "page rendered at 300 dpi. Base section 0.845 px/mm (438 mm = 370 px, 319 mm = 270 px, agree within 1 percent): outer wall radius 98.5 mm at the top ring, 105 at 184 px, 118 at 225, 131 at 260, 150 at 300, 172 at 350, 190 at 400, foot flare 196 to 219, wall about 12 mm. Lid 1.11 px/mm (184 mm = 205 px): flange about 0.35 in thick, raised centre 5.94 across, drop cup tapering from 5.8 to 5.24 across. Top section 1.2 px/mm: counterbore about 1.5 deep",
+   "assembly": "bottom bell sits inside the base under the 6.75 opening (8.13 bell fits the 8.25 shoulder), top section screwed 12 in over the bottom section, lid flush with the top of the bell",
+   "NOT SOURCED": "how far the top section is screwed down (12 in overlap chosen inside the adjustment range), thread rib height (0.14) and width, the two thread lugs at the top of the bottom section and the lid lugs not modelled, WATER and STAR lettering not modelled, bottom bell skirt height (1.3), coating colour (black bituminous paint is the industry finish, Star Pipe Canada page does not state it), grommet size"
+  }
+ },
+ "33-cleanoutsite": {
+  "builder": "d3233_site",
+  "name": "Sewer cleanout frame and cover, 8 in, cast iron, round flanged frame with bolted lock bar cover marked SANITARY",
+  "products": [
+   {
+    "mfr": "Star Pipe Canada, Inc. (Cambridge, ON)",
+    "cat": "VB-5030 (CLEANOUTD14A)",
+    "desc": "8 in D14A cleanout, complete: frame and cover, 13 x 15 (1/2 x 2) stainless hex head bolt, lock bar, 3 x 25 (1/8 x 1) cotter pin, cover marked SANITARY and CLEANOUTD14AR. Cast iron per ASTM A48 Class 30B, dimensions in mm (inches)",
+    "urls": [
+     "https://www.starpipeproducts.com/wp-content/uploads/vb_can.pdf"
+    ],
+    "file": "specs/starpipe_canada_valve_boxes_VB-5007.pdf",
+    "note": "same Star Pipe Canada valve box catalogue VER.08.01 as 33-valvebox (checked to be a PDF), drawing on page VB-17 (PDF page 17)"
+   }
+  ],
+  "materials": {
+   "castiron": {
+    "rgb": [
+     0.035,
+     0.035,
+     0.037
+    ],
+    "rough": 0.55,
+    "noise": 0.12,
+    "noise_scale": 60
+   },
+   "stainless": {
+    "rgb": [
+     0.78,
+     0.78,
+     0.79
+    ],
+    "rough": 0.3,
+    "metal": 1.0
+   }
+  },
+  "dims": {
+   "site": {
+    "lathe": [
+     {
+      "name": "frame",
+      "mat": "castiron",
+      "profile": [
+       [
+        3.625,
+        0.0
+       ],
+       [
+        8.0,
+        0.0
+       ],
+       [
+        8.0,
+        0.5
+       ],
+       [
+        4.6,
+        1.0
+       ],
+       [
+        4.375,
+        1.25
+       ],
+       [
+        4.375,
+        3.0
+       ],
+       [
+        4.565,
+        3.3
+       ],
+       [
+        4.565,
+        4.0
+       ],
+       [
+        4.315,
+        4.0
+       ],
+       [
+        4.315,
+        2.81
+       ],
+       [
+        3.56,
+        2.81
+       ],
+       [
+        3.56,
+        2.5
+       ],
+       [
+        3.625,
+        2.45
+       ]
+      ]
+     },
+     {
+      "name": "cover",
+      "mat": "castiron",
+      "profile": [
+       [
+        0,
+        4.0
+       ],
+       [
+        4.19,
+        4.0
+       ],
+       [
+        4.19,
+        2.81
+       ],
+       [
+        3.95,
+        2.81
+       ],
+       [
+        3.95,
+        3.25
+       ],
+       [
+        0,
+        3.25
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "lockbar",
+      "size": [
+       6.6,
+       1.0,
+       0.4
+      ],
+      "loc": [
+       0,
+       0,
+       2.95
+      ],
+      "mat": "castiron"
+     },
+     {
+      "name": "lug0",
+      "size": [
+       0.6,
+       1.2,
+       0.9
+      ],
+      "loc": [
+       3.3,
+       0,
+       2.2
+      ],
+      "mat": "castiron"
+     },
+     {
+      "name": "lug1",
+      "size": [
+       0.6,
+       1.2,
+       0.9
+      ],
+      "loc": [
+       -3.3,
+       0,
+       2.2
+      ],
+      "mat": "castiron"
+     }
+    ],
+    "cyls": [
+     {
+      "name": "bolthead",
+      "d": 0.866,
+      "len": 0.33,
+      "axis": "z",
+      "loc": [
+       0,
+       0,
+       3.92
+      ],
+      "mat": "stainless",
+      "verts": 6
+     },
+     {
+      "name": "boltrecess",
+      "d": 1.4,
+      "len": 0.06,
+      "axis": "z",
+      "loc": [
+       0,
+       0,
+       3.75
+      ],
+      "mat": "castiron"
+     }
+    ]
+   }
+  },
+  "dim_sources": {
+   "read": "VB-5030: frame flange 406 (16) across, 13 (0.5) thick at the rim, overall height 102 (4), barrel 222 (8.75) at the base, 184 (7.25) bore, top 232 (9.13) across with a 219 (8.63) cover recess and a 19 (0.75) seat ledge, cover 213 (8.38) across and 30 (1.19) deep with a 19 (0.75) top plate, 1/2 x 2 stainless hex bolt, lock bar",
+   "measured": "page rendered at 110 dpi, 0.818 px/mm (406 mm = 332 px): flange rising to about 1.0 at the barrel, barrel widening to the top over the upper 1 in, lock bar about 6.6 long, frame lugs about 3.3 either side of the centre",
+   "NOT SOURCED": "lock bar and lug sections, bolt head drawn as a 1/2 in hex (0.866 across corners), raised SANITARY and CLEANOUTD14AR lettering and the cover pattern not modelled, cotter pin not modelled, black coating colour (not stated on the page)"
+  }
+ }
+}

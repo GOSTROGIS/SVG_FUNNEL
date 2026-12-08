@@ -1,0 +1,412 @@
+{
+ "11-fridge": {
+  "builder": "fridge",
+  "name": "Refrigerator, top freezer, 30 in, 18 cu ft, white",
+  "products": [
+   {
+    "mfr": "Frigidaire (Electrolux Major Appliances, Canada)",
+    "cat": "FFTR1835VW",
+    "desc": "18 cu ft garage ready top freezer refrigerator, 30 in wide, reversible doors, white, 15 A minimum circuit",
+    "urls": [
+     "https://frigidaire.bynder.com/m/1b203daa54b09211/original/FFTR1835V_CA-pdf.pdf"
+    ],
+    "file": "specs/frigidaire_FFTR1835V_CA.pdf",
+    "note": "Canadian product specifications sheet version 10/25 (Mississauga address), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "fridge": {
+    "w": 30.0,
+    "h": 65.875,
+    "cab_d": 26.625,
+    "door_d": 3.75,
+    "freezer_h": 22.9,
+    "fresh_h": 40.6,
+    "toe_h": 2.4,
+    "gap": 0.4,
+    "side_inset": 0.15,
+    "door_r": 0.6,
+    "hinge_cap": {
+     "w": 2.5,
+     "d": 3.0,
+     "h": 0.5
+    }
+   }
+  },
+  "materials": {
+   "fridge_white": {
+    "rgb": [
+     0.88,
+     0.88,
+     0.87
+    ],
+    "rough": 0.3,
+    "finish": "enamel"
+   },
+   "grille_dark": {
+    "rgb": [
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rough": 0.5,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "overall": "read: height 65-7/8 in without hinge, 66-3/8 in with hinge, width 30 in, cabinet depth 26-5/8 in, depth with door 30-3/8 in (so doors 3-3/4 in), depth with door and handle 30-3/8 in (handles inside the door depth)",
+   "door split": "measured along the front vertical edge of the installation diagram (a vertical edge is parallel to the picture plane, so ratios hold; 400 dpi raster, 1005 px for 65-7/8 in, +/-0.4 in): freezer door 22.9 in, fresh food door 40.0 in drawn (40.6 in used so the parts add up to 65-7/8 in), toe grille 2.4 in",
+   "NOT SOURCED": "door gap (0.4), door edge round (0.6), the doors taken full width less 0.15 in a side, integrated handle recesses not modelled, hinge cap width and depth (only its 1/2 in height is read), toe grille depth, white colour and gloss"
+  }
+ },
+ "11-range": {
+  "builder": "range",
+  "name": "Range, 30 in freestanding electric, glass cooktop, stainless",
+  "products": [
+   {
+    "mfr": "Frigidaire (Electrolux Major Appliances, Canada)",
+    "cat": "FCRE306CAS",
+    "desc": "30 in electric range with EvenTemp, freestanding, rear controls, stainless steel, 5.3 cu ft oven, five radiant elements",
+    "urls": [
+     "https://frigidaire.bynder.com/asset/a28532df-8354-4714-9d34-e1f0ee1cb08d/FCRE306CA_CA-pdf.pdf"
+    ],
+    "file": "specs/frigidaire_FCRE306CA_CA.pdf",
+    "note": "Canadian product specifications sheet version 09/26, checked to be a PDF. Installation diagram on page 3"
+   }
+  ],
+  "dims": {
+   "range": {
+    "w": 30.0,
+    "d": 26.0,
+    "top_z": 47.75,
+    "cooktop_z": 36.8,
+    "glass_t": 0.25,
+    "bg_d": 3.0,
+    "display": {
+     "x0": 9.9,
+     "x1": 20.9,
+     "z0": 43.5,
+     "z1": 46.5
+    },
+    "strip": [
+     32.3,
+     36.8,
+     0.3
+    ],
+    "door": [
+     9.9,
+     28.7,
+     0.6
+    ],
+    "drawer": [
+     2.4,
+     9.2,
+     0.5
+    ],
+    "gap": 0.15,
+    "side_inset": 0.2,
+    "knob_x": [
+     5.18,
+     8.13,
+     22.45,
+     25.4
+    ],
+    "knob_z": 33.5,
+    "knob": {
+     "d": 1.94,
+     "proj": 1.0
+    },
+    "handle": {
+     "z": 30.35,
+     "d": 1.3,
+     "inset": 0.8,
+     "proj": 2.5
+    }
+   }
+  },
+  "materials": {
+   "stainless_satin": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.71
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "cooktop_glass": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.05,
+    "coat": 1.0
+   },
+   "knob_black": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.35,
+    "finish": "plastic"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "overall": "read: width 30 in, depth 26 in, depth with handle 28-1/2 in (handle 2-1/2 in proud), height 46-3/4 in min and 47-3/4 in max (modelled at max)",
+   "front view": "measured on Fig. 1 front view (page 3, 400 dpi raster, 30 in = 417 px horizontally, 13.9 px/in, floor to the 47-3/4 in top = 675 px vertically, 14.1 px/in, +/-0.15 in): cooktop surface 36.8 in, backguard display 9.9 to 20.9 in across and 43.5 to 46.5 in up, control strip 32.3 to 36.8 in with four knobs 1.94 in across centred 5.18, 8.13, 22.45 and 25.4 in from the left at 33.5 in, handle bar 1.3 in at 30.35 in inset 0.8 in each end, oven door 9.9 to 28.7 in, drawer 2.4 to 9.2 in, toe kick below",
+   "NOT SOURCED": "backguard depth (3 in), knob projection (1 in), handle posts, front panel insets and gaps, oven window and cooktop element positions not drawn on the sheet so not modelled (element sizes 9, 6, 6/9, 6 in and a centre warmer are read but not placed), stainless and glass finish"
+  }
+ },
+ "11-dishwasher": {
+  "builder": "dishw",
+  "name": "Dishwasher, 24 in built-in, front controls, pocket handle, stainless",
+  "products": [
+   {
+    "mfr": "Frigidaire (Electrolux Major Appliances, Canada)",
+    "cat": "FFCD2413US",
+    "desc": "24 in built-in dishwasher, tall tub, front controls, pocket handle, squeeze latch, 120 V, stainless steel",
+    "urls": [
+     "https://frigidaire.bynder.com/asset/edcfe632-5fc7-44d3-b581-5a10ccb24df1/FFCD2413U_CA-pdf.pdf"
+    ],
+    "file": "specs/frigidaire_FFCD2413U_CA.pdf",
+    "note": "Canadian product specifications sheet version 10/25, checked to be a PDF. Installation diagram on page 3"
+   }
+  ],
+  "dims": {
+   "dishw": {
+    "w": 24.0,
+    "d": 25.0,
+    "h": 33.5,
+    "door_t": 1.2,
+    "feet_h": 0.75,
+    "toe_top": 5.65,
+    "console_h": 1.37,
+    "gap": 0.12,
+    "toe_recess": 0.6,
+    "pocket": {
+     "w": 4.8,
+     "h": 0.95,
+     "top": 0.17
+    }
+   }
+  },
+  "materials": {
+   "stainless_satin": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.71
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "tub_body": {
+    "rgb": [
+     0.25,
+     0.25,
+     0.26
+    ],
+    "rough": 0.6
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "overall": "read: width 24 in, height 33-1/2 in adjustable to 35 in (modelled at 33-1/2), depth 25 in, front controls, pocket handle",
+   "front view": "measured on the page 3 Front view (400 dpi, 24 in = 595 px horizontally, 33-1/2 in = 807 px vertically, about 24 px/in, +/-0.05 in): console strip 1.37 in at the top with a handle pocket 4.8 in wide x 0.95 in, centred, door 26.5 in, toe panel 4.9 in, feet 0.75 in at the corners",
+   "NOT SOURCED": "door thickness (1.2), toe panel recess, foot size and positions, body colour behind the door, tub drawn as a plain box (the side view shows the frame and plumbing, not modelled), stainless finish"
+  }
+ },
+ "11-washer": {
+  "builder": "fwasher",
+  "name": "Washer, 27 in front load, white",
+  "products": [
+   {
+    "mfr": "Electrolux (Electrolux Major Appliances, Canada)",
+    "cat": "ELFW7337A",
+    "desc": "Front load washer with LuxCare Wash, 5.1 cu ft I.E.C, 27 in wide, 120 V, 15 A minimum circuit, white, stackable, reversible door",
+    "urls": [
+     "https://frigidaire.bynder.com/asset/6405c85a-9166-4715-9566-fa3027370d83/ELFW7337A_CA-pdf.pdf"
+    ],
+    "file": "specs/electrolux_ELFW7337A_CA.pdf",
+    "note": "Canadian product specifications sheet version 10/25, checked to be a PDF. Washer dimensions on page 3. The model number comes from the sheet file name and URL (the sheet text gives no model or colour code), white rendered"
+   }
+  ],
+  "dims": {
+   "fwasher": {
+    "w": 27.0,
+    "h": 38.0,
+    "cab_d": 30.9,
+    "console_h": 5.26,
+    "drawer": {
+     "x0": 2.08,
+     "x1": 10.7,
+     "z0": 0.5,
+     "z1": 5.1
+    },
+    "knob": {
+     "x": 13.8,
+     "z": 2.7,
+     "d": 3.3,
+     "proj": 1.2
+    },
+    "door": {
+     "x": 13.8,
+     "z": 18.66,
+     "d": 20.2,
+     "bezel_d": 22.8,
+     "window_d": 15.8,
+     "proj": 0.95
+    }
+   }
+  },
+  "materials": {
+   "cabinet_white": {
+    "rgb": [
+     0.88,
+     0.88,
+     0.87
+    ],
+    "rough": 0.3,
+    "finish": "enamel"
+   },
+   "trim_grey": {
+    "rgb": [
+     0.45,
+     0.46,
+     0.47
+    ],
+    "rough": 0.3,
+    "finish": "plastic"
+   },
+   "window_tint": {
+    "rgb": [
+     0.15,
+     0.17,
+     0.19
+    ],
+    "rough": 0.03,
+    "trans": 0.6
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "overall": "read: width 27.0 in, height 38.0 in, 32 in from the wall to the front of the closed door",
+   "front view": "measured on the page 3 front view (400 dpi raster, 27 in = 390 px and 38 in = 549 px, 14.45 px/in both ways, +/-0.1 in): console 5.26 in deep from the top, dispenser drawer 2.08 to 10.7 in across and 0.5 to 5.1 in down, knob 3.3 in across at 13.8 in across and 2.7 in down, door ring 20.2 in across centred 18.66 in down, bezel 22.8 in, window 15.8 in",
+   "side view": "measured on the side view, scaled so the 32 in read (wall to front of closed door) spans the drawing (13.75 px/in): cabinet 30.9 in deep, door and bezel about 1.1 in in front of it",
+   "NOT SOURCED": "knob projection (1.2), door projection beyond the bezel, window tint and glass depth, drawer relief, colour (white chosen), cabinet edge round, white and grey finishes"
+  }
+ },
+ "11-dryer": {
+  "builder": "fwasher",
+  "name": "Dryer, 27 in front load electric, white",
+  "products": [
+   {
+    "mfr": "Electrolux (Electrolux Major Appliances, Canada)",
+    "cat": "ELFE733CAW",
+    "desc": "Front load electric dryer, 8.0 cu ft, 27 in wide, 208/240 V, 30 A minimum circuit, vented, power cord included, white, reversible door",
+    "urls": [
+     "https://frigidaire.bynder.com/m/66503c06b77de2ae/original/ELFE733CA_CA-pdf.pdf"
+    ],
+    "file": "specs/electrolux_ELFE733CA_CA.pdf",
+    "note": "Canadian product specifications sheet version 10/26, checked to be a PDF, Available Products ELFE733CAW. Dryer dimensions on page 3"
+   }
+  ],
+  "dims": {
+   "fwasher": {
+    "w": 27.0,
+    "h": 38.0,
+    "cab_d": 28.9,
+    "console_h": 5.0,
+    "drawer": {
+     "x0": 1.85,
+     "x1": 25.45,
+     "z0": 0.36,
+     "z1": 5.0
+    },
+    "knob": {
+     "x": 13.65,
+     "z": 2.65,
+     "d": 3.4,
+     "proj": 1.2
+    },
+    "door": {
+     "x": 13.65,
+     "z": 17.3,
+     "d": 22.4,
+     "bezel_d": 23.2,
+     "window_d": 16.1,
+     "proj": 2.95
+    }
+   }
+  },
+  "materials": {
+   "cabinet_white": {
+    "rgb": [
+     0.88,
+     0.88,
+     0.87
+    ],
+    "rough": 0.3,
+    "finish": "enamel"
+   },
+   "trim_grey": {
+    "rgb": [
+     0.45,
+     0.46,
+     0.47
+    ],
+    "rough": 0.3,
+    "finish": "plastic"
+   },
+   "window_tint": {
+    "rgb": [
+     0.15,
+     0.17,
+     0.19
+    ],
+    "rough": 0.03,
+    "trans": 0.6
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "overall": "read: width 27.0 in, height 38.0 in, 32 in from the wall to the front of the closed door, 30 A 208/240 V",
+   "front view": "measured on the page 3 dryer front view (400 dpi raster, 27 in = 380 px, 38 in = 530 px, about 14 px/in, +/-0.15 in): console panel 1.85 to 25.45 in across and 0.36 to 5.0 in down, knob ring 3.4 in at 13.65 in across and 2.65 in down, door 22.4 in across (22.0 wide by 22.8 high on the drawing, averaged) centred 17.3 in down, window 16.1 in",
+   "side view": "measured, scaled so the 32 in read spans the drawing (14 px/in): cabinet 28.9 in deep, door about 2.95 in in front of it",
+   "NOT SOURCED": "bezel ring diameter (23.2), knob projection, the curved recess below the door seen on the drawing is not modelled, window tint, rear vent and cord not modelled, finishes"
+  }
+ }
+}

@@ -1,0 +1,7577 @@
+{
+ "27-dataout": {
+  "builder": "dataport",
+  "name": "Data outlet: 4-port QuickPort wallplate with four Cat 6 jacks",
+  "products": [
+   {
+    "mfr": "Leviton",
+    "cat": "41080-4WP",
+    "desc": "Single-gang QUICKPORT wallplate, 4-port, white (QuickPort Wallplate, 4-Port, White)",
+    "urls": [
+     "https://leviton.com/products/41080-4wp",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-4xP.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf"
+    ],
+    "file": "specs/41080-4xP.dxf",
+    "note": "DXF checked to be AutoCAD 2000 DXF (not HTML). Spec sheet copy specs/41080_quickport_plates_spec.pdf (shared with 26-data)"
+   },
+   {
+    "mfr": "Leviton",
+    "cat": "61110-RW6",
+    "desc": "EXTREME Cat 6 component-rated UTP QUICKPORT jack, white, connector body high-impact fire-retardant plastic UL 94V-0",
+    "urls": [
+     "https://leviton.com/products/61110-rw6",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-61110-EXTREME-Cat-6-UTP-Jacks.pdf"
+    ],
+    "file": "specs/61110-Rx6.dxf",
+    "note": "DXF has empty string values stripped (ezdxf refuses it), geometry read with a raw tag parser from the BLOCKS section. Spec sheet copy specs/61110_cat6_jack_spec.pdf"
+   }
+  ],
+  "dims": {
+   "plate": {
+    "w": 2.77,
+    "h": 4.53,
+    "t": 0.248,
+    "face_w": 2.384,
+    "face_h": 4.144,
+    "edge_r": 0.02,
+    "shell": 0.07,
+    "open_w": 0.58,
+    "open_h": 0.647,
+    "ports": [
+     [
+      0.456,
+      0.4525
+     ],
+     [
+      -0.458,
+      0.4525
+     ],
+     [
+      0.456,
+      -0.4425
+     ],
+     [
+      -0.458,
+      -0.4425
+     ]
+    ],
+    "holes_z": [
+     1.6405,
+     -1.6405
+    ],
+    "screw_hole": 0.181,
+    "screw_head": 0.28,
+    "screw_head_h": 0.06
+   },
+   "jack": {
+    "mat": "nylon_white",
+    "w": 0.635,
+    "h": 0.885,
+    "depth": 1.211,
+    "recess": 0.05,
+    "cavity": 0.28,
+    "port": [
+     [
+      0.47,
+      0.034,
+      -0.235
+     ],
+     [
+      0.248,
+      -0.2,
+      -0.303
+     ]
+    ]
+   }
+  },
+  "materials": {
+   "nylon_white": {
+    "rgb": [
+     0.8,
+     0.8,
+     0.78
+    ],
+    "rough": 0.32
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "mount": "plate",
+  "dim_sources": {
+   "plate": "read from the 41080-4xP DXF (1:1 inches, dimensions 2.77, 4.53, .45), front view block: outer 2.77 x 4.53, flat face 2.384 x 4.144, screw holes dia 0.181 at +/-1.6405 from the plate centre with 0.28 countersink, four ports 0.58 x 0.647 with centres at x +0.456 / -0.458 and z +0.4525 / -0.4425 from the plate centre. Plate thickness 0.248 and shell carried over from the 41080-2xP reading in 26-data (same plate family, same .45 side dimension)",
+   "jack": "read from the 61110-Rx6 DXF (1:1 inches, dimensions .635, .885, 1.211): jack front 0.635 wide x 0.885 high, 1.211 deep. RJ45 opening read from the front-view geometry: 0.47 wide (x +/-0.235) from 0.034 above to 0.235 below the jack face centre, latch notch 0.248 wide (x +/-0.124) down to 0.303 below",
+   "NOT SOURCED": "jack position in the plate (jack face centred on the opening, front 0.05 behind the plate face), plate edge drawn as a straight slope from the flat face to the back edge plus a 0.02 bevel (the side view shows a curved edge), plate shell wall 0.07, screw head height 0.06, jack drawn as one box (rear IDC cap and side latches not modelled), gold contacts, CAT 6 lettering and UP / LEVITON moulded text not modelled, colour values (white)"
+  }
+ },
+ "27-wao": {
+  "builder": "dataport",
+  "name": "Work-area outlet: 6-port QuickPort wallplate with six Cat 6 jacks",
+  "products": [
+   {
+    "mfr": "Leviton",
+    "cat": "41080-6WP",
+    "desc": "Single-gang QUICKPORT wallplate, 6-port, white",
+    "urls": [
+     "https://leviton.com/products/41080-6wp",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-6xP.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf"
+    ],
+    "file": "specs/41080-6xP.dxf",
+    "note": "DXF checked to be AutoCAD 2000 DXF (not HTML). Spec sheet copy specs/41080_quickport_plates_spec.pdf (shared with 26-data)"
+   },
+   {
+    "mfr": "Leviton",
+    "cat": "61110-RW6",
+    "desc": "EXTREME Cat 6 component-rated UTP QUICKPORT jack, white, connector body high-impact fire-retardant plastic UL 94V-0",
+    "urls": [
+     "https://leviton.com/products/61110-rw6",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-61110-EXTREME-Cat-6-UTP-Jacks.pdf"
+    ],
+    "file": "specs/61110-Rx6.dxf",
+    "note": "DXF has empty string values stripped (ezdxf refuses it), geometry read with a raw tag parser from the BLOCKS section. Spec sheet copy specs/61110_cat6_jack_spec.pdf"
+   }
+  ],
+  "dims": {
+   "plate": {
+    "w": 2.77,
+    "h": 4.53,
+    "t": 0.248,
+    "face_w": 2.384,
+    "face_h": 4.144,
+    "edge_r": 0.02,
+    "shell": 0.07,
+    "open_w": 0.58,
+    "open_h": 0.647,
+    "ports": [
+     [
+      0.457,
+      0.9005
+     ],
+     [
+      -0.457,
+      0.9005
+     ],
+     [
+      0.457,
+      0.0055
+     ],
+     [
+      -0.457,
+      0.0055
+     ],
+     [
+      0.457,
+      -0.8895
+     ],
+     [
+      -0.457,
+      -0.8895
+     ]
+    ],
+    "holes_z": [
+     1.6405,
+     -1.6405
+    ],
+    "screw_hole": 0.181,
+    "screw_head": 0.28,
+    "screw_head_h": 0.06
+   },
+   "jack": {
+    "mat": "nylon_white",
+    "w": 0.635,
+    "h": 0.885,
+    "depth": 1.211,
+    "recess": 0.05,
+    "cavity": 0.28,
+    "port": [
+     [
+      0.47,
+      0.034,
+      -0.235
+     ],
+     [
+      0.248,
+      -0.2,
+      -0.303
+     ]
+    ]
+   }
+  },
+  "materials": {
+   "nylon_white": {
+    "rgb": [
+     0.8,
+     0.8,
+     0.78
+    ],
+    "rough": 0.32
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "mount": "plate",
+  "dim_sources": {
+   "plate": "read from the 41080-6xP DXF (1:1 inches, front view block, LWPOLYLINE geometry): outer 2.77 x 4.53 (2.770 x 4.530 outline, flat face 2.384 x 4.144), screw holes at +/-1.6405, six ports 0.58 x 0.647 with centres at x +/-0.457 and z +0.9005 / +0.0055 / -0.8895 from the plate centre. Plate thickness 0.248 and shell carried over from the 41080-2xP reading in 26-data",
+   "jack": "read from the 61110-Rx6 DXF (1:1 inches, dimensions .635, .885, 1.211): jack front 0.635 wide x 0.885 high, 1.211 deep. RJ45 opening read from the front-view geometry: 0.47 wide (x +/-0.235) from 0.034 above to 0.235 below the jack face centre, latch notch 0.248 wide (x +/-0.124) down to 0.303 below",
+   "NOT SOURCED": "jack position in the plate (jack face centred on the opening, front 0.05 behind the plate face), plate edge drawn as a straight slope from the flat face to the back edge plus a 0.02 bevel (the side view shows a curved edge), plate shell wall 0.07, screw head height 0.06, jack drawn as one box (rear IDC cap and side latches not modelled), gold contacts, CAT 6 lettering and UP / LEVITON moulded text not modelled, colour values (white)"
+  }
+ },
+ "27-tmgb": {
+  "builder": "d21busbar",
+  "name": "Telecom main grounding busbar 1/4 x 4 x 12 with insulators and wall brackets",
+  "products": [
+   {
+    "mfr": "Harger Lightning & Grounding",
+    "cat": "GBI14412TMGB",
+    "desc": "Ground bar with brackets and insulators (GBI), TMGB hole pattern, 1/4 x 4 x 12 in, electrolytic tough pitch copper 110, 12 x 5/16 in hole sets on 5/8 centres, 6 x 7/16 in hole sets on 1 in centres, cULus Listed 467",
+    "urls": [
+     "https://www.harger.com/product/tmgb-hole-pattern",
+     "https://www.harger.com/download-product-file/GBI14412TMGB.pdf"
+    ],
+    "file": "specs/harger_GBI14412TMGB.pdf",
+    "note": "Harger customer drawing GBI14412TMGB rev C, checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "busbar": {
+    "w": 12.0,
+    "h": 4.0,
+    "t": 0.25,
+    "bar_back": 2.88,
+    "d_small": 0.312,
+    "d_large": 0.437,
+    "holes_small": [
+     [
+      -5.52,
+      1.385
+     ],
+     [
+      -5.52,
+      0.745
+     ],
+     [
+      -5.52,
+      -0.745
+     ],
+     [
+      -5.52,
+      -1.385
+     ],
+     [
+      -3.38,
+      1.385
+     ],
+     [
+      -3.38,
+      0.745
+     ],
+     [
+      -3.38,
+      -0.745
+     ],
+     [
+      -3.38,
+      -1.385
+     ],
+     [
+      -1.19,
+      1.385
+     ],
+     [
+      -1.19,
+      0.745
+     ],
+     [
+      -1.19,
+      -0.745
+     ],
+     [
+      -1.19,
+      -1.385
+     ],
+     [
+      1.11,
+      1.385
+     ],
+     [
+      1.11,
+      0.745
+     ],
+     [
+      1.11,
+      -0.745
+     ],
+     [
+      1.11,
+      -1.385
+     ],
+     [
+      3.36,
+      1.385
+     ],
+     [
+      3.36,
+      0.745
+     ],
+     [
+      3.36,
+      -0.745
+     ],
+     [
+      3.36,
+      -1.385
+     ],
+     [
+      5.48,
+      1.385
+     ],
+     [
+      5.48,
+      0.745
+     ],
+     [
+      5.48,
+      -0.745
+     ],
+     [
+      5.48,
+      -1.385
+     ]
+    ],
+    "holes_large": [
+     [
+      -2.26,
+      1.52
+     ],
+     [
+      -2.26,
+      0.52
+     ],
+     [
+      -2.26,
+      -0.48
+     ],
+     [
+      -2.26,
+      -1.47
+     ],
+     [
+      -0.02,
+      1.52
+     ],
+     [
+      -0.02,
+      0.52
+     ],
+     [
+      -0.02,
+      -0.48
+     ],
+     [
+      -0.02,
+      -1.47
+     ],
+     [
+      2.21,
+      1.52
+     ],
+     [
+      2.21,
+      0.52
+     ],
+     [
+      2.21,
+      -0.48
+     ],
+     [
+      2.21,
+      -1.47
+     ]
+    ],
+    "bracket_x": [
+     -4.5,
+     4.5
+    ],
+    "ins_d": 1.75,
+    "screw_head": 0.66,
+    "screw_head_h": 0.2,
+    "bracket": {
+     "w": 1.0,
+     "t": 0.06,
+     "raise": 1.0,
+     "hole_z": 2.875,
+     "wall_screw_head": 0.4,
+     "profile": [
+      [
+       0,
+       3.315
+      ],
+      [
+       0,
+       2.44
+      ],
+      [
+       1.0,
+       1.5
+      ],
+      [
+       1.0,
+       -1.5
+      ],
+      [
+       0,
+       -2.44
+      ],
+      [
+       0,
+       -3.315
+      ]
+     ]
+    }
+   }
+  },
+  "materials": {
+   "copper": {
+    "rgb": [
+     0.85,
+     0.5,
+     0.32
+    ],
+    "rough": 0.28,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "stainless": {
+    "rgb": [
+     0.75,
+     0.75,
+     0.76
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "insulator": {
+    "rgb": [
+     0.15,
+     0.15,
+     0.15
+    ],
+    "rough": 0.5,
+    "finish": "plastic"
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "read": "Harger drawing GBI14412TMGB: bar 12.000 x 4.000, 0.25 thick, 0.312 dia holes (24), 0.437 dia holes (14 incl. the two insulator positions), 1.125 typ, 0.625 and 1.000 pitches, brackets 9.00 apart, bracket 6.63 long with holes 5.75 apart and 1.00 offset, 1.88 from the bracket face to the bar back, R4150A4 insulators, WBKT1 stainless wall brackets, 3/8 stainless button head screws",
+   "measured": "hole centres from the front view rendered at 300 dpi (12.000 = 803 px at the 50 pct preview, 66.9 px/in, +/-0.05 in): small hole columns at -5.52, -3.38, -1.19, 1.11, 3.36, 5.48 and rows +/-1.385, +/-0.745 from the bar centre (averaged to be symmetric), large holes columns -2.26, -0.02, 2.21 and rows +1.52, +0.52, -0.48, -1.47, bracket width 1.0, insulator diameter about 1.75 from the dashed outline, bracket bend points from the side view (about 80 px/in)",
+   "NOT SOURCED": "insulator drawn as a plain cylinder (the drawing shows tapered ends), bracket thickness 0.06, wall screws and their head size, button head size 0.66 and height 0.2, UL label and the scratch-off label not modelled, copper, stainless and insulator colour values"
+  },
+  "mount": "plate"
+ },
+ "27-clgspkr": {
+  "builder": "d21b_proc",
+  "mount": "plate",
+  "name": "6 in coaxial ceiling speaker package, FA720-6 round grille on FA97-6 back can, grille face toward the camera",
+  "products": [
+   {
+    "mfr": "AtlasIED (Atlas Sound)",
+    "cat": "FAP62T-USA",
+    "desc": "Pre-assembled Strategy Series 6 in system package: FA136T87 coaxial loudspeaker with 70.7 V transformer, FA97-6 enclosure, FA720-6 grille, FA81-6 tile bridge. Enclosure corrosion-resistant zinc plated steel, colour black. Grille powder coated steel, white finish, paintable. Cutout 8.25 in. UL1480 and UL2043, cUL",
+    "urls": [
+     "https://www.atlasied.com/FAP62T-USA",
+     "https://www.atlasied.com/ATS005741-FAP62T-USA-Data-Sheet.pdf"
+    ],
+    "file": "specs/atlasied_FAP62T-USA_datasheet_ATS005741_RevA.pdf",
+    "note": "AtlasIED data sheet ATS005741 RevA 9/20, checked to be a PDF. Page 3 dimensional drawing 500-0799-111 gives the can, flange and driver but not the grille"
+   },
+   {
+    "mfr": "AtlasIED (Atlas Sound)",
+    "cat": "FA720-6",
+    "desc": "Round perforated grille for 6 in Strategy speakers, two-piece, perforated mesh welded to a formed outer ring, smooth white epoxy finish. Grille dimensions 9 5/8 in diameter x 5/16 in projection (245 mm x 8 mm)",
+    "urls": [
+     "https://www.atlasied.com/fa720-6",
+     "https://www.atlasied.com/vcd/ATS003026-6-Inch-Mounting-System0Datasheet.pdf"
+    ],
+    "file": "specs/atlasied_strategy_6in_mounting_system_ATS003026_RevC.pdf",
+    "note": "Atlas Sound Strategy Series 6 in mounting system data sheet ATS003026 RevC 7/12, checked to be a PDF. Supplies the grille diameter missing from the package drawing"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "grille",
+      "d": 9.625,
+      "len": 0.3125,
+      "loc": [
+       0.0,
+       -0.15625,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "grille_white",
+      "verts": 128,
+      "bevel": 0.06
+     },
+     {
+      "name": "flange",
+      "d": 9.41,
+      "len": 0.04,
+      "loc": [
+       0.0,
+       0.02,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "can_black",
+      "verts": 128
+     },
+     {
+      "name": "can",
+      "d": 7.04,
+      "len": 7.28,
+      "loc": [
+       0.0,
+       3.68,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "can_black",
+      "verts": 96,
+      "bevel": 0.02
+     },
+     {
+      "name": "lid",
+      "d": 7.1,
+      "len": 0.51,
+      "loc": [
+       0.0,
+       7.575,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "can_black",
+      "verts": 96,
+      "bevel": 0.03
+     }
+    ]
+   }
+  },
+  "materials": {
+   "grille_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.45,
+    "finish": "enamel",
+    "src": "White named by AtlasIED (ATS005741 powder coated white, ATS003026 smooth white epoxy), value NOT SOURCED (same value as 28-massnotif abs_white)"
+   },
+   "can_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "Black enclosure named by AtlasIED ATS005741, value NOT SOURCED (same value as 25-basctrl case)"
+   }
+  },
+  "dim_sources": {
+   "read": "ATS003026: FA720-6 grille 9 5/8 in diameter x 5/16 in projection. ATS005741 drawing 500-0799-111: flange diameter 9.38, can 7.10 wide, 7.83 from the flange face to the top of the lid, cutout 8.25",
+   "measured": "ATS005741 page 3 side view rendered at 300 dpi, 101.8 px per in (7.10 = 723 px, 7.83 = 797 px agree), +/-0.02 in: lid 0.51 thick and 7.10 wide, can body 7.04 wide, flange 0.04 thick and 9.41 wide in the side view (9.38 read, flagged), ring above the flange 8.22 x 0.08 (tile bridge or backing ring, not modelled)",
+   "NOT SOURCED": "grille drawn as a plain disc with a rounded edge, the perforated mesh, its hole size and the width of the formed outer ring are not dimensioned (photo only), so the ring and mesh are not distinguished. Driver, transformer, tap leads, 1 in combination knockout on the can side, mounting clamps, safety ring and FA81-6 tile bridge not modelled. Colour values and roughness"
+  }
+ },
+ "27-patchpanel": {
+  "builder": "d28e_proc",
+  "name": "Cat 6 punchdown patch panel, 24 port, 1 RU, flat, face toward the camera",
+  "products": [
+   {
+    "mfr": "Panduit",
+    "cat": "DP24688TGY",
+    "desc": "DP6 PLUS Cat 6 flat punchdown patch panel, 24 port (4 groups of 6), 1 RU, mounts to 19 in universal racks, panel housing steel, RJ45 modules thermoplastic, black",
+    "urls": [
+     "https://www.panduit.com/en/products/copper-systems/patch-panels-accessories/populated-patch-panels/dp24688tgy.html",
+     "https://d14aeh40s5zf9b.cloudfront.net/userfiles/productdocuments/PANDDP24688TGY/47919972_LineDrawing.pdf",
+     "https://d14aeh40s5zf9b.cloudfront.net/userfiles/productdocuments/PANDDP24688TGY/SPEC_54697428_SpecificationSheet.pdf"
+    ],
+    "file": "specs/panduit_DP24688TGY_customer_drawing_02479-242_rev2.pdf",
+    "note": "Panduit customer drawing 02479-242 rev 2 (5-4-18), scale NONE but fully dimensioned, checked to be a PDF. Distributor (ADI) copy of the manufacturer's own drawing, URL recorded. Spec sheet COSP398 (9/2022) repeats 19.0, 1.72, 1.17"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "plate",
+      "size": [
+       19.0,
+       0.06,
+       1.72
+      ],
+      "loc": [
+       0,
+       -0.03,
+       0
+      ],
+      "mat": "steel_black",
+      "bevel": 0.01
+     },
+     {
+      "name": "bezel0",
+      "size": [
+       3.99,
+       0.45,
+       0.8
+      ],
+      "loc": [
+       -6.533,
+       0.165,
+       0
+      ],
+      "mat": "bezel_ink",
+      "bevel": 0.008
+     },
+     {
+      "name": "bezel1",
+      "size": [
+       3.99,
+       0.45,
+       0.8
+      ],
+      "loc": [
+       -2.177,
+       0.165,
+       0
+      ],
+      "mat": "bezel_ink",
+      "bevel": 0.008
+     },
+     {
+      "name": "bezel2",
+      "size": [
+       3.99,
+       0.45,
+       0.8
+      ],
+      "loc": [
+       2.177,
+       0.165,
+       0
+      ],
+      "mat": "bezel_ink",
+      "bevel": 0.008
+     },
+     {
+      "name": "bezel3",
+      "size": [
+       3.99,
+       0.45,
+       0.8
+      ],
+      "loc": [
+       6.533,
+       0.165,
+       0
+      ],
+      "mat": "bezel_ink",
+      "bevel": 0.008
+     }
+    ],
+    "cuts": [
+     {
+      "part": "plate",
+      "size": [
+       4.0,
+       0.2,
+       0.81
+      ],
+      "loc": [
+       -6.533,
+       -0.03,
+       0
+      ]
+     },
+     {
+      "part": "plate",
+      "size": [
+       4.0,
+       0.2,
+       0.81
+      ],
+      "loc": [
+       -2.177,
+       -0.03,
+       0
+      ]
+     },
+     {
+      "part": "plate",
+      "size": [
+       4.0,
+       0.2,
+       0.81
+      ],
+      "loc": [
+       2.177,
+       -0.03,
+       0
+      ]
+     },
+     {
+      "part": "plate",
+      "size": [
+       4.0,
+       0.2,
+       0.81
+      ],
+      "loc": [
+       6.533,
+       -0.03,
+       0
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -8.158,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -8.158,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -8.158,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -7.508,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -7.508,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -7.508,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -6.858,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -6.858,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -6.858,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -6.208,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -6.208,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -6.208,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -5.558,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -5.558,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -5.558,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -4.908,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -4.908,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel0",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -4.908,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -3.802,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -3.802,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -3.802,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -3.152,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -3.152,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -3.152,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -2.502,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -2.502,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -2.502,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -1.852,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -1.852,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -1.852,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -1.202,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -1.202,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -1.202,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       -0.552,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       -0.552,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel1",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       -0.552,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       0.552,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       0.552,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       0.552,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       1.202,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       1.202,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       1.202,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       1.852,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       1.852,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       1.852,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       2.502,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       2.502,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       2.502,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       3.152,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       3.152,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       3.152,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       3.802,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       3.802,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel2",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       3.802,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       4.908,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       4.908,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       4.908,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       5.558,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       5.558,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       5.558,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       6.208,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       6.208,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       6.208,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       6.858,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       6.858,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       6.858,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       7.508,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       7.508,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       7.508,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.59,
+       0.03,
+       0.65
+      ],
+      "loc": [
+       8.158,
+       -0.06,
+       0.0
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.53,
+       0.4,
+       0.33
+      ],
+      "loc": [
+       8.158,
+       0.04,
+       -0.027
+      ]
+     },
+     {
+      "part": "bezel3",
+      "size": [
+       0.3,
+       0.4,
+       0.23
+      ],
+      "loc": [
+       8.158,
+       0.04,
+       -0.203
+      ]
+     },
+     {
+      "part": "plate",
+      "d": 0.28,
+      "len": 0.3,
+      "loc": [
+       -9.22,
+       -0.03,
+       -0.625
+      ],
+      "axis": "y",
+      "verts": 32
+     },
+     {
+      "part": "plate",
+      "d": 0.28,
+      "len": 0.3,
+      "loc": [
+       -9.22,
+       -0.03,
+       0.625
+      ],
+      "axis": "y",
+      "verts": 32
+     },
+     {
+      "part": "plate",
+      "d": 0.28,
+      "len": 0.3,
+      "loc": [
+       9.22,
+       -0.03,
+       -0.625
+      ],
+      "axis": "y",
+      "verts": 32
+     },
+     {
+      "part": "plate",
+      "d": 0.28,
+      "len": 0.3,
+      "loc": [
+       9.22,
+       -0.03,
+       0.625
+      ],
+      "axis": "y",
+      "verts": 32
+     }
+    ]
+   }
+  },
+  "materials": {
+   "steel_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "Black named by Panduit (product page colour Black, drawing panel housing steel), value NOT SOURCED (same value as 25-basctrl case)"
+   },
+   "bezel_ink": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.4,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink #151317), module and bezel colour not named by Panduit"
+   }
+  },
+  "dim_sources": {
+   "read": "drawing 02479-242: overall 19.00 wide, 1.72 high, mounting holes 18.44 apart horizontally and 1.25 apart vertically, rear housing 17.42 wide, 1.17 from the face to the back of the punchdown blocks, housing 0.79 behind the face, .28 [7.1] read as the hole diameter (12-24 clearance), 4 groups of 6 ports",
+   "measured": "front view rendered at 300 dpi, 75.0 px per in (19.00 = 1425 px, 1.72 = 129 px agree), +/-0.02 in: group bezels 3.99 x 0.80 centred at +/-2.177 and +/-6.533 (the 3.65 TYP dimension is the label strip above groups 1 and 4, 357 to 631 px), port pitch 0.65, port module 0.59 x 0.65, plug opening 0.53 x 0.33 centred 0.03 below the bezel centre, latch keyway 0.30 x 0.23 centred 0.20 below",
+   "NOT SOURCED": "face plate thickness 0.06, bezel depth 0.45 (hidden behind the face plane in stills), opening depth 0.3, module seam 0.015 deep. Rear steel housing and punchdown blocks not modelled (their height is not dimensioned), ear notches, label strips, printed label pads, Panduit logo, port numbers and retention caps left off. Colour values and roughness"
+  }
+ },
+ "27-wallcab": {
+  "builder": "d21b_proc",
+  "name": "12U fixed wall-mount rack cabinet, shown as drawn with the front door removed, front toward the camera",
+  "products": [
+   {
+    "mfr": "Hammond Manufacturing (Rack Basics)",
+    "cat": "RB-FW12",
+    "desc": "Fixed wall-mount rack cabinet 130 lb, 12U, 19 in mounting, overall 25.15 H x 23.62 W x 23.62 D (table), usable depth 21.24, painted black textured, hardware included, ships knocked down",
+    "urls": [
+     "https://www.hammfg.com/dci/products/wall-mount/rb-fw",
+     "https://www.hammfg.com/files/parts/pdf/RB-FW12.pdf"
+    ],
+    "file": "specs/hammond_rackbasics_RB-FW12_drawing.pdf",
+    "note": "Hammond part drawing RB-FW12 (one sheet, orthographic views to scale, isometric not to scale), checked to be a PDF. Hammond is a Guelph, Ontario manufacturer. The drawing shows the front with the door removed, so the door is not modelled"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "top",
+      "size": [
+       23.62,
+       23.62,
+       0.06
+      ],
+      "loc": [
+       0,
+       11.81,
+       12.505
+      ],
+      "mat": "steel_black",
+      "bevel": 0.02
+     },
+     {
+      "name": "bottom",
+      "size": [
+       23.62,
+       23.62,
+       0.06
+      ],
+      "loc": [
+       0,
+       11.81,
+       -12.505
+      ],
+      "mat": "steel_black",
+      "bevel": 0.02
+     },
+     {
+      "name": "side_l",
+      "size": [
+       0.06,
+       23.62,
+       25.07
+      ],
+      "loc": [
+       -11.78,
+       11.81,
+       0
+      ],
+      "mat": "steel_black",
+      "bevel": 0.02
+     },
+     {
+      "name": "side_r",
+      "size": [
+       0.06,
+       23.62,
+       25.07
+      ],
+      "loc": [
+       11.78,
+       11.81,
+       0
+      ],
+      "mat": "steel_black",
+      "bevel": 0.02
+     },
+     {
+      "name": "back",
+      "size": [
+       23.62,
+       0.06,
+       25.07
+      ],
+      "loc": [
+       0,
+       23.59,
+       0
+      ],
+      "mat": "steel_black",
+      "bevel": 0.02
+     },
+     {
+      "name": "header",
+      "size": [
+       23.62,
+       0.97,
+       1.59
+      ],
+      "loc": [
+       0,
+       0.485,
+       11.74
+      ],
+      "mat": "steel_black",
+      "bevel": 0.03
+     },
+     {
+      "name": "footer",
+      "size": [
+       23.62,
+       0.97,
+       1.82
+      ],
+      "loc": [
+       0,
+       0.485,
+       -11.625
+      ],
+      "mat": "steel_black",
+      "bevel": 0.03
+     },
+     {
+      "name": "stile_l",
+      "size": [
+       0.97,
+       0.97,
+       21.66
+      ],
+      "loc": [
+       -11.325,
+       0.485,
+       0.115
+      ],
+      "mat": "steel_black",
+      "bevel": 0.03
+     },
+     {
+      "name": "stile_r",
+      "size": [
+       0.97,
+       0.97,
+       21.66
+      ],
+      "loc": [
+       11.325,
+       0.485,
+       0.115
+      ],
+      "mat": "steel_black",
+      "bevel": 0.03
+     },
+     {
+      "name": "rail_f0",
+      "size": [
+       0.85,
+       0.68,
+       21.34
+      ],
+      "loc": [
+       -9.28,
+       1.28,
+       -0.015
+      ],
+      "mat": "rail_zinc",
+      "bevel": 0.01
+     },
+     {
+      "name": "rail_r0",
+      "size": [
+       0.85,
+       0.68,
+       21.34
+      ],
+      "loc": [
+       -9.28,
+       22.48,
+       -0.015
+      ],
+      "mat": "rail_zinc",
+      "bevel": 0.01
+     },
+     {
+      "name": "rail_f1",
+      "size": [
+       0.85,
+       0.68,
+       21.34
+      ],
+      "loc": [
+       9.28,
+       1.28,
+       -0.015
+      ],
+      "mat": "rail_zinc",
+      "bevel": 0.01
+     },
+     {
+      "name": "rail_r1",
+      "size": [
+       0.85,
+       0.68,
+       21.34
+      ],
+      "loc": [
+       9.28,
+       22.48,
+       -0.015
+      ],
+      "mat": "rail_zinc",
+      "bevel": 0.01
+     }
+    ]
+   }
+  },
+  "materials": {
+   "steel_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.55,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.08,
+    "noise_scale": 40,
+    "src": "Painted black textured named on Hammond drawing RB-FW12, value NOT SOURCED (same value as 25-basctrl case), texture a rendering choice"
+   },
+   "rail_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "finish": "plated",
+    "noise": 0.06,
+    "src": "rail finish not named by Hammond, NOT SOURCED (zinc plated preset as 26-jbox steel_zinc)"
+   }
+  },
+  "dim_sources": {
+   "read": "drawing RB-FW12: 23.62 wide, 23.62 deep (top view), 25.07 high (right side view), rear frame 24.39 high and 18.50 / 12.95 wide, 18.35 19 in mounting, 21.38 rail height 12U, 21.24 usable internal depth and mounting depth, fan cutouts 4.70",
+   "measured": "views rendered at 300 dpi, 17.57 px per in (23.62 = 415 px in the front view and in the top view panel removed, 25.07 = 440 px agree), +/-0.06 in: front header 1.59 high, footer 1.82 high, front stiles 0.97 wide, front frame 0.97 deep, front rails 0.85 wide centred 9.28 from the centre line, rail face 0.94 to 1.62 behind the front face, rail height 21.34, rear rails 22.82 behind the front face",
+   "conflict": "the part table gives overall height 25.15, the drawing side view 25.07 and the rear view 24.39, the drawn 25.07 used",
+   "NOT SOURCED": "sheet thickness 0.06, front door (not drawn), rail hole pattern, rack unit marks, side latches, 1/4 turn locks, fan cutouts, cable entry openings and vent slots not modelled. Colour values, texture and roughness"
+  }
+ },
+ "27-display": {
+  "builder": "d28e_proc",
+  "name": "55 in commercial 4K signage display, landscape, screen toward the camera",
+  "products": [
+   {
+    "mfr": "Samsung",
+    "cat": "QM55C",
+    "desc": "55 in QMC series Crystal UHD signage, 3840 x 2160, 24/7, set 1237.9 x 708.8 x 28.5 mm, even bezel 11.5 mm, bezel colour charcoal black, VESA 200 x 200 (M8). The same set drawing covers QB55C and QH55C",
+    "urls": [
+     "https://www.samsung.com/latin_en/business/smart-signage/uhd-4k-signage/crystal-uhd-signage-qmc-lh55qmcebgcxgo/",
+     "https://biz.ods.co.jp/uploads/images/SAMSUNG/55_QxC_SET%20DIMENSION_241031.pdf",
+     "https://image-us.samsung.com/SamsungUS/samsungbusiness/displays/4k-uhd/qh-series/09282023/specsheet/QHC_DataSheet.pdf"
+    ],
+    "file": "specs/samsung_QBC_QMC_QHC_55in_set_dimension_241031.pdf",
+    "note": "Samsung Electronics set dimension drawing QBC/QMC/QHC 55 in SET DIMENSION_241031 (ASSY SET QMC S55, scale 1:2.5 on A0, mm), distributor copy (ODS Japan) of the manufacturer's own drawing, checked to be a PDF. Canadian catalogue suffix not confirmed, so only the model QM55C is recorded"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "frame",
+      "size": [
+       48.7362,
+       0.7835,
+       27.9055
+      ],
+      "loc": [
+       0,
+       0.3917,
+       0
+      ],
+      "mat": "bezel_black",
+      "bevel": 0.03
+     },
+     {
+      "name": "screen",
+      "size": [
+       47.7913,
+       0.0394,
+       26.9606
+      ],
+      "loc": [
+       0,
+       0.0197,
+       0
+      ],
+      "mat": "screen_glass",
+      "bevel": 0.0
+     }
+    ],
+    "extx": [
+     {
+      "name": "rearcover",
+      "pts": [
+       [
+        0.7638,
+        13.9528
+       ],
+       [
+        0.8858,
+        13.5472
+       ],
+       [
+        0.937,
+        13.3465
+       ],
+       [
+        0.9882,
+        13.1417
+       ],
+       [
+        1.0118,
+        12.9409
+       ],
+       [
+        1.0748,
+        12.5354
+       ],
+       [
+        1.122,
+        12.3583
+       ],
+       [
+        1.122,
+        -12.7008
+       ],
+       [
+        1.0866,
+        -13.0787
+       ],
+       [
+        1.0394,
+        -13.4606
+       ],
+       [
+        0.9646,
+        -13.7126
+       ],
+       [
+        0.8976,
+        -13.9528
+       ],
+       [
+        0.7638,
+        -13.9528
+       ]
+      ],
+      "len": 46.2953,
+      "x0": 0.0,
+      "mat": "bezel_black",
+      "bevel": 0.02
+     }
+    ],
+    "cuts": [
+     {
+      "part": "frame",
+      "size": [
+       47.8307,
+       0.0787,
+       27.0
+      ],
+      "loc": [
+       0,
+       0.0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "bezel_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.55,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "Charcoal Black bezel and non-glossy frame named by Samsung, value NOT SOURCED (same value as 25-basctrl case)"
+   },
+   "screen_glass": {
+    "rgb": [
+     0.004,
+     0.004,
+     0.005
+    ],
+    "rough": 0.12,
+    "metal": 0.0,
+    "coat": 1.0,
+    "src": "screen off, haze 25% glass (Samsung), colour and roughness NOT SOURCED"
+   }
+  },
+  "dim_sources": {
+   "read": "Samsung set drawing: 1237.9 x 708.8, depth 28.5 overall and 19.9 at the edge, bezel 11.5, VESA 200 x 200 M8, function key 111.4 from the right edge. Spec page: set 1237.9 x 708.8 x 28.5 mm, bezel 11.5 mm even",
+   "measured": "drawing rendered at 100 dpi, 1.554 px per mm in the side view and 1.574 px per mm in the front and rear views (1237.9 = 1948 px, 708.8 = 1114 px), +/-1 mm: rear cover profile from the side view (depth 19.9 at the top edge, 22.5 at 10.3 down, 25.1 at 20.6, 27.3 at 36.0, 28.5 from 40.5 to 677.0, 26.4 at 696.3, 22.8 at the bottom edge), rear cover 1175.9 wide (inset 31 mm each side in the rear view)",
+   "conflict": "the drawing labels the inner width 1213.0 and height 683.8 but its own figure and the 11.5 bezel give 1214.9 x 685.8, the figure used. The function key below the bottom edge projects about 6 mm in the front view and 15 mm in the side view, so it is left off",
+   "NOT SOURCED": "rear cover side slopes (no top view, ends drawn square), screen seam 0.5 mm and screen 1 mm thick, function key, VESA holes, connection bay, inlet and Samsung logo not modelled. Colour values and roughness"
+  }
+ },
+ "27-pokethru": {
+  "builder": "d21b_proc",
+  "name": "4 in recessed poke-thru, surface style cover, unwired (two empty gangs for data and A/V), cover shown on the floor as installed, up is +Z",
+  "products": [
+   {
+    "mfr": "Legrand Wiremold",
+    "cat": "4ATCAA",
+    "desc": "Evolution Series 4 in recessed unwired surface style poke-thru assembly, installs in a 4 to 4 1/8 in core hole, two empty gangs recessed 3 3/4 in below the floor, die-cast aluminum surface style cover with 8 deg beveled edge, brushed aluminum (AA) finish. UL Fire Classified up to 2-hour floors, cULus",
+    "urls": [
+     "https://www.legrand.us/wire-and-cable-management/poke-thru-devices/pre-pour-sleeves/evolution-4at-series-4-pre-pour-poke-thru-sleeve/p/4pps",
+     "https://d14aeh40s5zf9b.cloudfront.net/userfiles/productdocuments/WMLD4ATCP2RBK/SPEC_55993623_SpecificationSheet.pdf"
+    ],
+    "file": "specs/wiremold_evolution_4in_poke-thru_CS3082_2025-04.pdf",
+    "note": "Legrand Wiremold specification sheet CS3082 (updated April 2025), distributor copy of the manufacturer's own document, checked to be a PDF. Page 7 (4ATC series) gives the cover diameter and the surface style cover section"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "cover",
+      "profile": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        2.74,
+        0.0
+       ],
+       [
+        2.75,
+        0.03
+       ],
+       [
+        2.745,
+        0.09
+       ],
+       [
+        2.724,
+        0.114
+       ],
+       [
+        2.234,
+        0.1875
+       ],
+       [
+        0.0,
+        0.1875
+       ]
+      ],
+      "mat": "cover_alu",
+      "axis": "z",
+      "c": [
+       0.0,
+       0.0
+      ],
+      "steps": 128
+     }
+    ]
+   }
+  },
+  "materials": {
+   "cover_alu": {
+    "rgb": [
+     0.75,
+     0.75,
+     0.74
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated",
+    "src": "Brushed aluminum (AA) named by Legrand CS3082, value NOT SOURCED (brushed metal preset)"
+   }
+  },
+  "dim_sources": {
+   "read": "CS3082 page 7: cover 5 1/2 in (139 mm) diameter, 3/16 in (4.8 mm) above the floor, 8 deg bevel, core hole 4 to 4 1/8 in, gangs recessed 3 3/4 in, overall length 18 9/16 in",
+   "measured": "page 7 surface style cover section rendered at 400 dpi, 378 px per in (3/16 = 71 px), +/-0.01 in: flat top out to radius 2.23, bevel to radius 2.72 at 0.11 high (8.6 deg measured), rounded lip edge 0.11 thick at radius 2.75",
+   "NOT SOURCED": "cover top seen only in a photo, so the hinge, the two slide egress doors and their seams are not modelled. Everything below the floor (insert, gangs, stem, conduit stubs, junction box) not modelled since it sits inside the slab. Colour value and roughness"
+  }
+ },
+ "27-wallspkr": {
+  "builder": "d21b_proc",
+  "mount": null,
+  "name": "8 in slope front wall baffle speaker package, black cloth grille on a walnut vinyl wedge, back on the wall, sloped face toward the camera",
+  "products": [
+   {
+    "mfr": "AtlasIED (Atlas Sound)",
+    "cat": "WD417-72",
+    "desc": "Pre-assembled 8 in loudspeaker with 25 V / 70.7 V transformer in a 417-8WD slope front surface baffle. Walnut grain vinyl over particle board, black fabric grille, 9.5 deg slope. Baffle 9 1/2 in W x 10 1/2 in H, projects 5 1/2 in at the top and 3 3/4 in at the bottom",
+    "urls": [
+     "https://www.atlasied.com/wd417-72",
+     "https://www.atlasied.com/ATS003637-WD-Series-Datasheet.pdf"
+    ],
+    "file": "specs/atlasied_WD_series_datasheet_ATS003637_RevA.pdf",
+    "note": "AtlasIED WD Series data sheet ATS003637 RevA 8/09, checked to be a PDF. Dimension table only"
+   },
+   {
+    "mfr": "AtlasIED (Atlas Sound)",
+    "cat": "417-8WD",
+    "desc": "Slope front wooden baffle for 8 in loudspeakers (the enclosure of the WD Series), 1/4 in masonite front covered with black cloth grille, walnut style vinyl laminate",
+    "urls": [
+     "https://www.atlasied.com/417-8wd",
+     "https://www.atlasied.com/ATS006620-Slope-Front-Wooden-Baffles-Datasheet.pdf"
+    ],
+    "file": "specs/atlasied_417-8WD_slope_front_baffle_SL3-1470.pdf",
+    "note": "Atlas Sound sheet SL3-1470 (2001), served by AtlasIED as ATS006620, checked to be a PDF. Front, side and rear views lettered A to E with the table"
+   }
+  ],
+  "dims": {
+   "site": {
+    "extx": [
+     {
+      "name": "side_l",
+      "pts": [
+       [
+        0.0,
+        -5.25
+       ],
+       [
+        -3.75,
+        -5.25
+       ],
+       [
+        -5.5,
+        5.25
+       ],
+       [
+        0.0,
+        5.25
+       ]
+      ],
+      "len": 0.5,
+      "x0": -4.5,
+      "mat": "walnut",
+      "bevel": 0.03
+     },
+     {
+      "name": "side_r",
+      "pts": [
+       [
+        0.0,
+        -5.25
+       ],
+       [
+        -3.75,
+        -5.25
+       ],
+       [
+        -5.5,
+        5.25
+       ],
+       [
+        0.0,
+        5.25
+       ]
+      ],
+      "len": 0.5,
+      "x0": 4.5,
+      "mat": "walnut",
+      "bevel": 0.03
+     },
+     {
+      "name": "top_board",
+      "pts": [
+       [
+        0.0,
+        4.75
+       ],
+       [
+        -5.4167,
+        4.75
+       ],
+       [
+        -5.5,
+        5.25
+       ],
+       [
+        0.0,
+        5.25
+       ]
+      ],
+      "len": 8.5,
+      "x0": 0.0,
+      "mat": "walnut",
+      "bevel": 0.02
+     },
+     {
+      "name": "bottom_board",
+      "pts": [
+       [
+        0.0,
+        -5.25
+       ],
+       [
+        -3.75,
+        -5.25
+       ],
+       [
+        -3.8333,
+        -4.75
+       ],
+       [
+        0.0,
+        -4.75
+       ]
+      ],
+      "len": 8.5,
+      "x0": 0.0,
+      "mat": "walnut",
+      "bevel": 0.02
+     },
+     {
+      "name": "grille_panel",
+      "pts": [
+       [
+        -3.5833,
+        -4.75
+       ],
+       [
+        -3.8333,
+        -4.75
+       ],
+       [
+        -5.4167,
+        4.75
+       ],
+       [
+        -5.1667,
+        4.75
+       ]
+      ],
+      "len": 8.5,
+      "x0": 0.0,
+      "mat": "cloth_black"
+     },
+     {
+      "name": "core",
+      "pts": [
+       [
+        0.0,
+        -4.75
+       ],
+       [
+        -3.5833,
+        -4.75
+       ],
+       [
+        -5.1667,
+        4.75
+       ],
+       [
+        0.0,
+        4.75
+       ]
+      ],
+      "len": 8.498,
+      "x0": 0.0,
+      "mat": "walnut"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "walnut": {
+    "rgb": [
+     0.1329,
+     0.0704,
+     0.0075
+    ],
+    "rough": 0.55,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "Walnut grain vinyl named by AtlasIED, value NOT SOURCED, JZ Electric house palette (jzelectric.ca --gold-deep) used as the stand-in value, wood grain not modelled"
+   },
+   "cloth_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.95,
+    "metal": 0.0,
+    "finish": "enamel_matte",
+    "src": "Black cloth grille named by AtlasIED, value NOT SOURCED (same value as 27-clgspkr can_black), weave not modelled"
+   }
+  },
+  "dim_sources": {
+   "read": "ATS003637 and SL3-1470 table: slope 9.5 deg, width 9 1/2 in, height 10 1/2 in, projects 5 1/2 in at the top and 3 3/4 in at the bottom (atan(1.75/10.5) = 9.46 deg agrees with the slope). SL3-1470 note: 1/4 in masonite front covered with black cloth grille",
+   "measured": "SL3-1470 front view rendered at 400 dpi, 31.7 px per in in both directions (B 301 px = 9.5 in, C 332 px = 10.5 in agree), +/-0.03 in: grille inset 0.50 in from the left, right, top and bottom edges, modelled as 0.5 in side walls, top board and bottom board. The side view is not used, its own scale differs (30.8 px per in, E reads 4.1 in against 3.75 in table)",
+   "NOT SOURCED": "Side wall and board thickness taken equal to the measured 0.5 in border. Hidden core behind the grille filled solid. Keyhole slot, rear mounting bar, loudspeaker, transformer and volume control not modelled. Colour values and roughness"
+  }
+ },
+ "27-fiberout": {
+  "builder": "d27c_fiberport",
+  "mount": "plate",
+  "name": "Fibre outlet: 2-port QuickPort wallplate with two shuttered duplex LC adapters",
+  "products": [
+   {
+    "mfr": "Leviton",
+    "cat": "41080-2WP",
+    "desc": "Single-gang QUICKPORT wallplate, 2-port, white, high-impact fire-retardant plastic UL 94V-0",
+    "urls": [
+     "https://leviton.com/products/41080-2wp",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-2xP.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf"
+    ],
+    "file": "specs/41080-2xP.dxf",
+    "note": "Spec sheet copy specs/41080_quickport_plates_spec.pdf"
+   },
+   {
+    "mfr": "Leviton",
+    "cat": "41086-LLW",
+    "desc": "QUICKPORT duplex LC adapter, shuttered, 10G LOMM, zirconia ceramic sleeve, aqua/white. Snap-in module body high-impact fire-retardant plastic UL 94V-0",
+    "urls": [
+     "https://leviton.com/products/41086-llw",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41086-xLx.DXF",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41084_41085_41086_QuickPort_Fiber_Adapters.pdf"
+    ],
+    "file": "specs/41086-xLx.dxf",
+    "note": "DXF checked to be AutoCAD 2000 DXF (not HTML), drawn 1:1 in inches (its .58 dimension spans 0.5800 drawing units), read with a raw tag parser. Spec sheet SS1131-GL ENv3 (revised September 2026) copy specs/leviton_41084_41085_41086_quickport_fiber_adapters_SS1131_2026-09.pdf, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "plate": {
+    "w": 2.77,
+    "h": 4.53,
+    "t": 0.248,
+    "face_w": 2.384,
+    "face_h": 4.144,
+    "edge_r": 0.02,
+    "shell": 0.07,
+    "open_w": 0.58,
+    "open_h": 0.647,
+    "ports": [
+     [
+      0,
+      0.4485
+     ],
+     [
+      0,
+      -0.4465
+     ]
+    ],
+    "holes_z": [
+     1.6405,
+     -1.6405
+    ],
+    "screw_hole": 0.181,
+    "screw_head": 0.28,
+    "screw_head_h": 0.06
+   },
+   "jack": {
+    "mat": "nylon_white",
+    "w": 0.58,
+    "h": 0.63,
+    "depth": 1.15,
+    "recess": 0.05,
+    "cavity": 0.28,
+    "port": [
+     [
+      0.001,
+      0.0005,
+      -0.0005
+     ]
+    ]
+   },
+   "fiber": {
+    "mat": "nylon_white",
+    "w": 0.58,
+    "h": 0.63,
+    "depth": 1.15,
+    "dz": 0.0,
+    "cuts": [
+     [
+      0.0,
+      0.0169,
+      0.5415,
+      0.3796,
+      0.03
+     ],
+     [
+      -0.1231,
+      -0.0422,
+      0.2367,
+      0.2248,
+      0.3
+     ],
+     [
+      -0.1231,
+      0.1113,
+      0.1786,
+      0.0822,
+      0.3
+     ],
+     [
+      0.123,
+      -0.0422,
+      0.2367,
+      0.2248,
+      0.3
+     ],
+     [
+      0.123,
+      0.1113,
+      0.1786,
+      0.0822,
+      0.3
+     ]
+    ],
+    "floor_at": 0.1
+   }
+  },
+  "materials": {
+   "nylon_white": {
+    "rgb": [
+     0.8,
+     0.8,
+     0.78
+    ],
+    "rough": 0.32
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "plate": "as 26-data (41080-2xP DXF, 1:1 inches): outer 2.77 x 4.53, thickness 0.248, flat face 2.384 x 4.144, screw holes 3.281 apart dia 0.181, ports 0.58 x 0.647 centred 0.4485 above and 0.4465 below the plate centre",
+   "fiber": "read from the 41086-xLx DXF (1:1 inches, dimensions .58, .63, 1.15): adapter face 0.58 wide x 0.63 high, 1.15 deep. Front-view geometry read from the line coordinates, face centre at x 3.8517, y 3.5405: window 0.5415 x 0.3796 centred 0.0169 above the face centre, two LC port pockets at x -0.1231 and +0.1230 (pitch 0.246), lower part 0.2367 x 0.2248 centred 0.0422 below the face centre, upper notch 0.1786 x 0.0822 centred 0.1113 above it. Depth conflict: SS1131 table gives 26.4 mm (1.04 in) for the LC adapter, the DXF figure 1.15, the DXF value used and flagged (hidden behind the plate)",
+   "NOT SOURCED": "adapter position in the plate (face centred on the opening, 0.05 behind the plate face, as 26-data), window depth 0.03, pocket depth 0.3 with a dark floor, shutter doors, ceramic sleeves and the aqua coupler not modelled (aqua is named by Leviton but has no value), A / B and LEVITON moulded text, top latch and rear coupler not modelled, plate edge and shell as 26-data, colour values (white). dims.jack only feeds build_dataport, whose jacks the d27c_fiberport builder removes"
+  }
+ },
+ "27-avout": {
+  "builder": "d27c_qport",
+  "mount": "plate",
+  "name": "A/V outlet: 2-port QuickPort wallplate, HDMI feedthrough connector above a Cat 6 jack",
+  "products": [
+   {
+    "mfr": "Leviton",
+    "cat": "41080-2WP",
+    "desc": "Single-gang QUICKPORT wallplate, 2-port, white, high-impact fire-retardant plastic UL 94V-0",
+    "urls": [
+     "https://leviton.com/products/41080-2wp",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/41080-2xP.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_41080-xxP_Single-Gang_QuickPort_Wallplates.pdf"
+    ],
+    "file": "specs/41080-2xP.dxf",
+    "note": "Spec sheet copy specs/41080_quickport_plates_spec.pdf"
+   },
+   {
+    "mfr": "Leviton",
+    "cat": "40834-W",
+    "desc": "HDMI feedthrough QUICKPORT connector, white housing, ABS plastic, accepts HDMI Type A plugs front and back, gold plated contacts, gold flash plated shell. 0.626 in W x 0.772 in H x 1.024 in D",
+    "urls": [
+     "https://leviton.com/products/40834-w",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/40834-00x.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton_40834-00x_HDMI_Feedthrough_QuickPort_Connector.pdf"
+    ],
+    "file": "specs/40834-00x.dxf",
+    "note": "DXF checked to be AutoCAD 2000 DXF, drawn 1:1 in inches (its .626 dimension spans 0.6260 drawing units), geometry inside block inserts read with a raw tag parser. Spec sheet G17 6884 (revised July 2017) copy specs/leviton_40834-00x_hdmi_feedthrough_quickport_2017-07.pdf, checked to be a PDF"
+   },
+   {
+    "mfr": "Leviton",
+    "cat": "61110-RW6",
+    "desc": "EXTREME Cat 6 component-rated UTP QUICKPORT jack, white, connector body high-impact fire-retardant plastic UL 94V-0",
+    "urls": [
+     "https://leviton.com/products/61110-rw6",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/dimensional_drawing/61110-Rx6.dxf",
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-61110-EXTREME-Cat-6-UTP-Jacks.pdf"
+    ],
+    "file": "specs/61110-Rx6.dxf",
+    "note": "DXF has empty string values stripped (ezdxf refuses it), geometry read with a raw tag parser from the BLOCKS section. Spec sheet copy specs/61110_cat6_jack_spec.pdf"
+   }
+  ],
+  "dims": {
+   "plate": {
+    "w": 2.77,
+    "h": 4.53,
+    "t": 0.248,
+    "face_w": 2.384,
+    "face_h": 4.144,
+    "edge_r": 0.02,
+    "shell": 0.07,
+    "open_w": 0.58,
+    "open_h": 0.647,
+    "ports": [
+     [
+      0,
+      0.4485
+     ],
+     [
+      0,
+      -0.4465
+     ]
+    ],
+    "holes_z": [
+     1.6405,
+     -1.6405
+    ],
+    "screw_hole": 0.181,
+    "screw_head": 0.28,
+    "screw_head_h": 0.06
+   },
+   "jack": {
+    "mat": "nylon_white",
+    "w": 0.635,
+    "h": 0.885,
+    "depth": 1.211,
+    "recess": 0.05,
+    "cavity": 0.28,
+    "port": [
+     [
+      0.47,
+      0.034,
+      -0.235
+     ],
+     [
+      0.248,
+      -0.2,
+      -0.303
+     ]
+    ]
+   },
+   "modules": [
+    {
+     "port": 0,
+     "w": 0.626,
+     "h": 0.772,
+     "depth": 1.024,
+     "mat": "nylon_white",
+     "parts": [
+      {
+       "name": "shell_pocket",
+       "cut": "body",
+       "pts": [
+        [
+         -0.2747,
+         -0.3194
+        ],
+        [
+         -0.1087,
+         -0.3194
+        ],
+        [
+         -0.1087,
+         -0.2635
+        ],
+        [
+         -0.1057,
+         -0.2564
+        ],
+        [
+         -0.0556,
+         -0.2063
+        ],
+        [
+         -0.0527,
+         -0.1992
+        ],
+        [
+         -0.0527,
+         0.1605
+        ],
+        [
+         -0.0556,
+         0.1676
+        ],
+        [
+         -0.1057,
+         0.2177
+        ],
+        [
+         -0.1087,
+         0.2248
+        ],
+        [
+         -0.1087,
+         0.2806
+        ],
+        [
+         -0.2747,
+         0.2806
+        ]
+       ],
+       "y0": -0.01,
+       "y1": 0.3
+      },
+      {
+       "name": "shell",
+       "mat": "shell_gold",
+       "pts": [
+        [
+         -0.2747,
+         -0.3194
+        ],
+        [
+         -0.1087,
+         -0.3194
+        ],
+        [
+         -0.1087,
+         -0.2635
+        ],
+        [
+         -0.1057,
+         -0.2564
+        ],
+        [
+         -0.0556,
+         -0.2063
+        ],
+        [
+         -0.0527,
+         -0.1992
+        ],
+        [
+         -0.0527,
+         0.1605
+        ],
+        [
+         -0.0556,
+         0.1676
+        ],
+        [
+         -0.1057,
+         0.2177
+        ],
+        [
+         -0.1087,
+         0.2248
+        ],
+        [
+         -0.1087,
+         0.2806
+        ],
+        [
+         -0.2747,
+         0.2806
+        ]
+       ],
+       "y0": 0.0,
+       "y1": 0.3
+      },
+      {
+       "name": "socket",
+       "cut": "shell",
+       "pts": [
+        [
+         -0.2447,
+         -0.27
+        ],
+        [
+         -0.1387,
+         -0.27
+        ],
+        [
+         -0.1387,
+         -0.2441
+        ],
+        [
+         -0.1269,
+         -0.2158
+        ],
+        [
+         -0.0827,
+         -0.1716
+        ],
+        [
+         -0.0827,
+         0.1716
+        ],
+        [
+         -0.1269,
+         0.2159
+        ],
+        [
+         -0.1387,
+         0.2442
+        ],
+        [
+         -0.1387,
+         0.27
+        ],
+        [
+         -0.2447,
+         0.27
+        ]
+       ],
+       "y0": -0.01,
+       "y1": 0.28
+      },
+      {
+       "name": "floor",
+       "mat": "contact_shadow",
+       "pts": [
+        [
+         -0.2447,
+         -0.27
+        ],
+        [
+         -0.1387,
+         -0.27
+        ],
+        [
+         -0.1387,
+         -0.2441
+        ],
+        [
+         -0.1269,
+         -0.2158
+        ],
+        [
+         -0.0827,
+         -0.1716
+        ],
+        [
+         -0.0827,
+         0.1716
+        ],
+        [
+         -0.1269,
+         0.2159
+        ],
+        [
+         -0.1387,
+         0.2442
+        ],
+        [
+         -0.1387,
+         0.27
+        ],
+        [
+         -0.2447,
+         0.27
+        ]
+       ],
+       "y0": 0.28,
+       "y1": 0.3
+      },
+      {
+       "name": "tongue",
+       "mat": "tongue_ink",
+       "pts": [
+        [
+         -0.1837,
+         -0.209
+        ],
+        [
+         -0.1637,
+         -0.209
+        ],
+        [
+         -0.1637,
+         -0.1663
+        ],
+        [
+         -0.1437,
+         -0.1463
+        ],
+        [
+         -0.1437,
+         0.1463
+        ],
+        [
+         -0.1637,
+         0.1663
+        ],
+        [
+         -0.1637,
+         0.209
+        ],
+        [
+         -0.1837,
+         0.209
+        ]
+       ],
+       "y0": 0.08,
+       "y1": 0.28,
+       "bevel": 0.004
+      }
+     ]
+    }
+   ]
+  },
+  "materials": {
+   "nylon_white": {
+    "rgb": [
+     0.8,
+     0.8,
+     0.78
+    ],
+    "rough": 0.32
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   },
+   "shell_gold": {
+    "rgb": [
+     0.5841,
+     0.3712,
+     0.0685
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated",
+    "src": "Gold flash plated shell named by Leviton (40834 spec), value NOT SOURCED, JZ Electric house palette (jzelectric.ca --gold) as the stand-in, same value as 21-riserwet gold"
+   },
+   "tongue_ink": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   }
+  },
+  "dim_sources": {
+   "plate": "as 26-data (41080-2xP DXF, 1:1 inches): outer 2.77 x 4.53, thickness 0.248, flat face 2.384 x 4.144, ports 0.58 x 0.647 centred 0.4485 above and 0.4465 below the plate centre",
+   "jack": "as 26-data and 27-dataout (61110-Rx6 DXF): Cat 6 jack in the lower port",
+   "modules": "read from the 40834-00x DXF (1:1 inches, dimensions .626, .772, 1.024, .570): HDMI module face 0.626 wide x 0.772 high, 1.024 deep, face centre at x 1.1643, y 0.3797. Front-view outlines read from the line coordinates relative to that centre: metal shell outline 0.166 wide (0.2945 to 0.1085 left of centre) and 0.600 tall with its 45 deg chamfered nose to 0.0527 left of centre, socket opening 0.106 to 0.162 wide and 0.540 tall, centre tongue 0.040 wide x 0.418 tall. The receptacle sits on its side in Leviton's front view and is modelled so",
+   "NOT SOURCED": "module position in the plate (face centred on the opening, 0.05 behind the plate face, as the jacks), shell flush with the module face and 0.3 deep, tongue face 0.08 behind the face, dark socket floor 0.28 deep, 0.01 corner fillets of the shell drawn sharp, HDMI moulded lettering, rear connector and latches not modelled, plate edge and shell as 26-data, colour values (white, tongue)"
+  }
+ },
+ "27-intercom": {
+  "builder": "d28e_proc",
+  "mount": "plate",
+  "name": "IP audio door station, 2-gang flush mount: stainless 120 mm square panel with speaker slots, microphone slot, call button and indicators",
+  "products": [
+   {
+    "mfr": "Aiphone",
+    "cat": "IX-SS-2G",
+    "desc": "IP addressable 2-gang flush mount audio door station for the IX Series, SIP, 802.3af PoE, IP65, stainless steel panel (vertical hairline finish, silver), main unit fire-retardant resin (black). 120 mm (4 3/4 in) W x 120 mm H, 2.5 mm exposed projection. Mounts in a locally available 2-gang box 2 1/2 in deep or more",
+    "urls": [
+     "https://www.aiphone.com/products/ix-ss-2g",
+     "https://www.aiphone.net/products/brochure/documents/pdf/ix_system_catalog.pdf",
+     "https://www.aiphone.com/wp-content/uploads/IX-Video-Door-Station-Operation-Manual-Ver-6.0-1.pdf"
+    ],
+    "file": "specs/aiphone_IX_system_catalog_QB67025AWZ_2025-04.pdf",
+    "note": "Aiphone IX System catalog QB67025AWZ (2nd April 2025), checked to be a PDF, page 15 Unit dimensions (vector drawing, front and side view with 120, 120, 50.5, 54.2, 71.5 mm). Exposed thickness and colours from the IX door station operation manual (software 6.00) specifications"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "panel",
+      "size": [
+       4.7244,
+       0.0984,
+       4.7244
+      ],
+      "loc": [
+       0,
+       -0.0492,
+       0
+      ],
+      "mat": "panel_steel",
+      "bevel": 0.0236
+     },
+     {
+      "name": "grille_back",
+      "size": [
+       2.5197,
+       0.0079,
+       1.6929
+      ],
+      "loc": [
+       0.1181,
+       -0.0276,
+       0.4488
+      ],
+      "mat": "contact_shadow"
+     }
+    ],
+    "cyls": [
+     {
+      "name": "screw_0_1",
+      "d": 0.3661,
+      "len": 0.0157,
+      "loc": [
+       -0.9114,
+       -0.1063,
+       1.6496
+      ],
+      "axis": "y",
+      "mat": "panel_steel",
+      "verts": 48,
+      "bevel": 0.0059
+     },
+     {
+      "name": "screw_0_0",
+      "d": 0.3661,
+      "len": 0.0157,
+      "loc": [
+       -0.9114,
+       -0.1063,
+       -1.6496
+      ],
+      "axis": "y",
+      "mat": "panel_steel",
+      "verts": 48,
+      "bevel": 0.0059
+     },
+     {
+      "name": "screw_1_1",
+      "d": 0.3661,
+      "len": 0.0157,
+      "loc": [
+       0.9114,
+       -0.1063,
+       1.6496
+      ],
+      "axis": "y",
+      "mat": "panel_steel",
+      "verts": 48,
+      "bevel": 0.0059
+     },
+     {
+      "name": "screw_1_0",
+      "d": 0.3661,
+      "len": 0.0157,
+      "loc": [
+       0.9114,
+       -0.1063,
+       -1.6496
+      ],
+      "axis": "y",
+      "mat": "panel_steel",
+      "verts": 48,
+      "bevel": 0.0059
+     },
+     {
+      "name": "button_bezel",
+      "d": 0.7874,
+      "len": 0.0236,
+      "loc": [
+       1.1367,
+       -0.1102,
+       -0.7962
+      ],
+      "axis": "y",
+      "mat": "panel_steel",
+      "verts": 64,
+      "bevel": 0.0098
+     },
+     {
+      "name": "button",
+      "d": 0.5039,
+      "len": 0.0236,
+      "loc": [
+       1.1367,
+       -0.1339,
+       -0.7962
+      ],
+      "axis": "y",
+      "mat": "button_ink",
+      "verts": 64,
+      "bevel": 0.0098
+     },
+     {
+      "name": "led_779",
+      "d": 0.1457,
+      "len": 0.0079,
+      "loc": [
+       -1.0372,
+       -0.1004,
+       -1.1157
+      ],
+      "axis": "y",
+      "mat": "button_ink",
+      "verts": 32
+     },
+     {
+      "name": "led_820",
+      "d": 0.1457,
+      "len": 0.0079,
+      "loc": [
+       -0.6076,
+       -0.1004,
+       -1.1157
+      ],
+      "axis": "y",
+      "mat": "button_ink",
+      "verts": 32
+     },
+     {
+      "name": "led_860",
+      "d": 0.1457,
+      "len": 0.0079,
+      "loc": [
+       -0.1886,
+       -0.1004,
+       -1.1157
+      ],
+      "axis": "y",
+      "mat": "button_ink",
+      "verts": 32
+     }
+    ],
+    "cuts": [
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.9114,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.9114,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.9114,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.6495,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.6495,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.6495,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.3929,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.3929,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.3929,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.1362,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.1362,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.1362,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.1205,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.1205,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.1205,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.3771,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.3771,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.3771,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.6338,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.6338,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.6338,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.8905,
+       -0.0689,
+       1.0843
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.8905,
+       -0.0689,
+       1.0115
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.8905,
+       -0.0689,
+       1.1571
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.7805,
+       -0.0689,
+       0.77
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.7805,
+       -0.0689,
+       0.6972
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.7805,
+       -0.0689,
+       0.8428
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.5238,
+       -0.0689,
+       0.77
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.5238,
+       -0.0689,
+       0.6972
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.5238,
+       -0.0689,
+       0.8428
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.2671,
+       -0.0689,
+       0.77
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.2671,
+       -0.0689,
+       0.6972
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.2671,
+       -0.0689,
+       0.8428
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.0052,
+       -0.0689,
+       0.77
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.0052,
+       -0.0689,
+       0.6972
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.0052,
+       -0.0689,
+       0.8428
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.2462,
+       -0.0689,
+       0.77
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.2462,
+       -0.0689,
+       0.6972
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.2462,
+       -0.0689,
+       0.8428
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.5081,
+       -0.0689,
+       0.77
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.5081,
+       -0.0689,
+       0.6972
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.5081,
+       -0.0689,
+       0.8428
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.7648,
+       -0.0689,
+       0.77
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.7648,
+       -0.0689,
+       0.6972
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.7648,
+       -0.0689,
+       0.8428
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.9114,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.9114,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.9114,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.6495,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.6495,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.6495,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.3929,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.3929,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.3929,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.1362,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.1362,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.1362,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.1205,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.1205,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.1205,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.3771,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.3771,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.3771,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.6338,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.6338,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.6338,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.8905,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.8905,
+       -0.0689,
+       0.3776
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.8905,
+       -0.0689,
+       0.5233
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.7805,
+       -0.0689,
+       0.131
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.7805,
+       -0.0689,
+       0.0581
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.7805,
+       -0.0689,
+       0.2038
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.5238,
+       -0.0689,
+       0.131
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.5238,
+       -0.0689,
+       0.0581
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.5238,
+       -0.0689,
+       0.2038
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.2671,
+       -0.0689,
+       0.131
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.2671,
+       -0.0689,
+       0.0581
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.2671,
+       -0.0689,
+       0.2038
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.0052,
+       -0.0689,
+       0.131
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.0052,
+       -0.0689,
+       0.0581
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.0052,
+       -0.0689,
+       0.2038
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.2462,
+       -0.0689,
+       0.131
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.2462,
+       -0.0689,
+       0.0581
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.2462,
+       -0.0689,
+       0.2038
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.5081,
+       -0.0689,
+       0.131
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.5081,
+       -0.0689,
+       0.0581
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.5081,
+       -0.0689,
+       0.2038
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.7648,
+       -0.0689,
+       0.131
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.7648,
+       -0.0689,
+       0.0581
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.7648,
+       -0.0689,
+       0.2038
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.9114,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.9114,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.9114,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.6495,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.6495,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.6495,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.3929,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.3929,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.3929,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       -0.1362,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.1362,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       -0.1362,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.1205,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.1205,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.1205,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.3771,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.3771,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.3771,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.6338,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.6338,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.6338,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.1457
+      ],
+      "loc": [
+       0.8905,
+       -0.0689,
+       -0.1833
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.8905,
+       -0.0689,
+       -0.2562
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       0.8905,
+       -0.0689,
+       -0.1105
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "size": [
+       0.1063,
+       0.0984,
+       0.7835
+      ],
+      "loc": [
+       1.1524,
+       -0.0689,
+       0.4505
+      ]
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       1.1524,
+       -0.0689,
+       0.0588
+      ],
+      "axis": "y",
+      "verts": 24
+     },
+     {
+      "part": "panel",
+      "d": 0.1063,
+      "len": 0.0984,
+      "loc": [
+       1.1524,
+       -0.0689,
+       0.8422
+      ],
+      "axis": "y",
+      "verts": 24
+     }
+    ]
+   }
+  },
+  "materials": {
+   "panel_steel": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "finish": "plated",
+    "src": "Stainless steel, silver, vertical hairline finish named by Aiphone, value NOT SOURCED (same value as 26-recep steel_zinc)"
+   },
+   "button_ink": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Catalog QB67025AWZ page 15: panel 120 x 120 mm, depth 54.2 mm from the panel face and 50.5 mm behind the wall plane, rear body 71.5 mm tall. Operation manual: 120 mm W x 120 mm H, 2.5 mm exposed (excluding projection)",
+   "measured": "Catalog page 15 front view rendered at 1200 dpi, 3.758 px per mm in both directions (120 mm = 451 px wide and tall, side view 50.5 = 191 px and 54.2 = 204 px agree), stroke centrelines, +/-0.3 mm: 4 screw heads 9.3 mm dia at x +/-23.15, z +/-41.9 from the centre. 37 speaker slots 2.7 x 6.4 mm in 5 rows at z 27.5, 19.6, 11.4, 3.3, -4.7 mm, rows of 8 and 7 at 6.53 mm pitch (x -23.15 to 22.6 and -19.8 to 19.4). Microphone slot 2.7 x 22.6 mm at x 29.3, z 11.4. Call button bezel 20.0 mm and button 12.8 mm dia centred at x 28.9, z -20.2. Three indicators 3.7 mm dia at x -26.3, -15.4, -4.8, z -28.3",
+   "NOT SOURCED": "Projection of screw heads (0.4 mm), bezel (0.6 mm) and button (0.6 mm beyond the bezel), indicators drawn as flush dark discs, slot depth 2 mm with a dark backing for the speaker field, panel edge radius 0.6 mm. Rear body (resin, black) not modelled because only its height and depth are dimensioned, it sits inside the wall box. AIPHONE IX-SS-2G lettering, CALL legend, hairline brushing direction not modelled. Button colour from the JZ house palette (Aiphone names none). Colour values"
+  }
+ },
+ "27-projector": {
+  "builder": "d28e_proc",
+  "name": "Laser projector, lens toward the camera, standing on a table (ceiling mount not shown)",
+  "products": [
+   {
+    "mfr": "Epson",
+    "cat": "PowerLite EB-L630U",
+    "desc": "6200 lm WUXGA 3LCD laser projector, 1.6x optical zoom, manual lens shift. 440 (W) x 122 (H) x 304 (D) mm not including raised section, 440 x 136 x 339 mm including raised section, approx. 8.4 kg",
+    "urls": [
+     "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf",
+     "https://files.support.epson.com/docid/cpd6/cpd61218.pdf"
+    ],
+    "file": "specs/epson_EB-L735U_series_specification_v104.pdf",
+    "note": "Epson EB-L735U series Specifications v1.04, checked to be a PDF, pages 8 and 9 Dimensions [Units: mm] (top, front, rear, side and bottom views)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "zext": [
+     {
+      "name": "body",
+      "pts": [
+       [
+        8.6614,
+        5.0
+       ],
+       [
+        8.6425,
+        5.192
+       ],
+       [
+        8.5865,
+        5.3767
+       ],
+       [
+        8.4955,
+        5.5468
+       ],
+       [
+        8.3731,
+        5.696
+       ],
+       [
+        8.224,
+        5.8184
+       ],
+       [
+        8.0538,
+        5.9093
+       ],
+       [
+        7.8692,
+        5.9653
+       ],
+       [
+        7.6772,
+        5.9843
+       ],
+       [
+        -7.6772,
+        5.9843
+       ],
+       [
+        -7.8692,
+        5.9653
+       ],
+       [
+        -8.0538,
+        5.9093
+       ],
+       [
+        -8.224,
+        5.8184
+       ],
+       [
+        -8.3731,
+        5.696
+       ],
+       [
+        -8.4955,
+        5.5468
+       ],
+       [
+        -8.5865,
+        5.3767
+       ],
+       [
+        -8.6425,
+        5.192
+       ],
+       [
+        -8.6614,
+        5.0
+       ],
+       [
+        -8.6614,
+        -5.0
+       ],
+       [
+        -8.6425,
+        -5.192
+       ],
+       [
+        -8.5865,
+        -5.3767
+       ],
+       [
+        -8.4955,
+        -5.5468
+       ],
+       [
+        -8.3731,
+        -5.696
+       ],
+       [
+        -8.224,
+        -5.8184
+       ],
+       [
+        -8.0538,
+        -5.9093
+       ],
+       [
+        -7.8692,
+        -5.9653
+       ],
+       [
+        -7.6772,
+        -5.9843
+       ],
+       [
+        7.6772,
+        -5.9843
+       ],
+       [
+        7.8692,
+        -5.9653
+       ],
+       [
+        8.0538,
+        -5.9093
+       ],
+       [
+        8.224,
+        -5.8184
+       ],
+       [
+        8.3731,
+        -5.696
+       ],
+       [
+        8.4955,
+        -5.5468
+       ],
+       [
+        8.5865,
+        -5.3767
+       ],
+       [
+        8.6425,
+        -5.192
+       ],
+       [
+        8.6614,
+        -5.0
+       ]
+      ],
+      "z0": 0.0,
+      "z1": 4.8031,
+      "mat": "housing",
+      "bevel": 0.0591
+     }
+    ],
+    "alathe": [
+     {
+      "name": "lens_barrel",
+      "axis": "y",
+      "c": [
+       0.0,
+       2.4409
+      ],
+      "mat": "lens_ink",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -5.5433
+       ],
+       [
+        2.002,
+        -5.5433
+       ],
+       [
+        2.002,
+        -7.3622
+       ],
+       [
+        1.4685,
+        -7.3622
+       ],
+       [
+        1.4685,
+        -7.3031
+       ],
+       [
+        1.122,
+        -7.3031
+       ],
+       [
+        1.122,
+        -7.2441
+       ],
+       [
+        0,
+        -7.2441
+       ]
+      ]
+     },
+     {
+      "name": "lens_glass",
+      "axis": "y",
+      "c": [
+       0.0,
+       2.4409
+      ],
+      "mat": "glass_dark",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -7.2677
+       ],
+       [
+        1.122,
+        -7.2677
+       ],
+       [
+        1.122,
+        -7.2441
+       ],
+       [
+        0,
+        -7.2441
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "tab_0",
+      "size": [
+       0.3622,
+       0.9528,
+       0.5236
+      ],
+      "loc": [
+       -2.1496,
+       -6.7047,
+       2.4409
+      ],
+      "mat": "lens_ink",
+      "bevel": 0.0394
+     },
+     {
+      "name": "tab_1",
+      "size": [
+       0.3622,
+       0.9528,
+       0.5236
+      ],
+      "loc": [
+       2.1496,
+       -6.7047,
+       2.4409
+      ],
+      "mat": "lens_ink",
+      "bevel": 0.0394
+     }
+    ],
+    "cuts": [
+     {
+      "part": "body",
+      "size": [
+       4.8031,
+       0.8819,
+       4.3799
+      ],
+      "loc": [
+       0.0,
+       -5.9843,
+       2.5148
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "lens_ink": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "glass_dark": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.014
+    ],
+    "rough": 0.05,
+    "metal": 0.0,
+    "src": "lens front glass, value NOT SOURCED (same value as 27-dataout contact_shadow, low roughness)"
+   }
+  },
+  "dim_sources": {
+   "read": "Specification v1.04 pages 8 and 9: body 440 W x 122 H x 304 D, 339 to the front of the lens, lens centre 220 from the side (centred), lens centre 74 from the foot tips (122 + 12 raised section) and 76 from the far foot edge",
+   "measured": "Page 8 top view and page 9 front view rendered at 600 dpi, 4.80 px per mm (304 = 1460 px, 339 = 1630 px, 122 = 586 px, 220 = 1056 px agree within 0.3 percent), +/-0.5 mm: plan corner radius 25, lens centre 60 below the top face (62 above the base), lens outer ring 101.7 dia, front rings 74.6 and 57 dia, zoom ring tabs 13.3 wide reaching 59.2 from the lens axis and running 6.2 to 30.4 in front of the face, recessed lens surround 122 wide x 111.25 tall from 2.5 below the top, 11.2 deep (top view outline)",
+   "NOT SOURCED": "Lens barrel drawn as one stepped solid of revolution from the recess floor (front ring steps 1.5 mm, glass 3 mm behind the front), bottom edge chamfers, feet, intake and exhaust vents, indicator lamps, EPSON lettering, side and rear connector panels not modelled. Housing and lens colours from the JZ house palette (Epson names no colour in this document). Colour values"
+  }
+ },
+ "27-mic": {
+  "builder": "d28e_proc",
+  "mount": "plate",
+  "name": "Ceiling array microphone, square 2 x 2 ft lay-in: white grille panel with a thin perimeter flange (room face toward the camera)",
+  "products": [
+   {
+    "mfr": "Shure",
+    "cat": "MXA920W-S",
+    "desc": "MXA920 ceiling array microphone, white square microphone for a 2 x 2 ft ceiling grid, PoE Class 0, 113 MEMS elements, IP5X, UL2043 plenum rated. 11.8 lb",
+    "urls": [
+     "https://www.shure.com/en-US/docs/guide/MXA920",
+     "https://pubs.shure.com/view/guide/MXA920/en-US.pdf"
+    ],
+    "file": "specs/shure_MXA920_user_guide_v1.9_2026-J.pdf",
+    "note": "Shure MXA920 user guide version 1.9 (2026-J), checked to be a PDF, page 53 Dimensions: MXA920-S side view with A (microphone flange) 0.41 in (10.5 mm), B (edge to edge) 23.77 in (603.8 mm), C (height) 2.15 in (54.69 mm). Rasterised at 600 dpi for measurement"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "panel",
+      "size": [
+       22.9449,
+       0.9843,
+       22.9449
+      ],
+      "loc": [
+       0.0,
+       -0.4921,
+       0.0
+      ],
+      "mat": "grille_white",
+      "bevel": 0.06
+     },
+     {
+      "name": "flange",
+      "size": [
+       23.7717,
+       0.0879,
+       23.7717
+      ],
+      "loc": [
+       0.0,
+       -0.2109,
+       0.0
+      ],
+      "mat": "grille_white",
+      "bevel": 0.02
+     }
+    ]
+   }
+  },
+  "materials": {
+   "grille_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.45,
+    "finish": "enamel",
+    "src": "White named by Shure (MXA920W-S white square microphone), value NOT SOURCED (same value as 27-clgspkr grille_white)"
+   }
+  },
+  "dim_sources": {
+   "read": "Shure MXA920 user guide p.53: edge to edge 603.8 mm (23.77 in) over the flange, height 54.69 mm (2.15 in), microphone flange 10.5 mm (0.41 in). Panel width 582.8 mm = 603.8 - 2 x 10.5 (the scaled figure gives 581.4 mm, 0.2% short)",
+   "measured": "page 53 MXA920-S side view at 600 dpi, per-axis scale (each axis carries its own printed dimension, flagged): horizontal 0.2151 mm/px from B (lip tip 1006 to 3813 px), vertical 0.2232 mm/px from C (silhouette 1698 to 1943 px), the two differ by 3.8%. Panel thickness 112 px = 25.0 mm, flange top 4.2 mm below the panel back, flange thickness 10 px = 2.2 mm, flange projection 51 px = 11.0 mm (A reads 10.5, used)",
+   "NOT SOURCED": "Square plan assumed from the model name and the single B dimension (only a side view is drawn). Rear centre housing (side view 231 x 29.7 mm) omitted because its size across the other axis is not dimensioned. The slight outward curve of the room face edge (about 2 mm) drawn as a 1.5 mm bevel, perforated grille, light ring, RJ45 port, eyelets and VESA holes not modelled, colour value and roughness"
+  }
+ },
+ "27-codec": {
+  "builder": "d28e_proc",
+  "mount": "box",
+  "name": "Video conferencing codec, 1U desktop or rack unit: dark housing with two perforated front vent panels",
+  "products": [
+   {
+    "mfr": "Cisco",
+    "cat": "Codec Pro G2",
+    "desc": "Cisco Codec Pro G2 video conferencing codec (Room Kit Pro G2), 435 mm wide, 68 mm high, 253 mm deep (255 mm, 262 mm with the radio), rack, wall or under table mount, 2.8 kg",
+    "urls": [
+     "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/products-technical-reference-list.html",
+     "https://www.cisco.com/c/dam/en/us/td/docs/telepresence/endpoint/room-kit/cad-drawing/codec-pro-g2-cad-drawings.PDF"
+    ],
+    "file": "specs/cisco_codec_pro_g2_cad_drawings_D15562.01_2026-02.pdf",
+    "note": "Cisco drawing D15562.01 FEB 2026, Codec Pro G2 Main Dimensions, A3, scale 1:5, mm [inch], European projection, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "body",
+      "size": [
+       17.126,
+       9.9606,
+       2.5105
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       1.2552
+      ],
+      "mat": "housing",
+      "bevel": 0.08
+     },
+     {
+      "name": "grille_l",
+      "size": [
+       6.35,
+       0.0079,
+       1.9667
+      ],
+      "loc": [
+       -5.1,
+       -4.9449,
+       1.2333
+      ],
+      "mat": "contact_shadow",
+      "bevel": 0.0
+     },
+     {
+      "name": "grille_r",
+      "size": [
+       6.3667,
+       0.0079,
+       1.9667
+      ],
+      "loc": [
+       5.1083,
+       -4.9449,
+       1.2333
+      ],
+      "mat": "contact_shadow",
+      "bevel": 0.0
+     }
+    ],
+    "cuts": [
+     {
+      "part": "body",
+      "size": [
+       6.35,
+       0.0787,
+       1.9667
+      ],
+      "loc": [
+       -5.1,
+       -4.9803,
+       1.2333
+      ]
+     },
+     {
+      "part": "body",
+      "size": [
+       6.3667,
+       0.0787,
+       1.9667
+      ],
+      "loc": [
+       5.1083,
+       -4.9803,
+       1.2333
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9,
+    "src": "perforated vent openings read as dark, value NOT SOURCED (same value as 27-dataout contact_shadow)"
+   }
+  },
+  "dim_sources": {
+   "read": "D15562.01 sheet 1: width 435 [17.11], height 68 [2.68] over the feet, depth 253 [9.96] (255 [10.06] and 262 [10.30] with radio are the larger side dimensions)",
+   "measured": "front view at 300 dpi, 1:5, 2.3622 px per real mm (body outline 3245 to 4272 px = 434.8 mm, checks 435): feet 4.2 mm tall so the body is 63.8 mm, perforated vent panels 161.3 and 161.7 mm wide centred -129.5 and 129.8 mm from the body centre, 6.3 to 56.3 mm above the body bottom (+/-0.5 mm)",
+   "NOT SOURCED": "Feet omitted (their depth positions are not shown, the plan view is the top), body edge radius, vent panels drawn as 1 mm pockets with a dark floor instead of individual perforations, Cisco logo, top ribs and screws, rear connector panel and side antenna ports not modelled. Housing colour from the JZ house palette (the drawing names no colour)"
+  }
+ },
+ "27-clock": {
+  "builder": "d26e_proc",
+  "mount": "plate",
+  "name": "Synchronised wall clock, 12 in round, low profile metal case with domed polycarbonate crystal (hands not modelled)",
+  "products": [
+   {
+    "mfr": "Sapling",
+    "cat": "SAP-1BS-12R-0",
+    "desc": "SAP Series IP (PoE, 802.3af) analog round clock, 12 in dial, version 1 metal case, colour B black, surface wall mount, side molded transparent polycarbonate crystal, polystyrene dial, UL and cUL listed. Catalogue number composed from the SAP-XXS-XXR-0-XX ordering information with the standard dial and hands",
+    "urls": [
+     "https://sapling-inc.com/wp-content/uploads/Sapling-SAP-Series-IP-Round-Clock-Specifications-V5.9.pdf"
+    ],
+    "file": "specs/sapling_SAP_series_IP_round_clock_V5.9.pdf",
+    "note": "Sapling SAP Series IP Round Clock specification V5.9, checked to be a PDF, page 3 Sapling Round Analog Clock Dimensions (generic all-sizes front and side icons with letter dimensions and a size table)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "case",
+      "profile": [
+       [
+        0,
+        0
+       ],
+       [
+        6.375,
+        0
+       ],
+       [
+        6.375,
+        -1.45
+       ],
+       [
+        0,
+        -1.45
+       ]
+      ],
+      "mat": "case_black",
+      "axis": "y"
+     },
+     {
+      "name": "lip",
+      "profile": [
+       [
+        0,
+        -1.45
+       ],
+       [
+        6.375,
+        -1.45
+       ],
+       [
+        6.375,
+        -1.5654
+       ],
+       [
+        6.351,
+        -1.6214
+       ],
+       [
+        6.295,
+        -1.6454
+       ],
+       [
+        0,
+        -1.6454
+       ]
+      ],
+      "mat": "case_black",
+      "axis": "y"
+     },
+     {
+      "name": "ring",
+      "profile": [
+       [
+        0,
+        -1.6454
+       ],
+       [
+        5.9,
+        -1.6454
+       ],
+       [
+        5.9,
+        -1.945
+       ],
+       [
+        0,
+        -1.945
+       ]
+      ],
+      "mat": "case_black",
+      "axis": "y"
+     },
+     {
+      "name": "dial",
+      "profile": [
+       [
+        0,
+        -1.943
+       ],
+       [
+        5.75,
+        -1.943
+       ],
+       [
+        5.75,
+        -1.955
+       ],
+       [
+        0,
+        -1.955
+       ]
+      ],
+      "mat": "dial",
+      "axis": "y"
+     },
+     {
+      "name": "crystal",
+      "profile": [
+       [
+        5.9,
+        -1.9449999999999998
+       ],
+       [
+        5.9,
+        -1.945
+       ],
+       [
+        5.6542,
+        -1.9857
+       ],
+       [
+        5.4083,
+        -2.0245
+       ],
+       [
+        5.1625,
+        -2.0616
+       ],
+       [
+        4.9167,
+        -2.097
+       ],
+       [
+        4.6708,
+        -2.1306
+       ],
+       [
+        4.425,
+        -2.1624
+       ],
+       [
+        4.1792,
+        -2.1925
+       ],
+       [
+        3.9333,
+        -2.2209
+       ],
+       [
+        3.6875,
+        -2.2475
+       ],
+       [
+        3.4417,
+        -2.2723
+       ],
+       [
+        3.1958,
+        -2.2955
+       ],
+       [
+        2.95,
+        -2.3169
+       ],
+       [
+        2.7042,
+        -2.3366
+       ],
+       [
+        2.4583,
+        -2.3546
+       ],
+       [
+        2.2125,
+        -2.3708
+       ],
+       [
+        1.9667,
+        -2.3853
+       ],
+       [
+        1.7208,
+        -2.3982
+       ],
+       [
+        1.475,
+        -2.4093
+       ],
+       [
+        1.2292,
+        -2.4187
+       ],
+       [
+        0.9833,
+        -2.4263
+       ],
+       [
+        0.7375,
+        -2.4323
+       ],
+       [
+        0.4917,
+        -2.4366
+       ],
+       [
+        0.2458,
+        -2.4391
+       ],
+       [
+        0.0,
+        -2.44
+       ],
+       [
+        0.0,
+        -2.38
+       ],
+       [
+        0.2458,
+        -2.3791
+       ],
+       [
+        0.4917,
+        -2.3766
+       ],
+       [
+        0.7375,
+        -2.3723
+       ],
+       [
+        0.9833,
+        -2.3663
+       ],
+       [
+        1.2292,
+        -2.3587
+       ],
+       [
+        1.475,
+        -2.3493
+       ],
+       [
+        1.7208,
+        -2.3382
+       ],
+       [
+        1.9667,
+        -2.3253
+       ],
+       [
+        2.2125,
+        -2.3108
+       ],
+       [
+        2.4583,
+        -2.2946
+       ],
+       [
+        2.7042,
+        -2.2766
+       ],
+       [
+        2.95,
+        -2.2569
+       ],
+       [
+        3.1958,
+        -2.2355
+       ],
+       [
+        3.4417,
+        -2.2123
+       ],
+       [
+        3.6875,
+        -2.1875
+       ],
+       [
+        3.9333,
+        -2.1609
+       ],
+       [
+        4.1792,
+        -2.1325
+       ],
+       [
+        4.425,
+        -2.1024
+       ],
+       [
+        4.6708,
+        -2.0706
+       ],
+       [
+        4.9167,
+        -2.037
+       ],
+       [
+        5.1625,
+        -2.0016
+       ],
+       [
+        5.4083,
+        -1.9645
+       ],
+       [
+        5.6542,
+        -1.9257
+       ],
+       [
+        5.9,
+        -1.885
+       ]
+      ],
+      "mat": "crystal",
+      "axis": "y"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "case_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "Standard black finish named by Sapling (V5.9 Case Color), value NOT SOURCED (same value as 27-clgspkr can_black)"
+   },
+   "dial": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.6,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "crystal": {
+    "rgb": [
+     0.95,
+     0.95,
+     0.95
+    ],
+    "rough": 0.03,
+    "trans": 1.0,
+    "shadow_clear": true,
+    "src": "transparent polycarbonate crystal named by Sapling, optical values NOT SOURCED"
+   }
+  },
+  "dim_sources": {
+   "read": "V5.9 p.3 table, 12 in Standard (metal): W 12.75 in case diameter, W2 11.80 in (inner circle on the front icon, used as the bezel ring and crystal diameter), D 2.44 in overall depth, D2 1.45 in case depth",
+   "measured": "generic all-sizes side icon at 600 dpi, parts in front of the case placed by ratio (flagged): the 0.99 in between D2 and D split as drawn, case front 256 px, lip front 241 px, ring front 218 px, dome apex 180 px (0.0130 in per px) giving a full diameter lip 0.195 in, ring 0.300 in and a spherical crystal dome 0.495 in high. The icon itself is not to scale for this size (its D2/D ratio is 0.51 against 0.59 in the table), so only the front stack is taken from it",
+   "NOT SOURCED": "Hands, numerals and dial markings not modelled (hands not dimensioned), lip front edge radius, dial set just in front of the ring, crystal drawn as a 0.06 in thick spherical shell, mounting hanger and PoE back box not modelled. Dial colour from the JZ house palette (no dial colour named), case black value and crystal optics (shadow rays pass the crystal so the dial stays lit, a rendering choice)"
+  }
+ },
+ "27-soundmask": {
+  "builder": "d28e_proc",
+  "mount": "plate",
+  "name": "Sound masking emitter, ceiling tile mount: 3.25 in domed white cap with a round hole grille, 2.5 in body above the ceiling (room face toward the camera)",
+  "products": [
+   {
+    "mfr": "Biamp (Cambridge Sound Management)",
+    "cat": "E-A-W",
+    "desc": "Qt Emitter, sound masking emitter, passive with transformer, 1.25 in (32 mm) driver in a sealed enclosure, white, 2 RJ-45, overall diameter 3.25 in (83 mm), depth 2.5 in (64 mm), installation cutout 2.68 in (68 mm), acoustic ceiling tile mounting ring included, ETL listed (USA and Canada), UL 2043",
+    "urls": [
+     "https://products.biamp.com/api/media/file/Biamp_Data_Sheet_Cambridge_Qt_Emitters_Dec24_12943.pdf"
+    ],
+    "file": "specs/biamp_cambridge_qt_emitter_datasheet_1224.pdf",
+    "note": "Biamp data sheet Qt Emitter sound masking emitter (1224), checked to be a PDF, page 2 DIMENSIONS: front view with 3.25 in (8.26 cm), side view with 2.5 in (6.35 cm) width and height and 1 in (2.54 cm) tile clamp. Rasterised at 600 dpi"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "flange",
+      "profile": [
+       [
+        0,
+        0
+       ],
+       [
+        1.625,
+        0
+       ],
+       [
+        1.625,
+        -0.0459
+       ],
+       [
+        1.5437,
+        -0.0526
+       ],
+       [
+        1.4625,
+        -0.059
+       ],
+       [
+        1.3812,
+        -0.065
+       ],
+       [
+        1.3,
+        -0.0707
+       ],
+       [
+        1.2188,
+        -0.076
+       ],
+       [
+        1.1375,
+        -0.081
+       ],
+       [
+        1.0563,
+        -0.0856
+       ],
+       [
+        0.975,
+        -0.0899
+       ],
+       [
+        0.8938,
+        -0.0939
+       ],
+       [
+        0.8125,
+        -0.0975
+       ],
+       [
+        0.7312,
+        -0.1008
+       ],
+       [
+        0.65,
+        -0.1037
+       ],
+       [
+        0.5687,
+        -0.1063
+       ],
+       [
+        0.4875,
+        -0.1085
+       ],
+       [
+        0.4062,
+        -0.1104
+       ],
+       [
+        0.325,
+        -0.1119
+       ],
+       [
+        0.2438,
+        -0.1131
+       ],
+       [
+        0.1625,
+        -0.114
+       ],
+       [
+        0.0813,
+        -0.1145
+       ],
+       [
+        0.0,
+        -0.1147
+       ]
+      ],
+      "mat": "cap_white",
+      "axis": "y"
+     },
+     {
+      "name": "body",
+      "profile": [
+       [
+        0,
+        0
+       ],
+       [
+        1.25,
+        0
+       ],
+       [
+        1.25,
+        2.4541
+       ],
+       [
+        0,
+        2.4541
+       ]
+      ],
+      "mat": "cap_white",
+      "axis": "y"
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hole_floor_0",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.0011,
+       -0.0529,
+       0.5108
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_1",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1321,
+       -0.0529,
+       0.4943
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_2",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1338,
+       -0.0529,
+       0.4918
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_3",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.2572,
+       -0.0529,
+       0.4431
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_4",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.2576,
+       -0.0529,
+       0.4393
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_5",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0041,
+       -0.0558,
+       0.3841
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_6",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.3629,
+       -0.0528,
+       0.3644
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_7",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1293,
+       -0.0559,
+       0.3609
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_8",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1355,
+       -0.0558,
+       0.361
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_9",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.3628,
+       -0.0529,
+       0.3573
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_10",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.2461,
+       -0.0559,
+       0.2942
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_11",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.2526,
+       -0.0558,
+       0.2926
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_12",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0056,
+       -0.0579,
+       0.2578
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_13",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.4464,
+       -0.0528,
+       0.2575
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_14",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.4434,
+       -0.0529,
+       0.2518
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_15",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1255,
+       -0.058,
+       0.2242
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_16",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1365,
+       -0.0579,
+       0.2223
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_17",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.3324,
+       -0.0558,
+       0.1919
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_18",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.3388,
+       -0.0557,
+       0.1915
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_19",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.4989,
+       -0.0527,
+       0.1349
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_20",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.2228,
+       -0.0579,
+       0.1305
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_21",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0085,
+       -0.0593,
+       0.1263
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_22",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.4962,
+       -0.0529,
+       0.1259
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_23",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.2318,
+       -0.0579,
+       0.1257
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_24",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.3795,
+       -0.0558,
+       0.0657
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_25",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1079,
+       -0.0593,
+       0.0647
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_26",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.3846,
+       -0.0557,
+       0.0639
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_27",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1213,
+       -0.0592,
+       0.0575
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_28",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.2595,
+       -0.0579,
+       0.0001
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_29",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.5168,
+       -0.0527,
+       0.0018
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_30",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.5111,
+       -0.0529,
+       -0.006
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_31",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.2657,
+       -0.0578,
+       -0.0045
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_32",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0064,
+       -0.0597,
+       -0.0071
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_33",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.3797,
+       -0.0558,
+       -0.067
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_34",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1137,
+       -0.0592,
+       -0.0676
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_35",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.3852,
+       -0.0557,
+       -0.0694
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_36",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1197,
+       -0.0592,
+       -0.0742
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_37",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.502,
+       -0.0527,
+       -0.1303
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_38",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.494,
+       -0.0528,
+       -0.139
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_39",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.2239,
+       -0.0579,
+       -0.1354
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_40",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0025,
+       -0.0592,
+       -0.1393
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_41",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.2303,
+       -0.0578,
+       -0.1353
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_42",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.3339,
+       -0.0558,
+       -0.1953
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_43",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.339,
+       -0.0557,
+       -0.1962
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_44",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1274,
+       -0.0579,
+       -0.2307
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_45",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1344,
+       -0.0578,
+       -0.2308
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_46",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.451,
+       -0.0527,
+       -0.2549
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_47",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.4418,
+       -0.0528,
+       -0.262
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_48",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0035,
+       -0.0578,
+       -0.2653
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_49",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.2483,
+       -0.0558,
+       -0.2969
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_50",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.2535,
+       -0.0557,
+       -0.2984
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_51",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.3713,
+       -0.0527,
+       -0.3609
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_52",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.3597,
+       -0.0528,
+       -0.3666
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_53",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1278,
+       -0.0557,
+       -0.3671
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_54",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1366,
+       -0.0557,
+       -0.3659
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_55",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0033,
+       -0.0557,
+       -0.3889
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_56",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.2642,
+       -0.0527,
+       -0.4442
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_57",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.2531,
+       -0.0528,
+       -0.4475
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_58",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.1402,
+       -0.0527,
+       -0.4971
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_59",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       -0.1245,
+       -0.0528,
+       -0.5001
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     },
+     {
+      "name": "hole_floor_60",
+      "d": 0.11,
+      "len": 0.01,
+      "loc": [
+       0.0077,
+       -0.0527,
+       -0.5162
+      ],
+      "axis": "y",
+      "mat": "contact_shadow",
+      "verts": 20
+     }
+    ],
+    "cuts": [
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.0011,
+       -0.1979,
+       0.5108
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1321,
+       -0.1979,
+       0.4943
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1338,
+       -0.1979,
+       0.4918
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.2572,
+       -0.1979,
+       0.4431
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.2576,
+       -0.1979,
+       0.4393
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0041,
+       -0.2008,
+       0.3841
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.3629,
+       -0.1978,
+       0.3644
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1293,
+       -0.2009,
+       0.3609
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1355,
+       -0.2008,
+       0.361
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.3628,
+       -0.1979,
+       0.3573
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.2461,
+       -0.2009,
+       0.2942
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.2526,
+       -0.2008,
+       0.2926
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0056,
+       -0.2029,
+       0.2578
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.4464,
+       -0.1978,
+       0.2575
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.4434,
+       -0.1979,
+       0.2518
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1255,
+       -0.203,
+       0.2242
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1365,
+       -0.2029,
+       0.2223
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.3324,
+       -0.2008,
+       0.1919
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.3388,
+       -0.2007,
+       0.1915
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.4989,
+       -0.1977,
+       0.1349
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.2228,
+       -0.2029,
+       0.1305
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0085,
+       -0.2043,
+       0.1263
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.4962,
+       -0.1979,
+       0.1259
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.2318,
+       -0.2029,
+       0.1257
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.3795,
+       -0.2008,
+       0.0657
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1079,
+       -0.2043,
+       0.0647
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.3846,
+       -0.2007,
+       0.0639
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1213,
+       -0.2042,
+       0.0575
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.2595,
+       -0.2029,
+       0.0001
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.5168,
+       -0.1977,
+       0.0018
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.5111,
+       -0.1979,
+       -0.006
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.2657,
+       -0.2028,
+       -0.0045
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0064,
+       -0.2047,
+       -0.0071
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.3797,
+       -0.2008,
+       -0.067
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1137,
+       -0.2042,
+       -0.0676
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.3852,
+       -0.2007,
+       -0.0694
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1197,
+       -0.2042,
+       -0.0742
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.502,
+       -0.1977,
+       -0.1303
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.494,
+       -0.1978,
+       -0.139
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.2239,
+       -0.2029,
+       -0.1354
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0025,
+       -0.2042,
+       -0.1393
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.2303,
+       -0.2028,
+       -0.1353
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.3339,
+       -0.2008,
+       -0.1953
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.339,
+       -0.2007,
+       -0.1962
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1274,
+       -0.2029,
+       -0.2307
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1344,
+       -0.2028,
+       -0.2308
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.451,
+       -0.1977,
+       -0.2549
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.4418,
+       -0.1978,
+       -0.262
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0035,
+       -0.2028,
+       -0.2653
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.2483,
+       -0.2008,
+       -0.2969
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.2535,
+       -0.2007,
+       -0.2984
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.3713,
+       -0.1977,
+       -0.3609
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.3597,
+       -0.1978,
+       -0.3666
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1278,
+       -0.2007,
+       -0.3671
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1366,
+       -0.2007,
+       -0.3659
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0033,
+       -0.2007,
+       -0.3889
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.2642,
+       -0.1977,
+       -0.4442
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.2531,
+       -0.1978,
+       -0.4475
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.1402,
+       -0.1977,
+       -0.4971
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       -0.1245,
+       -0.1978,
+       -0.5001
+      ],
+      "axis": "y",
+      "verts": 20
+     },
+     {
+      "part": "flange",
+      "d": 0.11,
+      "len": 0.3,
+      "loc": [
+       0.0077,
+       -0.1977,
+       -0.5162
+      ],
+      "axis": "y",
+      "verts": 20
+     }
+    ]
+   }
+  },
+  "materials": {
+   "cap_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.45,
+    "finish": "plastic",
+    "src": "White named by Biamp (E-A-W white), value NOT SOURCED (same value as 27-clgspkr grille_white)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9,
+    "src": "grille hole floors read as dark, value NOT SOURCED (same value as 27-dataout contact_shadow)"
+   }
+  },
+  "dim_sources": {
+   "read": "data sheet 1224: overall diameter 3.25 in (83 mm), depth 2.5 in (64 mm), cutout 2.68 in, side view body width 2.5 in and height 2.5 in from the body top to the cap rim",
+   "measured": "page 2 at 600 dpi, per-axis scale in the side view (each axis has its own printed 2.5 in, flagged): 263.2 px/in across, 261.6 px/in up. Body 2.454 in tall above the cap, cap 0.046 in thick at the rim and 0.115 in at the centre (front face drawn as a spherical dome through those points). Front view 250.8 px/in from the 3.25 in circle: 61 grille holes 0.110 in across at the measured centres (+/-0.005 in)",
+   "NOT SOURCED": "Hole depth 0.06 in with a dark floor, the inner 2.39 in circle on the front view (cap to ring seam) not drawn, slip ring threads, tile clamp, safety tie-off tab and RJ-45 jacks not modelled, cap colour value"
+  }
+ },
+ "27-fibersplice": {
+  "builder": "d28e_proc",
+  "mount": "plate",
+  "name": "Fibre wall mount enclosure, 2 FAP, black painted steel box with two front doors, flush latches and lock knockouts",
+  "products": [
+   {
+    "mfr": "Panduit",
+    "cat": "FWME2",
+    "desc": "Opticom Wall Mount Fiber Enclosure, black, 2 FAP/cassette slots, up to 48 fibres (2 FAP) or 24 fusion splices with FSTHS holder and FSTK trays (FSC24 for 24 fibres), 16 gauge galvannealed steel painted black, 12.00 x 10.18 x 2.32 in",
+    "urls": [
+     "https://www.panduit.com/en/products/fiber-optic-systems/fiber-optic-panels-cassettes-enclosures/fiber-optic-enclosures/fwme2.html",
+     "https://www.panduit.com/content/dam/panduit/en/products/media/8/88/288/1288/21288.pdf"
+    ],
+    "file": "specs/panduit_FWME2_customer_drawing_10051-30_revA.pdf",
+    "note": "Panduit customer drawing 10051-30 rev A (FWME2), scale 1:4, dimensions in inches, checked to be a PDF, sheet 2 front, top and side views and mounting holes. Current per the product page (part drawings list) and spec sheet FBSP108--WW-ENG 7/2023"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "box",
+      "size": [
+       12.0,
+       2.32,
+       10.18
+      ],
+      "loc": [
+       0.0,
+       -1.16,
+       0.0
+      ],
+      "mat": "paint_black",
+      "bevel": 0.04
+     }
+    ],
+    "cuts": [
+     {
+      "part": "box",
+      "size": [
+       0.045,
+       0.06,
+       10.1764
+      ],
+      "loc": [
+       -5.7298,
+       -2.32,
+       0.0
+      ]
+     },
+     {
+      "part": "box",
+      "size": [
+       0.045,
+       0.06,
+       10.1764
+      ],
+      "loc": [
+       5.7298,
+       -2.32,
+       0.0
+      ]
+     },
+     {
+      "part": "box",
+      "size": [
+       0.045,
+       0.06,
+       10.1764
+      ],
+      "loc": [
+       1.2383,
+       -2.32,
+       0.0
+      ]
+     },
+     {
+      "part": "box",
+      "size": [
+       1.8462,
+       0.06,
+       1.1144
+      ],
+      "loc": [
+       -0.1801,
+       -2.32,
+       -0.0056
+      ]
+     },
+     {
+      "part": "box",
+      "size": [
+       1.8462,
+       0.06,
+       1.1144
+      ],
+      "loc": [
+       2.6454,
+       -2.32,
+       -0.0056
+      ]
+     },
+     {
+      "part": "box",
+      "d": 0.6754,
+      "len": 0.04,
+      "loc": [
+       0.349,
+       -2.32,
+       4.334
+      ],
+      "axis": "y",
+      "verts": 48
+     },
+     {
+      "part": "box",
+      "d": 0.6754,
+      "len": 0.04,
+      "loc": [
+       2.1276,
+       -2.32,
+       4.334
+      ],
+      "axis": "y",
+      "verts": 48
+     }
+    ]
+   }
+  },
+  "materials": {
+   "paint_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "Painted black named by Panduit (10051-30 note 5), value NOT SOURCED (same value as 27-clgspkr can_black)"
+   }
+  },
+  "dim_sources": {
+   "read": "10051-30 sheet 2: 12.00 [304.8] wide, 10.18 [258.6] high, 2.32 [59.1] deep, mounting holes 9.50 x 8.00 (not modelled)",
+   "measured": "sheet 2 front view at 400 dpi, 88.83 px/in from the 12.00 dimension (the 10.18 height checks): door seams at x = -5.73, 1.24 and 5.73 in from the centre (doors 6.95 and 4.47 in wide), flush latch recesses 1.85 x 1.11 in centred at x = -0.18 and 2.65, z = -0.01, lock knockouts 0.68 in across at x = 0.35 and 2.13, z = 4.33 (+/-0.02 in)",
+   "NOT SOURCED": "Seams and recesses drawn as 0.03 in pockets and the knockouts as 0.02 in discs (their depth is not shown), latch tabs, side hinge tabs, keyslots, PANDUIT OPTICOM lettering, grommets and interior not modelled, box edge radius, black colour value"
+  }
+ },
+ "27-cp": {
+  "builder": "d26f_proc",
+  "mount": "box",
+  "name": "Consolidation point box, 12 port, black steel base with removable cover, wall mount (cover toward the camera)",
+  "products": [
+   {
+    "mfr": "Panduit",
+    "cat": "CPB12BL",
+    "desc": "PanZone 12 port consolidation point box, Mini-Com modular panel included, black, steel, in-ceiling, wall or underfloor mount, UL 2043 and UL 1863, 7.15 x 10.54 x 2.48 in",
+    "urls": [
+     "https://www.panduit.com/en/products/cabinets-thermal-management-racks-enclosures/enclosures-accessories/zone-enclosures/cpb12bl.html",
+     "https://www.panduit.com/content/dam/panduit/en/products/media/6/76/976/9976/111689976.pdf"
+    ],
+    "file": "specs/panduit_PanZone_CPB_consolidation_point_box_RKSP219_2025-07.pdf",
+    "note": "Panduit specification sheet RKSP219-WW-ENG 7/2025, checked to be a PDF, 3 pages, page 2 engineering drawings of the 6 and 12 port boxes (front, side and back views, inches)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "body",
+      "size": [
+       7.15,
+       2.4,
+       10.54
+      ],
+      "loc": [
+       0.0,
+       -1.2,
+       0.0
+      ],
+      "mat": "paint_black",
+      "bevel": 0.03
+     },
+     {
+      "name": "window",
+      "size": [
+       1.11,
+       0.08,
+       1.81
+      ],
+      "loc": [
+       1.74,
+       -2.44,
+       3.14
+      ],
+      "mat": "paint_black",
+      "bevel": 0.015
+     }
+    ],
+    "cuts": [
+     {
+      "part": "body",
+      "size": [
+       0.03,
+       0.06,
+       10.06
+      ],
+      "loc": [
+       -3.49,
+       -2.4,
+       -0.24
+      ]
+     },
+     {
+      "part": "body",
+      "size": [
+       0.03,
+       0.06,
+       10.06
+      ],
+      "loc": [
+       3.49,
+       -2.4,
+       -0.24
+      ]
+     },
+     {
+      "part": "body",
+      "size": [
+       6.95,
+       0.06,
+       0.03
+      ],
+      "loc": [
+       0.0,
+       -2.4,
+       4.98
+      ]
+     },
+     {
+      "part": "window",
+      "size": [
+       0.81,
+       0.06,
+       1.01
+      ],
+      "loc": [
+       1.76,
+       -2.48,
+       3.18
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "paint_black": {
+    "rgb": [
+     0.00749,
+     0.00651,
+     0.00865
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "powder coat",
+    "src": "JZ Electric house palette (jzelectric.ca --ink), Panduit names the colour Black but publishes no value"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "RKSP219 table and page 2 drawing for CPB12BL: width 7.15 [181.6], height 10.54 [267.8], depth 2.48 [63.0] overall",
+   "measured": "page 2 rendered at 400 dpi, 12 port front and side views at 67.0 px/in (7.15 = 479 px across the drawn body, 10.54 = 706 px between extension lines): body face to back 2.40 (161 px), so the label window stands 0.08 proud and makes up the 2.48 overall, window 1.11 x 1.81 centred at x +1.74, z +3.14, its inner recess 0.81 x 1.01 at x +1.76, z +3.18, cover side bends 3.49 either side of centre, top lip band 0.24 deep (+/-0.03 in)",
+   "conflict": "the drawn front body top sits 7 px (0.10 in) below the 10.54 extension line and the 7.15 right extension line stops 10 px short of the drawn body; the printed 7.15 and 10.54 are used, positions measured from the body edges",
+   "NOT SOURCED": "groove depth (0.03 in) and window recess depth (0.03 in) not shown, bottom cable tabs, side cover flap, PANDUIT lettering, keyhole slots on the back and the Mini-Com panel inside not modelled, edge radius, black colour value (JZ palette ink). Alternatives: CPB6BL 6 port, CPB24BL and CPB48BL 19 in panel boxes, Leviton 49225-24E low profile zone enclosure"
+  }
+ }
+}

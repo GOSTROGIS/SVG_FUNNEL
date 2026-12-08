@@ -1,0 +1,392 @@
+{
+ "10-grabbar": {
+  "builder": "grabbar",
+  "mount": "plate",
+  "name": "Grab bar, 1-1/2 in diameter stainless steel, 36 in, concealed snap flange",
+  "products": [
+   {
+    "mfr": "Bobrick Washroom Equipment",
+    "cat": "B-6806x36",
+    "desc": "1-1/2 in (38 mm) diameter stainless steel grab bar with snap flange, 36 in (915 mm), satin-finish slip-resistant surface, type-304 18-gauge tubing, 1-1/2 in clearance to wall",
+    "urls": [
+     "https://www.bobrick.com/wp-content/uploads/B-6806_td.pdf"
+    ],
+    "file": "specs/bobrick_B-6806_td.pdf",
+    "note": "Technical Data Sheet revised 12/19/25, checked to be a PDF. Bobrick Washroom Equipment Company, Scarborough, Ontario supplies the Canadian market"
+   }
+  ],
+  "dims": {
+   "bar": {
+    "L": 36.0,
+    "od": 1.5,
+    "clearance": 1.5,
+    "bend_r": 1.5,
+    "cover_d": 3.25,
+    "cover_front_d": 2.95,
+    "cover_depth": 0.5,
+    "cover_edge": 0.04
+   }
+  },
+  "materials": {
+   "stainless_satin": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.71
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "finish": "plated"
+   }
+  },
+  "dim_sources": {
+   "bar": "read: 1-1/2 in (38 mm) outside diameter, clearance between bar and wall 1-1/2 in, model B-6806x36 length 36 in",
+   "L": "measured: on the HORIZONTAL view the L arrows end on the flange cover centres, so L is taken centre to centre of the flanges (400 dpi crop of the illustration, not to scale)",
+   "covers": "read: snap flange cover 3-1/4 in (85 mm) diameter x 1/2 in (13 mm) deep",
+   "bend and cover face": "measured from the side section on page 1 (cover 3-1/4 in = 357 px at 400 dpi, 110 px/in, +/-0.1 in): bend centreline radius about 1.5 in, cover front face about 2.95 in across",
+   "NOT SOURCED": "cover edge round (0.04), concealed mounting flanges (2 x 3-1/8 in plate, 11 ga) not modelled because the covers hide them, peened texture, stainless satin colour, roughness and brushing (rendering choice for type-304 satin finish)"
+  }
+ },
+ "10-papertowel": {
+  "builder": "wallcab",
+  "mount": "plate",
+  "name": "Surface-mounted C-fold / multifold paper towel dispenser, stainless steel",
+  "products": [
+   {
+    "mfr": "Bobrick Washroom Equipment",
+    "cat": "B-262",
+    "desc": "ClassicSeries surface-mounted paper towel dispenser, type-304 22-gauge stainless steel, all-welded, satin finish, piano-hinged door with tumbler lock, 400 C-fold or 525 multifold towels",
+    "urls": [
+     "https://www.bobrick.com/wp-content/uploads/B-262_td.pdf"
+    ],
+    "file": "specs/bobrick_B-262_td.pdf",
+    "note": "Technical Data Sheet revised 6/30/15, checked to be a PDF. Specification names Bobrick Washroom Equipment Company, Scarborough, Ontario"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 10.8125,
+    "h": 14.0625,
+    "d": 3.9375,
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      12.37
+     ],
+     [
+      0.5,
+      12.85
+     ],
+     [
+      2.11,
+      14.0625
+     ],
+     [
+      3.9375,
+      14.0625
+     ],
+     [
+      3.9375,
+      0
+     ]
+    ],
+    "edge_r": 0.06,
+    "door_return": 0.5,
+    "door_h": 12.37,
+    "seam_gap": 0.03,
+    "lock": {
+     "x": 0.0,
+     "z": 0.95,
+     "d": 0.84,
+     "proud": 0.3,
+     "key_w": 0.08,
+     "key_h": 0.36
+    },
+    "side_slots": [
+     [
+      2.15,
+      6.7,
+      9.12
+     ],
+     [
+      2.15,
+      10.55,
+      12.74
+     ]
+    ],
+    "side_slot_w": 0.27,
+    "tray_slot": {
+     "p0": 2,
+     "p1": 3,
+     "len": 9.93,
+     "w": 0.45
+    }
+   }
+  },
+  "materials": {
+   "stainless_satin": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.71
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "overall": "read: 10-13/16 in wide, 14-1/16 in high, 3-15/16 in from finish face of wall",
+   "scale": "measured on page 1 at 300 dpi: front view 10-13/16 in = 489 px (45.2 px/in), side view 14-1/16 in = 640 px (45.5 px/in vertical) and 3-15/16 in = 172 px (43.7 px/in horizontal), +/-0.05 in",
+   "profile": "measured from the side view: door front down to 12.37 in, step back 0.5 in at 12.85 in, sloped towel tray to 2.11 in behind the front at the bottom",
+   "door": "measured: door side return 0.5 in deep, door bottom (hinge line) 12.37 in below the top. read: full-length piano hinge, tumbler lock",
+   "lock": "measured: lock centred, 0.95 in below the top, ring about 0.84 in across, standing about 0.3 in proud in the side view",
+   "side slots": "read: slots in sides indicate refill time. measured: two slots 0.27 in wide, 2.15 in behind the front, 6.70 to 9.12 in and 10.55 to 12.74 in below the top",
+   "tray slot": "measured from the front view: dispensing opening about 9.93 in long on the sloped tray",
+   "NOT SOURCED": "seam gap (0.03), edge round (0.06), keyway size, tray slot width taken as 0.45 in (drawing shows 0.62 at the ends narrowing in the middle), hemmed slot edge, mounting holes and piano hinge not modelled, stainless satin colour, roughness and brushing (rendering choice for type-304 satin finish)"
+  }
+ },
+ "10-soapdisp": {
+  "builder": "soapdisp",
+  "mount": "plate",
+  "name": "Surface-mounted liquid soap dispenser, vertical tank, stainless steel",
+  "products": [
+   {
+    "mfr": "Bobrick Washroom Equipment",
+    "cat": "B-2111",
+    "desc": "ClassicSeries surface-mounted soap dispenser, vertical tank, type-304 22-gauge satin stainless steel, drawn one-piece body, clear acrylic refill window, locked hinged filler top, black moulded push button and spout, 40 fl oz (1.2 L)",
+    "urls": [
+     "https://www.bobrick.com/wp-content/uploads/B-2111_td.pdf"
+    ],
+    "file": "specs/bobrick_B-2111_td.pdf",
+    "note": "Technical Data Sheet revised 5/7/25, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "disp": {
+    "w": 4.75,
+    "h": 8.125,
+    "d": 2.75,
+    "corner_r": 0.74,
+    "flange_d": 0.4,
+    "inset_top": 0.18,
+    "inset_bot": 0.24,
+    "inset_side": 0.06,
+    "front_edge_r": 0.22,
+    "window": {
+     "d": 0.86,
+     "z": 5.61,
+     "proud": 0.14
+    },
+    "button": {
+     "w": 1.43,
+     "h": 1.02,
+     "z_top": 6.42,
+     "proud": 0.75
+    },
+    "spout": {
+     "d": 0.19,
+     "len": 0.15
+    }
+   }
+  },
+  "materials": {
+   "stainless_satin": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.71
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "button_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "rough": 0.4,
+    "finish": "plastic"
+   },
+   "window_acrylic": {
+    "rgb": [
+     0.9,
+     0.92,
+     0.93
+    ],
+    "rough": 0.05,
+    "trans": 0.9
+   }
+  },
+  "dim_sources": {
+   "overall": "read: 4-3/4 in wide, 8-1/8 in high, 2-3/4 in from wall to front of tank, 3-1/2 in to front of push button, top of push button 1-5/8 in above the bottom",
+   "scale": "measured on page 1 at 300 dpi: front view 4-3/4 in = 255 px (53.7 px/in), side view 2-3/4 in = 136 px (49.5 px/in), the views are not to one scale, +/-0.06 in",
+   "front": "measured: corner radius 0.74, front edge round 0.22 (inner outline offset), window centred 5.61 in below the top, 0.86 in across, push button 1.43 wide x 1.02 high with its top 6.42 in below the top (1.70 in above the bottom against 1-5/8 read)",
+   "side": "measured: wall plate flange 0.40 in deep, standing 0.18 in above and 0.24 in below the tank, window about 0.14 in proud, spout about 0.19 in across under the button",
+   "button proud": "read: 3-1/2 minus 2-3/4 = 0.75 in",
+   "NOT SOURCED": "flange inset at the sides (0.06), filler top hinge and lock, spout length, button and acrylic finish, stainless satin colour, roughness and brushing (rendering choice for type-304 satin finish)"
+  }
+ },
+ "10-mirror": {
+  "builder": "mirror",
+  "mount": "plate",
+  "name": "Mirror with stainless steel channel frame, 18 x 24 in",
+  "products": [
+   {
+    "mfr": "Bobrick Washroom Equipment",
+    "cat": "B-165 1824",
+    "desc": "Mirror with stainless steel channel frame, 18 x 24 in overall, type-430 bright polished one-piece frame with mitred corners, 1/4 in No. 1 quality float glass, concealed wall hanger",
+    "urls": [
+     "https://www.bobrick.com/wp-content/uploads/B-165_td.pdf"
+    ],
+    "file": "specs/bobrick_B-165_td.pdf",
+    "note": "Technical Data Sheet revised 1/22/26, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "mirror": {
+    "w": 18.0,
+    "h": 24.0,
+    "face_w": 0.5,
+    "frame_d": 0.5,
+    "standoff": 0.75,
+    "lip": 0.04,
+    "sheet": 0.04,
+    "glass_t": 0.25,
+    "edge_r": 0.03
+   }
+  },
+  "materials": {
+   "stainless_polished": {
+    "rgb": [
+     0.86,
+     0.86,
+     0.87
+    ],
+    "rough": 0.07,
+    "metal": 1.0,
+    "finish": "none"
+   },
+   "mirror_glass": {
+    "rgb": [
+     0.93,
+     0.94,
+     0.94
+    ],
+    "rough": 0.01,
+    "metal": 1.0,
+    "finish": "none"
+   }
+  },
+  "dim_sources": {
+   "overall": "read: B-165 1824 is 18 x 24 in outside of frame to outside of frame",
+   "frame": "read: 1/2 x 1/2 x 1/2 in channel (lock tab design), bright polished type-430, mitred corners. glass 1/4 in",
+   "standoff": "read: 3/4 in from finish face of wall to the front of the frame on the 2S tab design (1/2 in on the snap locking design)",
+   "NOT SOURCED": "which hanger design ships on the 1824 size (the sheet says 2S tab for all other mirrors up to 36 in wide without listing the snap locking sizes), channel sheet thickness (0.04), frame edge round, glass reflectance, the galvanized back and hanger are hidden and not modelled"
+  }
+ },
+ "10-firecabinet": {
+  "builder": "fecab",
+  "name": "Fire extinguisher cabinet, recessed, 3/8 in flat trim, full glazed door, 10-1/2 x 24 x 6 in tub",
+  "products": [
+   {
+    "mfr": "JL Industries (Activar Construction Products Group)",
+    "cat": "C1015F10",
+    "desc": "Ambassador architectural series fire protection cabinet, fully recessed 3/8 in square edge trim, full view door, 0.090 in clear acrylic, CRS tub, CRS door and trim, all white, 10 tub",
+    "urls": [
+     "https://www.activarcpg.com/wp-content/uploads/C1015F10-SUBMITTAL.pdf",
+     "https://www.activarcpg.com/product/ambassador-series-steel/"
+    ],
+    "file": "specs/jl_C1015F10_submittal.pdf",
+    "note": "Submittal REV A 9/24/2024 (scale 1:8.25), checked to be a PDF. Product page lists CAN/ULC-S115 for the rated version"
+   }
+  ],
+  "dims": {
+   "fecab": {
+    "trim_w": 13.875,
+    "trim_h": 27.375,
+    "trim_proj": 0.375,
+    "tub_w": 10.5,
+    "tub_h": 24.0,
+    "tub_d": 6.0,
+    "tub_t": 0.025,
+    "door_w": 10.125,
+    "door_h": 23.75,
+    "door_d": 0.625,
+    "door_rail": 1.3,
+    "door_sheet": 0.036,
+    "glaze_w": 8.5,
+    "glaze_h": 22.75,
+    "glaze_t": 0.09,
+    "hinge_d": 0.25,
+    "handle": {
+     "x_from_left": 0.68,
+     "z_from_tub_bottom": 12.0,
+     "len": 4.41,
+     "w": 0.41,
+     "proj": 0.875,
+     "bar_t": 0.3,
+     "post_d": 0.3
+    }
+   }
+  },
+  "materials": {
+   "powder_white": {
+    "rgb": [
+     0.86,
+     0.86,
+     0.85
+    ],
+    "rough": 0.4,
+    "finish": "enamel"
+   },
+   "paint_white": {
+    "rgb": [
+     0.84,
+     0.84,
+     0.83
+    ],
+    "rough": 0.5
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   },
+   "glazing_acrylic": {
+    "rgb": [
+     0.95,
+     0.96,
+     0.96
+    ],
+    "rough": 0.02,
+    "trans": 0.95
+   }
+  },
+  "dim_sources": {
+   "trim, tub, door": "read: trim 13-7/8 x 27-3/8, trim projection 3/8, tub I.D. 10-1/2 x 24 x 6, door 10-1/8 x 23-3/4, door depth 5/8, glazing 8-1/2 x 22-3/4 x 0.090 acrylic, handle projection 7/8, handle centre 12 in from tub bottom",
+   "door rail and handle": "measured on the front view (400 dpi, 1:8.25, 48.5 px/in, +/-0.03 in): glazed opening 1.30 in in from each door edge (1-1/4 read in the series submittal), pull 4.41 in long, 0.41 in wide, centred 0.68 in from the door's left edge, door centred in the trim",
+   "materials": "read: 20 ga CRS door and trim, white powder coat, 24 ga tub painted white, zinc plated pull, continuous hinge",
+   "NOT SOURCED": "door front taken flush with the trim front, door sheet 0.036 and tub wall 0.025 (gauge only), pull posts and bar section, hinge barrel size, roller catch and logo decal not modelled, white values and finish"
+  }
+ }
+}

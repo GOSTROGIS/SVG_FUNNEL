@@ -1,0 +1,4375 @@
+{
+ "23-diffusersq": {
+  "builder": "sqdiff",
+  "name": "24 x 24 in square cone ceiling diffuser, 3 cones, 6 in round neck, 15/16 in T-bar lay-in, white",
+  "products": [
+   {
+    "mfr": "Price Industries",
+    "cat": "SCD-1-2//I/6//24/24/31//3C/RC/////B12",
+    "desc": "SCD Square Cone Diffuser, steel, 6 in duct diameter, 24 x 24 ceiling module, border 31 (15/16 in T-bar lay-in or surface mount), 3 cones, removable core, B12 standard white",
+    "urls": [
+     "https://priceindustries.com/product/scd-square-cone-diffuser",
+     "https://use1-admin.rhyl.inforcloudsuite.com/assets/data/HOFFMANHOFFMAN_PRD/docs/PISCD-6_2540.pdf",
+     "https://www.connols-air.com/wp-content/uploads/2025/11/scd-square-cone-diffuser-submittal.pdf"
+    ],
+    "file": "specs/price_scd_6_2424_31_submittal.pdf",
+    "note": "Item submittal 258274-F dated 2025-01-02 (distributor copy, checked to be a 1 page PDF). The general SCD/ASCD submittal 218772 rev Q is kept as specs/price_scd_submittal_218772Q.pdf (distributor copy, PDF, 3 pages): the copy on priceindustries.com returns an HTML page to scripts"
+   }
+  ],
+  "dims": {
+   "diff": {
+    "mat": "paint_white",
+    "sheet_t": 0.036,
+    "corner_r": 0.2,
+    "B": 2.5,
+    "neck_od": 5.875,
+    "neck_h": 1.0,
+    "frame": {
+     "overall": 23.75,
+     "lip": 22.52,
+     "face_t": 0.06
+    },
+    "backpan": {
+     "top_half": 3.6
+    },
+    "cones": [
+     {
+      "lip": 17.72,
+      "lip_drop": 0.47,
+      "top_half": 4.2,
+      "top_y": 1.2,
+      "in_half": 3.2
+     },
+     {
+      "lip": 11.87,
+      "lip_drop": 1.0625,
+      "top_half": 2.6,
+      "top_y": 0.0,
+      "in_half": 0
+     }
+    ],
+    "plaque": {
+     "across_flats": 4.44,
+     "t": 0.03,
+     "y": -0.035,
+     "button_d": 1.0
+    }
+   }
+  },
+  "materials": {
+   "paint_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.35
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: item submittal SCD 6 in: duct diameter 6, backpan height B 2-1/2, cone depth C 1-1/16, ceiling module 24 x 24, ceiling opening (surface mount) 22 x 22, 3 cones, steel, B12 standard white. Section: neck OD = D - 1/8 (5.875), neck min. 1 in above the backpan",
+   "frame": "read: general submittal 218772 Q sheet 2, style 31 15/16 in T-bar lay-in, overall = face size - 1/4 (23.75)",
+   "plan": "measured from the plan view on the item submittal rendered at 400 dpi, scale from the 23.75 overall frame = 736 px, about 31.0 px/in (+/-0.05 in): frame inner lip 22.52, outer cone lip 17.72 square, inner cone lip 11.87 square, centre plaque 4.44 across the flats, centre button 1.0 dia. The plan is an illustration, its scale is assumed from the overall frame size",
+   "NOT SOURCED": "the section is drawn broken and not to scale, so these are rendering choices: backpan curve shape and its flat top (top_half 3.6), outer cone lip drop 0.47 (taken as 0.44 x C from the section proportions), cone top heights and inner openings (cone 1 top 1.2 above the face, opening 6.4, cone 2 top at the face), sheet thickness 0.036, corner radius 0.2, frame face thickness 0.06, plaque drawn as a regular octagon (the plan shows uneven sides) and 0.03 thick, plug button flat, integral hanger loops, locking clips and neck bead not modelled, B12 white colour value"
+  }
+ },
+ "23-grilleret": {
+  "builder": "grille",
+  "name": "10 x 10 in steel louvered return grille, 45 deg fixed blades on 3/4 in centres, 1-1/4 in flat frame, white",
+  "products": [
+   {
+    "mfr": "Price Industries",
+    "cat": "530//I/10.000/10.000/F/L////A//SW/B12",
+    "desc": "530 Louvered Steel Return Grille, 3/4 in blade spacing, 45 deg single deflection, 10 x 10 duct size, border F 1-1/4 in flat frame, blades parallel to long dimension, fastening A countersunk screw holes with screws, steel, B12 standard white",
+    "urls": [
+     "https://buckleyonline.com/product-media/newsub/53010x10.pdf",
+     "https://use1-admin.rhyl.inforcloudsuite.com/assets/data/HOFFMANHOFFMAN_PRD/docs/Price%20530%20Submittal_3836.pdf",
+     "https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/complete-sections/section%20a/section-d---grilles-and-registers.pdf"
+    ],
+    "file": "specs/price_530_10x10_F_submittal.pdf",
+    "note": "Item submittal 258306 dated 2020-06-24 (distributor copy, checked to be a 1 page PDF). The 500 series steel louvered face return grille submittal 273579 (2025-02-24, 5 pages, distributor copy, PDF) is kept as specs/price_500_return_grille_submittal.pdf"
+   }
+  ],
+  "dims": {
+   "grille": {
+    "mat": "paint_white",
+    "sheet_t": 0.04,
+    "overall_w": 11.75,
+    "overall_h": 11.75,
+    "open_w": 9.25,
+    "open_h": 9.25,
+    "lip": 0.25,
+    "sleeve": 1.25,
+    "blade": {
+     "pitch": 0.75,
+     "first_off": 0.14,
+     "back_y": 0.94,
+     "knee_y": 0.63,
+     "slope_run": 0.38,
+     "bulb_d": 0.1,
+     "t": 0.03
+    },
+    "mullion_x": [
+     -0.27,
+     0.27
+    ],
+    "mullion_w": 0.45,
+    "screws": [
+     [
+      0,
+      5.25
+     ],
+     [
+      0,
+      -5.25
+     ],
+     [
+      5.25,
+      0
+     ],
+     [
+      -5.25,
+      0
+     ]
+    ],
+    "screw_head": 0.33,
+    "screw_head_h": 0.05
+   }
+  },
+  "materials": {
+   "paint_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.35
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: 530 item submittal: D = 10 x 10 duct size, overall = D + 1-3/4 (11.75), opening D - 3/4 (9.25), frame 1-1/4 flat, frame lip 1/4, sleeve 1-1/4 deep, 45 deg roll formed blades on 3/4 centres, blades parallel to long dimension, countersunk screw holes with screws, steel, B12 white. Mullions: 500 return submittal notes mullions are included when blades are parallel to a dimension larger than 8 in",
+   "blade profile": "measured from the item submittal section rendered at 400 dpi, 118 px/in from the 3/4 pitch and the 1-1/4 sleeve (+/-0.01 in): blade back edge 0.94 in behind the face, 45 deg bend 0.63 behind the face, slope run 0.38 to a hemmed edge about 0.10 dia, 0.25 behind the face, first blade 0.14 from the sleeve",
+   "mullions and screws": "measured from the generic plan view on the item submittal (78 px/in from the 1-1/4 frame): mullion face 0.45 wide at about 0.21 and 0.75 of the opening width (used as +/-0.27 of the opening from centre), screw head about 0.33 dia",
+   "NOT SOURCED": "the plan is a generic rectangle, so the screw count and positions (one centred on each side, 5.25 from centre) and mullion positions for a 10 x 10 are rendering choices, mullion depth, sheet and blade thickness, blades directed downward as in the illustrations, blade count follows from the pitch and first offset (12), frame corners drawn square (mitred in the plan), screw drive drawn as a cross, B12 white colour value"
+  }
+ },
+ "23-grilleexh": {
+  "builder": "grille",
+  "name": "10 x 10 in steel louvered exhaust grille, 45 deg fixed blades on 1/2 in centres, 1-1/4 in flat frame, white",
+  "products": [
+   {
+    "mfr": "Price Industries",
+    "cat": "10 in. x 10 in. / 535 / F / L / A / B12",
+    "desc": "535 steel louvered return/exhaust grille, fixed louvers 45 deg deflection on 1/2 in centres, F 1-1/4 in flat surface mount border, front blades parallel to long dimension, A countersunk screwholes with screws, B12 white powder coat. Price's suggested specification names the 535 for exhaust grilles",
+    "urls": [
+     "https://priceindustries.com/product/500-supply-return",
+     "https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20d/500_600_return.pdf",
+     "https://legacy.priceindustries.com/content/uploads/assets/literature/specifications/section%20d/grillesandregisters-louveredface.pdf",
+     "https://buckleyonline.com/product-media/newsub/53010x10.pdf"
+    ],
+    "file": "specs/price_500_600_return_catalog_D15.pdf",
+    "note": "Ordering string written in the format of the D-15 product selection checklist (example 24 in. x 24 in. / 530 / F / L / A / B12), not copied from an item submittal. Catalog section D pages, Price 2011, checked to be a PDF (13 pages), 535 drawing on page D-15. Frame values shared with the 530 F item submittal kept as specs/price_530_10x10_F_submittal.pdf"
+   }
+  ],
+  "dims": {
+   "grille": {
+    "mat": "paint_white",
+    "sheet_t": 0.04,
+    "overall_w": 11.75,
+    "overall_h": 11.75,
+    "open_w": 9.25,
+    "open_h": 9.25,
+    "lip": 0.25,
+    "sleeve": 1.25,
+    "blade": {
+     "pitch": 0.5,
+     "first_off": 0.02,
+     "back_y": 0.68,
+     "knee_y": 0.47,
+     "slope_run": 0.35,
+     "bulb_d": 0.09,
+     "t": 0.03
+    },
+    "mullion_x": [
+     -0.27,
+     0.27
+    ],
+    "mullion_w": 0.45,
+    "screws": [
+     [
+      0,
+      5.25
+     ],
+     [
+      0,
+      -5.25
+     ],
+     [
+      5.25,
+      0
+     ],
+     [
+      -5.25,
+      0
+     ]
+    ],
+    "screw_head": 0.33,
+    "screw_head_h": 0.05
+   }
+  },
+  "materials": {
+   "paint_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.35
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: catalog D-15 535 F border section: grille frame overall D + 1-3/4 (11.75 for D = 10), face opening D - 3/4 (9.25), 1-1/4 frame, 1/4 frame lip, fixed louvers 45 deg on 1/2 centres, mullions used when blade length exceeds 8 in. Sleeve depth 1-1/4 read from the 530 F item submittal (same F frame)",
+   "blade profile": "measured from the D-15 535 section rendered at 600 dpi, 131 px/in from the 1/2 blade pitch (+/-0.01 in on the pitch scale, but the frame in this catalog illustration does not match that scale by about 15 percent, so these values carry that uncertainty): blade back edge 0.68 behind the face, 45 deg bend 0.47 behind the face, slope run 0.35 to a hemmed edge about 0.09 dia, 0.12 behind the face, first blade at the top of the opening",
+   "mullions and screws": "same as 23-grilleret, measured from the generic plan on the 530 item submittal",
+   "NOT SOURCED": "duct size 10 x 10 chosen to match the return grille, screw count and positions, mullion positions and depth, sheet and blade thickness, blades directed downward as in the illustrations, blade count follows from the pitch (18), frame corners drawn square, screw drive drawn as a cross, B12 white colour value"
+  }
+ },
+ "23-registersup": {
+  "builder": "register",
+  "name": "10 x 6 in steel double deflection supply register with opposed blade damper, 3/4 in blade spacing, 1-1/4 in flat frame, white",
+  "products": [
+   {
+    "mfr": "Price Industries",
+    "cat": "10 in. x 6 in. / 520D / F / S / A / B12",
+    "desc": "520D steel louvered face supply register, adjustable double deflection, 3/4 in blade spacing, coated steel VCS3 opposed blade damper, F 1-1/4 in flat surface mount border, front blades parallel to short dimension, A countersunk screwholes with screws, B12 white powder coat",
+    "urls": [
+     "https://priceindustries.com/product/500-supply-return",
+     "https://use1-admin.rhyl.inforcloudsuite.com/assets/data/HOFFMANHOFFMAN_PRD/docs/Price%20520D%20Submittal_3835.pdf",
+     "https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/complete-sections/section%20a/section-d---grilles-and-registers.pdf"
+    ],
+    "file": "specs/price_500_600_supply_catalog_D14.pdf",
+    "note": "Ordering string written in the format of the D-14 product selection checklist (example 24 in. x 24 in. / 520D / F / L / A / B12). The distributor's 500 supply submittal 271918 (2025-02-24, PDF, 10 pages, 520 / S / F marked) is kept as specs/price_500_supply_grille_submittal_271918.pdf. specs/price_500_600_supply_catalog_D14.pdf is page D-14 cut from the 227 page section D catalog (17.8 MB, not kept)"
+   }
+  ],
+  "dims": {
+   "register": {
+    "mat": "paint_white",
+    "damper_mat": "galvanized",
+    "sheet_t": 0.04,
+    "overall_w": 11.75,
+    "overall_h": 7.75,
+    "open_w": 9.25,
+    "open_h": 5.25,
+    "lip": 0.25,
+    "sleeve": 2.0,
+    "front_axis": "z",
+    "front": {
+     "front_y": 0.15,
+     "back_y": 0.94,
+     "pitch": 0.75,
+     "end_off": 0.62,
+     "t": 0.05,
+     "hem_d": 0.1
+    },
+    "rear": {
+     "front_y": 1.13,
+     "back_y": 1.98,
+     "pitch": 0.75,
+     "end_off": 0.62,
+     "t": 0.04
+    },
+    "damper": {
+     "depth": 1.5,
+     "blades": 2,
+     "blade_t": 0.04,
+     "open_deg": 45
+    },
+    "screws": [
+     [
+      5.25,
+      0
+     ],
+     [
+      -5.25,
+      0
+     ]
+    ],
+    "screw_head": 0.33,
+    "screw_head_h": 0.05
+   }
+  },
+  "materials": {
+   "paint_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.35
+   },
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: catalog D-14 520D F border section: grille frame overall D + 1-3/4 (11.75 x 7.75 for D = 10 x 6), face opening D - 3/4 (9.25 x 5.25), 1-1/4 frame, 1/4 lip, grille depth 2 in, depth with damper 3-1/2, front blades on 3/4 centres. Submittal 271918 sheet 4: VCS3 damper 1-1/2 deep, H for 520 2-1/32",
+   "blades": "measured from the D-14 section rendered at 800 dpi, 103.4 px/in from the 3/4 blade pitch and the 2 in depth (they agree within 0.5 percent, +/-0.01 in): front blades 0.15 to 0.94 behind the face with a hemmed front edge about 0.10 thick, rear blades seen edge on from 1.13 to 1.98 behind the face, first front blade 0.62 from the opening edge",
+   "NOT SOURCED": "duct size 10 x 6 is a common size chosen here, rear blade pitch and end offset taken equal to the front set (the 520 isometric shows both on 3/4 centres), blades drawn as flat strips at 0 deg, damper blade count (2), opening angle (45 deg) and thickness, damper finish drawn as galvanized (submittal says coated steel), screw count and positions (one each side), sheet thickness, B12 white colour value"
+  }
+ },
+ "23-diffuserround": {
+  "builder": "rounddiff",
+  "name": "8 in round cone ceiling diffuser, 4 cones, steel, white",
+  "products": [
+   {
+    "mfr": "Price Industries",
+    "cat": "RCD//I/8/////////B12",
+    "desc": "RCD round cone diffuser, adjustable air pattern (3 position, horizontal to vertical), 4 cones, heavy gauge steel, 8 in nominal duct, B12 standard white",
+    "urls": [
+     "https://priceindustries.com/product/rcd-round-cone-diffuser",
+     "https://legacy.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/rcd--rcda-round-cone-diffuser-4-cone-submittal.pdf",
+     "https://priceindustries.com/wp-content/uploads/Assets/literature/manuals/section%20a/rcd--arcd--rcda-round-cone-diffusers-installation-manual.pdf"
+    ],
+    "file": "specs/price_rcd_rcda_4cone_submittal_210473F.pdf",
+    "note": "Submittal 210473 rev F (2025-04-03), legacy Price site copy, checked to be a PDF (2 pages). Catalogue string written in the line string format shown in the Price installation manual (RCDA//I/14/////////B12), not copied from an item submittal"
+   }
+  ],
+  "dims": {
+   "rdiff": {
+    "mat": "paint_white",
+    "sheet_t": 0.04,
+    "neck_d": 7.97,
+    "neck_h": 0.75,
+    "neck_base_y": 2.125,
+    "cones": [
+     [
+      [
+       8.98,
+       0.0
+      ],
+      [
+       7.83,
+       -0.65
+      ],
+      [
+       7.58,
+       -0.39
+      ],
+      [
+       7.46,
+       0.25
+      ],
+      [
+       6.75,
+       0.64
+      ],
+      [
+       5.67,
+       0.93
+      ],
+      [
+       4.5,
+       1.46
+      ],
+      [
+       3.985,
+       2.125
+      ]
+     ],
+     [
+      [
+       5.79,
+       -0.99
+      ],
+      [
+       5.33,
+       -1.22
+      ],
+      [
+       4.08,
+       -0.68
+      ],
+      [
+       2.83,
+       0.4
+      ],
+      [
+       2.21,
+       0.97
+      ],
+      [
+       2.21,
+       1.24
+      ],
+      [
+       0.0,
+       1.24
+      ]
+     ],
+     [
+      [
+       3.33,
+       -1.9
+      ],
+      [
+       3.08,
+       -2.04
+      ],
+      [
+       2.33,
+       -1.4
+      ],
+      [
+       1.21,
+       0.44
+      ],
+      [
+       0.0,
+       0.44
+      ]
+     ],
+     [
+      [
+       1.5,
+       -2.0
+      ],
+      [
+       1.38,
+       -2.19
+      ],
+      [
+       0.92,
+       -1.25
+      ],
+      [
+       0.33,
+       -0.24
+      ],
+      [
+       0.0,
+       -0.24
+      ]
+     ]
+    ]
+   }
+  },
+  "materials": {
+   "paint_white": {
+    "rgb": [
+     0.82,
+     0.82,
+     0.8
+    ],
+    "rough": 0.35
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: submittal 210473 F table, nominal 8: A overall diameter 18, B ceiling opening 16, C 2-1/8 (neck base above the ceiling), D 8, neck diameter D - 1/32 (7.97), neck 3/4 long, E 2-3/16 (lowest cone below the ceiling, horizontal airflow setting), F 1-3/16 (vertical setting), heavy gauge steel, B12 white",
+   "profiles": "measured from the horizontal airflow half section rendered at 400 dpi. Radii at 120 px/in (from the 9 in overall radius and the neck radius, they agree within 0.5 percent). Heights above the ceiling scaled to C (131.8 px/in), heights below the ceiling scaled to E (69.5 px/in): the detail is not drawn to one scale, so cone shapes between the read points carry about 10 percent uncertainty. Outer cone curl 0.65 below the ceiling, cone lips at radii 5.8, 3.3 and 1.5",
+   "NOT SOURCED": "cones placed in the horizontal airflow setting, sheet thickness 0.04, profiles joined by straight segments between the measured points, inner cone web clip, tangs and mounting tabs not modelled, centre cone top drawn flat as in the detail (the main view shows a raised centre), B12 white colour value"
+  }
+ },
+ "23-damperbd": {
+  "builder": "rdamper",
+  "name": "6 in round manual balancing damper, single butterfly blade, hand locking quadrant",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "1890, 6 in dia.",
+    "desc": "Model 1890 round manual balancing damper, steel butterfly blade, 22 ga. corrosion-resistant steel frame with stiffening beads (up to 12 in), 22 ga. blade, 1/4 in square plated steel drive shaft, hand locking quadrant supplied as standard, 6 in long",
+    "urls": [
+     "https://nailor.com/products/dampers-control-balancing-backdraft-dampers/manual-balancing-dampers/models-1810-1820-1870-and-1890",
+     "https://nailor.com/sites/default/files/documents/1800-3_B_0_0.pdf"
+    ],
+    "file": "specs/nailor_1890_round_balancing_damper_1800-3B.pdf",
+    "note": "Drawing 1800-3 B series dated 9-29-10, Nailor site copy, checked to be a PDF. Nailor is headquartered in Toronto. Ruskin MDRS25 sheet kept for comparison as specs/ruskin_mdrs25_round_balancing_damper.pdf"
+   }
+  ],
+  "dims": {
+   "rdamper": {
+    "mat": "galvanized",
+    "dia": 5.875,
+    "len": 6.0,
+    "sheet_t": 0.034,
+    "bead_x": [
+     -2.0,
+     2.0
+    ],
+    "bead_w": 0.25,
+    "bead_h": 0.12,
+    "blade_gap": 0.06,
+    "blade_t": 0.034,
+    "blade_open_deg": 60,
+    "axle": 0.25,
+    "quad": {
+     "standoff": 0.06,
+     "disc_d": 1.93,
+     "ear_span": 2.65,
+     "ear_r": 0.24,
+     "hole_d": 0.18,
+     "t": 0.05,
+     "hub": 0.33,
+     "hub_h": 0.12,
+     "pointer_end": [
+      -1.46,
+      2.54
+     ],
+     "pointer_w": 0.1,
+     "pivot": [
+      0.38,
+      -0.64
+     ],
+     "lever_end": [
+      1.42,
+      -2.33
+     ],
+     "lever_w": 0.3,
+     "lever_t": 0.06,
+     "nut_d": 0.22,
+     "nut_h": 0.1
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: drawing 1800-3: frame 6 in long, diameter nominal - 1/8 (5.875 for 6 in), 22 ga. (0.86 mm, 0.034 in) frame and blade, 1/4 in square plated steel drive shaft, stiffening beads up to 12 in dia., hand locking quadrant standard, CCW to open",
+   "elevation": "measured from the side elevation rendered at 400 dpi, 120 px/in from the 6 in length (the 5.875 height measures 5.88, so the view is drawn for a 6 in damper at true scale, +/-0.01 in): beads 1.0 in from each end, 0.25 wide, standing 0.12 proud. Quadrant (relative to the shaft centre, X along the duct, Z up): disc 1.93 dia, ear span 2.65, square hub 0.33, pointer arm to (-1.46, 2.54) about 0.10 wide, lever pivot at (0.38, -0.64), lever end (1.42, -2.33), lever about 0.30 wide",
+   "NOT SOURCED": "corrosion-resistant steel drawn as galvanized, blade shown 60 deg open, blade clearance 0.06, quadrant standoff, plate, hub and lever thickness, ear hole size, wing nut drawn as a round nut, OPEN/SHUT markings and slot not modelled, colour values"
+  }
+ },
+ "23-fanexh": {
+  "builder": "fanceil",
+  "name": "Ceiling exhaust fan, 50-80-110 CFM, 13 in square grille, 4 or 6 in duct adapter",
+  "products": [
+   {
+    "mfr": "Panasonic",
+    "cat": "FV-0511VQ1",
+    "desc": "WhisperCeiling DC ventilation fan, 50-80-110 CFM Pick-A-Flow, ECM motor, 26 gauge ZAM steel housing, integrated dual 4 or 6 in duct adapter, built-in damper, Poly Pro grille held by torsion springs, housing 10-1/4 x 10-1/4 x 7-3/8, grille 13 in square",
+    "urls": [
+     "https://na.panasonic.ca/indoor-air-quality/ventilation/fans/whisperceiling-dc-50-80-110-cfm",
+     "https://na.panasonic.ca/hubfs/PCI%20-%20Panasonic%20North%20America%20Canada/Resources/WhisperCeiling_FV-0511VQ1_spec_sub_data_en.pdf?hsLang=en-ca",
+     "https://na.panasonic.ca/hubfs/PCI%20-%20Panasonic%20North%20America%20Canada/IAQ/Ventilation%20Resources%20and%20Images/Ventilation%20Fans/English%20Resources/Installation-Manual_Ventilation_CeillingDCFan_FV0511VQ1_FV0511VQC1_FV1115VQ1_English_Dec_2025_Bill29.pdf?hsLang=en-ca"
+    ],
+    "file": "specs/panasonic_fv0511vq1_install_manual.pdf",
+    "note": "Panasonic Canada copies, both checked to be PDFs. Dimensions page is page 5 of the installation manual. Canadian submittal kept as specs/panasonic_fv0511vq1_submittal_ca.pdf"
+   }
+  ],
+  "dims": {
+   "fan": {
+    "grille_mat": "nylon_white",
+    "housing_mat": "galvanized",
+    "adapter_mat": "galvanized",
+    "grille": {
+     "w": 13.0,
+     "t": 0.875,
+     "edge_r": 0.3
+    },
+    "housing": {
+     "w": 10.25,
+     "d": 7.5,
+     "flange_x": 10.25,
+     "flange_z": 12.0,
+     "flange_t": 0.04
+    },
+    "adapter": {
+     "y": 4.05,
+     "z": -1.75,
+     "plate": 6.4,
+     "plate_t": 0.1,
+     "wall": 0.06,
+     "collars": [
+      [
+       5.875,
+       1.93
+      ],
+      [
+       4.0,
+       1.85
+      ]
+     ]
+    }
+   }
+  },
+  "materials": {
+   "nylon_white": {
+    "rgb": [
+     0.8,
+     0.8,
+     0.78
+    ],
+    "rough": 0.32
+   },
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: installation manual dimensions page: grille 13 (330) square, grille 7/8 (23.5) deep, housing 10-1/4 (261) wide, 7-1/2 (190) deep behind the ceiling (submittal and Panasonic Canada page give 7-3/8, the manual drawing 7-1/2 is used), mounting flange 12 (304) by 10-1/4 (260), adapter projects 3-7/8 (100) from the housing, adapter 5-7/8 (148) outside for 6 in duct, 4 in collar, adapter centre 3-3/8 (86) from the housing edge",
+   "measured": "from the front elevation rendered at 400 dpi, 41.5 px/in from the 13 in grille (the 10-1/4 housing measures 10.12, +/-0.05 in): adapter centre 4.05 behind the ceiling line, 6 in collar 1.93 long, 4 in collar about 1.85 long, adapter base plate about 6.4 square",
+   "NOT SOURCED": "grille drawn as a plain rounded slab (edge radius 0.3, the real grille has a recessed perimeter gap and a slight dome), housing corners rounded 0.06, junction box, Flex-Z Fast bracket, damper and blower not modelled, adapter colour and material (drawn as galvanized steel), flange thickness, which housing edge the 3-3/8 adapter offset is taken from, colour values"
+  }
+ },
+ "23-damperfire": {
+  "builder": "firedamper",
+  "name": "12 x 12 in curtain fire damper, Type B (blades out of the airstream), vertical mount, static, 1-1/2 hr",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "0120V, 12 x 12",
+    "desc": "Model 0120V static curtain type fire damper, Type B, UL 555 and CAN/ULC-S112 classified 1-1/2 hr label, frame 4-1/4 in wide 22 ga. roll-formed G60 galvanized steel, curtain type interlocking blades 22 ga., 165 F fusible link, gravity closure",
+    "urls": [
+     "https://nailor.com/sites/default/files/documents/0100-2_B_0_0.pdf",
+     "https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-CurtainFireDamperDynamic3Hour4.25FrameD0500.pdf"
+    ],
+    "file": "specs/nailor_0120_curtain_fire_damper_0100-2.pdf",
+    "note": "Drawing 0100-2 dated 4-28-14, Nailor site copy, checked to be a PDF. Overall height for a 12 in opening read from Nailor sizing chart SC2 (metric, 0100 and 0500 series), carried in the second URL"
+   }
+  ],
+  "dims": {
+   "firedamper": {
+    "mat": "galvanized",
+    "w": 11.75,
+    "h": 12.125,
+    "hat": 2.0,
+    "depth": 4.25,
+    "flange": 0.875,
+    "sheet_t": 0.034,
+    "pack": {
+     "folds": 5,
+     "pitch": 0.4,
+     "tube_d": 0.3,
+     "span": 3.0
+    },
+    "link": {
+     "w": 0.5,
+     "h": 1.0,
+     "t": 0.05
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: drawing 0100-2: W = duct size - 1/4 (11.75), H = duct size + 1/8 (12.125), frame 4-1/4 wide, frame lip 7/8, 3 in across the curtain pack, 22 ga. (0.034 in) galvanized frame, blades and enclosure, steel high hat above the opening. Sizing chart SC2: Type B overall height 359 mm for a 305 mm opening (14.13 in), so the high hat adds 2.0 in, matching dim. A = 2 in for duct heights 4 to 17 in on the Nailor out of wall submittals",
+   "NOT SOURCED": "duct size 12 x 12 chosen as a common branch size, number of curtain folds (5, counted from the illustration) and their pitch and tube size, hat front panel and floor drawn as plain sheets, fusible link size and position, closure details not modelled, colour values"
+  }
+ },
+ "23-accessdoor": {
+  "builder": "ductdoor",
+  "name": "12 x 12 in hinged duct access door, insulated double skin, camlock closure",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "08SH, 12 x 12",
+    "desc": "Model 08SH SMACNA standard duct access door, square, hinged with camlock closure, die-formed 22 ga. galvanized flanged frame, double skin 22 ga. galvanized door panel, 1 in insulation, notched knock-over tabs, plated steel camlock, polyethylene gasket, continuous piano hinge. 12 x 12 is a stock size",
+    "urls": [
+     "https://nailor.com/products/dampers-access-doors/squarerectangular-access-doors/models-08sh-and-08scl",
+     "https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-AccessDoorSquareRectangularDuctSeries08S_0_5.pdf"
+    ],
+    "file": "specs/nailor_08scl_08sh_access_door_0800-1S.pdf",
+    "note": "Drawing 0800-1S, Nailor site copy, checked to be a 1 page PDF"
+   }
+  ],
+  "dims": {
+   "ductdoor": {
+    "mat": "galvanized",
+    "sheet_t": 0.034,
+    "frame_out": 12.125,
+    "frame_in": 10.875,
+    "frame_y0": 0.26,
+    "frame_y1": 1.21,
+    "door": 10.875,
+    "door_t": 1.0,
+    "door_edge": 0.03,
+    "opening": 11.0,
+    "tabs": {
+     "pitch": 0.76,
+     "w": 0.35,
+     "d": 0.42
+    },
+    "hinge": {
+     "d": 0.15,
+     "y": 0.5
+    },
+    "camlock": {
+     "z": [
+      0.0
+     ],
+     "body_w": 0.5,
+     "body_d": 1.2,
+     "body_h": 0.9,
+     "body_y": 0.4,
+     "knob_d": 0.6,
+     "knob_t": 0.1
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: drawing 0800-1S: frame nominal + 1/8 (12.125), door nominal - 1-1/8 (10.875), duct opening nominal - 1 (11.0), 1 in insulation, 22 ga. (0.034 in) galvanized frame and double skin door, continuous piano hinge, one camlock on the hinged door up to 14 in high, 12 x 12 a stock size",
+   "measured": "from the 08SH section rendered at 400 dpi, about 95 px/in from the nominal + 1/8 frame height (the section is drawn for a 10 in door, +/-0.05 in): door panel about 1.0 thick, frame face 0.26 behind the door face, frame 0.95 deep, knock-over tabs about 0.42 deep on about 0.76 pitch, camlock body about 1.2 deep and 0.9 high, handle loop about 0.6 dia",
+   "NOT SOURCED": "tabs drawn as flat strips (they are notched triangles), tab width 0.35, hinge diameter and depth, camlock body width and knob drawn as a round disc, camlock centred on the right edge, gasket not modelled, colour values"
+  }
+ },
+ "23-flexconn": {
+  "builder": "flexconn",
+  "name": "Fabric duct connector, 3 in metal, 3 in neoprene fabric, 3 in metal, made up on a 12 x 12 in duct",
+  "products": [
+   {
+    "mfr": "Duro Dyne",
+    "cat": "MFN-100 (item 10003, MFN333)",
+    "desc": "Metal-Fab flexible duct connector, commercial grade, 3 in metal, 3 in fabric, 3 in metal, Grip Loc seam, 24 gauge galvanized steel, neoprene fabric black, 100 ft roll",
+    "urls": [
+     "https://www.durodynecanada.com/wp-content/uploads/2018/11/Connector-Ordering-Information-121321.pdf",
+     "https://s3.amazonaws.com/fam.s3.2/damprod/Original/10149/Duro_Dyne_10003_Specification_Sheet.pdf"
+    ],
+    "file": "specs/durodyne_canada_connector_ordering_2021.pdf",
+    "note": "Duro Dyne Canada ordering information dated 12/13/2021 and Duro Dyne submittal form DDFDC (distributor copy), both checked to be PDFs. The connector is a roll product cut and formed on site, so the duct size is a rendering choice"
+   }
+  ],
+  "dims": {
+   "flexconn": {
+    "metal_mat": "galvanized",
+    "fabric_mat": "fabric_black",
+    "duct_w": 12.0,
+    "duct_h": 12.0,
+    "metal": 3.0,
+    "fabric": 3.0,
+    "sheet_t": 0.024,
+    "seam_w": 0.375,
+    "seam_t": 0.08,
+    "fabric_t": 0.03,
+    "fabric_bulge": 0.1
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "fabric_black": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.035
+    ],
+    "rough": 0.6
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: Duro Dyne Canada ordering information: Metal-Fab, 3 in metal, 3 in fabric, 3 in metal, Grip Loc seam, 24 gauge (0.024 in) galvanized, item 10003 MFN-100 neoprene black. Submittal form DDFDC: neoprene on woven fiberglass, metal joined to fabric by Grip Loc",
+   "NOT SOURCED": "12 x 12 duct size, Grip Loc seam drawn as a 0.375 wide, 0.08 thick band, fabric thickness 0.03 and 0.1 outward bulge, corners drawn square (field formed), no duct or fasteners shown, colour values"
+  }
+ },
+ "23-damperbackdraft": {
+  "builder": "d23b_bdd",
+  "name": "18 x 18 in gravity backdraft damper, extruded aluminum, channel frame, vertical mount",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "1370 VM CF, 18 x 18 duct size",
+    "desc": "Model 1370 backdraft damper, standard performance, medium duty, extruded aluminum blades and frame, gravity operated, channel frame (duct mount, standard CF), vertical mount, blade linkage concealed in jamb, extruded PVC blade seals, mill finish",
+    "urls": [
+     "https://nailor.com/sites/default/files/documents/1370_B_3.pdf"
+    ],
+    "file": "specs/nailor_1370_backdraft_damper.pdf",
+    "note": "Submittal drawing 1370, B series 1300, dated 10-15-26 (supersedes 8-24-26), checked to be a PDF. Nailor is headquartered in Toronto. Size 18 x 18 is a rendering choice inside the published range 6 x 6 to 40 x 48 single section"
+   }
+  ],
+  "dims": {
+   "bdd": {
+    "mat": "aluminum_mill",
+    "seal_mat": "pvc_seal",
+    "w": 17.75,
+    "h": 17.75,
+    "depth": 2.0,
+    "frame_t": 0.09,
+    "lip": 0.75,
+    "blade": {
+     "n": 4,
+     "pitch": 3.625,
+     "first": 0.46,
+     "t": 0.05,
+     "chord": 5.31,
+     "pivot_y": 0.56,
+     "tube_d": 0.7,
+     "hook": 0.45,
+     "hook_deg": 45,
+     "open_deg": 35,
+     "seal_d": 0.12,
+     "end_gap": 0.05
+    }
+   }
+  },
+  "materials": {
+   "aluminum_mill": {
+    "rgb": [
+     0.8,
+     0.81,
+     0.82
+    ],
+    "rough": 0.33,
+    "metal": 1.0,
+    "noise": 0.05,
+    "noise_scale": 4.0
+   },
+   "pvc_seal": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.5,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: W and H = duct size - 1/4 in (17.75 for an 18 in duct), frame 2 in wide x .090 in wall 6063-T5 extruded aluminum, mitered corners, blades .050 in wall on 3 5/8 in centres, 6 3/4 in MAX from the intake face of the frame to the blade tip, linkage concealed in jamb, extruded PVC blade seals, mill finish",
+   "section": "measured from the Channel Frame section rendered at 400 dpi. The section is not to one scale: the 3 5/8 in blade pitch spans 194 px (53.5 px/in) but the 6 3/4 in dimension spans 279 px. Lip 0.75 in, first pivot 0.46 in below the top lip, pivot 0.56 in inside the discharge face, pivot tube 0.7 in dia. and turned tip 0.45 in at 45 deg are taken at the pitch scale. Blade chord 5.31 in is derived from the read numbers so a fully open blade ends 6 3/4 in from the intake face (6.75 - 2 + 0.56)",
+   "NOT SOURCED": "number of blades for an 18 in size (4 drawn, each covering one pitch from the top lip), blades shown 35 deg open, solid blade drawn for the hollow extrusion, seal drawn as a 0.12 in round bead at the tip, end clearance 0.05 in, jamb linkage and bearings not modelled, colour values"
+  }
+ },
+ "23-vavbox": {
+  "builder": "d23b_vav",
+  "name": "Single duct VAV terminal unit, size 8 (7 7/8 in round inlet), basic unit with controls enclosure",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "D3001, unit size 8",
+    "desc": "Model 3001 single duct terminal unit, basic unit, digital controls, inclined opposed blade damper, multi-point averaging flow sensor, round inlet, slip and drive discharge connection, NEMA 1 controls enclosure for factory mounted controls",
+    "urls": [
+     "https://nailor.com/products/terminal-units-single-duct-terminal-units/supply/model-series-3000-and-3100",
+     "https://nailor.com/sites/default/files/images/product/catalog/NailorCatalog-TerminalUnitsSingleDuctSupply3000-3100_5.pdf"
+    ],
+    "file": "specs/nailor_3001_vav_catalog_excerpt.pdf",
+    "note": "First 4 pages (A5 to A8, overview, features, dimensions and size table) of the 100 page catalog section, checked to be a PDF. Nailor is headquartered in Toronto. Size 8 chosen as a common mid size"
+   }
+  ],
+  "dims": {
+   "vav": {
+    "mat": "galvanized",
+    "enc_mat": "galvanized",
+    "sensor_mat": "aluminum_mill",
+    "w": 12.0,
+    "h": 12.5,
+    "casing_len": 14.0,
+    "sheet_t": 0.034,
+    "inlet": {
+     "d": 7.875,
+     "len": 5.5,
+     "recess": 1.0
+    },
+    "sensor": {
+     "half_diag": 3.4,
+     "tube_d": 0.4,
+     "inset": 1.2,
+     "tap_d": 0.3,
+     "tap_len": 1.9
+    },
+    "slipdrive": {
+     "len": 1.5,
+     "drive": 0.5,
+     "slip_t": 0.12
+    },
+    "enclosure": {
+     "w": 6.0,
+     "h": 11.0,
+     "len": 11.0,
+     "y0": 0.0,
+     "z": 0.0,
+     "ko_z": [
+      3.45,
+      -3.45
+     ],
+     "ko_d": 0.8
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "aluminum_mill": {
+    "rgb": [
+     0.8,
+     0.81,
+     0.82
+    ],
+    "rough": 0.33,
+    "metal": 1.0,
+    "noise": 0.05,
+    "noise_scale": 4.0
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: size table, unit size 8: W 12 in, H 12 1/2 in, inlet 7 7/8 in round. Basic unit drawing: inlet collar 5 1/2 in, casing 15 1/2 in overall with 14 in to the slip and drive connection (so 1 1/2 in discharge connection), 1/2 in drive cleats each side, controls enclosure 6 in wide x 11 in high. Features: 22 ga. (0.86 mm) zinc coated steel casing",
+   "drawing": "measured from the basic unit views rendered at 200 dpi (15 1/2 in spans 270 px, 17.4 px/in, the 11 in enclosure height agrees at 16.8 px/in): enclosure centred on the casing height, two enclosure knockouts 0.8 in dia. at +/-3.45 in on its discharge end, flow sensor diamond 3.4 in from centre to corner, sensor tube about 0.4 in, pressure tap stubs about 1.9 in long, 0.3 in",
+   "NOT SOURCED": "enclosure length along the airflow (11 in, not dimensioned) and its start at the casing inlet face, enclosure drawn galvanized although the text lists 16 ga. corrosion-resistant steel for it, sensor set 1.2 in inside the collar mouth, casing recess behind the inlet, slip thickness, damper, shaft, liner and hanger brackets not modelled, edge radii, colour values"
+  }
+ },
+ "23-fanroof": {
+  "builder": "d23b_roofdb",
+  "name": "Direct drive centrifugal downblast roof exhaust fan, size 090, spun aluminum",
+  "products": [
+   {
+    "mfr": "Greenheck Fan Corporation",
+    "cat": "G-090-DGE117XQD",
+    "desc": "Model G direct drive centrifugal roof downblast exhaust fan, size 090, spun aluminum housing, composite centrifugal wheel, 1/15 hp PSC motor 115 V 1 ph, 17 x 17 in base with prepunched mounting holes, 12.5 x 12.5 in recommended roof opening",
+    "urls": [
+     "https://www.greenheck.com/shop/roof-mounted-fans/centrifugal-downblast-exhaust-fans/g/g-090-dge117xqd",
+     "https://www.greenheck.com/shop/CutSheet/978"
+    ],
+    "file": "specs/greenheck_G-090-DGE117XQD_cutsheet.pdf",
+    "note": "Shop cut sheet generated 12/08/2026, checked to be a PDF. Quick Delivery stock item, the roof and sidewall fan catalogue (content.greenheck.com QD-Cat_RoofandSidewallMountedFans.pdf) gives the same A, B, C for sizes 080 to 095"
+   }
+  ],
+  "dims": {
+   "roofdb": {
+    "mat": "aluminum_spun",
+    "sheet_t": 0.05,
+    "base": {
+     "w": 17.0,
+     "h": 1.75
+    },
+    "venturi": {
+     "path": [
+      [
+       6.2,
+       0.0
+      ],
+      [
+       5.3,
+       0.8
+      ],
+      [
+       4.97,
+       1.8
+      ],
+      [
+       5.5,
+       2.6
+      ],
+      [
+       7.0,
+       3.2
+      ]
+     ]
+    },
+    "shroud": {
+     "r": 10.625,
+     "bead_d": 0.25,
+     "z_bot": 3.84,
+     "z_top": 7.61,
+     "corner_r": 1.4,
+     "r_top_in": 8.85
+    },
+    "cover": {
+     "band_r": 8.85,
+     "band_h": 0.34,
+     "r": 8.65,
+     "edge_r": 0.5,
+     "crown": 0.57,
+     "z_top": 14.625
+    }
+   }
+  },
+  "materials": {
+   "aluminum_spun": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.06,
+    "noise_scale": 3.0
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: A 17 in (base, inside of curb cap), B 21.75 in (overall diameter), C 14.625 in (base top to top of motor cover), base height 1 3/4 in, damper 10 x 10, roof opening 12 1/2 x 12 1/2, spun aluminum housing",
+   "elevation": "measured from the cut sheet elevation rendered at 300 dpi. The illustration is not to one scale (B spans 634 px, 29.15 px/in, A spans 567 px, C spans 515 px, 35.2 px/in), so radii are scaled from B and heights from C above the base top: shroud bottom bead 3.84 in, shroud shoulder 7.61 in, shoulder radius about 1.4 in, motor cover band 8.85 in radius x 0.34 in, cover 8.65 in radius, crown rise 0.57 in, venturi foot 6.2 in, throat 4.97 in at 1.8 in, lip 7.0 in at 3.2 in (radii)",
+   "NOT SOURCED": "sheet thickness 0.05 in for every spun part, bead size 0.25 in, cover edge radius 0.5 in, venturi drawn as a smooth curve through the measured points, birdscreen, shroud supports, wheel, motor, disconnect, mounting holes and lifting lugs not modelled, colour values"
+  }
+ },
+ "23-louvre": {
+  "builder": "d23b_louvre",
+  "name": "24 x 24 in stationary drainable blade louvre, 4 in deep, extruded aluminum, mill finish",
+  "products": [
+   {
+    "mfr": "Greenheck Fan Corporation",
+    "cat": "ESD-435, 24 x 24 opening",
+    "desc": "Model ESD-435 stationary louver, drainable blade, extruded 6063-T5 aluminum, 4 in frame x 0.081 in wall, drainable blades 0.081 in wall at 37.5 deg on approximately 3 1/4 in centres, mechanically fastened, mill finish",
+    "urls": [
+     "https://www.greenheck.com/products/louvers/conventional-stationary/esd-435",
+     "https://content.greenheck.com/public/DAMProd/Original/10002/esd435_submittal.pdf",
+     "https://content.greenheck.com/public/DAMProd/Original/10014/ESD_435_details.pdf"
+    ],
+    "file": "specs/greenheck_ESD-435_standard_drawing.pdf",
+    "note": "Standard drawing October 2021 (head, sill, stack, jamb, mullion details) and submittal March 2025 kept as specs/greenheck_ESD-435_submittal.pdf, both checked to be PDFs. Opening 24 x 24 is a rendering choice inside the published 12 W x 9 H to 120 x 120 range"
+   }
+  ],
+  "dims": {
+   "louvre": {
+    "mat": "aluminum_mill",
+    "t": 0.081,
+    "w": 23.75,
+    "h": 23.75,
+    "depth": 4.0,
+    "flange": 0.5,
+    "blade": {
+     "pitch": 3.25,
+     "first": 0.9,
+     "curl_d": 0.3,
+     "path": [
+      [
+       3.84,
+       0.0
+      ],
+      [
+       1.29,
+       -1.94
+      ],
+      [
+       0.78,
+       -2.38
+      ],
+      [
+       0.78,
+       -3.01
+      ],
+      [
+       0.26,
+       -3.53
+      ],
+      [
+       0.19,
+       -2.35
+      ]
+     ]
+    }
+   }
+  },
+  "materials": {
+   "aluminum_mill": {
+    "rgb": [
+     0.8,
+     0.81,
+     0.82
+    ],
+    "rough": 0.33,
+    "metal": 1.0,
+    "noise": 0.05,
+    "noise_scale": 4.0
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: frame 4 in deep x 0.081 in wall, blades 0.081 in wall at 37.5 deg on approximately 3 1/4 in centres, width and height furnished about 1/4 in under the opening (23.75 for 24), mill finish",
+   "section": "measured from section B of the standard drawing rendered at 300 dpi, scaled from the 4.12 in [105 mm] depth dimension (280 px, 68 px/in). Blade centreline (depth from the exterior face, drop from the back edge): back curl 3.84, 0. web to 1.29, -1.94 (slope 37 deg, agrees with the 37.5 read), gutter back 0.78, -2.38 to 0.78, -3.01, gutter bottom 0.26, -3.53, front lip up to 0.19, -2.35. Back curl about 0.3 in. The drawing pitch measures about 3.7 in, the read 3 1/4 is used",
+   "NOT SOURCED": "jamb, head and sill drawn as plain channels with 0.5 in flanges (the extruded head and sloped sill shapes are not modelled), first blade 0.9 in below the head, blade count from the pitch, blade support brackets, downspouts and fasteners not modelled, colour values"
+  }
+ },
+ "23-damperoa": {
+  "builder": "d23b_ctrld",
+  "name": "24 x 24 in opposed blade low leakage control damper (outdoor air), galvanized steel, vee groove blades",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "1020, 24 x 24 duct size",
+    "desc": "Model 1020 low leakage control damper, steel, standard performance, opposed blade, 5 x 7/8 in x 16 ga. galvanized steel hat channel frame with die-formed corner gussets, 6 in 16 ga. galvanized vee groove blades on 5 1/2 in centres, concealed linkage, 1/2 in plated steel axles, 6 in x 1/2 in drive shaft",
+    "urls": [
+     "https://nailor.com/sites/default/files/documents/1000-1_A_5.pdf"
+    ],
+    "file": "specs/nailor_1010-1020_control_damper.pdf",
+    "note": "Submittal drawing 1000-1, A series, dated 5-15-26, checked to be a PDF. Outdoor air dampers on drawings are usually this kind of low leakage control damper with an actuator by the controls trade. Size 24 x 24 is a rendering choice inside the 6 x 10 to 48 x 72 single section range"
+   }
+  ],
+  "dims": {
+   "ctrld": {
+    "mat": "galvanized",
+    "opposed": true,
+    "w": 23.75,
+    "h": 23.75,
+    "depth": 5.0,
+    "frame_t": 0.064,
+    "flange": 0.875,
+    "blade": {
+     "n": 4,
+     "pitch": 5.5,
+     "t": 0.064,
+     "axle_d": 0.5,
+     "angle_deg": 43,
+     "end_gap": 0.06,
+     "section": [
+      [
+       -3.0,
+       0.0
+      ],
+      [
+       -1.7,
+       0.0
+      ],
+      [
+       -1.5,
+       0.15
+      ],
+      [
+       -1.3,
+       0.0
+      ],
+      [
+       -0.2,
+       0.0
+      ],
+      [
+       0.0,
+       0.15
+      ],
+      [
+       0.2,
+       0.0
+      ],
+      [
+       1.3,
+       0.0
+      ],
+      [
+       1.5,
+       0.15
+      ],
+      [
+       1.7,
+       0.0
+      ],
+      [
+       3.0,
+       0.0
+      ]
+     ]
+    },
+    "shaft": {
+     "d": 0.5,
+     "len": 6.0,
+     "blade": 1
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: W and H = duct size - 1/4 in, frame 5 in x 7/8 in x 16 ga. (1.6 mm, 0.064 in) galvanized hat channel, blades 6 in wide on 5 1/2 in centres, 16 ga. galvanized vee groove, opposed action (1020), 1/2 in plated steel axles, drive shaft 6 in long x 1/2 in dia., 8 5/8 in MAX overall with blades open (1020), CCW to open",
+   "section": "measured from the 1020 section rendered at 300 dpi, scaled from the 5 1/2 in blade pitch (120 px, 21.8 px/in): blades drawn at about 43 deg in the section, axle at mid depth, frame flanges about 0.8 in (7/8 read). Number of blades for a 24 in size is 4 at the read pitch, centred",
+   "NOT SOURCED": "vee groove depth (0.15 in) and positions, hat channel drawn as a plain channel with flanges, corner gussets, blade stops, seals and concealed jamb linkage not modelled, drive shaft placed on the second blade, actuator (by controls) not modelled, end clearance, colour values"
+  }
+ },
+ "23-damperfiresmoke": {
+  "builder": "d23b_fsd",
+  "name": "24 x 24 in combination fire/smoke damper, airfoil blades, 16 in factory sleeve, side mounted actuator",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "1221, 24 x 24 nominal duct size",
+    "desc": "Model 1221 (Type A) combination fire/smoke damper, airfoil blade, high performance, 1 1/2 hr label, ultra-low leakage, standard factory sleeve 16 in long x 20 ga., 5 x 7/8 in x 16 ga. galvanized hat channel frame, 14 ga. equivalent formed airfoil blades on 5 1/2 in centres, opposed action, concealed linkage, 1/2 in axles and jackshaft, side actuator, UL 555 and CAN/ULC-S112, UL 555S and CAN/ULC-S112.1 classified",
+    "urls": [
+     "https://nailor.com/sites/default/files/documents/1220-1_B_2.pdf"
+    ],
+    "file": "specs/nailor_1220_combination_fire_smoke_damper.pdf",
+    "note": "Submittal drawing 1220-1, B series, dated 4-30-25, checked to be a PDF. Canadian listings CAN/ULC-S112 and S112.1 are on the sheet. Size 24 x 24 is a rendering choice"
+   }
+  ],
+  "dims": {
+   "ctrld": {
+    "mat": "galvanized",
+    "opposed": true,
+    "w": 23.75,
+    "h": 23.75,
+    "depth": 5.0,
+    "frame_t": 0.064,
+    "flange": 0.875,
+    "blade": {
+     "n": 4,
+     "pitch": 5.5,
+     "t": 0.04,
+     "axle_d": 0.5,
+     "angle_deg": 0,
+     "end_gap": 0.06,
+     "section": [
+      [
+       -3.1,
+       0.0
+      ],
+      [
+       -1.5,
+       0.25
+      ],
+      [
+       0.0,
+       0.29
+      ],
+      [
+       1.5,
+       0.2
+      ],
+      [
+       3.1,
+       0.0
+      ],
+      [
+       1.5,
+       -0.2
+      ],
+      [
+       0.0,
+       -0.29
+      ],
+      [
+       -1.5,
+       -0.25
+      ],
+      [
+       -3.05,
+       -0.01
+      ]
+     ]
+    },
+    "shaft": {
+     "d": 0.5,
+     "len": 0.5,
+     "blade": 0
+    }
+   },
+   "fsd": {
+    "sleeve_mat": "galvanized",
+    "act_mat": "actuator_grey",
+    "sleeve": {
+     "w": 24.0,
+     "h": 24.0,
+     "t": 0.036,
+     "len": 16.0,
+     "front": 8.0
+    },
+    "actuator": {
+     "w": 3.0,
+     "len": 4.9,
+     "h": 4.6,
+     "y": 0.33,
+     "z": -8.25
+    },
+    "link": {
+     "t": 0.12,
+     "w": 2.6,
+     "len": 6.4,
+     "y": -0.7,
+     "gap": 0.1
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   },
+   "actuator_grey": {
+    "rgb": [
+     0.42,
+     0.43,
+     0.44
+    ],
+    "rough": 0.45,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: W and H = nominal duct size - 1/4 in, sleeve = nominal duct size, standard factory sleeve 16 in long x 20 ga. (0.036 in), damper 5 in deep set 8 in from the actuator end of the sleeve, frame 5 x 7/8 in x 16 ga. hat channel, airfoil blades on 5 1/2 in centres, opposed action, 1/2 in axles and jackshaft, CCW to open",
+   "side view": "measured from the sleeve side view rendered at 300 dpi, scaled from the 16 in sleeve (337 px, 21.06 px/in): actuator envelope 4.9 in along the sleeve x 4.6 in high, 0.33 in from the sleeve end, crank link about 2.6 in wide running from about 4.1 in from the sleeve end toward the jackshaft, blades drawn open (horizontal), airfoil chord about 6.2 in and about 0.57 in thick",
+   "NOT SOURCED": "actuator projection from the sleeve (3 in) and its height on the sleeve (drawn level with the lowest blade axle), actuator shown as a plain box, link thickness, airfoil drawn as a thin double skin through the measured chord and thickness, hat channel drawn as a plain channel with flanges, linkage, heat responsive link and wiring not modelled, colour values"
+  }
+ },
+ "23-dampersmoke": {
+  "builder": "d23c_sd",
+  "name": "24 x 24 in leakage rated smoke damper, vee groove blades, 16 in Type A factory sleeve",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "1261, 24 x 24 nominal duct size",
+    "desc": "Model 1261 (Type A) smoke damper, leakage Class I or II, steel vee blade, standard factory sleeve 16 in long x 20 ga., 5 x 7/8 in x 16 ga. galvanized steel hat channel frame, 6 in wide 16 ga. galvanized vee groove blades on 5 1/2 in centres, 1/2 in axles and jackshaft, UL 555S and CAN/ULC-S112.1 classified, meets NBC (Canada)",
+    "urls": [
+     "https://nailor.com/products/dampers-smoke-dampers/vee-blade/models-1260-1261-1262-and-1263",
+     "https://nailor.com/sites/default/files/documents/1260-1_B.pdf"
+    ],
+    "file": "specs/nailor_1260_smoke_damper.pdf",
+    "note": "Submittal drawing 1260-1, B series, dated 10-11-24, checked to be a PDF. Size 24 x 24 is a rendering choice (same as 23-damperfiresmoke)"
+   }
+  ],
+  "dims": {
+   "ctrld": {
+    "mat": "galvanized",
+    "opposed": false,
+    "w": 23.75,
+    "h": 23.75,
+    "depth": 5.0,
+    "frame_t": 0.064,
+    "flange": 0.875,
+    "blade": {
+     "n": 4,
+     "pitch": 5.5,
+     "t": 0.06,
+     "axle_d": 0.5,
+     "angle_deg": 0,
+     "end_gap": 0.06,
+     "section": [
+      [
+       -3.0,
+       -0.3
+      ],
+      [
+       -2.9,
+       0.0
+      ],
+      [
+       -0.4,
+       0.0
+      ],
+      [
+       0.0,
+       -0.2
+      ],
+      [
+       0.4,
+       0.0
+      ],
+      [
+       2.9,
+       0.0
+      ],
+      [
+       3.0,
+       0.3
+      ]
+     ]
+    },
+    "shaft": {
+     "d": 0.5,
+     "len": 0.01,
+     "blade": 1
+    }
+   },
+   "sd": {
+    "sleeve_mat": "galvanized",
+    "sleeve": {
+     "w": 24.0,
+     "h": 24.0,
+     "t": 0.036,
+     "len": 16.0,
+     "front": 8.0
+    },
+    "jackshaft": {
+     "d": 0.5,
+     "y": 3.4,
+     "blade": 1,
+     "x0": -1.0,
+     "out": 1.5
+    },
+    "crank": {
+     "t": 0.105,
+     "len": 3.9375,
+     "w": 2.0,
+     "x": -0.5
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: W and H = nominal duct size - 1/4 in, Type A sleeve = nominal duct size, standard factory sleeve 16 in long x 20 ga. (0.036 in), damper 5 in deep set 8 in from the jackshaft end of the sleeve, frame 5 x 7/8 in x 16 ga. hat channel, blades 6 in wide on 5 1/2 in centres 16 ga. (0.06 in), 1/2 in axles and jackshaft, jackshaft crank 3 15/16 in out from the damper",
+   "side view": "measured from the Model 1261 side view rendered at 150 dpi and enlarged 2x, scaled from the 16 in sleeve (360 px, 22.5 px/in): jackshaft centre about 3.4 in in front of the damper face, crank tab about 2 in wide, jackshaft drawn level with a middle blade, blade edges turned about 0.3 in, blades drawn open (horizontal)",
+   "NOT SOURCED": "vee groove depth (0.2 in), crank position across the width and its thickness, jackshaft length and how far it runs out through the sleeve (1.5 in), blades centred in the frame depth (the side view shows them slightly toward the back), actuator not modelled (model is specified per job and not drawn), parallel action drawn, linkage and seals not modelled, colour values"
+  }
+ },
+ "23-ductelbow": {
+  "builder": "d23c_gorelb",
+  "name": "6 in round adjustable 90 deg elbow, 4 piece gored, crimped end, galvanized",
+  "products": [
+   {
+    "mfr": "Imperial Manufacturing Group Inc.",
+    "cat": "GV0296",
+    "desc": "6 in x 90 deg adjustable elbow, 30 ga galvanized steel, adjustable 0 to 90 deg, one crimped end, made in Canada",
+    "urls": [
+     "https://www.imperialgroup.ca/product/galvanized-duct-pipe-fittings/round/pipe-elbows/adjustable-elbow-gv",
+     "https://imperialgroup.s3.amazonaws.com/site/GV0296-6in-90deg-Elbow.PDF"
+    ],
+    "file": "specs/imperial_GV0296_6in_90deg_adj_elbow.pdf",
+    "note": "Imperial drawing GV0296 rev 00, 2018-05-17, scale 1:4, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "gorelb": {
+    "mat": "galvanized",
+    "od": 6.0,
+    "pieces": [
+     {
+      "dir_deg": 0,
+      "len": 2.61
+     },
+     {
+      "dir_deg": 30,
+      "len": 2.57
+     },
+     {
+      "dir_deg": 60,
+      "len": 2.57
+     },
+     {
+      "dir_deg": 90,
+      "len": 2.36
+     }
+    ],
+    "bead": {
+     "h": 0.1,
+     "w": 0.24
+    },
+    "crimp": {
+     "len": 1.2,
+     "d": 5.9,
+     "flutes": 40,
+     "amp": 0.08
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: diameter 6 in (152.4 mm), 90 deg position 8 7/8 in wide (224.1 mm) x 9 1/8 in high (231.4 mm), 180 deg position 10 in long (254.8 mm), four pieces, 30 ga galvanized",
+   "90 deg view": "measured from the 90 deg position view rendered at 200 dpi (drawing scale 1:4, 49.8 px/in checked on both overall dimensions): bottom piece centreline 2.61 in to the first seam, top piece seam to end 2.45 in, seams about 15 deg off square on the end pieces so the middle pieces turn 30 deg each, crimped end about 1.2 in long and about 5.9 in across, beads about 0.24 in wide and 0.1 in proud. Middle piece centreline 2.57 in and top piece 2.36 in solved from the two overall dimensions with the measured bottom piece",
+   "NOT SOURCED": "number of crimp flutes (40) and their depth (0.08 in), sheet drawn 0.03 in thick, beads drawn as plain raised bands, longitudinal lock seams not modelled, colour values"
+  }
+ },
+ "23-ducttee": {
+  "builder": "d23c_rndfit",
+  "name": "6 x 6 x 6 in round full flow tee, crimped run end, galvanized",
+  "products": [
+   {
+    "mfr": "Imperial Manufacturing Group Inc.",
+    "cat": "GV0893",
+    "desc": "6 in x 6 in x 6 in tee (full flow), 30 ga galvanized steel, 90 deg branch for heating and air conditioning, made in Canada",
+    "urls": [
+     "https://www.imperialgroup.ca/product/galvanized-duct-pipe-fittings/round/transitions-connectors/tee-full-flow",
+     "https://imperialgroup.s3.amazonaws.com/site/GV0893-6in-x-6in-x-6in-Tee.PDF"
+    ],
+    "file": "specs/imperial_GV0893_6x6x6_tee.pdf",
+    "note": "Imperial drawing GV0893 rev 00, 2018-05-23, scale 1:4, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "rndfit": {
+    "mat": "galvanized",
+    "axis": "x",
+    "t": 0.03,
+    "bead": {
+     "h": 0.1,
+     "w": 0.24
+    },
+    "prof": [
+     [
+      3.0,
+      1.4
+     ],
+     [
+      3.0,
+      11.75
+     ]
+    ],
+    "beads": [
+     1.7,
+     10.05
+    ],
+    "crimp": {
+     "s0": 0.0,
+     "len": 1.4,
+     "d": 5.85,
+     "flutes": 40,
+     "amp": 0.08
+    },
+    "branch": {
+     "s": 6.0,
+     "prof": [
+      [
+       3.0,
+       0.0
+      ],
+      [
+       3.0,
+       6.03
+      ]
+     ],
+     "beads": [
+      4.17
+     ]
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: run and branch 6 in diameter (151.8 and 153 mm), overall run 11 3/4 in (298.5 mm), overall height 9 in (228.6 mm) from the top of the run to the branch end, crimped end on the run",
+   "front view": "measured from the front view rendered at 100 dpi (drawing scale 1:4, 24.85 px/in checked on the 11 3/4 in length): crimp 1.4 in long, run beads 1.7 in from each end, branch centred 6.0 in from the crimped end, branch bead 1.17 in below the run and branch end 3.03 in below it, beads about 0.24 in wide",
+   "NOT SOURCED": "crimp diameter (5.85 in), flute count (40) and depth, bead height (0.1 in), sheet drawn 0.03 in thick, branch drawn as a plain cylinder meeting the run (the drawing shows the equal diameter cut as a V), lock seams not modelled, colour values"
+  }
+ },
+ "23-ducttransition": {
+  "builder": "d23c_rndfit",
+  "name": "6 in to 4 in round short reducer, crimped small end, galvanized",
+  "products": [
+   {
+    "mfr": "Imperial Manufacturing Group Inc.",
+    "cat": "GV0811",
+    "desc": "6 in to 4 in short reducer, 30 ga galvanized steel, crimped on small end, made in Canada",
+    "urls": [
+     "https://www.imperialgroup.ca/product/galvanized-duct-pipe-fittings/round/transitions-connectors/short-reducer",
+     "https://imperialgroup.s3.amazonaws.com/site/GV0811-6in-to-4in-Short-Reducer-30ga.PDF"
+    ],
+    "file": "specs/imperial_GV0811_6to4_short_reducer.pdf",
+    "note": "Imperial drawing GV0811 rev 00, 2018-08-27, scale 1:3, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "rndfit": {
+    "mat": "galvanized",
+    "axis": "z",
+    "t": 0.03,
+    "bead": {
+     "h": 0.1,
+     "w": 0.24
+    },
+    "prof": [
+     [
+      2.0,
+      1.73
+     ],
+     [
+      2.0,
+      2.09
+     ],
+     [
+      3.0,
+      4.23
+     ],
+     [
+      3.0,
+      6.4375
+     ]
+    ],
+    "beads": [
+     1.94,
+     4.41
+    ],
+    "crimp": {
+     "s0": 0.0,
+     "len": 1.8125,
+     "d": 3.875,
+     "flutes": 32,
+     "amp": 0.08
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: large end 6 in diameter (152.4 mm), overall 6 7/16 in (163.5 mm), large collar 2 in (50.8 mm), crimped small end 1 13/16 in long (46 mm) and 3 7/8 in across (98.4 mm)",
+   "side view": "measured from the side view rendered at 100 dpi (drawing scale 1:3, 33.55 px/in checked on the 6 7/16 in overall): cone from 2.09 in to 4.23 in above the small end, small end of the cone about 4.0 in across, beads at 1.94 in and 4.41 in, about 0.24 in wide",
+   "NOT SOURCED": "flute count (32) and depth, bead height (0.1 in), sheet drawn 0.03 in thick, lock seam not modelled, colour values"
+  }
+ },
+ "23-turningvane": {
+  "builder": "d23c_vanes",
+  "name": "2 in hollow double wall turning vanes on 2 in vane rail, five vanes",
+  "products": [
+   {
+    "mfr": "Duro Dyne Corporation (Duro Dyne Canada, Lachine QC)",
+    "cat": "HTV2-2610 vane with DHVR2- rail",
+    "desc": "26 ga. 2 in hollow turning vane, 10 ft, and 2 in vane rail, 10 ft, 24 or 22 ga. galvanized steel, self aligning tabs, Duro Dyne version of SMACNA Runner Type 1",
+    "urls": [
+     "https://www.durodynecanada.com/wp-content/uploads/D-MATE_Pdf/vaneandrail_submittal.pdf"
+    ],
+    "file": "specs/durodyne_vane_and_rail_submittal.pdf",
+    "note": "Duro Dyne submittal form Vane and Rail BO050003 (6/13), from the Duro Dyne Canada site, checked to be a PDF. The drawing is the SMACNA figure the rail is built to. Five vanes and 12 in vane length are rendering choices"
+   }
+  ],
+  "dims": {
+   "vanes": {
+    "mat": "galvanized",
+    "n": 5,
+    "pitch": 2.125,
+    "len": 12.0,
+    "r_out": 2.0,
+    "sag_in": 0.21,
+    "tip_d": 0.12,
+    "rail": {
+     "w": 4.5,
+     "t": 0.034,
+     "hem_d": 0.12,
+     "extra": 1.5,
+     "pocket": {
+      "scale": 1.1,
+      "h": 0.1
+     }
+    }
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: 2 in vane 26 ga., vane radius 2 in (51 mm) through 45 deg each side of centre, vane spacing 2 1/8 in (54 mm), vane tabs 1 1/8 in (29 mm) each side of centre, rail 22 ga. (0.85 mm), rail 4 1/2 in (114 mm) wide for the 2 in vane",
+   "vane section": "measured from the small double wall vane detail rendered at 400 dpi, scaled from the 2 1/8 in spacing (211 px, 99 px/in): inner skin 0.38 in below the outer skin at the centre (inner skin sagitta 0.21 in over the chord), rolled tips about 0.12 in across, rail hems about 0.12 in",
+   "NOT SOURCED": "vane length (12 in) and count (5), rail overhang past the end vanes (1.5 in), embossed pocket drawn as the vane outline 10 percent larger raised 0.1 in, rail tabs not modelled, vane stacked with the chord square to the rail, colour values"
+  }
+ },
+ "23-hrv": {
+  "builder": "d23c_cabinet",
+  "name": "150 CFM residential heat recovery ventilator, top ports, 5 in collars",
+  "products": [
+   {
+    "mfr": "Venmar Ventilation ULC (Broan-NuTone Canada), vanEE brand",
+    "cat": "V150H75NT",
+    "desc": "Heat recovery ventilator 150 CFM, top ports, 5 in ports, polypropylene crossflow core, galvanized steel door and cabinet, made in Canada",
+    "urls": [
+     "https://broan-nutone.com/getmedia/2cdeba47-b9c0-470b-9107-8902dba64d9b/Spec_Sheet_V150H75NT_V150H75NS.pdf"
+    ],
+    "file": "specs/vanee_V150H75NT_V150H75NS_spec_sheet.pdf",
+    "note": "Broan-NuTone spec sheet V150H75NT / V150H75NS, 8 pages, checked to be a PDF. Dimensions on page 2, drawing VK0126A (top ports)"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 16.125,
+    "d": 18.75,
+    "h": 19.125,
+    "mat": "galvanized",
+    "bevel": 0.12,
+    "boxes": [
+     {
+      "name": "control_box",
+      "size": [
+       12.4,
+       2.5,
+       8.0
+      ],
+      "loc": [
+       0.0,
+       -10.625,
+       6.425000000000001
+      ],
+      "mat": "control_grey",
+      "bevel": 0.15
+     }
+    ],
+    "ports": [
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       -4.375,
+       -5.25,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     },
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       -4.375,
+       5.25,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     },
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       3.0625,
+       -4.875,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     },
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       3.0625,
+       4.875,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "control_grey": {
+    "rgb": [
+     0.78,
+     0.78,
+     0.76
+    ],
+    "rough": 0.5,
+    "finish": "plastic"
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: cabinet 18 3/4 in (side with the control box to the opposite side) x 16 1/8 in (control box face) x 19 1/8 in high, top ports 1 1/4 in high, port size 5 in, port centres 3 11/16 in and 11 1/8 in from one long edge and 4 1/8 in (one row) and 4 1/2 in (other row) from the two short edges, galvanized steel cabinet and door",
+   "control box": "measured from the top ports drawing VK0126A rendered at 200 dpi, scaled from the 18 3/4 in width (238 px, 12.7 px/in): control box about 12.4 in wide, 8.0 in high and 2.5 in deep, its top about 8.7 in below the top of the cabinet, centred on the face",
+   "NOT SOURCED": "control box colour and corner radius, cabinet edge radius, port collars drawn as plain round tubes (the sheet calls them oval shaped elsewhere for other models), screw fixation brackets, latches, drain fittings and power cord not modelled, the control box face is turned toward the camera, colour values"
+  }
+ },
+ "23-erv": {
+  "builder": "d23c_cabinet",
+  "name": "150 CFM residential energy recovery ventilator, top ports, 5 in collars",
+  "products": [
+   {
+    "mfr": "Venmar Ventilation ULC (Broan-NuTone Canada), vanEE brand",
+    "cat": "V150E75NT",
+    "desc": "vanEE AI Series energy recovery ventilator, top ports, 5 in ports, Virtuo Air Technology, galvanized cabinet, made in Canada",
+    "urls": [
+     "https://gasexperts.ca/wp-content/uploads/2021/03/vanEE-AI-Series-V150E-spec-sheet-English.pdf",
+     "https://broan-nutone.com/getmedia/2cdeba47-b9c0-470b-9107-8902dba64d9b/Spec_Sheet_V150H75NT_V150H75NS.pdf"
+    ],
+    "file": "specs/vanee_V150E75NT_V150E75NS_spec_sheet.pdf",
+    "note": "vanEE AI Series V150E spec sheet (4 pages, drawing VK0116), copy hosted by a Canadian distributor, checked to be a PDF. Port centres are not dimensioned on it: they are read from the HRV sheet of the same cabinet (specs/vanee_V150H75NT_V150H75NS_spec_sheet.pdf), whose overall dimensions match"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 16.125,
+    "d": 18.75,
+    "h": 19.125,
+    "mat": "galvanized",
+    "bevel": 0.12,
+    "boxes": [
+     {
+      "name": "control_box",
+      "size": [
+       12.4,
+       2.5,
+       8.0
+      ],
+      "loc": [
+       0.0,
+       -10.625,
+       6.425000000000001
+      ],
+      "mat": "control_grey",
+      "bevel": 0.15
+     }
+    ],
+    "ports": [
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       -4.375,
+       -5.25,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     },
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       -4.375,
+       5.25,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     },
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       3.0625,
+       -4.875,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     },
+     {
+      "d": 5.0,
+      "len": 1.25,
+      "loc": [
+       3.0625,
+       4.875,
+       19.125
+      ],
+      "axis": "z",
+      "mat": "galvanized",
+      "in_mat": "dark"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "control_grey": {
+    "rgb": [
+     0.78,
+     0.78,
+     0.76
+    ],
+    "rough": 0.5,
+    "finish": "plastic"
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "dim_sources": {
+   "sizes": "read (V150E sheet): cabinet 21 in overall with the control box, 18 3/4 in, 16 1/8 in, 19 1/8 in high, 21 1/2 in to the top of the ports, ports 5 in typical, port collars 1 in above the cabinet on the side view. Read (V150H sheet, same cabinet): port centres 3 11/16 in and 11 1/8 in from one long edge, 4 1/8 in and 4 1/2 in from the short edges, top ports 1 1/4 in high (used here)",
+   "control box": "from the 23-hrv measurement of the same cabinet (VK0126A at 200 dpi, 12.7 px/in): about 12.4 x 8.0 x 2.5 in, top 8.7 in below the cabinet top. The V150E side view gives 21 - 18 3/4 = 2 1/4 in for box plus cord bracket, consistent",
+   "NOT SOURCED": "control box colour and corner radius, cabinet edge radius, collars drawn as plain round tubes, latches, drains, terminals and power cord not modelled, colour values. The model is the same as 23-hrv: an HRV and this ERV share the cabinet and differ only in the core inside"
+  }
+ },
+ "23-fancab": {
+  "builder": "d23c_cabinet",
+  "name": "Inline cabinet fan, Greenheck CSP-A410 (217 to 447 CFM), bottom inlet, 8 x 8 in side outlet",
+  "products": [
+   {
+    "mfr": "Greenheck Fan Corporation",
+    "cat": "CSP-A410",
+    "desc": "Model CSP-A premium inline cabinet fan, direct drive forward curved centrifugal wheel, insulated galvanized steel housing, square outlet with backdraft damper, access panel, adjustable mounting brackets, UL/cUL 507",
+    "urls": [
+     "https://www.greenheck.com/shop/inline-fans/csp-a/csp-a410-qd",
+     "https://content.greenheck.com/public/DAMProd/Original/10002/SPCSP_catalog.pdf"
+    ],
+    "file": "specs/greenheck_SP_CSP_catalog.pdf",
+    "note": "Greenheck catalogue Centrifugal Ceiling Exhaust and Inline Cabinet Fans, Models SP and CSP, August 2026, checked to be a PDF, dimensions table on page 10. Greenheck sells in Canada through its Canadian representatives"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 18.0,
+    "d": 14.375,
+    "h": 14.5,
+    "mat": "galvanized",
+    "bevel": 0.08,
+    "boxes": [
+     {
+      "name": "inlet_x-1",
+      "size": [
+       0.04,
+       13.25,
+       1.0
+      ],
+      "loc": [
+       -8.4175,
+       0,
+       -0.5
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "inlet_x1",
+      "size": [
+       0.04,
+       13.25,
+       1.0
+      ],
+      "loc": [
+       8.4175,
+       0,
+       -0.5
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "inlet_y-1",
+      "size": [
+       16.875,
+       0.04,
+       1.0
+      ],
+      "loc": [
+       0,
+       -6.605,
+       -0.5
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "inlet_y1",
+      "size": [
+       16.875,
+       0.04,
+       1.0
+      ],
+      "loc": [
+       0,
+       6.605,
+       -0.5
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "inlet_dark",
+      "size": [
+       16.675,
+       13.05,
+       0.02
+      ],
+      "loc": [
+       0,
+       0,
+       -0.3
+      ],
+      "mat": "dark",
+      "bevel": 0.0
+     },
+     {
+      "name": "outlet_x-1",
+      "size": [
+       0.04,
+       1.0,
+       8.0
+      ],
+      "loc": [
+       -0.48,
+       -7.6875,
+       5.5
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "outlet_x1",
+      "size": [
+       0.04,
+       1.0,
+       8.0
+      ],
+      "loc": [
+       7.48,
+       -7.6875,
+       5.5
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "outlet_z-1",
+      "size": [
+       8.0,
+       1.0,
+       0.04
+      ],
+      "loc": [
+       3.5,
+       -7.6875,
+       1.52
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "outlet_z1",
+      "size": [
+       8.0,
+       1.0,
+       0.04
+      ],
+      "loc": [
+       3.5,
+       -7.6875,
+       9.48
+      ],
+      "mat": "galvanized",
+      "bevel": 0.0
+     },
+     {
+      "name": "outlet_dark",
+      "size": [
+       7.9,
+       0.02,
+       7.9
+      ],
+      "loc": [
+       3.5,
+       -7.4875,
+       5.5
+      ],
+      "mat": "dark",
+      "bevel": 0.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "dim_sources": {
+   "sizes": "read (page 10 table, sizes 410, 510): A 18 in, B 14 3/8 in, C 14 1/2 in, outlet D x E 8 x 8 in, inlet F x G 16 7/8 x 13 1/4 in, inlet and outlet connections 1 in wide, galvanized housing",
+   "layout": "from the catalogue isometric (not to scale): outlet on the long side face near one end and the bottom, inlet F x G larger than B so it is on the bottom face (F along A, G along B)",
+   "NOT SOURCED": "outlet position on the face (1.5 in from the end and from the bottom), casing drawn sitting on the inlet collar, embossing, access panel seams, junction box and mounting brackets not modelled, sheet drawn 0.04 in thick, colour values"
+  }
+ },
+ "23-expansiontankh": {
+  "builder": "tank",
+  "name": "Hydronic expansion tank, 2.0 gal, in-line, 1/2 in NPTM system connection",
+  "products": [
+   {
+    "mfr": "Amtrol",
+    "cat": "EX-15",
+    "desc": "Extrol hydronic expansion tank, in-line model, 2.0 gal (8 L), max acceptance factor 0.50, steel shell, heavy duty butyl/EPDM diaphragm, welded steel 1/2 in NPTM system connection, urethane topcoat, air valve with InSight indicator cap, 12 psig factory precharge, 100 psig working pressure, 240 F",
+    "urls": [
+     "https://www.amtrol.com/submittal/",
+     "https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-37.pdf"
+    ],
+    "file": "specs/amtrol_extrol_EX_FT.pdf",
+    "note": "Amtrol submittal data book MC4400 (01/24) page 37, checked to be a PDF (1 page). The in-line drawing is shared by EX-15 to EX-90. EX-15 chosen because the drawing proportions match it (see dim_sources)"
+   }
+  ],
+  "dims": {
+   "tank": {
+    "r": 4.0,
+    "parts": [
+     {
+      "name": "shell",
+      "mat": "tank_topcoat",
+      "profile": [
+       [
+        0.0,
+        1.05
+       ],
+       [
+        1.2,
+        1.13
+       ],
+       [
+        2.13,
+        1.36
+       ],
+       [
+        2.71,
+        1.58
+       ],
+       [
+        3.13,
+        1.81
+       ],
+       [
+        3.46,
+        2.03
+       ],
+       [
+        3.71,
+        2.26
+       ],
+       [
+        3.91,
+        2.49
+       ],
+       [
+        4.0,
+        2.71
+       ],
+       [
+        4.0,
+        8.3
+       ],
+       [
+        3.87,
+        8.47
+       ],
+       [
+        4.0,
+        8.65
+       ],
+       [
+        4.0,
+        10.36
+       ],
+       [
+        3.84,
+        10.73
+       ],
+       [
+        3.17,
+        11.11
+       ],
+       [
+        2.73,
+        11.28
+       ],
+       [
+        2.37,
+        11.39
+       ],
+       [
+        1.9,
+        11.51
+       ],
+       [
+        1.3,
+        11.62
+       ],
+       [
+        0.0,
+        11.66
+       ]
+      ]
+     },
+     {
+      "name": "system_conn",
+      "mat": "steel_conn",
+      "profile": [
+       [
+        0.0,
+        11.6
+       ],
+       [
+        0.75,
+        11.6
+       ],
+       [
+        0.75,
+        12.12
+       ],
+       [
+        0.6,
+        12.12
+       ],
+       [
+        0.6,
+        13.0
+       ],
+       [
+        0.0,
+        13.0
+       ]
+      ],
+      "steps": 48
+     },
+     {
+      "name": "air_valve",
+      "mat": "valve_dark",
+      "profile": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.3,
+        0.05
+       ],
+       [
+        0.42,
+        0.3
+       ],
+       [
+        0.43,
+        0.6
+       ],
+       [
+        0.53,
+        0.75
+       ],
+       [
+        0.55,
+        1.1
+       ],
+       [
+        0.0,
+        1.1
+       ]
+      ],
+      "steps": 48
+     }
+    ]
+   }
+  },
+  "materials": {
+   "tank_topcoat": {
+    "rgb": [
+     0.72,
+     0.73,
+     0.74
+    ],
+    "rough": 0.3,
+    "finish": "enamel"
+   },
+   "steel_conn": {
+    "rgb": [
+     0.55,
+     0.56,
+     0.57
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.05
+   },
+   "valve_dark": {
+    "rgb": [
+     0.05,
+     0.05,
+     0.055
+    ],
+    "rough": 0.45,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "table": "read: EX-15 tank diameter A 8 in (203 mm), tank height B 13 in (330 mm), system connection 1/2 in NPTM, welded steel connection, urethane topcoat, air valve with InSight cap",
+   "profile": "measured from the EXTROL in-line drawing rendered at 600 dpi: 55.1 px/in across from A (441 px for 8 in) and 53.1 px/in vertically from B (690 px for 13 in), the two agree within 4 percent for EX-15 (EX-30 would be 15 percent apart): bottom dome from r 1.2 at 1.13 to the full radius at 2.71, groove 0.13 deep from 8.3 to 8.65, top dome from 10.36 to 11.66, hex collar r 0.75 to 12.12, threaded nipple r 0.6 (drawn over the threads) to 13.0, air valve r up to 0.55 and 1.1 long at the bottom",
+   "NOT SOURCED": "topcoat colour (light grey), valve cap colour, hex drawn round, thread form not modelled, horizontal seam line above the groove not modelled"
+  }
+ },
+ "23-pumphydronic": {
+  "builder": "d23c_circ",
+  "name": "Wet rotor cartridge circulator, 1/25 hp, cast iron, flanged",
+  "products": [
+   {
+    "mfr": "Taco Comfort Solutions (Taco Canada Ltd., Milton ON)",
+    "cat": "007-F5",
+    "desc": "Model 007 cartridge circulator, cast iron casing, standard flange orientation, wet rotor in-line single stage, 1/25 hp, 115 V, 3250 rpm, 23 GPM max flow, 10 ft max head, universal flange to flange dimensions, 3/4 to 1 1/2 in flanged connections",
+    "urls": [
+     "https://www.tacocomfort.com/documents/FileLibrary/Model-007-Cartridge-Circulator_Submittal_101-029.pdf"
+    ],
+    "file": "specs/taco_007_submittal_101-029.pdf",
+    "note": "Taco submittal data 101-029, effective 10/17/24, checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "circ": {
+    "casing_mat": "cast_iron_paint",
+    "motor_mat": "steel_housing",
+    "box_mat": "steel_housing",
+    "f2f": 6.375,
+    "neck_d": 1.6,
+    "flange": {
+     "x": 2.85,
+     "y": 3.75,
+     "t": 0.5,
+     "bolt_y": 1.35
+    },
+    "volute": {
+     "d": 3.5,
+     "back": 1.43,
+     "front": -0.1
+    },
+    "stator": {
+     "w": 3.4,
+     "front": 4.5,
+     "r": 0.6,
+     "cap_d": 1.6
+    },
+    "box": {
+     "x0": 2.64,
+     "x1": 3.9375,
+     "y0": 0.8,
+     "y1": -4.0,
+     "h": 2.4
+    }
+   }
+  },
+  "materials": {
+   "cast_iron_paint": {
+    "rgb": [
+     0.36,
+     0.12,
+     0.1
+    ],
+    "rough": 0.45,
+    "finish": "enamel"
+   },
+   "steel_housing": {
+    "rgb": [
+     0.66,
+     0.67,
+     0.68
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.04
+   }
+  },
+  "dim_sources": {
+   "table": "read (007-F5): A 6 3/8 in overall depth from the flange edge to the motor end, B 4 1/2 in from the pipe axis to the motor end, C 3 3/16 in from the flange face to the motor axis (so the motor axis is at mid height), D 3 15/16 in from the pipe axis to the terminal box side, F 4 3/4 in overall width, G 6 3/8 in flange to flange",
+   "drawing": "measured from the submittal views rendered at 400 dpi, which are not to scale with each other (front view 48 px/in from F, side view 42.7 px/in from A): flange about 2.85 in across in the front view and 0.5 in thick, its depth set to 3 3/4 in so that A - B holds, neck about 1.6 in across, volute about 3.5 in across reaching 1.43 in behind the pipe axis, stator housing about 3.4 in square with rounded corners, terminal box about 1.3 in wide and 2.4 in high running from 0.8 in behind the pipe axis to 4.0 in in front of it",
+   "NOT SOURCED": "casing colour (dark red-brown enamel, to be checked against a photo), bolt size and spacing, end cap, volute drawn as a plain cylinder, stator corner radius, cord and capacitor not modelled, colour values"
+  }
+ },
+ "23-heatex": {
+  "builder": "d23c_cabinet",
+  "name": "Brazed plate heat exchanger, 20 plates, four front connections",
+  "products": [
+   {
+    "mfr": "SWEP International AB (a Dover company)",
+    "cat": "B8TH/1P-SC-M, product no. 100000296, 20 plates",
+    "desc": "SWEP B8T brazed plate heat exchanger, 316/316L stainless steel plates, copper brazing, max 60 plates, max flow 17.61 gpm, four ports F1 to F4 on the front cover plate",
+    "urls": [
+     "https://sweppim.azurewebsites.net/pdf/GetProductSheet?languageCode=en&productnumber=100000296"
+    ],
+    "file": "specs/swep_B8T_product_sheet.pdf",
+    "note": "SWEP product sheet generated 2026-12-08 from SWEP's product information server, checked to be a PDF (2 pages). Plate count 20 is a rendering choice"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 2.99,
+    "d": 1.9212598425196854,
+    "h": 12.48,
+    "mat": "plate_pack",
+    "bevel": 0.12,
+    "boxes": [
+     {
+      "name": "front_cover",
+      "size": [
+       2.97,
+       0.06,
+       12.46
+      ],
+      "loc": [
+       0,
+       -0.9906299212598427,
+       6.24
+      ],
+      "mat": "stainless",
+      "bevel": 0.02
+     }
+    ],
+    "ports": [
+     {
+      "d": 1.0,
+      "len": 0.79,
+      "loc": [
+       -0.785,
+       -0.9606299212598427,
+       0.7700000000000005
+      ],
+      "axis": "y",
+      "sign": -1,
+      "mat": "stainless",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.0,
+      "len": 0.79,
+      "loc": [
+       -0.785,
+       -0.9606299212598427,
+       11.71
+      ],
+      "axis": "y",
+      "sign": -1,
+      "mat": "stainless",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.0,
+      "len": 0.79,
+      "loc": [
+       0.785,
+       -0.9606299212598427,
+       0.7700000000000005
+      ],
+      "axis": "y",
+      "sign": -1,
+      "mat": "stainless",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.0,
+      "len": 0.79,
+      "loc": [
+       0.785,
+       -0.9606299212598427,
+       11.71
+      ],
+      "axis": "y",
+      "sign": -1,
+      "mat": "stainless",
+      "in_mat": "dark"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "plate_pack": {
+    "rgb": [
+     0.72,
+     0.55,
+     0.42
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.04
+   },
+   "stainless": {
+    "rgb": [
+     0.75,
+     0.76,
+     0.77
+    ],
+    "rough": 0.25,
+    "metal": 1.0,
+    "noise": 0.05
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: A 317 mm (12.48 in) high, B 76 mm (2.99 in) wide, port centres C 278 mm (10.94 in) vertically and D 40 mm (1.57 in) across, connections E_1 20 mm (0.79 in) long, plate pack F = 4 + 2.24 x NoP mm (48.8 mm, 1.92 in at 20 plates), corner radius R 18 mm (0.71 in), G 7 mm (0.28 in) on the back",
+   "drawing": "measured from the front view rendered at 80 dpi (about 1.05 px/mm from B): connection outer circles about 26 mm (1.0 in) across",
+   "NOT SOURCED": "plate count (20), corner radius R drawn as a small edge round instead of 0.71 in (the cabinet builder rounds all edges alike), the G item on the back not modelled, connection thread or solder form not modelled, front cover plate 0.06 in, plate pack drawn as a copper tinted block (copper brazed edges) and cover as stainless, colour values"
+  }
+ },
+ "23-boiler": {
+  "builder": "d23c_cabinet",
+  "name": "Wall-hung residential condensing boiler, 85 MBH, top vent and air collars, side water connections",
+  "products": [
+   {
+    "mfr": "IBC Technologies Inc. (Burnaby, BC)",
+    "cat": "SL 10-85 G3",
+    "desc": "Modulating condensing boiler, 10.6 to 85 MBH input, 439 stainless steel fire-tube heat exchanger, 3 in Schedule 40 exhaust and combustion air, 1 in NPT-M water outlet and inlet (both sides), 3/4 in NPT-F gas inlet, 8 x 1/2 in knock-outs, 3/4 in condensate hose, 85 lb empty",
+    "urls": [
+     "https://res.cloudinary.com/dzhpkjoqj/IBC/SL_10-85_G3_Submittal_Sheet_kx5p63.pdf",
+     "https://www.ibcboiler.com/consumer/products/sl-series/sl-10-85g3"
+    ],
+    "file": "specs/ibc_SL_10-85_G3_submittal.pdf",
+    "note": "IBC submittal sheet (Oct 25 2018), 4 pages, checked to be a PDF. Dimension drawing on page 2. The install manual 120-276E13 carries the same drawings for the SL 10-85 G3 and SL 14-115 G3"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 20.0,
+    "d": 13.1,
+    "h": 32.0,
+    "mat": "cabinet_white",
+    "bevel": 0.2,
+    "boxes": [
+     {
+      "name": "display_bezel",
+      "size": [
+       4.2,
+       0.15,
+       5.4
+      ],
+      "loc": [
+       2.7,
+       -6.625,
+       6.2
+      ],
+      "mat": "bezel_black",
+      "bevel": 0.12
+     },
+     {
+      "name": "display_screen",
+      "size": [
+       2.25,
+       0.04,
+       4.0
+      ],
+      "loc": [
+       2.7,
+       -6.72,
+       6.2
+      ],
+      "mat": "screen_glass",
+      "bevel": 0.02
+     },
+     {
+      "name": "badge",
+      "size": [
+       3.5,
+       0.06,
+       1.8
+      ],
+      "loc": [
+       -7.4,
+       -6.58,
+       30.0
+      ],
+      "mat": "bezel_black",
+      "bevel": 0.03
+     }
+    ],
+    "cyls": [
+     {
+      "name": "ko0",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -3.75,
+       8.4
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "ko1",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -3.75,
+       6.9
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "ko2",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -3.75,
+       5.4
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "ko3",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -3.75,
+       3.7
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "ko4",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -2.15,
+       8.4
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "ko5",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -2.15,
+       6.9
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "ko6",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -2.15,
+       5.4
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "ko7",
+      "d": 0.9,
+      "len": 0.04,
+      "loc": [
+       10.02,
+       -2.15,
+       3.7
+      ],
+      "axis": "x",
+      "mat": "ko_grey",
+      "verts": 32
+     },
+     {
+      "name": "trap",
+      "d": 1.8,
+      "len": 7.5,
+      "loc": [
+       -3.4,
+       0.85,
+       -3.75
+      ],
+      "axis": "z",
+      "mat": "trap_white",
+      "verts": 40
+     }
+    ],
+    "ports": [
+     {
+      "d": 3.8,
+      "len": 2.1,
+      "loc": [
+       1.4,
+       3.59,
+       32.0
+      ],
+      "axis": "z",
+      "sign": 1,
+      "mat": "vent_grey",
+      "in_mat": "dark"
+     },
+     {
+      "d": 3.8,
+      "len": 2.1,
+      "loc": [
+       6.1,
+       3.59,
+       32.0
+      ],
+      "axis": "z",
+      "sign": 1,
+      "mat": "vent_grey",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.25,
+      "len": 0.9,
+      "loc": [
+       -10.0,
+       0.85,
+       25.4
+      ],
+      "axis": "x",
+      "sign": -1,
+      "mat": "brass",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.25,
+      "len": 0.9,
+      "loc": [
+       -10.0,
+       0.85,
+       5.6
+      ],
+      "axis": "x",
+      "sign": -1,
+      "mat": "brass",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.25,
+      "len": 0.9,
+      "loc": [
+       10.0,
+       0.85,
+       25.4
+      ],
+      "axis": "x",
+      "sign": 1,
+      "mat": "brass",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.25,
+      "len": 0.9,
+      "loc": [
+       10.0,
+       0.85,
+       5.6
+      ],
+      "axis": "x",
+      "sign": 1,
+      "mat": "brass",
+      "in_mat": "dark"
+     },
+     {
+      "d": 1.0,
+      "len": 0.3,
+      "loc": [
+       10.0,
+       -0.55,
+       9.8
+      ],
+      "axis": "x",
+      "sign": 1,
+      "mat": "brass",
+      "in_mat": "dark"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "cabinet_white": {
+    "rgb": [
+     0.86,
+     0.86,
+     0.85
+    ],
+    "rough": 0.35,
+    "finish": "enamel"
+   },
+   "vent_grey": {
+    "rgb": [
+     0.55,
+     0.56,
+     0.57
+    ],
+    "rough": 0.45,
+    "finish": "plastic"
+   },
+   "brass": {
+    "rgb": [
+     0.78,
+     0.62,
+     0.36
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.04
+   },
+   "steel_fit": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.71
+    ],
+    "rough": 0.3,
+    "metal": 1.0
+   },
+   "ko_grey": {
+    "rgb": [
+     0.55,
+     0.55,
+     0.55
+    ],
+    "rough": 0.5,
+    "finish": "enamel"
+   },
+   "trap_white": {
+    "rgb": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "rough": 0.4,
+    "finish": "plastic"
+   },
+   "bezel_black": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.035
+    ],
+    "rough": 0.35,
+    "finish": "plastic"
+   },
+   "screen_glass": {
+    "rgb": [
+     0.02,
+     0.03,
+     0.04
+    ],
+    "rough": 0.08,
+    "coat": 1.0
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "mount": "box",
+  "dim_sources": {
+   "sizes": "read: cabinet 20.0 in (508) wide x 32.0 in (812) high x 13.1 in (332) deep, vent and air collars stand 2.1 in (53) above the top, water outlet D 19.8 in (503) above water inlet E, E 5.6 in (143) above the bottom, D and E 5.7 in (145) from the back, gas inlet G 9.8 in (250) above the bottom and 7.1 in (179) from the back, exhaust A 1.4 in (36) right of the centre line, air B 4.7 in (120) right of A, display centre 6.2 in (158) above the bottom, condensate trap reaches 7.5 in (190) below the bottom, 5.7 in (146) from the back and 3.4 in (87) left of the centre line, display 2 1/4 x 4 in, 8 knock-outs 1/2 in, water connections on both sides (dual piping)",
+   "drawing": "measured from the page 2 drawings rendered at 150 dpi (front view 13.6 px/in from the 20.0 in width, side view 13.4 px/in from the 13.1 in depth) and the top view at 300 dpi (29.1 px/in): collar centres 2.96 in from the back, collar outside diameter about 3.8 in, water stubs about 1.25 in across and 0.9 in long, gas fitting about 1.0 in across, display bezel about 4.2 x 5.4 in, its centre 2.7 in right of the centre line, badge about 3.5 x 1.8 in centred 7.4 in left of centre and 30.0 in up, knock-out circles about 0.9 in across in two columns 10.3 and 8.7 in from the back at 8.4, 6.9, 5.4 and 3.7 in above the bottom, trap body about 1.8 in across",
+   "NOT SOURCED": "cabinet, collar, trap and badge colours (the drawing is line art), cabinet edge radius, the badge drawn as a plain dark plate without lettering, collars drawn as plain round tubes without the clamp and gasket detail, the 3/4 x 24 in condensate hose, relief valve, front cover seam and wall bracket not modelled, colour values"
+  }
+ },
+ "23-fcu": {
+  "builder": "d23c_cabinet",
+  "name": "Horizontal hideaway (concealed) fan coil, 400 cfm, front discharge, free return, 2-pipe",
+  "products": [
+   {
+    "mfr": "Daikin Applied",
+    "cat": "FCHH-2 04 (ThinLine hideaway, size 04)",
+    "desc": "ThinLine horizontal hideaway fan coil, 400 cfm nominal, front discharge, free return, galvanized chassis, two forward curved blowers on one motor, 5/8 in OD coil connections, 0.75 in OD drain and 0.5 in OD overflow, AHRI 440 certified, Canadian units listed",
+    "urls": [
+     "https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19160-1.pdf"
+    ],
+    "file": "specs/daikin_ED19160-1_thinline_horizontal_fan_coils.pdf",
+    "note": "Daikin Applied engineering submittal data ED 19160-1 (July 2026), checked to be a PDF. Figure 16 on page 22, Hideaway Fan Coil, Front Discharge, Free Return. Carrier 42CE (Product Data 42C-1PD) was also checked but its drawing is a shaded illustration marked not to scale"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 26.13,
+    "d": 5.8,
+    "h": 9.25,
+    "mat": "galvanized",
+    "bevel": 0.06,
+    "boxes": [
+     {
+      "name": "discharge_coil_face",
+      "size": [
+       22.84,
+       0.04,
+       8.08
+      ],
+      "loc": [
+       -0.025,
+       -2.92,
+       5.21
+      ],
+      "mat": "coil_fins",
+      "bevel": 0.0
+     },
+     {
+      "name": "control_box",
+      "size": [
+       5.01,
+       7.2,
+       9.47
+      ],
+      "loc": [
+       -13.96,
+       6.7,
+       4.515
+      ],
+      "mat": "galvanized",
+      "bevel": 0.08
+     },
+     {
+      "name": "drain_pan",
+      "size": [
+       30.479999999999997,
+       5.8,
+       0.17
+      ],
+      "loc": [
+       2.175,
+       0.0,
+       -0.085
+      ],
+      "mat": "galvanized",
+      "bevel": 0.03
+     },
+     {
+      "name": "deck_plate",
+      "size": [
+       26.13,
+       0.4,
+       9.25
+      ],
+      "loc": [
+       0.0,
+       3.1,
+       4.625
+      ],
+      "mat": "galvanized",
+      "bevel": 0.03
+     },
+     {
+      "name": "scroll_outlet0",
+      "size": [
+       6.500000000000001,
+       5.2,
+       4.75
+      ],
+      "loc": [
+       -5.515,
+       5.5,
+       6.875
+      ],
+      "mat": "galvanized",
+      "bevel": 0.05
+     },
+     {
+      "name": "scroll_outlet1",
+      "size": [
+       6.4,
+       5.2,
+       4.75
+      ],
+      "loc": [
+       5.735,
+       5.5,
+       6.875
+      ],
+      "mat": "galvanized",
+      "bevel": 0.05
+     }
+    ],
+    "cyls": [
+     {
+      "name": "scroll0",
+      "d": 8.6,
+      "len": 6.500000000000001,
+      "loc": [
+       -5.515,
+       8.1,
+       4.5
+      ],
+      "axis": "x",
+      "mat": "galvanized",
+      "verts": 64,
+      "bevel": 0.1
+     },
+     {
+      "name": "scroll1",
+      "d": 8.6,
+      "len": 6.4,
+      "loc": [
+       5.735,
+       8.1,
+       4.5
+      ],
+      "axis": "x",
+      "mat": "galvanized",
+      "verts": 64,
+      "bevel": 0.1
+     },
+     {
+      "name": "motor",
+      "d": 4.2,
+      "len": 4.1,
+      "loc": [
+       0.185,
+       8.1,
+       4.5
+      ],
+      "axis": "x",
+      "mat": "motor_grey",
+      "verts": 48,
+      "bevel": 0.1
+     }
+    ],
+    "ports": [
+     {
+      "d": 0.625,
+      "len": 2.49,
+      "loc": [
+       13.065,
+       -1.09,
+       8.57
+      ],
+      "axis": "x",
+      "sign": 1,
+      "mat": "copper",
+      "in_mat": "dark"
+     },
+     {
+      "d": 0.625,
+      "len": 2.49,
+      "loc": [
+       13.065,
+       -1.09,
+       1.82
+      ],
+      "axis": "x",
+      "sign": 1,
+      "mat": "copper",
+      "in_mat": "dark"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "coil_fins": {
+    "rgb": [
+     0.74,
+     0.75,
+     0.76
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.08
+   },
+   "motor_grey": {
+    "rgb": [
+     0.18,
+     0.18,
+     0.19
+    ],
+    "rough": 0.45,
+    "finish": "enamel"
+   },
+   "copper": {
+    "rgb": [
+     0.8,
+     0.45,
+     0.3
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.04
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "mount": "box",
+  "dim_sources": {
+   "sizes": "read (size 04 column and figure 16): chassis width B 26.13 in, overall width A 33.98 in, discharge opening width F 22.84 in, discharge opening 8.08 in from the chassis top, discharge opening edge 1.62 in from the reference point, chassis (coil section) height 9.25 in, 9.42 in to the bottom of the drain pan, overall depth 15.28 in, control box 5.01 in wide and 9.47 in high, standing 3.4 in beyond the chassis end, its front 6.0 in behind the front face, primary coil location H 1.81 in (2 or 3 row), coil stubs 0.68 in below the top and 6.75 in apart, coil stubs end 2.49 in past the chassis, drain pan reaches 4.35 in past the chassis, 5/8 in OD coil connections",
+   "drawing": "measured from figure 16 rendered at 250 dpi (top view about 23.2 px/in from B, side view 23.8 px/in across from the 15.28 in depth and about 20 px/in vertically, the drawing is not uniformly scaled, +/-0.5 in): coil section depth 5.8 in, control box depth about 7.2 in, blower scrolls about 8.6 in across with centres 11.0 in behind the front and 4.5 in above the bottom, scrolls spanning 4.3 to 10.8 in and 15.6 to 22.0 in from the reference point, motor 4.2 in across between them, scroll outlets joining the coil section along the top 4.75 in, deck plate about 0.4 in",
+   "NOT SOURCED": "2-pipe coil only (the secondary reheat coil and its stubs at L and K are not modelled), coil face shown flush in the discharge opening, coil headers, valve package, drain and overflow fittings, motor mount, wiring, mounting holes and filter not modelled, scrolls drawn as plain cylinders with a box outlet, edge radii, colour values"
+  }
+ },
+ "23-vrfindoor": {
+  "builder": "d23c_cabinet",
+  "name": "VRF 4-way ceiling cassette indoor unit, 12 MBH, 33 x 33 in body with 37-13/32 in panel, shown face-on",
+  "products": [
+   {
+    "mfr": "Mitsubishi Electric (Mitsubishi Electric Sales Canada / Mitsubishi Electric Trane HVAC US)",
+    "cat": "PLFY-EP12NEMU-ER1 with PLP-41EAEU grille",
+    "desc": "CITY MULTI 4-way ceiling cassette, 12,000 Btu/h cooling, galvanized steel body 840 x 840 x 258 mm, grille 950 x 950 x 40 mm, 1/4 and 1/2 in flare refrigerant connections, 1-1/4 in OD drain with built-in condensate lift",
+    "urls": [
+     "https://bellsimons.com/ASSETS/DOCUMENTS/ITEMS/EN/plfy-ep12nemu-er1-submittal-25010.pdf",
+     "https://www.mitsubishitechinfo.ca/sites/default/files/SB_PLFY-EP12NEMU-ER1-T_202008.pdf"
+    ],
+    "file": "specs/mitsubishi_PLFY-EP12NEMU-ER1_submittal.pdf",
+    "note": "Mitsubishi Electric Trane submittal FORM# PLFY-EP12NEMU-ER1 - 202407 (3 pages) from a distributor copy, checked to be a PDF. The drawing text uses Japanese fonts that poppler cannot render, so page 3 was rendered with PyMuPDF. The Canadian MESCA submittal (second URL) refused the scripted download (connection reset), only its search index text was read"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 33.094,
+    "d": 10.1875,
+    "h": 33.094,
+    "mat": "galvanized",
+    "bevel": 0.1,
+    "boxes": [
+     {
+      "name": "panel",
+      "size": [
+       37.406,
+       1.575,
+       37.406
+      ],
+      "loc": [
+       0.0,
+       -5.212,
+       16.547
+      ],
+      "mat": "panel_white",
+      "bevel": 0.25
+     },
+     {
+      "name": "intake_grille",
+      "size": [
+       20.0,
+       0.06,
+       20.0
+      ],
+      "loc": [
+       0.0,
+       -6.029,
+       16.547
+      ],
+      "mat": "grille_white",
+      "bevel": 0.05
+     },
+     {
+      "name": "outlet0",
+      "size": [
+       20.875,
+       0.06,
+       2.047
+      ],
+      "loc": [
+       0,
+       -6.019,
+       32.767
+      ],
+      "mat": "slot_dark",
+      "bevel": 0.02
+     },
+     {
+      "name": "outlet1",
+      "size": [
+       20.875,
+       0.06,
+       2.047
+      ],
+      "loc": [
+       0,
+       -6.019,
+       0.327
+      ],
+      "mat": "slot_dark",
+      "bevel": 0.02
+     },
+     {
+      "name": "outlet2",
+      "size": [
+       2.047,
+       0.06,
+       20.875
+      ],
+      "loc": [
+       16.22,
+       -6.019,
+       16.547
+      ],
+      "mat": "slot_dark",
+      "bevel": 0.02
+     },
+     {
+      "name": "outlet3",
+      "size": [
+       2.047,
+       0.06,
+       20.875
+      ],
+      "loc": [
+       -16.22,
+       -6.019,
+       16.547
+      ],
+      "mat": "slot_dark",
+      "bevel": 0.02
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "panel_white": {
+    "rgb": [
+     0.82,
+     0.81,
+     0.78
+    ],
+    "rough": 0.4,
+    "finish": "plastic"
+   },
+   "grille_white": {
+    "rgb": [
+     0.78,
+     0.77,
+     0.74
+    ],
+    "rough": 0.5,
+    "finish": "plastic"
+   },
+   "slot_dark": {
+    "rgb": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rough": 0.7
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "mount": "box",
+  "dim_sources": {
+   "sizes": "read: main body 33-3/32 in (840) square, body height B 10-3/16 in (258), A 9-1/2 in (241) above the ceiling, body face 11/16 in (17) below the ceiling, grille 37-13/32 in (950) square and 1-9/16 in (40) thick, air intake grille 20 in (508) square, air outlet holes 20-7/8 in (530) long, outlet holes 1-15/32 in (37) and 3-1/2 in (89) inside the grille edge, body external finish galvanized steel sheet",
+   "drawing": "read from page 3 rendered at 200 dpi with PyMuPDF (the poppler render drops the dimension text). Grille position along the depth worked out from the read values: grille room face 23 mm in front of the body face (40 mm grille less the 17 mm the body drops below the ceiling)",
+   "orientation": "shown face-on like the troffer: the ceiling face (grille) toward the camera (-Y), the body above the ceiling along +Y, up in the picture is a horizontal direction on site",
+   "NOT SOURCED": "outlet slot width taken as the 52 mm between the 37 and 89 mm marks, intake grille louvres, auto vanes, corner pockets, sensor and display not modelled, refrigerant flare connections, drain socket, branch duct and fresh air knock-outs, suspension brackets and electrical box not modelled, edge radii, grille colour (the Canadian MESCA sheet text gives MUNSELL 1.0Y 9.2/0.2 for PLP-41EAEU, rendered as a near-white warm grey, conversion approximate), colour values"
+  }
+ },
+ "23-coilhw": {
+  "builder": "d23c_cabinet",
+  "name": "Duct mounted hot water reheat coil, 2 row, 12 x 12-1/2 in face, slip and drive both sides",
+  "products": [
+   {
+    "mfr": "Nailor Industries Inc.",
+    "cat": "V30HWC208 (unit size 7, 8, 2 row)",
+    "desc": "Single duct terminal unit hot water reheat coil, 1/2 in OD copper tubes, aluminum sine-wave rippled fins 10 per inch, 20 ga galvanized steel casing, 7/8 in OD copper male solder sweat connections, slip and drive both sides, AHRI certified",
+    "urls": [
+     "https://nailor.com/sites/default/files/documents/D30HWC-1_B_4.pdf"
+    ],
+    "file": "specs/nailor_D30HWC-1_hot_water_reheat_coil.pdf",
+    "note": "Nailor drawing D30HWC-1 (B series 3000, 4-15-25), 1 page, checked to be a PDF. Fits the Nailor D3001 size 8 VAV terminal already modelled as 23-vavbox"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 12.0,
+    "d": 2.2,
+    "h": 12.5,
+    "mat": "fin_alu",
+    "bevel": 0.01,
+    "boxes": [
+     {
+      "name": "top_plate",
+      "size": [
+       12.0,
+       5.0,
+       0.04
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       12.52
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     },
+     {
+      "name": "bottom_plate",
+      "size": [
+       12.0,
+       5.0,
+       0.04
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       -0.02
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     },
+     {
+      "name": "tube_sheet-1",
+      "size": [
+       0.06,
+       2.2,
+       12.5
+      ],
+      "loc": [
+       -6.03,
+       0.0,
+       6.25
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     },
+     {
+      "name": "drive_edge-1-1",
+      "size": [
+       0.06,
+       0.25,
+       11.1
+      ],
+      "loc": [
+       -6.03,
+       -2.375,
+       6.25
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     },
+     {
+      "name": "drive_edge-11",
+      "size": [
+       0.06,
+       0.25,
+       11.1
+      ],
+      "loc": [
+       -6.03,
+       2.375,
+       6.25
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     },
+     {
+      "name": "tube_sheet1",
+      "size": [
+       0.06,
+       2.2,
+       12.5
+      ],
+      "loc": [
+       6.03,
+       0.0,
+       6.25
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     },
+     {
+      "name": "drive_edge1-1",
+      "size": [
+       0.06,
+       0.25,
+       11.1
+      ],
+      "loc": [
+       6.03,
+       -2.375,
+       6.25
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     },
+     {
+      "name": "drive_edge11",
+      "size": [
+       0.06,
+       0.25,
+       11.1
+      ],
+      "loc": [
+       6.03,
+       2.375,
+       6.25
+      ],
+      "mat": "galvanized",
+      "bevel": 0.01
+     }
+    ],
+    "cyls": [
+     {
+      "name": "bend1_0_0",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       12.125
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_1",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       10.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_2",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       9.725
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_3",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       8.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_4",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       7.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_5",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       6.125
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_6",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       4.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_7",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       3.725
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_8",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       2.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_0_9",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       -0.58,
+       1.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_0",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       11.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_1",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       10.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_2",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       9.125
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_3",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       7.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_4",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       6.725
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_5",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       5.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_6",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       4.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_7",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       3.125
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_8",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       1.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend1_1_9",
+      "d": 0.5,
+      "len": 1.1,
+      "loc": [
+       6.61,
+       0.5,
+       0.725
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_1",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       10.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_2",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       9.725
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_3",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       8.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_4",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       7.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_5",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       6.125
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_6",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       4.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_7",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       3.725
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_8",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       2.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_0_9",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       -0.58,
+       1.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_0",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       11.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_1",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       10.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_2",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       9.125
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_3",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       7.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_4",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       6.725
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_5",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       5.525
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_6",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       4.325
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_7",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       3.125
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     },
+     {
+      "name": "bend-1_1_8",
+      "d": 0.5,
+      "len": 1.3,
+      "loc": [
+       -6.71,
+       0.5,
+       1.925
+      ],
+      "axis": "x",
+      "mat": "copper",
+      "verts": 24
+     }
+    ],
+    "ports": [
+     {
+      "d": 0.875,
+      "len": 3.5,
+      "loc": [
+       -6.06,
+       -0.58,
+       12.125
+      ],
+      "axis": "x",
+      "sign": -1,
+      "mat": "copper",
+      "in_mat": "dark"
+     },
+     {
+      "d": 0.875,
+      "len": 3.5,
+      "loc": [
+       -6.06,
+       0.5,
+       0.375
+      ],
+      "axis": "x",
+      "sign": -1,
+      "mat": "copper",
+      "in_mat": "dark"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "fin_alu": {
+    "rgb": [
+     0.8,
+     0.81,
+     0.82
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.1
+   },
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "copper": {
+    "rgb": [
+     0.8,
+     0.45,
+     0.3
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.04
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "mount": "box",
+  "dim_sources": {
+   "sizes": "read (unit size 7, 8, 2 row, V30HWC208): W 12 in (305), H 12 1/2 in (318), L 5 in (127), A 3 1/2 in (89) connection reach, B 3/8 in (10) top connection from the top, C 3/8 in (10) bottom connection from the bottom, D 7/8 in (22) OD connections, 1/2 in OD tubes, slip and drive edges 1/4 in (6) typ, return bends 1 1/8 in (29) max, 20 ga (1.00 mm) casing",
+   "drawing": "measured from the drawing rendered at 300 dpi (side view 36 px/in from L, front view 36.1 px/in from W): fin pack 2.2 in deep and centred in L, top connection 1.92 in and bottom connection 3.0 in from the entering face, tube pitch about 1.2 in, return bends on the connection side about 1.3 in, drive edges about 11.1 in tall",
+   "orientation": "air entering face toward the camera (-Y), connections on the left (-X)",
+   "NOT SOURCED": "return bends drawn as straight 1/2 in tube ends, not U shapes, the number of bends follows the measured pitch, individual fins not modelled (fin pack is one block with a noisy aluminium finish), mounting holes not modelled, edge radii, colour values"
+  }
+ },
+ "23-coilchw": {
+  "builder": "d23c_cabinet",
+  "name": "Chilled water cooling coil, 4 row, 31.5 x 27 in finned face, flanged galvanized casing, same end connections",
+  "products": [
+   {
+    "mfr": "Heatcraft (Luvata Grenada LLC), supplied as FloAire chilled water module coil CWC1-4",
+    "cat": "5WS1404B, FH 31.50 x FL 27.00, left hand",
+    "desc": "Chilled water coil type 5WS, 14 fins per inch, 4 rows, fin surface B, 5/8 in x 0.020 copper tubes, 0.0075 aluminum fins, flanged galvanized steel casing, 2.50 in MPT carbon steel connections, 0.50 FPT vent and drain on end cap, AHRI 410 certified, 113 lb",
+    "urls": [
+     "https://floaire.com/documents/catalog/coils/chilled-water-module/docs/cwc1-4.pdf"
+    ],
+    "file": "specs/heatcraft_5WS1404B_CWC1-4_certified_drawing.pdf",
+    "note": "Heatcraft certified drawing (scaled) 8.00.19.2 dated 8/21/2017 for FloAire item CWC1-4, 2 pages, checked to be a PDF. Dimensional data table on page 2"
+   }
+  ],
+  "dims": {
+   "cab": {
+    "w": 27.0,
+    "d": 7.5,
+    "h": 31.5,
+    "mat": "fin_alu",
+    "bevel": 0.01,
+    "boxes": [
+     {
+      "name": "top_channel",
+      "size": [
+       30.0,
+       7.5,
+       1.5
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       32.25
+      ],
+      "mat": "galvanized",
+      "bevel": 0.03
+     },
+     {
+      "name": "bottom_channel",
+      "size": [
+       30.0,
+       7.5,
+       1.5
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       -0.75
+      ],
+      "mat": "galvanized",
+      "bevel": 0.03
+     },
+     {
+      "name": "end_plate_left",
+      "size": [
+       1.5,
+       7.5,
+       31.5
+      ],
+      "loc": [
+       -14.25,
+       0.0,
+       15.75
+      ],
+      "mat": "galvanized",
+      "bevel": 0.03
+     },
+     {
+      "name": "end_plate_right",
+      "size": [
+       1.5,
+       7.5,
+       31.5
+      ],
+      "loc": [
+       14.25,
+       0.0,
+       15.75
+      ],
+      "mat": "galvanized",
+      "bevel": 0.03
+     }
+    ],
+    "ports": [
+     {
+      "d": 3.0,
+      "len": 4.75,
+      "loc": [
+       15.0,
+       1.95,
+       28.25
+      ],
+      "axis": "x",
+      "sign": 1,
+      "mat": "steel_pipe",
+      "in_mat": "dark"
+     },
+     {
+      "d": 3.0,
+      "len": 4.75,
+      "loc": [
+       15.0,
+       -1.95,
+       1.25
+      ],
+      "axis": "x",
+      "sign": 1,
+      "mat": "steel_pipe",
+      "in_mat": "dark"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "fin_alu": {
+    "rgb": [
+     0.8,
+     0.81,
+     0.82
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.1
+   },
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.0,
+    "noise_scale": 2.5
+   },
+   "steel_pipe": {
+    "rgb": [
+     0.25,
+     0.25,
+     0.26
+    ],
+    "rough": 0.45,
+    "metal": 1.0,
+    "noise": 0.05
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.8
+   }
+  },
+  "mount": "box",
+  "dim_sources": {
+   "sizes": "read (dimensional data table and drawing): casing H 34.50 in high, L 30.00 in long, W 7.50 in deep along the airflow, finned height FH 31.50, finned length FL 27.00, top and bottom casing members S1 and S2 1.50, end plates R and T 1.50, overall length with connections I 34.75 (connections reach 4.75 past the casing), return connection C 4.75 below the top and A 1.80 from one face, supply connection E 2.75 above the bottom and B 1.80 from the other face, 2.50 in MPT connections, supply on the leaving air side (general note 3)",
+   "drawing": "measured from page 2 rendered at 90 dpi (about 4.8 px/in from I): connection nipples about 3.0 in across, the return connection sits 1.80 in from the entering face and the supply 1.80 in from the leaving face as drawn in the end view",
+   "orientation": "entering air face toward the camera (-Y), connections on the right (+X)",
+   "NOT SOURCED": "fin pack drawn as one block filling the casing depth, casing face flanges, headers, vent and drain plugs and tube bends not modelled, fin block depth equal to the casing depth, edge radii, colour values, end plates drawn between the top and bottom members"
+  }
+ }
+}

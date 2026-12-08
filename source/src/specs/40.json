@@ -1,0 +1,7375 @@
+{
+ "40-flange": {
+  "builder": "d40_proc",
+  "name": "2 in Class 150 raised face weld neck flange, standard bore, ASME B16.5",
+  "products": [
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (ordered by size, class, facing, bore and material)",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+    ],
+    "file": "specs/transam_P04-05_CL150_flanges_B16.5.pdf",
+    "note": "Trans Am catalogue pages 4 and 5, Dimensions of Flanges to ASME B16.5 Class 150, checked to be a PDF (2 pages). No part numbers are printed, the product is the B16.5 flange as stocked",
+    "desc": "NPS 2 Class 150 welding neck flange, 1/16 in raised face, ASME B16.5"
+   },
+   {
+    "mfr": "Coastal Flange, Inc.",
+    "cat": "NOT PUBLISHED (ANSI B16.5 Class 150 welding neck, standard bore)",
+    "desc": "ANSI B16.5 Class 150 welding neck flanges table, used only for the standard bore",
+    "urls": [
+     "https://catalog.coastalflange.com/Asset/150-WN.pdf"
+    ],
+    "file": "specs/coastalflange_150-WN.pdf",
+    "note": "checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "flange",
+      "axis": "x",
+      "mat": "a105_forged",
+      "steps": 128,
+      "profile": [
+       [
+        1.035,
+        0.0
+       ],
+       [
+        1.19,
+        0.0
+       ],
+       [
+        1.53,
+        1.75
+       ],
+       [
+        3.0,
+        1.75
+       ],
+       [
+        3.0,
+        2.44
+       ],
+       [
+        1.81,
+        2.44
+       ],
+       [
+        1.81,
+        2.5
+       ],
+       [
+        1.035,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "bolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 4.75,
+      "start_deg": 45,
+      "holes": {
+       "parts": [
+        "flange"
+       ],
+       "d": 0.75,
+       "len": 1.2,
+       "c": [
+        2.095
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "materials": {
+   "a105_forged": {
+    "rgb": [
+     0.34,
+     0.33,
+     0.32
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "noise": 0.08,
+    "noise_scale": 20
+   }
+  },
+  "dim_sources": {
+   "flange": "read: Trans Am Class 150 NPS 2: O 6.00, tf 0.69 (min, raised face not included), X (hub) 3.06, A (hub at bevel) 2.38, Y 2.44 (W/N length through hub, raised face not included), R (raised face) 3.62, 1/16 in raised face",
+   "bolting": "read: Trans Am NPS 2: W (bolt circle) 4.75, 4 holes 0.75, 5/8 bolts. Holes straddle the centre lines (B16.5 practice, start 45 deg)",
+   "bore": "read: Coastal Flange 150-WN NPS 2 standard bore B 2.07 (Trans Am note 2: welding neck bore specified by the purchaser), Coastal also lists T 0.75 and Y 2.50 with the raised face, consistent with Trans Am plus 0.06",
+   "NOT SOURCED": "hub drawn as a straight cone from X at the back face to A at the weld end (no straight neck, no hub fillet), weld bevel (37.5 deg) not modelled, raised face serrations not modelled, stamping not modelled, steel colour and finish"
+  }
+ },
+ "40-blind": {
+  "builder": "d40_proc",
+  "name": "2 in Class 150 raised face blind flange, ASME B16.5",
+  "products": [
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (ordered by size, class, facing, bore and material)",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+    ],
+    "file": "specs/transam_P04-05_CL150_flanges_B16.5.pdf",
+    "note": "Trans Am catalogue pages 4 and 5, Dimensions of Flanges to ASME B16.5 Class 150, checked to be a PDF (2 pages). No part numbers are printed, the product is the B16.5 flange as stocked",
+    "desc": "NPS 2 Class 150 blind flange, 1/16 in raised face, ASME B16.5"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "blind",
+      "axis": "x",
+      "mat": "a105_forged",
+      "steps": 128,
+      "profile": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        3.0,
+        0.0
+       ],
+       [
+        3.0,
+        0.69
+       ],
+       [
+        1.81,
+        0.69
+       ],
+       [
+        1.81,
+        0.75
+       ],
+       [
+        0.0,
+        0.75
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "bolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 4.75,
+      "start_deg": 45,
+      "holes": {
+       "parts": [
+        "blind"
+       ],
+       "d": 0.75,
+       "len": 1.2,
+       "c": [
+        0.345
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "materials": {
+   "a105_forged": {
+    "rgb": [
+     0.34,
+     0.33,
+     0.32
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "noise": 0.08,
+    "noise_scale": 20
+   }
+  },
+  "dim_sources": {
+   "blind": "read: Trans Am Class 150 NPS 2: O 6.00, tf 0.69 (min, raised face not included), R (raised face) 3.62, 1/16 in raised face, blind drawing shows a flat disc with no hub",
+   "bolting": "read: Trans Am NPS 2: W (bolt circle) 4.75, 4 holes 0.75. Holes straddle the centre lines (B16.5 practice, start 45 deg)",
+   "NOT SOURCED": "raised face serrations, stamping, steel colour and finish"
+  }
+ },
+ "40-valveballp4": {
+  "builder": "d40_proc",
+  "name": "2 in Class 150 carbon steel flanged ball valve, lever operated",
+  "products": [
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "F-510-CS-R-66-FS (2 in)",
+    "desc": "Class 150 carbon steel flanged ball valve, unibody, blowout-proof stem, 316 SS trim, mounting pad, fire safe, vented ball, 285 psi non-shock CWP, ASME B16.34, B16.5, MSS SP 72, API 607, 608, 598",
+    "urls": [
+     "https://media.nibco.com/asset/77f6bbf7-4056-4f46-aaa7-81406dadb531/F-510-CS-R-66-FS-Spec-Sheet.pdf"
+    ],
+    "file": "specs/nibco_F-510-CS-R-66-FS_spec_sheet.pdf",
+    "note": "NIBCO spec sheet page 77 revised 7/19/2018, checked to be a PDF (1 page). Flange drilling from the Trans Am B16.5 table (the sheet states B16.5 conformance)"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (ordered by size, class, facing, bore and material)",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+    ],
+    "file": "specs/transam_P04-05_CL150_flanges_B16.5.pdf",
+    "note": "Trans Am catalogue pages 4 and 5, Dimensions of Flanges to ASME B16.5 Class 150, checked to be a PDF (2 pages). No part numbers are printed, the product is the B16.5 flange as stocked",
+    "desc": "B16.5 Class 150 NPS 2 flange drilling and raised face used for the valve end flanges"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "x",
+      "mat": "wcb_cast",
+      "steps": 128,
+      "profile": [
+       [
+        1.0,
+        0.0
+       ],
+       [
+        1.81,
+        0.0
+       ],
+       [
+        1.81,
+        0.06
+       ],
+       [
+        3.0,
+        0.06
+       ],
+       [
+        3.0,
+        0.68
+       ],
+       [
+        1.46,
+        0.68
+       ],
+       [
+        1.25,
+        0.95
+       ],
+       [
+        1.1,
+        1.35
+       ],
+       [
+        1.1,
+        5.6
+       ],
+       [
+        1.25,
+        6.0
+       ],
+       [
+        1.46,
+        6.32
+       ],
+       [
+        3.0,
+        6.32
+       ],
+       [
+        3.0,
+        6.94
+       ],
+       [
+        1.81,
+        6.94
+       ],
+       [
+        1.81,
+        7.0
+       ],
+       [
+        1.0,
+        7.0
+       ],
+       [
+        1.0,
+        6.3
+       ],
+       [
+        0.75,
+        5.5
+       ],
+       [
+        0.75,
+        1.5
+       ],
+       [
+        1.0,
+        0.7
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "bolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 4.75,
+      "start_deg": 45,
+      "holes": {
+       "parts": [
+        "body",
+        "body"
+       ],
+       "d": 0.75,
+       "len": 0.9,
+       "c": [
+        0.37,
+        6.63
+       ]
+      }
+     }
+    ],
+    "cyls": [
+     {
+      "name": "bottom_boss",
+      "d": 1.16,
+      "len": 0.8,
+      "loc": [
+       3.5,
+       0,
+       -1.25
+      ],
+      "axis": "z",
+      "mat": "wcb_cast",
+      "bevel": 0.05
+     },
+     {
+      "name": "neck",
+      "d": 1.16,
+      "len": 0.6,
+      "loc": [
+       3.5,
+       0,
+       1.2
+      ],
+      "axis": "z",
+      "mat": "wcb_cast",
+      "bevel": 0.03
+     },
+     {
+      "name": "stem",
+      "d": 0.5,
+      "len": 0.9,
+      "loc": [
+       3.5,
+       0,
+       2.5
+      ],
+      "axis": "z",
+      "mat": "steel_zinc"
+     },
+     {
+      "name": "gland_nut",
+      "d": 0.87,
+      "len": 0.2,
+      "loc": [
+       3.5,
+       0,
+       2.17
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "lever_nut",
+      "d": 0.87,
+      "len": 0.2,
+      "loc": [
+       3.5,
+       0,
+       2.95
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "pad_bolt0",
+      "d": 0.43,
+      "len": 0.17,
+      "loc": [
+       4.23,
+       0.73,
+       2.155
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     },
+     {
+      "name": "pad_bolt1",
+      "d": 0.43,
+      "len": 0.17,
+      "loc": [
+       2.77,
+       0.73,
+       2.155
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     },
+     {
+      "name": "pad_bolt2",
+      "d": 0.43,
+      "len": 0.17,
+      "loc": [
+       4.23,
+       -0.73,
+       2.155
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     },
+     {
+      "name": "pad_bolt3",
+      "d": 0.43,
+      "len": 0.17,
+      "loc": [
+       2.77,
+       -0.73,
+       2.155
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     }
+    ],
+    "boxes": [
+     {
+      "name": "pad",
+      "size": [
+       3.0,
+       2.06,
+       0.61
+      ],
+      "loc": [
+       3.5,
+       0,
+       1.765
+      ],
+      "mat": "wcb_cast",
+      "bevel": 0.08
+     },
+     {
+      "name": "lever_hub",
+      "size": [
+       1.0,
+       0.7,
+       0.18
+      ],
+      "loc": [
+       3.3,
+       0,
+       2.75
+      ],
+      "mat": "steel_black",
+      "bevel": 0.03
+     }
+    ],
+    "tubes": [
+     {
+      "name": "lever",
+      "pts": [
+       [
+        3.5,
+        0,
+        2.75
+       ],
+       [
+        2.9,
+        0,
+        2.75
+       ],
+       [
+        2.2,
+        0,
+        4.69
+       ],
+       [
+        -5.630000000000001,
+        0,
+        4.69
+       ]
+      ],
+      "od": 0.375,
+      "bend_r": 0.3,
+      "mat": "steel_black"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "wcb_cast": {
+    "rgb": [
+     0.3,
+     0.25,
+     0.21
+    ],
+    "rough": 0.6,
+    "metal": 0.6,
+    "noise": 0.12,
+    "noise_scale": 12
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06,
+    "finish": "plated"
+   },
+   "steel_black": {
+    "rgb": [
+     0.12,
+     0.12,
+     0.12
+    ],
+    "rough": 0.4,
+    "metal": 1.0
+   }
+  },
+  "dim_sources": {
+   "table": "read: F-510-CS-R-66-FS 2 in: A (face to face) 7.00, B 3.00, C (flange thickness) 0.62, D (flange OD) 6.00, E (end port) 2.00, F (ball bore) 1.50, G (lever from stem) 9.13, H (axis to lever top) 4.88, K 1.36, L 0.56, M 2.06, N .250-20 pad bolts, O and P (pad bolt square) 1.46, weight 17 lb",
+   "materials": "read: body and end piece ASTM A216 WCB, ball CF8M, stem 316, pack gland nut carbon steel plated",
+   "flanges": "read: Trans Am B16.5 Class 150 NPS 2: raised face 3.62 x 1/16 in, bolt circle 4.75, 4 holes 0.75 (the sheet states B16.5 conformance)",
+   "profile": "measured from the 1/2 in - 2 in section drawing rendered at 400 dpi and doubled, 82 px/in from A (575 px for 7.00, D 495 px for 6.00 checks at 82.5): flange back faces 0.68 from each face, neck from r 1.46 at the flange to the body r 1.10 over 0.67, body r 1.10, bottom boss 1.16 wide to 1.65 below the axis, pad 3.0 long from 1.46 to 2.07 above the axis, lever rising about 0.6 past the stem",
+   "stem position": "B reads 3.00 but the drawing measures 3.54 and every other size has B = A/2, so the stem is placed at A/2 = 3.50 (question for Gabriel)",
+   "NOT SOURCED": "whether C includes the raised face (taken as excluding it), pad width across the pipe (2.06), stem diameter (0.50), gland and lever nut size, lever section (0.375 round), lever hub, end bore taper, stop plate and lettering not modelled, cast steel colour and finish"
+  }
+ },
+ "40-valvegatep4": {
+  "builder": "d40_proc",
+  "name": "2 in Class 125 iron body gate valve, flanged, OS and Y, bolted bonnet, handwheel",
+  "products": [
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "F-617-O (2 in)",
+    "desc": "Class 125 iron body gate valve, bolted bonnet, outside screw and yoke, solid wedge, bronze mounted, flanged, 200 psi non-shock CWP, 125 psi saturated steam, MSS SP-70",
+    "urls": [
+     "https://catalog.nibco.com/Asset/FT617OBI.pdf"
+    ],
+    "file": "specs/nibco_F-617-O_spec_sheet_2016.pdf",
+    "note": "NIBCO catalogue page 39 revised 2/29/2016, checked to be a PDF (1 page)"
+   },
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "LD-2000 / WD-2000 (2 in table, flange drilling only)",
+    "desc": "butterfly valve sheet stating Std ASME Class 125/150 flanges, used for the 2 in bolt circle (M 4 3/4, 4 x 5/8-11)",
+    "urls": [
+     "https://catalog.nibco.com/Asset/LDWD2000BF.pdf"
+    ],
+    "file": "specs/nibco_LD-2000_WD-2000_spec_sheet_2014.pdf",
+    "note": "checked to be a PDF (1 page)"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (B16.5 Class 150 table, bolt hole size only)",
+    "desc": "NPS 2 bolt holes 0.75 for 5/8 bolts",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+    ],
+    "file": "specs/transam_P04-05_CL150_flanges_B16.5.pdf",
+    "note": "checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "x",
+      "mat": "ci_paint",
+      "steps": 128,
+      "profile": [
+       [
+        1.0,
+        0.0
+       ],
+       [
+        3.0,
+        0.0
+       ],
+       [
+        3.0,
+        0.63
+       ],
+       [
+        2.79,
+        0.63
+       ],
+       [
+        2.79,
+        6.37
+       ],
+       [
+        3.0,
+        6.37
+       ],
+       [
+        3.0,
+        7.0
+       ],
+       [
+        1.0,
+        7.0
+       ]
+      ]
+     },
+     {
+      "name": "bonnet",
+      "axis": "z",
+      "c": [
+       3.5,
+       0.0
+      ],
+      "mat": "ci_paint",
+      "profile": [
+       [
+        0.0,
+        5.36
+       ],
+       [
+        1.7,
+        5.36
+       ],
+       [
+        1.7,
+        7.9
+       ],
+       [
+        1.2,
+        8.48
+       ],
+       [
+        0.0,
+        8.48
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "bolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 4.75,
+      "start_deg": 45,
+      "holes": {
+       "parts": [
+        "body",
+        "body"
+       ],
+       "d": 0.75,
+       "len": 0.9,
+       "c": [
+        0.315,
+        6.685
+       ]
+      }
+     }
+    ],
+    "boxes": [
+     {
+      "name": "neck",
+      "size": [
+       4.24,
+       3.0,
+       2.6
+      ],
+      "loc": [
+       3.5,
+       0,
+       3.4
+      ],
+      "mat": "ci_paint",
+      "bevel": 0.3
+     },
+     {
+      "name": "bonnet_flange",
+      "size": [
+       5.27,
+       3.6,
+       1.34
+      ],
+      "loc": [
+       3.5,
+       0,
+       4.69
+      ],
+      "mat": "ci_paint",
+      "bevel": 0.12
+     },
+     {
+      "name": "gland_flange",
+      "size": [
+       4.1,
+       1.4,
+       0.45
+      ],
+      "loc": [
+       3.5,
+       0,
+       10.95
+      ],
+      "mat": "ci_paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "yoke_arm_l",
+      "size": [
+       0.5,
+       0.9,
+       4.9
+      ],
+      "loc": [
+       2.7,
+       0,
+       10.95
+      ],
+      "mat": "ci_paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "yoke_arm_r",
+      "size": [
+       0.5,
+       0.9,
+       4.9
+      ],
+      "loc": [
+       4.3,
+       0,
+       10.95
+      ],
+      "mat": "ci_paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "yoke_head",
+      "size": [
+       3.2,
+       1.4,
+       1.2
+      ],
+      "loc": [
+       3.5,
+       0,
+       14.1
+      ],
+      "mat": "ci_paint",
+      "bevel": 0.15
+     }
+    ],
+    "cyls": [
+     {
+      "name": "bottom_boss",
+      "d": 1.96,
+      "len": 0.5,
+      "loc": [
+       3.5,
+       0,
+       -2.85
+      ],
+      "axis": "z",
+      "mat": "ci_paint",
+      "bevel": 0.08
+     },
+     {
+      "name": "stem",
+      "d": 0.7,
+      "len": 7.5,
+      "loc": [
+       3.5,
+       0,
+       12.15
+      ],
+      "axis": "z",
+      "mat": "brass"
+     },
+     {
+      "name": "hw_hub",
+      "d": 1.3,
+      "len": 0.6,
+      "loc": [
+       3.5,
+       0,
+       15.4
+      ],
+      "axis": "z",
+      "mat": "ci_paint",
+      "bevel": 0.08
+     },
+     {
+      "name": "hw_nut",
+      "d": 1.0,
+      "len": 0.3,
+      "loc": [
+       3.5,
+       0,
+       15.85
+      ],
+      "axis": "z",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bon_bolt0",
+      "d": 0.5,
+      "len": 2.0,
+      "loc": [
+       5.65,
+       1.3,
+       4.85
+      ],
+      "axis": "z",
+      "mat": "steel_black"
+     },
+     {
+      "name": "bon_bolt1",
+      "d": 0.5,
+      "len": 2.0,
+      "loc": [
+       5.65,
+       -1.3,
+       4.85
+      ],
+      "axis": "z",
+      "mat": "steel_black"
+     },
+     {
+      "name": "bon_bolt2",
+      "d": 0.5,
+      "len": 2.0,
+      "loc": [
+       1.35,
+       1.3,
+       4.85
+      ],
+      "axis": "z",
+      "mat": "steel_black"
+     },
+     {
+      "name": "bon_bolt3",
+      "d": 0.5,
+      "len": 2.0,
+      "loc": [
+       1.35,
+       -1.3,
+       4.85
+      ],
+      "axis": "z",
+      "mat": "steel_black"
+     },
+     {
+      "name": "bon_nut0",
+      "d": 0.9,
+      "len": 0.45,
+      "loc": [
+       5.65,
+       1.3,
+       5.6
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bon_nut1",
+      "d": 0.9,
+      "len": 0.45,
+      "loc": [
+       5.65,
+       -1.3,
+       5.6
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bon_nut2",
+      "d": 0.9,
+      "len": 0.45,
+      "loc": [
+       1.35,
+       1.3,
+       5.6
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bon_nut3",
+      "d": 0.9,
+      "len": 0.45,
+      "loc": [
+       1.35,
+       -1.3,
+       5.6
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "gl_bolt0",
+      "d": 0.38,
+      "len": 2.6,
+      "loc": [
+       4.95,
+       0,
+       10.0
+      ],
+      "axis": "z",
+      "mat": "steel_black"
+     },
+     {
+      "name": "gl_bolt1",
+      "d": 0.38,
+      "len": 2.6,
+      "loc": [
+       2.05,
+       0,
+       10.0
+      ],
+      "axis": "z",
+      "mat": "steel_black"
+     },
+     {
+      "name": "gl_nut0",
+      "d": 0.65,
+      "len": 0.35,
+      "loc": [
+       4.95,
+       0,
+       11.35
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "gl_nut1",
+      "d": 0.65,
+      "len": 0.35,
+      "loc": [
+       2.05,
+       0,
+       11.35
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "yk_nut0",
+      "d": 0.65,
+      "len": 0.35,
+      "loc": [
+       5.1,
+       0,
+       14.85
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "yk_nut1",
+      "d": 0.65,
+      "len": 0.35,
+      "loc": [
+       1.9,
+       0,
+       14.85
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     }
+    ],
+    "tubes": [
+     {
+      "name": "hw_rim",
+      "pts": [
+       [
+        7.25,
+        0.0,
+        15.25
+       ],
+       [
+        7.217918230151788,
+        0.4894732208251934,
+        15.25
+       ],
+       [
+        7.122221848584006,
+        0.9705714191344528,
+        15.25
+       ],
+       [
+        6.964548246917325,
+        1.4350628713690867,
+        15.25
+       ],
+       [
+        6.747595264191645,
+        1.8749999999999998,
+        15.25
+       ],
+       [
+        6.4750750260921315,
+        2.2828553587827023,
+        15.25
+       ],
+       [
+        6.151650429449553,
+        2.651650429449553,
+        15.25
+       ],
+       [
+        5.782855358782703,
+        2.975075026092132,
+        15.25
+       ],
+       [
+        5.375,
+        3.2475952641916446,
+        15.25
+       ],
+       [
+        4.935062871369087,
+        3.4645482469173254,
+        15.25
+       ],
+       [
+        4.470571419134453,
+        3.6222218485840063,
+        15.25
+       ],
+       [
+        3.989473220825194,
+        3.717918230151789,
+        15.25
+       ],
+       [
+        3.5000000000000004,
+        3.75,
+        15.25
+       ],
+       [
+        3.0105267791748065,
+        3.717918230151789,
+        15.25
+       ],
+       [
+        2.529428580865548,
+        3.6222218485840063,
+        15.25
+       ],
+       [
+        2.0649371286309144,
+        3.464548246917326,
+        15.25
+       ],
+       [
+        1.6250000000000009,
+        3.247595264191645,
+        15.25
+       ],
+       [
+        1.2171446412172977,
+        2.975075026092132,
+        15.25
+       ],
+       [
+        0.8483495705504471,
+        2.6516504294495533,
+        15.25
+       ],
+       [
+        0.5249249739078685,
+        2.282855358782703,
+        15.25
+       ],
+       [
+        0.252404735808355,
+        1.8749999999999998,
+        15.25
+       ],
+       [
+        0.035451753082674564,
+        1.4350628713690872,
+        15.25
+       ],
+       [
+        -0.12222184858400587,
+        0.9705714191344538,
+        15.25
+       ],
+       [
+        -0.2179182301517888,
+        0.48947322082519495,
+        15.25
+       ],
+       [
+        -0.25,
+        4.592425496802575e-16,
+        15.25
+       ],
+       [
+        -0.2179182301517888,
+        -0.4894732208251941,
+        15.25
+       ],
+       [
+        -0.12222184858400631,
+        -0.970571419134453,
+        15.25
+       ],
+       [
+        0.03545175308267412,
+        -1.4350628713690863,
+        15.25
+       ],
+       [
+        0.25240473580835454,
+        -1.874999999999999,
+        15.25
+       ],
+       [
+        0.5249249739078681,
+        -2.2828553587827023,
+        15.25
+       ],
+       [
+        0.8483495705504454,
+        -2.6516504294495515,
+        15.25
+       ],
+       [
+        1.2171446412172968,
+        -2.975075026092131,
+        15.25
+       ],
+       [
+        1.6249999999999982,
+        -3.247595264191644,
+        15.25
+       ],
+       [
+        2.0649371286309144,
+        -3.464548246917326,
+        15.25
+       ],
+       [
+        2.529428580865548,
+        -3.6222218485840063,
+        15.25
+       ],
+       [
+        3.0105267791748065,
+        -3.717918230151789,
+        15.25
+       ],
+       [
+        3.499999999999999,
+        -3.75,
+        15.25
+       ],
+       [
+        3.989473220825192,
+        -3.7179182301517892,
+        15.25
+       ],
+       [
+        4.470571419134451,
+        -3.6222218485840068,
+        15.25
+       ],
+       [
+        4.935062871369084,
+        -3.4645482469173263,
+        15.25
+       ],
+       [
+        5.375,
+        -3.2475952641916446,
+        15.25
+       ],
+       [
+        5.782855358782699,
+        -2.975075026092134,
+        15.25
+       ],
+       [
+        6.151650429449552,
+        -2.6516504294495538,
+        15.25
+       ],
+       [
+        6.4750750260921315,
+        -2.282855358782703,
+        15.25
+       ],
+       [
+        6.747595264191644,
+        -1.8750000000000018,
+        15.25
+       ],
+       [
+        6.964548246917326,
+        -1.4350628713690858,
+        15.25
+       ],
+       [
+        7.122221848584005,
+        -0.9705714191344559,
+        15.25
+       ],
+       [
+        7.217918230151788,
+        -0.48947322082519384,
+        15.25
+       ],
+       [
+        7.25,
+        -9.18485099360515e-16,
+        15.25
+       ]
+      ],
+      "od": 0.55,
+      "mat": "ci_paint"
+     },
+     {
+      "name": "hw_spoke0",
+      "pts": [
+       [
+        3.853553390593274,
+        0.35355339059327373,
+        15.4
+       ],
+       [
+        6.045584412271571,
+        2.545584412271571,
+        15.25
+       ]
+      ],
+      "od": 0.4,
+      "mat": "ci_paint"
+     },
+     {
+      "name": "hw_spoke1",
+      "pts": [
+       [
+        3.146446609406726,
+        0.3535533905932738,
+        15.4
+       ],
+       [
+        0.954415587728429,
+        2.5455844122715714,
+        15.25
+       ]
+      ],
+      "od": 0.4,
+      "mat": "ci_paint"
+     },
+     {
+      "name": "hw_spoke2",
+      "pts": [
+       [
+        3.146446609406726,
+        -0.35355339059327373,
+        15.4
+       ],
+       [
+        0.9544155877284282,
+        -2.545584412271571,
+        15.25
+       ]
+      ],
+      "od": 0.4,
+      "mat": "ci_paint"
+     },
+     {
+      "name": "hw_spoke3",
+      "pts": [
+       [
+        3.8535533905932735,
+        -0.35355339059327384,
+        15.4
+       ],
+       [
+        6.0455844122715705,
+        -2.545584412271572,
+        15.25
+       ]
+      ],
+      "od": 0.4,
+      "mat": "ci_paint"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "ci_paint": {
+    "rgb": [
+     0.11,
+     0.12,
+     0.13
+    ],
+    "rough": 0.5,
+    "finish": "enamel"
+   },
+   "brass": {
+    "rgb": [
+     0.72,
+     0.55,
+     0.3
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.06
+   },
+   "steel_black": {
+    "rgb": [
+     0.12,
+     0.12,
+     0.12
+    ],
+    "rough": 0.4,
+    "metal": 1.0
+   }
+  },
+  "dim_sources": {
+   "table": "read: F-617-O 2 in: A (face to face) 7.00, B (axis to top, open) 16.31, C (handwheel) 8, D (flange OD) 6.00, E (flange thickness) 0.63, 41 lb",
+   "materials": "read: body, bonnet and wedge cast iron ASTM A126 Class B, handwheel cast iron, stem brass C36000, handwheel nut cast bronze, bolts and nuts steel",
+   "flanges": "read: NIBCO LD-2000 sheet (Std ASME Class 125/150 flanges) 2 in bolt circle M 4 3/4 with 5/8-11 bolts, Trans Am B16.5 NPS 2 holes 0.75, 4 holes straddling the centre lines",
+   "drawing": "measured from the generic F-617-O section drawing rendered at 300 dpi: A is 322 px (46 px/in) and B is 713 px (43.7 px/in), so it was read at 44.8 px/in, about +/-0.15 in. The drawn flange is oversize for 2 in (D 327 px), so flanges come from the table. Body barrel r 2.79, neck 4.24 wide to 4.69 up, bonnet flange 5.27 wide from 4.02 to 5.36, bonnet r 1.70 to 8.48, gland flange 4.1 wide at 10.7 to 11.2, yoke arms at +/-0.8, yoke head 3.2 wide at 13.5 to 14.7, stem 0.70, handwheel rim at 15.0 to 15.5, bottom boss 1.96 wide, bonnet bolts at +/-2.15, gland bolts at +/-1.45, yoke nuts at +/-1.6",
+   "NOT SOURCED": "the drawing is generic and not uniformly scaled for 2 in, every size above is approximate. Depths across the pipe (neck 3.0, bonnet flange 3.6, gland 1.4, yoke 0.9 and 1.4), bonnet bolt spacing across the pipe (+/-1.3), body drawn as a round barrel, bore (2.00), handwheel spoke count (4) and section, rim section 0.55, stem threads, ID plate and lettering not modelled, paint colour"
+  }
+ },
+ "40-valvebutterfly": {
+  "builder": "d40_proc",
+  "name": "2 in lug style butterfly valve, ductile iron body, EPDM liner, aluminum bronze disc (bare shaft)",
+  "products": [
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "LD-2000 (2 in)",
+    "desc": "200 psi lug style butterfly valve, ductile iron body, extended neck, geometric drive, molded-in EPDM liner, aluminum bronze disc, MSS SP-67, install between Std ASME Class 125/150 flanges",
+    "urls": [
+     "https://catalog.nibco.com/Asset/LDWD2000BF.pdf"
+    ],
+    "file": "specs/nibco_LD-2000_WD-2000_spec_sheet_2014.pdf",
+    "note": "NIBCO catalogue page 9 revision 6/5/2014, checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body_ring",
+      "axis": "x",
+      "mat": "di_body",
+      "steps": 128,
+      "profile": [
+       [
+        1.71,
+        -0.844
+       ],
+       [
+        2.0,
+        -0.844
+       ],
+       [
+        2.0,
+        0.844
+       ],
+       [
+        1.71,
+        0.844
+       ]
+      ]
+     },
+     {
+      "name": "liner",
+      "axis": "x",
+      "mat": "epdm",
+      "steps": 128,
+      "profile": [
+       [
+        1.265,
+        -0.906
+       ],
+       [
+        1.71,
+        -0.906
+       ],
+       [
+        1.71,
+        0.906
+       ],
+       [
+        1.265,
+        0.906
+       ]
+      ]
+     },
+     {
+      "name": "disc",
+      "axis": "x",
+      "mat": "al_bronze",
+      "steps": 96,
+      "profile": [
+       [
+        0.0,
+        -0.18
+       ],
+       [
+        1.0,
+        -0.12
+       ],
+       [
+        1.26,
+        0.0
+       ],
+       [
+        1.0,
+        0.12
+       ],
+       [
+        0.0,
+        0.18
+       ]
+      ]
+     },
+     {
+      "name": "lug0",
+      "axis": "x",
+      "c": [
+       1.6794,
+       1.6794
+      ],
+      "mat": "di_body",
+      "profile": [
+       [
+        0.0,
+        -0.844
+       ],
+       [
+        0.625,
+        -0.844
+       ],
+       [
+        0.625,
+        0.844
+       ],
+       [
+        0.0,
+        0.844
+       ]
+      ],
+      "steps": 48
+     },
+     {
+      "name": "lug1",
+      "axis": "x",
+      "c": [
+       -1.6794,
+       1.6794
+      ],
+      "mat": "di_body",
+      "profile": [
+       [
+        0.0,
+        -0.844
+       ],
+       [
+        0.625,
+        -0.844
+       ],
+       [
+        0.625,
+        0.844
+       ],
+       [
+        0.0,
+        0.844
+       ]
+      ],
+      "steps": 48
+     },
+     {
+      "name": "lug2",
+      "axis": "x",
+      "c": [
+       -1.6794,
+       -1.6794
+      ],
+      "mat": "di_body",
+      "profile": [
+       [
+        0.0,
+        -0.844
+       ],
+       [
+        0.625,
+        -0.844
+       ],
+       [
+        0.625,
+        0.844
+       ],
+       [
+        0.0,
+        0.844
+       ]
+      ],
+      "steps": 48
+     },
+     {
+      "name": "lug3",
+      "axis": "x",
+      "c": [
+       1.6794,
+       -1.6794
+      ],
+      "mat": "di_body",
+      "profile": [
+       [
+        0.0,
+        -0.844
+       ],
+       [
+        0.625,
+        -0.844
+       ],
+       [
+        0.625,
+        0.844
+       ],
+       [
+        0.0,
+        0.844
+       ]
+      ],
+      "steps": 48
+     }
+    ],
+    "circ": [
+     {
+      "name": "lugbolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 4.75,
+      "start_deg": 45,
+      "holes": {
+       "parts": [
+        "lug0",
+        "lug1",
+        "lug2",
+        "lug3"
+       ],
+       "d": 0.53,
+       "len": 2.0,
+       "c": [
+        0,
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "name": "plate",
+      "axis": "z",
+      "n": 4,
+      "bc": 3.25,
+      "start_deg": 45,
+      "studs": {
+       "d": 0.437,
+       "s0": 5.0,
+       "s1": 5.38,
+       "mat": "hole_dark"
+      }
+     }
+    ],
+    "boxes": [
+     {
+      "name": "neck",
+      "size": [
+       1.04,
+       1.04,
+       3.2
+      ],
+      "loc": [
+       0,
+       0,
+       3.4
+      ],
+      "mat": "di_body",
+      "bevel": 0.12
+     },
+     {
+      "name": "top_plate",
+      "size": [
+       3.25,
+       3.25,
+       0.38
+      ],
+      "loc": [
+       0,
+       0,
+       5.19
+      ],
+      "mat": "di_body",
+      "bevel": 0.06
+     }
+    ],
+    "cyls": [
+     {
+      "name": "bottom_boss",
+      "d": 1.04,
+      "len": 1.0,
+      "loc": [
+       0,
+       0,
+       -2.38
+      ],
+      "axis": "z",
+      "mat": "di_body",
+      "bevel": 0.06
+     },
+     {
+      "name": "disc_hub",
+      "d": 0.72,
+      "len": 2.4,
+      "loc": [
+       0,
+       0,
+       0
+      ],
+      "axis": "z",
+      "mat": "al_bronze",
+      "bevel": 0.05
+     },
+     {
+      "name": "stem",
+      "d": 0.5,
+      "len": 1.35,
+      "loc": [
+       0,
+       0,
+       6.0
+      ],
+      "axis": "z",
+      "mat": "stainless"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "di_body": {
+    "rgb": [
+     0.1,
+     0.1,
+     0.11
+    ],
+    "rough": 0.5,
+    "finish": "enamel"
+   },
+   "epdm": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.7
+   },
+   "al_bronze": {
+    "rgb": [
+     0.75,
+     0.6,
+     0.38
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.05
+   },
+   "stainless": {
+    "rgb": [
+     0.75,
+     0.75,
+     0.76
+    ],
+    "rough": 0.28,
+    "metal": 1.0
+   },
+   "hole_dark": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "rough": 0.8
+   }
+  },
+  "dim_sources": {
+   "table": "read: LD-2000 2 in: A (disc) 2.53, B 4.00, C (stem above top plate) 1.25, D (axis to top of top plate) 5.38, E (axis to bottom) 2.88, F (top plate) 0.38, G flat 0.312, H (body face to face) 1.688, I (liner face to face) 1.812, J (top plate square) 3.25, N (stem) 0.500, O (top plate bolt circle) 3.25, P (top plate holes) 0.437, K 4 lugs, L 5/8-11 UNC, M (lug bolt circle) 4 3/4, 7 lb",
+   "materials": "read: body ductile iron ASTM A536, liner EPDM, disc aluminum bronze B148 alloy 955, stem 416 stainless",
+   "ratios": "the drawing is generic (8 lug size) and not to scale (E gives 61.5 px/in, D gives 42 px/in), so only ratios to the lug bolt circle were taken from the front view rendered at 300 dpi: body ring outer radius 0.84 of the lug radius (2.0), liner outer 0.72 (1.71), lug boss twice the tapped hole (1.25), neck 0.44 of the lug radius (1.04 wide), disc hub 0.43 of H (0.72)",
+   "NOT SOURCED": "disc section (0.36 at the hub tapering to the edge), lug and neck shapes simplified to round bosses and a square neck, tapped holes drawn plain at 0.53 (5/8-11 minor diameter), top plate holes shown as dark plugs, stem flat not modelled, nameplate and lever handle not modelled (the table is for the bare shaft valve), paint colour"
+  }
+ },
+ "40-valvecheckp4": {
+  "builder": "d40_proc",
+  "name": "2 in Class 125 iron body swing check valve, flanged, bolted bonnet, bronze disc",
+  "products": [
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "F-918-B (2 in, NIBCO No. NHE300D)",
+    "desc": "Class 125 iron body check valve, bolted bonnet, horizontal swing, renewable seat and disc, flanged, 125 psi saturated steam, 200 psi non-shock CWP, MSS SP-71 Type 1",
+    "urls": [
+     "https://catalog.nibco.com/Asset/FT918BBI.pdf",
+     "https://www.nibco.com/nibco-products/valves/check-valves/f-918-b"
+    ],
+    "file": "specs/nibco_F-918-B_spec_sheet_2016.pdf",
+    "note": "NIBCO catalogue page 63 revised 3/31/2016, checked to be a PDF (1 page)"
+   },
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "LD-2000 / WD-2000 (2 in table, flange drilling only)",
+    "desc": "Std ASME Class 125/150 flanges, 2 in bolt circle 4 3/4 with 4 x 5/8-11 bolts",
+    "urls": [
+     "https://catalog.nibco.com/Asset/LDWD2000BF.pdf"
+    ],
+    "file": "specs/nibco_LD-2000_WD-2000_spec_sheet_2014.pdf",
+    "note": "checked to be a PDF (1 page)"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (B16.5 Class 150 table, bolt hole size only)",
+    "desc": "NPS 2 bolt holes 0.75 for 5/8 bolts",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+    ],
+    "file": "specs/transam_P04-05_CL150_flanges_B16.5.pdf",
+    "note": "checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "x",
+      "mat": "ci_paint",
+      "steps": 128,
+      "profile": [
+       [
+        1.03,
+        0.0
+       ],
+       [
+        3.0,
+        0.0
+       ],
+       [
+        3.0,
+        0.63
+       ],
+       [
+        1.6,
+        0.63
+       ],
+       [
+        1.6,
+        1.8
+       ],
+       [
+        1.99,
+        2.51
+       ],
+       [
+        2.27,
+        3.22
+       ],
+       [
+        2.33,
+        4.0
+       ],
+       [
+        2.3,
+        4.65
+       ],
+       [
+        2.15,
+        5.24
+       ],
+       [
+        1.8,
+        5.84
+       ],
+       [
+        1.6,
+        6.31
+       ],
+       [
+        1.6,
+        7.37
+       ],
+       [
+        3.0,
+        7.37
+       ],
+       [
+        3.0,
+        8.0
+       ],
+       [
+        1.03,
+        8.0
+       ]
+      ]
+     },
+     {
+      "name": "body_top",
+      "axis": "z",
+      "c": [
+       3.98,
+       0.0
+      ],
+      "mat": "ci_paint",
+      "steps": 96,
+      "profile": [
+       [
+        0.0,
+        1.2
+       ],
+       [
+        1.6,
+        1.2
+       ],
+       [
+        1.6,
+        2.58
+       ],
+       [
+        2.65,
+        2.58
+       ],
+       [
+        2.65,
+        3.01
+       ],
+       [
+        0.0,
+        3.01
+       ]
+      ]
+     },
+     {
+      "name": "gasket",
+      "axis": "z",
+      "c": [
+       3.98,
+       0.0
+      ],
+      "mat": "gasket",
+      "steps": 96,
+      "profile": [
+       [
+        0.0,
+        3.01
+       ],
+       [
+        2.6,
+        3.01
+       ],
+       [
+        2.6,
+        3.12
+       ],
+       [
+        0.0,
+        3.12
+       ]
+      ]
+     },
+     {
+      "name": "bonnet",
+      "axis": "z",
+      "c": [
+       3.98,
+       0.0
+      ],
+      "mat": "ci_paint",
+      "steps": 96,
+      "profile": [
+       [
+        0.0,
+        3.12
+       ],
+       [
+        2.65,
+        3.12
+       ],
+       [
+        2.65,
+        3.66
+       ],
+       [
+        1.6,
+        3.66
+       ],
+       [
+        1.2,
+        3.85
+       ],
+       [
+        0.0,
+        3.91
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "bolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 4.75,
+      "start_deg": 45,
+      "holes": {
+       "parts": [
+        "body",
+        "body"
+       ],
+       "d": 0.75,
+       "len": 0.9,
+       "c": [
+        0.315,
+        7.685
+       ]
+      }
+     },
+     {
+      "name": "bon",
+      "axis": "z",
+      "n": 6,
+      "bc": 4.35,
+      "start_deg": 0,
+      "o": [
+       3.98,
+       0.0
+      ],
+      "studs": {
+       "d": 0.38,
+       "s0": 1.98,
+       "s1": 3.75,
+       "mat": "steel_black"
+      },
+      "nuts": {
+       "at": [
+        2.29,
+        3.84
+       ],
+       "af": 0.6,
+       "h": 0.36,
+       "mat": "steel_black"
+      }
+     }
+    ]
+   }
+  },
+  "materials": {
+   "ci_paint": {
+    "rgb": [
+     0.11,
+     0.12,
+     0.13
+    ],
+    "rough": 0.5,
+    "finish": "enamel"
+   },
+   "steel_black": {
+    "rgb": [
+     0.12,
+     0.12,
+     0.12
+    ],
+    "rough": 0.4,
+    "metal": 1.0
+   },
+   "gasket": {
+    "rgb": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rough": 0.8
+   }
+  },
+  "dim_sources": {
+   "table": "read: F-918-B 2 in: A (face to face) 8.00, B (axis to top of bonnet) 3.94, D (flange OD) 6.00, E (flange thickness) 0.63, 24 lb",
+   "materials": "read: body and bonnet cast iron ASTM A126 Class B, body bolts steel A307, body nuts steel A563, body gasket synthetic fibres, disc bronze (2 in)",
+   "flanges": "read: NIBCO LD-2000 sheet 2 in bolt circle 4 3/4 with 5/8-11 bolts, Trans Am B16.5 NPS 2 holes 0.75, 4 holes straddling the centre lines",
+   "drawing": "measured from the F-918-B section drawing rendered at 400 dpi: A is 673 px (84.1 px/in), D is 511 px (6.08 in), B is 329 px (3.91 in), so read at 84.1 px/in, about +/-0.05 in. Neck r 1.60, bottom bulge r 1.99 / 2.27 / 2.33 / 2.30 / 2.15 / 1.80 at 2.51 / 3.22 / 4.00 / 4.65 / 5.24 / 5.84 in from the inlet face, bore 2.06, bonnet centre 3.98 from the inlet face, body bonnet flange 5.30 across from 2.58 to 3.01 up, gasket 3.01 to 3.12, bonnet plate 3.12 to 3.66, dome to 3.91 over about 3.2 wide, bonnet bolt centres 4.35 apart (drawn head width 0.69, head top 4.02), nuts under the flange from 1.99 to 2.58, body barrel under the bonnet about 1.6 radius",
+   "photo": "read from the catalogue photo: round bolted bonnet with 6 bolts, nuts under the body flange, 4 flange holes",
+   "NOT SOURCED": "the drawing is generic, sizes above are approximate. Body revolved about the pipe axis (the real casting is not round in plan), side plug bosses and hanger pin plug not modelled, bonnet bolt diameter 0.38 and hex sizes (0.60 across flats, 0.36 high), bonnet bolt angular start, gasket colour, cast lettering and ID plate not modelled, internal disc and hanger not modelled, paint colour"
+  }
+ },
+ "40-valveglobe": {
+  "builder": "d40_proc",
+  "name": "2 in Class 125 iron body globe valve, flanged, bolted bonnet, rising stem, handwheel",
+  "products": [
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "F-718-B (2 in)",
+    "desc": "Class 125 iron body globe valve, bolted bonnet, renewable seat and disc, bronze mounted, flanged, 125 psi saturated steam, 200 psi non-shock CWP, MSS SP-85",
+    "urls": [
+     "https://catalog.nibco.com/Asset/F718BBI.pdf"
+    ],
+    "file": "specs/nibco_F-718-B_spec_sheet_2016.pdf",
+    "note": "NIBCO catalogue page 54 revised 2/29/2016, checked to be a PDF (1 page)"
+   },
+   {
+    "mfr": "NIBCO Inc.",
+    "cat": "LD-2000 / WD-2000 (2 in table, flange drilling only)",
+    "desc": "Std ASME Class 125/150 flanges, 2 in bolt circle 4 3/4 with 4 x 5/8-11 bolts",
+    "urls": [
+     "https://catalog.nibco.com/Asset/LDWD2000BF.pdf"
+    ],
+    "file": "specs/nibco_LD-2000_WD-2000_spec_sheet_2014.pdf",
+    "note": "checked to be a PDF (1 page)"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (B16.5 Class 150 table, bolt hole size only)",
+    "desc": "NPS 2 bolt holes 0.75 for 5/8 bolts",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/P04-05-CL150.pdf"
+    ],
+    "file": "specs/transam_P04-05_CL150_flanges_B16.5.pdf",
+    "note": "checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "x",
+      "mat": "ci_paint",
+      "steps": 128,
+      "profile": [
+       [
+        1.0,
+        0.0
+       ],
+       [
+        3.0,
+        0.0
+       ],
+       [
+        3.0,
+        0.63
+       ],
+       [
+        1.55,
+        0.63
+       ],
+       [
+        1.58,
+        1.64
+       ],
+       [
+        1.77,
+        2.3
+       ],
+       [
+        1.96,
+        2.74
+       ],
+       [
+        2.15,
+        3.29
+       ],
+       [
+        2.28,
+        4.0
+       ],
+       [
+        2.21,
+        4.71
+       ],
+       [
+        1.88,
+        5.59
+       ],
+       [
+        1.55,
+        6.25
+       ],
+       [
+        1.55,
+        7.37
+       ],
+       [
+        3.0,
+        7.37
+       ],
+       [
+        3.0,
+        8.0
+       ],
+       [
+        1.0,
+        8.0
+       ]
+      ]
+     },
+     {
+      "name": "body_top",
+      "axis": "z",
+      "c": [
+       4.0,
+       0.0
+      ],
+      "mat": "ci_paint",
+      "profile": [
+       [
+        0.0,
+        1.0
+       ],
+       [
+        1.45,
+        1.0
+       ],
+       [
+        1.45,
+        2.52
+       ],
+       [
+        2.82,
+        2.52
+       ],
+       [
+        2.82,
+        2.79
+       ],
+       [
+        0.0,
+        2.79
+       ]
+      ]
+     },
+     {
+      "name": "gasket",
+      "axis": "z",
+      "c": [
+       4.0,
+       0.0
+      ],
+      "mat": "gasket",
+      "profile": [
+       [
+        0.0,
+        2.79
+       ],
+       [
+        2.78,
+        2.79
+       ],
+       [
+        2.78,
+        2.85
+       ],
+       [
+        0.0,
+        2.85
+       ]
+      ]
+     },
+     {
+      "name": "bonnet",
+      "axis": "z",
+      "c": [
+       4.0,
+       0.0
+      ],
+      "mat": "ci_paint",
+      "profile": [
+       [
+        0.0,
+        2.85
+       ],
+       [
+        2.82,
+        2.85
+       ],
+       [
+        2.82,
+        3.48
+       ],
+       [
+        1.0,
+        3.48
+       ],
+       [
+        0.74,
+        3.6
+       ],
+       [
+        0.74,
+        4.41
+       ],
+       [
+        0.0,
+        4.41
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "bolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 4.75,
+      "start_deg": 45,
+      "holes": {
+       "parts": [
+        "body",
+        "body"
+       ],
+       "d": 0.75,
+       "len": 0.9,
+       "c": [
+        0.315,
+        7.685
+       ]
+      }
+     },
+     {
+      "name": "bon",
+      "axis": "z",
+      "n": 6,
+      "bc": 4.55,
+      "start_deg": 0,
+      "o": [
+       4.0,
+       0.0
+      ],
+      "studs": {
+       "d": 0.38,
+       "s0": 1.85,
+       "s1": 3.7,
+       "mat": "steel_black"
+      },
+      "nuts": {
+       "at": [
+        2.34,
+        3.66
+       ],
+       "af": 0.6,
+       "h": 0.36,
+       "mat": "steel_black"
+      }
+     }
+    ],
+    "boxes": [
+     {
+      "name": "gland_follower",
+      "size": [
+       1.7,
+       0.9,
+       0.38
+      ],
+      "loc": [
+       4.0,
+       0,
+       4.62
+      ],
+      "mat": "ci_paint",
+      "bevel": 0.08
+     }
+    ],
+    "cyls": [
+     {
+      "name": "yoke_hub",
+      "d": 1.62,
+      "len": 1.1,
+      "loc": [
+       4.0,
+       0,
+       6.77
+      ],
+      "axis": "z",
+      "mat": "ci_paint",
+      "bevel": 0.08
+     },
+     {
+      "name": "stem",
+      "d": 0.77,
+      "len": 5.79,
+      "loc": [
+       4.0,
+       0,
+       6.895
+      ],
+      "axis": "z",
+      "mat": "brass"
+     },
+     {
+      "name": "hw_hub",
+      "d": 1.3,
+      "len": 0.96,
+      "loc": [
+       4.0,
+       0,
+       9.31
+      ],
+      "axis": "z",
+      "mat": "ci_paint",
+      "bevel": 0.08
+     },
+     {
+      "name": "hw_nut",
+      "d": 0.75,
+      "len": 0.4,
+      "loc": [
+       4.0,
+       0,
+       9.99
+      ],
+      "axis": "z",
+      "mat": "steel_black",
+      "verts": 6,
+      "bevel": 0.02
+     }
+    ],
+    "tubes": [
+     {
+      "name": "yoke",
+      "od": 0.9,
+      "bend_r": 0.9,
+      "mat": "ci_paint",
+      "pts": [
+       [
+        2.2,
+        0,
+        3.3
+       ],
+       [
+        2.2,
+        0,
+        6.6
+       ],
+       [
+        5.8,
+        0,
+        6.6
+       ],
+       [
+        5.8,
+        0,
+        3.3
+       ]
+      ]
+     },
+     {
+      "name": "hw_rim",
+      "od": 0.55,
+      "mat": "ci_paint",
+      "pts": [
+       [
+        7.225,
+        0.0,
+        9.22
+       ],
+       [
+        7.197409677930539,
+        0.42094696990966635,
+        9.22
+       ],
+       [
+        7.115110789782245,
+        0.8346914204556294,
+        9.22
+       ],
+       [
+        6.9795114923489,
+        1.2341540693774147,
+        9.22
+       ],
+       [
+        6.792931927204815,
+        1.6124999999999998,
+        9.22
+       ],
+       [
+        6.558564522439234,
+        1.963255608553124,
+        9.22
+       ],
+       [
+        6.280419369326616,
+        2.2804193693266157,
+        9.22
+       ],
+       [
+        5.9632556085531245,
+        2.5585645224392333,
+        9.22
+       ],
+       [
+        5.612500000000001,
+        2.7929319272048145,
+        9.22
+       ],
+       [
+        5.234154069377414,
+        2.9795114923489,
+        9.22
+       ],
+       [
+        4.83469142045563,
+        3.1151107897822454,
+        9.22
+       ],
+       [
+        4.420946969909667,
+        3.1974096779305388,
+        9.22
+       ],
+       [
+        4.0,
+        3.225,
+        9.22
+       ],
+       [
+        3.579053030090334,
+        3.1974096779305388,
+        9.22
+       ],
+       [
+        3.165308579544371,
+        3.1151107897822454,
+        9.22
+       ],
+       [
+        2.765845930622586,
+        2.9795114923489003,
+        9.22
+       ],
+       [
+        2.3875000000000006,
+        2.792931927204815,
+        9.22
+       ],
+       [
+        2.036744391446876,
+        2.5585645224392333,
+        9.22
+       ],
+       [
+        1.7195806306733843,
+        2.280419369326616,
+        9.22
+       ],
+       [
+        1.4414354775607667,
+        1.963255608553125,
+        9.22
+       ],
+       [
+        1.207068072795185,
+        1.6124999999999998,
+        9.22
+       ],
+       [
+        1.0204885076511,
+        1.234154069377415,
+        9.22
+       ],
+       [
+        0.884889210217755,
+        0.8346914204556303,
+        9.22
+       ],
+       [
+        0.8025903220694612,
+        0.4209469699096677,
+        9.22
+       ],
+       [
+        0.7749999999999999,
+        3.9494859272502143e-16,
+        9.22
+       ],
+       [
+        0.8025903220694612,
+        -0.42094696990966696,
+        9.22
+       ],
+       [
+        0.8848892102177546,
+        -0.8346914204556296,
+        9.22
+       ],
+       [
+        1.0204885076510997,
+        -1.2341540693774142,
+        9.22
+       ],
+       [
+        1.2070680727951846,
+        -1.6124999999999992,
+        9.22
+       ],
+       [
+        1.4414354775607667,
+        -1.963255608553124,
+        9.22
+       ],
+       [
+        1.719580630673383,
+        -2.2804193693266144,
+        9.22
+       ],
+       [
+        2.036744391446875,
+        -2.558564522439233,
+        9.22
+       ],
+       [
+        2.3874999999999984,
+        -2.7929319272048136,
+        9.22
+       ],
+       [
+        2.765845930622586,
+        -2.9795114923489003,
+        9.22
+       ],
+       [
+        3.165308579544371,
+        -3.1151107897822454,
+        9.22
+       ],
+       [
+        3.5790530300903334,
+        -3.1974096779305388,
+        9.22
+       ],
+       [
+        3.9999999999999996,
+        -3.225,
+        9.22
+       ],
+       [
+        4.420946969909665,
+        -3.1974096779305388,
+        9.22
+       ],
+       [
+        4.834691420455628,
+        -3.115110789782246,
+        9.22
+       ],
+       [
+        5.2341540693774125,
+        -2.9795114923489003,
+        9.22
+       ],
+       [
+        5.612500000000001,
+        -2.7929319272048145,
+        9.22
+       ],
+       [
+        5.963255608553122,
+        -2.5585645224392355,
+        9.22
+       ],
+       [
+        6.280419369326616,
+        -2.280419369326616,
+        9.22
+       ],
+       [
+        6.558564522439233,
+        -1.963255608553125,
+        9.22
+       ],
+       [
+        6.792931927204814,
+        -1.6125000000000014,
+        9.22
+       ],
+       [
+        6.9795114923489,
+        -1.2341540693774138,
+        9.22
+       ],
+       [
+        7.1151107897822445,
+        -0.834691420455632,
+        9.22
+       ],
+       [
+        7.197409677930539,
+        -0.4209469699096667,
+        9.22
+       ],
+       [
+        7.225,
+        -7.898971854500429e-16,
+        9.22
+       ]
+      ]
+     },
+     {
+      "name": "hw_spoke0",
+      "od": 0.4,
+      "mat": "ci_paint",
+      "pts": [
+       [
+        4.353553390593274,
+        0.35355339059327373,
+        9.3
+       ],
+       [
+        6.280419369326616,
+        2.2804193693266157,
+        9.22
+       ]
+      ]
+     },
+     {
+      "name": "hw_spoke1",
+      "od": 0.4,
+      "mat": "ci_paint",
+      "pts": [
+       [
+        3.646446609406726,
+        0.3535533905932738,
+        9.3
+       ],
+       [
+        1.7195806306733843,
+        2.280419369326616,
+        9.22
+       ]
+      ]
+     },
+     {
+      "name": "hw_spoke2",
+      "od": 0.4,
+      "mat": "ci_paint",
+      "pts": [
+       [
+        3.646446609406726,
+        -0.35355339059327373,
+        9.3
+       ],
+       [
+        1.7195806306733838,
+        -2.2804193693266157,
+        9.22
+       ]
+      ]
+     },
+     {
+      "name": "hw_spoke3",
+      "od": 0.4,
+      "mat": "ci_paint",
+      "pts": [
+       [
+        4.353553390593274,
+        -0.35355339059327384,
+        9.3
+       ],
+       [
+        6.280419369326616,
+        -2.280419369326616,
+        9.22
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "ci_paint": {
+    "rgb": [
+     0.11,
+     0.12,
+     0.13
+    ],
+    "rough": 0.5,
+    "finish": "enamel"
+   },
+   "brass": {
+    "rgb": [
+     0.72,
+     0.55,
+     0.3
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.06
+   },
+   "steel_black": {
+    "rgb": [
+     0.12,
+     0.12,
+     0.12
+    ],
+    "rough": 0.4,
+    "metal": 1.0
+   },
+   "gasket": {
+    "rgb": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rough": 0.8
+   }
+  },
+  "dim_sources": {
+   "table": "read: F-718-B 2 in: A (face to face) 8.00, B (axis to top, open) 10.19, C (handwheel) 7, D (flange OD) 6.00, E (flange thickness) 0.63, 32 lb",
+   "materials": "read: body, bonnet, handwheel and gland follower cast iron ASTM A126 Class B, stem brass C36000, yoke bushing cast bronze, body bolts steel A307 (2 in hex head capscrew), body nuts steel A563, gasket synthetic fibres",
+   "flanges": "read: NIBCO LD-2000 sheet 2 in bolt circle 4 3/4 with 5/8-11 bolts, Trans Am B16.5 NPS 2 holes 0.75, 4 holes straddling the centre lines",
+   "drawing": "measured from the F-718-B section drawing rendered at 400 dpi: A is 730 px (91.2 px/in across), D is 530 px (88.4 px/in up), so x read at 91.2 and z at 88.4 px/in, about +/-0.1 in. Neck r 1.55, bottom bulge r 1.77 / 1.96 / 2.15 / 2.28 / 2.21 / 1.88 at 2.30 / 2.74 / 3.29 / 4.00 / 4.71 / 5.59 in from the inlet face, bore 2.0, bonnet centre 4.00 from the inlet face, body and bonnet flanges 5.64 across, body flange 2.52 to 2.79 up, bonnet flange 2.85 to 3.48, bonnet bolt centres 4.55 apart, nuts under the body flange, stuffing box about 1.48 across to 4.41, gland follower 1.7 wide at 4.43 to 4.81, yoke legs 0.92 wide centred 1.80 either side, yoke arch top 7.24 outside and 5.97 inside, yoke hub 1.62 across to 7.32, stem 0.77, handwheel hub 0.9 thick",
+   "open_position": "the drawing shows the handwheel nut top at 9.28 (closed). The handwheel, hub and nut are raised 0.91 so the nut top sits at B 10.19 (open, read), yoke and bonnet stay where drawn",
+   "photo": "read from the catalogue photo: 6 bonnet bolts (2 on the section line, nuts under the flange at the front), handwheel with spokes, side bosses on the body",
+   "NOT SOURCED": "the drawing is generic, sizes above are approximate. Body revolved about the pipe axis, bonnet flanges drawn round (the photo shows a rounded outline with flats), side bosses not modelled, yoke legs drawn as a round bar 0.9 thick on a 0.9 bend radius, gland follower depth 0.9, gland studs and nuts not modelled, stem threads not modelled, bonnet bolt diameter 0.38 and hex sizes, handwheel spoke count (4), rim section 0.55 and spoke size 0.40, handwheel drawn flat, gasket colour, lettering and ID plate not modelled, paint colour"
+  }
+ },
+ "40-reducer": {
+  "builder": "d40_proc",
+  "name": "3 x 2 in concentric butt weld reducer, standard wall, carbon steel, ASME B16.9",
+  "products": [
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (ordered by size, wall and material: NPS 3 x 2 STD concentric reducer, A234 WPB)",
+    "desc": "NPS 3 x 2 concentric reducer to ASME B16.9, large end OD 3.50, small end OD 2.38, H 3.50",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/P46-47-Reducers-%20B16.9.pdf",
+     "https://www.transampiping.com/ButtWeldFittings"
+    ],
+    "file": "specs/transam_P46-47_reducers_B16.9.pdf",
+    "note": "Trans Am catalogue pages 46 and 47, checked to be a PDF (2 pages). No part numbers are printed, the product is the B16.9 reducer as stocked (A234 WPB, standard through Sch 160)"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (pipe wall table, ASME B36.10M)",
+    "desc": "Nominal wall thickness of steel pipe, Standard: NPS 3 0.216, NPS 2 0.154",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/ImperialCatalogue.pdf"
+    ],
+    "file": "specs/transam_p66_pipe_wall_B36.10M.pdf",
+    "note": "page 66 extracted from the 60 page Imperial catalogue, checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "reducer",
+      "axis": "x",
+      "mat": "cs_black",
+      "steps": 128,
+      "profile": [
+       [
+        1.75,
+        0.0
+       ],
+       [
+        1.75,
+        1.4489999999999998
+       ],
+       [
+        1.739,
+        1.5067
+       ],
+       [
+        1.7085,
+        1.5645
+       ],
+       [
+        1.6625,
+        1.6222
+       ],
+       [
+        1.6048,
+        1.68
+       ],
+       [
+        1.5394,
+        1.7377
+       ],
+       [
+        1.47,
+        1.7955
+       ],
+       [
+        1.4006,
+        1.8532
+       ],
+       [
+        1.3352,
+        1.911
+       ],
+       [
+        1.2775,
+        1.9688
+       ],
+       [
+        1.2315,
+        2.0265
+       ],
+       [
+        1.201,
+        2.0842
+       ],
+       [
+        1.19,
+        2.142
+       ],
+       [
+        1.19,
+        3.5
+       ],
+       [
+        1.036,
+        3.5
+       ],
+       [
+        1.036,
+        2.142
+       ],
+       [
+        1.0458,
+        2.0842
+       ],
+       [
+        1.0729,
+        2.0265
+       ],
+       [
+        1.1138,
+        1.9688
+       ],
+       [
+        1.1651,
+        1.911
+       ],
+       [
+        1.2233,
+        1.8532
+       ],
+       [
+        1.285,
+        1.7955
+       ],
+       [
+        1.3467,
+        1.7377
+       ],
+       [
+        1.4049,
+        1.68
+       ],
+       [
+        1.4562,
+        1.6222
+       ],
+       [
+        1.4971,
+        1.5645
+       ],
+       [
+        1.5242,
+        1.5067
+       ],
+       [
+        1.534,
+        1.4489999999999998
+       ],
+       [
+        1.534,
+        0.0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "cs_black": {
+    "rgb": [
+     0.07,
+     0.07,
+     0.075
+    ],
+    "rough": 0.45,
+    "metal": 0.6,
+    "noise": 0.06,
+    "noise_scale": 15
+   }
+  },
+  "dim_sources": {
+   "table": "read: Trans Am B16.9 reducers NPS 3 x 2: large end OD at bevel 3.50, small end OD 2.38, end to end H 3.50",
+   "wall": "read: Trans Am page 66 (ASME B36.10M) Standard wall NPS 3 0.216, NPS 2 0.154, the reducer ends match the pipe wall ordered",
+   "drawing": "measured from the Trans Am concentric reducer illustration rendered at 600 dpi (H 657 px): large straight part ends at 0.414 H, the bell transition ends at 0.612 H. The illustration is generic (its small to large ratio is 0.60, not 0.68), so only the lengths along H are taken from it",
+   "NOT SOURCED": "transition drawn as a smoothstep S curve between the measured stations, the illustration note says conical reducers are not prohibited, wall held at each end thickness and blended through the bell, weld bevels (37.5 deg) and land not modelled, markings not modelled, black varnish colour and finish"
+  }
+ },
+ "40-valverelief": {
+  "builder": "d40_proc",
+  "name": "3/4 x 1 in bronze safety relief valve, side outlet, lift lever, NPT",
+  "products": [
+   {
+    "mfr": "Emerson (Kunkle Valve)",
+    "cat": "Model 6010, 60**ED# (3/4 in inlet x 1 in outlet, E orifice)",
+    "desc": "Kunkle Series 6000 bronze safety valve, model 6010 side outlet, full nozzle, bronze/brass trim, NPT, ASME I, VIII and XIII",
+    "urls": [
+     "https://www.emerson.com/is/content/emerson/en/final-control/pressure-management/documents/data-sheets-kunkle-series-6000-safety-valves-kunkle-valve-en.pdf",
+     "https://www.emerson.com/en-us/catalog/automation-solutions/valves/pressure-and-safety-relief-valves/kunkle-valve-p000963"
+    ],
+    "file": "specs/kunkle_6000_series_data_sheet_VCTDS-00394.pdf",
+    "note": "VCTDS-00394-EN 26/04, checked to be a PDF (12 pages). The other Emerson document URL returned an HTML page to the script and was not kept. Full model number needs seat, service and set pressure (selection guide page 12)"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (pipe table, ASME B36.10M)",
+    "desc": "NPS 3/4 pipe OD 1.050, used for the inlet thread OD",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/ImperialCatalogue.pdf"
+    ],
+    "file": "specs/transam_p66_pipe_wall_B36.10M.pdf",
+    "note": "page 66, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "bronze",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        0
+       ],
+       [
+        0.525,
+        0
+       ],
+       [
+        0.525,
+        0.87
+       ],
+       [
+        0.55,
+        0.87
+       ],
+       [
+        0.55,
+        1.33
+       ],
+       [
+        1.05,
+        1.33
+       ],
+       [
+        1.05,
+        2.25
+       ],
+       [
+        1.28,
+        2.25
+       ],
+       [
+        1.28,
+        3.16
+       ],
+       [
+        0.83,
+        3.32
+       ],
+       [
+        0.83,
+        3.78
+       ],
+       [
+        0.69,
+        3.92
+       ],
+       [
+        0.69,
+        5.45
+       ],
+       [
+        0.42,
+        5.6
+       ],
+       [
+        0.42,
+        6.36
+       ],
+       [
+        0.36,
+        6.5
+       ],
+       [
+        0.36,
+        7.35
+       ],
+       [
+        0.3,
+        7.5
+       ],
+       [
+        0,
+        7.5
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "nozzle_hex",
+      "d": 1.6,
+      "len": 0.46,
+      "loc": [
+       0,
+       0,
+       1.1
+      ],
+      "axis": "z",
+      "mat": "bronze",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "outlet",
+      "d": 1.84,
+      "len": 1.75,
+      "loc": [
+       0,
+       -0.875,
+       2.375
+      ],
+      "axis": "y",
+      "mat": "bronze",
+      "bevel": 0.05
+     },
+     {
+      "name": "pivot_pin",
+      "d": 0.2,
+      "len": 0.7,
+      "loc": [
+       0.535,
+       0,
+       6.7
+      ],
+      "axis": "y",
+      "mat": "steel_zinc"
+     }
+    ],
+    "boxes": [
+     {
+      "name": "lever_ear",
+      "size": [
+       0.5,
+       0.45,
+       0.45
+      ],
+      "loc": [
+       0.45,
+       0,
+       6.7
+      ],
+      "mat": "bronze",
+      "bevel": 0.1
+     }
+    ],
+    "tubes": [
+     {
+      "name": "lever",
+      "od": 0.2,
+      "bend_r": 0.08,
+      "mat": "steel_zinc",
+      "pts": [
+       [
+        0.535,
+        0,
+        6.7
+       ],
+       [
+        -0.615,
+        0,
+        6.82
+       ],
+       [
+        -0.665,
+        0,
+        6.72
+       ],
+       [
+        -1.63,
+        0,
+        4.79
+       ]
+      ]
+     }
+    ],
+    "holes": [
+     {
+      "part": "outlet",
+      "axis": "y",
+      "d": 1.0,
+      "len": 0.9,
+      "c": -1.4,
+      "pts": [
+       [
+        0,
+        2.375
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "bronze": {
+    "rgb": [
+     0.62,
+     0.45,
+     0.25
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.08,
+    "noise_scale": 18
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.6,
+     0.61,
+     0.62
+    ],
+    "rough": 0.3,
+    "metal": 1.0
+   }
+  },
+  "dim_sources": {
+   "table": "read: 60**ED# inlet 3/4 NPT, outlet 1 NPT, A (inlet face to outlet centre) 2 3/8, B (valve axis to outlet face) 1 3/4, C (overall height) 7 1/2, 2 1/4 lb",
+   "materials": "read: bronze safety valve, bronze/brass trim, NPT connections, wide hex on the valve nozzle, lift lever",
+   "drawing": "measured from the page 4 front view rendered at 600 dpi, scaled to C: 1476 px for 7.50 in, 196.8 px/in. Inlet thread to 0.87, wide hex 1.50 across from 0.87 to 1.33, lower body r 1.05 to 2.25, body r 1.28 to 3.16, bonnet r 0.83 from 3.32 to 3.78, spring housing r 0.69 from 3.92 to 5.45, neck r 0.42 to 6.36, cap r 0.36 to 7.50, lever pivot at 0.54 off axis and 6.70 up, lever drawn to 1.63 off axis and 4.79 up. Outlet boss 1.84 across measured on the side view (65.2 px/in from C)",
+   "check": "the drawing is generic for all sizes: on the front view the outlet centre lands at 2.24 (A 2.375 read) and the outlet face at 1.40 from the axis (B 1.75 read), so the outlet is placed from A and B",
+   "inlet": "read: NPS 3/4 OD 1.050 from the Trans Am B36.10M table",
+   "NOT SOURCED": "outlet bore 1.0 (1 in NPT female thread not modelled), hex size taken from the drawn width, outlet facing the camera, lever round 0.20, ear and pivot pin sizes, test ball on the lever not modelled, body drain and nameplate not modelled, thread forms not modelled, bronze and lever colours"
+  }
+ },
+ "40-valvecontrol": {
+  "builder": "d40_proc",
+  "name": "3/4 in NPT 2-way characterized globe control valve body, bronze, without actuator",
+  "products": [
+   {
+    "mfr": "Belimo Aircontrols (USA), Inc.",
+    "cat": "G220S-K",
+    "desc": "NPT threaded globe valve 3/4 in, 2-way, Cv 7.5, bronze body, 316 stainless plug, stem and seat, ANSI Class 250, ANSI Class VI leakage, suitable actuators LVB(X), LF, LVKB(X)",
+    "urls": [
+     "https://www.cecutah.com/customer/docs/skudocs/belg220s-k-tech.pdf",
+     "https://www.belimo.com/mam/general-documents/datasheets/en-us/belimo_G220B-J_datasheet_en-us.pdf"
+    ],
+    "file": "specs/belimo_G220S-K_datasheet_2026-05-05.pdf",
+    "note": "Belimo technical data sheet G220S-K en-us 2026-05-05 (3 pages), checked to be a PDF, copy hosted by a distributor because the belimo.com URL returned an HTML page to the script"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (pipe table, ASME B36.10M)",
+    "desc": "NPS 3/4 pipe OD 1.050, used for the female thread opening",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/ImperialCatalogue.pdf"
+    ],
+    "file": "specs/transam_p66_pipe_wall_B36.10M.pdf",
+    "note": "page 66, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "bronze",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -1.53
+       ],
+       [
+        0.7,
+        -1.53
+       ],
+       [
+        0.73,
+        -1.48
+       ],
+       [
+        0.73,
+        -1.1
+       ],
+       [
+        0.8,
+        -1.05
+       ],
+       [
+        0.87,
+        -0.85
+       ],
+       [
+        0.84,
+        -0.7
+       ],
+       [
+        0.62,
+        -0.45
+       ],
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.62,
+        0.45
+       ],
+       [
+        0.86,
+        0.77
+       ],
+       [
+        0.87,
+        0.95
+       ],
+       [
+        0.78,
+        1.04
+       ],
+       [
+        0.7,
+        1.06
+       ],
+       [
+        0.7,
+        1.47
+       ],
+       [
+        0,
+        1.47
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "run_l",
+      "d": 1.44,
+      "len": 0.75,
+      "loc": [
+       -0.9,
+       0,
+       0
+      ],
+      "axis": "x",
+      "mat": "bronze"
+     },
+     {
+      "name": "run_r",
+      "d": 1.44,
+      "len": 0.75,
+      "loc": [
+       0.9,
+       0,
+       0
+      ],
+      "axis": "x",
+      "mat": "bronze"
+     },
+     {
+      "name": "end_l",
+      "d": 1.53,
+      "len": 0.45,
+      "loc": [
+       -1.475,
+       0,
+       0
+      ],
+      "axis": "x",
+      "mat": "bronze",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "end_r",
+      "d": 1.53,
+      "len": 0.45,
+      "loc": [
+       1.475,
+       0,
+       0
+      ],
+      "axis": "x",
+      "mat": "bronze",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "stem",
+      "d": 0.25,
+      "len": 0.6,
+      "loc": [
+       0,
+       0,
+       1.77
+      ],
+      "axis": "z",
+      "mat": "ss"
+     }
+    ],
+    "boxes": [
+     {
+      "name": "plate",
+      "size": [
+       1.33,
+       0.12,
+       0.65
+      ],
+      "loc": [
+       0,
+       -0.8,
+       -0.69
+      ],
+      "mat": "bronze",
+      "bevel": 0.02
+     }
+    ],
+    "holes": [
+     {
+      "part": "end_l",
+      "axis": "x",
+      "d": 1.0,
+      "len": 0.5,
+      "c": -1.475,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "part": "end_r",
+      "axis": "x",
+      "d": 1.0,
+      "len": 0.5,
+      "c": 1.475,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "bronze": {
+    "rgb": [
+     0.62,
+     0.45,
+     0.25
+    ],
+    "rough": 0.4,
+    "metal": 1.0,
+    "noise": 0.08,
+    "noise_scale": 18
+   },
+   "ss": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.72
+    ],
+    "rough": 0.25,
+    "metal": 1.0
+   }
+  },
+  "dim_sources": {
+   "table": "read: LV assembly B (body end to end) 3.4, C 8.9 and D 7.4 (so pipe axis 1.5 above the body bottom), weight 2.02 lb",
+   "materials": "read: body bronze, plug, stem and seat 316 stainless, stem seal EPDM O-ring, NPT female ends",
+   "drawing": "measured from the page 3 LV front view rendered at 600 dpi: B is 588 px, 172.9 px/in, about +/-0.02 in. Hex ends 0.45 long and 1.53 across corners, run stubs 1.44 across from the hex ends into the body (the waist shows between them in the front view), body revolved about the stem axis: waist r 0.50 at the pipe axis, upper bulge r 0.87 at 0.95 up, top collar r 0.70 from 1.06 to 1.47, lower bulge r 0.87 at 0.85 down, bottom cap r 0.73 from 1.10 to 1.53 down, front plate 1.33 x 0.65 centred 0.69 below the axis. Body bottom 1.53 below the axis matches C - D 1.5 read",
+   "thread": "read: NPS 3/4 OD 1.050 (Trans Am B36.10M table), opening drawn 1.0",
+   "NOT SOURCED": "actuator and its coupling nut not shown (the item is the valve body), stem shown as a 0.25 stub 0.6 above the collar, front plate depth 0.12 and its lettering, hex orientation, thread forms, bronze colour"
+  }
+ },
+ "40-orifice": {
+  "builder": "d40_proc",
+  "name": "2 in Class 150 paddle type orifice plate, concentric square edge bore, 316 stainless",
+  "products": [
+   {
+    "mfr": "Aircom Instrumentation Ltd. (Edmonton, AB)",
+    "cat": "OFC-316-2-C-150-A-(bore) (bore specified on order)",
+    "desc": "OFC flow orifice plate, paddle style, 316/316L stainless, 2 in line size, concentric bore, Class 150, 0.125 plate thickness",
+    "urls": [
+     "https://files.aircominstrumentation.com/assets/Orifice-Plate-Flow-Paddle-OFC-2.pdf"
+    ],
+    "file": "specs/aircom_OFC_paddle_orifice_plate_OFC-2.pdf",
+    "note": "Aircom data sheet Orifice-Plate-Flow-Paddle-OFC-2 (2 pages, model code and outline), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "plate",
+      "axis": "y",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "ss316",
+      "steps": 128,
+      "profile": [
+       [
+        0.5,
+        0.03125
+       ],
+       [
+        0.59375,
+        0.125
+       ],
+       [
+        2.0625,
+        0.125
+       ],
+       [
+        2.0625,
+        0.0
+       ],
+       [
+        0.5,
+        0.0
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "handle",
+      "size": [
+       1.0,
+       0.124,
+       4.1
+      ],
+      "loc": [
+       0,
+       0.0625,
+       4.012499999999999
+      ],
+      "mat": "ss316",
+      "bevel": 0.01
+     }
+    ]
+   }
+  },
+  "materials": {
+   "ss316": {
+    "rgb": [
+     0.66,
+     0.66,
+     0.68
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.04,
+    "noise_scale": 30
+   }
+  },
+  "dim_sources": {
+   "table": "read: OFC 2 in Class 150: OD 4.125, T 0.125, handle W 1.00, handle L 4.00 (measured from the plate edge on the outline), orifice edge thickness 1/32, 45 deg bevel on the outlet side",
+   "materials": "read: model code T1 316/316L stainless steel, 15-30 micro inch finish, stamped with bore on the handle",
+   "NOT SOURCED": "bore is specified on each order (model code T6), rendered at 1.00 as an example, handle drawn square ended and overlapping the plate edge 0.1, stamping not modelled, steel colour"
+  }
+ },
+ "40-actuatorsolenoid": {
+  "builder": "d40_proc",
+  "name": "1/2 in NPT 2-way normally closed general service solenoid valve with solenoid operator, brass body",
+  "products": [
+   {
+    "mfr": "Emerson (ASCO)",
+    "cat": "8210G002 (Const. Ref. 6, AC)",
+    "desc": "ASCO Series 210 general service solenoid valve, 2/2 normally closed, pilot operated, 1/2 NPT, 5/8 orifice, Cv 4, brass body, 6.1 W AC coil",
+    "urls": [
+     "https://lit.stromquist.com/docs/ASCO/8210catalog.pdf",
+     "https://www.emerson.com/en-us/catalog/normally-closed-solenoid-valves/asco-8210g002"
+    ],
+    "file": "specs/asco_8210_series_catalog.pdf",
+    "note": "ASCO Series 210 catalogue pages 11-16 (6 pages, distributor copy), checked to be a PDF. Coil voltage is a suffix on order (for example -120)"
+   },
+   {
+    "mfr": "Trans Am Piping Products Ltd. (Edmonton, AB)",
+    "cat": "NOT PUBLISHED (pipe table, ASME B36.10M)",
+    "desc": "NPS 1/2 pipe OD 0.840, used for the port opening",
+    "urls": [
+     "https://www.transampiping.com/assets/pdfcatalogue/ImperialCatalogue.pdf"
+    ],
+    "file": "specs/transam_p66_pipe_wall_B36.10M.pdf",
+    "note": "page 66, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "body",
+      "size": [
+       1.6,
+       1.1,
+       1.09
+      ],
+      "loc": [
+       0,
+       0,
+       -0.015
+      ],
+      "mat": "brass",
+      "bevel": 0.1
+     },
+     {
+      "name": "bonnet",
+      "size": [
+       2.23,
+       2.28,
+       0.47
+      ],
+      "loc": [
+       0,
+       0,
+       0.765
+      ],
+      "mat": "brass",
+      "bevel": 0.08
+     },
+     {
+      "name": "coil",
+      "size": [
+       2.18,
+       1.9,
+       1.34
+      ],
+      "loc": [
+       0,
+       0,
+       2.02
+      ],
+      "mat": "coil_black",
+      "bevel": 0.1
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hub_l",
+      "d": 1.2,
+      "len": 0.62,
+      "loc": [
+       -1.065,
+       0,
+       0
+      ],
+      "axis": "x",
+      "mat": "brass",
+      "bevel": 0.04
+     },
+     {
+      "name": "hub_r",
+      "d": 1.2,
+      "len": 0.62,
+      "loc": [
+       1.065,
+       0,
+       0
+      ],
+      "axis": "x",
+      "mat": "brass",
+      "bevel": 0.04
+     },
+     {
+      "name": "boss",
+      "d": 1.13,
+      "len": 0.16,
+      "loc": [
+       0,
+       0,
+       1.08
+      ],
+      "axis": "z",
+      "mat": "brass"
+     },
+     {
+      "name": "tube_nut",
+      "d": 1.3,
+      "len": 0.19,
+      "loc": [
+       0,
+       0,
+       1.255
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "top_nut",
+      "d": 0.6,
+      "len": 0.12,
+      "loc": [
+       0,
+       0,
+       2.75
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     },
+     {
+      "name": "conduit_hub",
+      "d": 0.83,
+      "len": 0.77,
+      "loc": [
+       1.47,
+       0,
+       1.94
+      ],
+      "axis": "x",
+      "mat": "coil_black",
+      "bevel": 0.03
+     },
+     {
+      "name": "leads",
+      "d": 0.25,
+      "len": 0.45,
+      "loc": [
+       2.07,
+       0,
+       1.94
+      ],
+      "axis": "x",
+      "mat": "lead_black"
+     },
+     {
+      "name": "screw0",
+      "d": 0.43,
+      "len": 0.22,
+      "loc": [
+       0.84,
+       0.84,
+       1.11
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     },
+     {
+      "name": "screw1",
+      "d": 0.43,
+      "len": 0.22,
+      "loc": [
+       -0.84,
+       0.84,
+       1.11
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     },
+     {
+      "name": "screw2",
+      "d": 0.43,
+      "len": 0.22,
+      "loc": [
+       0.84,
+       -0.84,
+       1.11
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     },
+     {
+      "name": "screw3",
+      "d": 0.43,
+      "len": 0.22,
+      "loc": [
+       -0.84,
+       -0.84,
+       1.11
+      ],
+      "axis": "z",
+      "mat": "steel_zinc",
+      "verts": 6,
+      "bevel": 0.015
+     }
+    ],
+    "holes": [
+     {
+      "part": "hub_l",
+      "axis": "x",
+      "d": 0.84,
+      "len": 0.6,
+      "c": -1.2,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "part": "hub_r",
+      "axis": "x",
+      "d": 0.84,
+      "len": 0.6,
+      "c": 1.2,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "brass": {
+    "rgb": [
+     0.72,
+     0.55,
+     0.3
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.06
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.6,
+     0.61,
+     0.62
+    ],
+    "rough": 0.3,
+    "metal": 1.0
+   },
+   "coil_black": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.035
+    ],
+    "rough": 0.45,
+    "finish": "enamel"
+   },
+   "lead_black": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "rough": 0.6
+   }
+  },
+  "dim_sources": {
+   "table": "read: 8210G002 Const. Ref. 6: H 3.38 (overall height), K 1.94 (pipe axis to conduit axis), L 2.75 (end to end), P 2.80 (pipe axis to top), W 2.28 (width)",
+   "materials": "read: brass body, 305 stainless core tube, 1/2 NPT conduit connection",
+   "drawing": "measured from the Const. Ref. 5-9 drawing rendered at 600 dpi (generic for several sizes): across scaled to L (232.8 px/in), up scaled to H (276.4 px/in), P then checks at 2.81 and K at 2.01. Body 2.75 long from 0.56 below to 0.53 above the pipe axis, bonnet flange 2.23 wide from 0.53 to 1.00, bonnet screw heads 0.43 across at +/-0.84 to 1.22, boss 1.13 across to 1.16, core tube nut 1.13 across flats to 1.35, coil housing 2.18 wide from 1.35 to 2.69, top nut 0.60 to 2.81, conduit hub 0.83 across and 0.77 long on the side, leads beyond. Side view: bonnet about 2.24 across (W 2.28 read, used), body hub about 1.1 across",
+   "ports": "read: NPS 1/2 OD 0.840 (Trans Am B36.10M table), openings drawn 0.84",
+   "NOT SOURCED": "body drawn as a rounded centre block 1.6 long and 1.1 deep with round end hubs 1.2 across (the side view shows round hubs, size not readable), notched underside not modelled, coil housing depth 1.9, bonnet screw spacing across the pipe (+/-0.84, assumed square), conduit hub drawn round, leads 0.25 by 0.45, coil and housing colour (black), nameplate and lettering not modelled, thread forms not modelled"
+  }
+ },
+ "40-pumpp": {
+  "builder": "d40_proc",
+  "name": "Base mounted end suction centrifugal pump, 2-1/2 x 3 flanged, on fabricated baseplate with NEMA 182T motor",
+  "products": [
+   {
+    "mfr": "Bell & Gossett (Xylem Inc.)",
+    "cat": "Series e-1510 2.5BB, standard seal, 182T motor frame",
+    "desc": "Centrifugal pump base mounted, stainless steel fitted, ANSI/OSHA coupling guard, center drop out spacer coupling, fabricated heavy duty baseplate, 175 psi W.P. with 125# ANSI flange drilling, discharge 2-1/2 in, suction 3 in",
+    "urls": [
+     "https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.20a.pdf"
+    ],
+    "file": "specs/bg_e1510_2.5BB_B-880.20A.pdf",
+    "note": "Submittal B-880.20A (4 pages), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "base",
+      "size": [
+       31.0,
+       14.625,
+       3.05
+      ],
+      "loc": [
+       15.5,
+       0,
+       1.525
+      ],
+      "mat": "paint",
+      "bevel": 0.12
+     },
+     {
+      "name": "foot_l",
+      "size": [
+       4.6,
+       1.2,
+       1.9
+      ],
+      "loc": [
+       3.7,
+       -4.2,
+       4.0
+      ],
+      "mat": "paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "foot_r",
+      "size": [
+       4.6,
+       1.2,
+       1.9
+      ],
+      "loc": [
+       3.7,
+       4.2,
+       4.0
+      ],
+      "mat": "paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "frame_foot",
+      "size": [
+       2.3,
+       4.0,
+       6.500000000000001
+      ],
+      "loc": [
+       11.0,
+       0,
+       6.300000000000001
+      ],
+      "mat": "paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "guard",
+      "size": [
+       7.9,
+       6.0,
+       6.2
+      ],
+      "loc": [
+       16.25,
+       0,
+       10.6
+      ],
+      "mat": "guard",
+      "bevel": 0.15
+     },
+     {
+      "name": "motor_pad",
+      "size": [
+       10.5,
+       8.0,
+       3.2
+      ],
+      "loc": [
+       27.0,
+       0,
+       4.65
+      ],
+      "mat": "paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "motor_feet",
+      "size": [
+       9.0,
+       7.5,
+       0.6
+      ],
+      "loc": [
+       27.0,
+       0,
+       6.55
+      ],
+      "mat": "motor",
+      "bevel": 0.08
+     },
+     {
+      "name": "motor_web",
+      "size": [
+       8.0,
+       4.5,
+       2.5
+      ],
+      "loc": [
+       27.0,
+       0,
+       7.6
+      ],
+      "mat": "motor",
+      "bevel": 0.1
+     },
+     {
+      "name": "motor_tbox",
+      "size": [
+       3.0,
+       2.2,
+       2.6
+      ],
+      "loc": [
+       24.5,
+       -5.6,
+       10.75
+      ],
+      "mat": "motor",
+      "bevel": 0.15
+     }
+    ],
+    "cyls": [
+     {
+      "name": "suct_neck",
+      "d": 3.5,
+      "len": 1.7,
+      "loc": [
+       1.3,
+       0,
+       10.75
+      ],
+      "axis": "x",
+      "mat": "paint"
+     },
+     {
+      "name": "disch_neck",
+      "d": 3.2,
+      "len": 1.4,
+      "loc": [
+       3.7,
+       -6.0,
+       16.1125
+      ],
+      "axis": "z",
+      "mat": "paint"
+     },
+     {
+      "name": "shaft",
+      "d": 1.125,
+      "len": 9.0,
+      "loc": [
+       17.0,
+       0,
+       10.75
+      ],
+      "axis": "x",
+      "mat": "steel"
+     }
+    ],
+    "alathe": [
+     {
+      "name": "suct_flange",
+      "axis": "x",
+      "c": [
+       0,
+       10.75
+      ],
+      "mat": "paint",
+      "steps": 96,
+      "profile": [
+       [
+        1.5,
+        -0.3
+       ],
+       [
+        3.75,
+        -0.3
+       ],
+       [
+        3.75,
+        0.45
+       ],
+       [
+        1.5,
+        0.45
+       ]
+      ]
+     },
+     {
+      "name": "volute",
+      "axis": "x",
+      "c": [
+       0,
+       10.75
+      ],
+      "mat": "paint",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        1.0
+       ],
+       [
+        1.9,
+        1.0
+       ],
+       [
+        4.6,
+        1.7
+       ],
+       [
+        6.2,
+        2.5
+       ],
+       [
+        6.2,
+        4.6
+       ],
+       [
+        5.4,
+        5.4
+       ],
+       [
+        4.0,
+        5.8
+       ],
+       [
+        0,
+        5.8
+       ]
+      ]
+     },
+     {
+      "name": "cover",
+      "axis": "x",
+      "c": [
+       0,
+       10.75
+      ],
+      "mat": "paint",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        5.8
+       ],
+       [
+        3.9,
+        5.8
+       ],
+       [
+        3.9,
+        6.2
+       ],
+       [
+        3.6,
+        6.3
+       ],
+       [
+        3.6,
+        6.7
+       ],
+       [
+        2.9,
+        7.4
+       ],
+       [
+        1.6,
+        9.8
+       ],
+       [
+        1.6,
+        12.3
+       ],
+       [
+        0,
+        12.3
+       ]
+      ]
+     },
+     {
+      "name": "motor",
+      "axis": "x",
+      "c": [
+       0,
+       10.75
+      ],
+      "mat": "motor",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        20.6
+       ],
+       [
+        3.0,
+        20.6
+       ],
+       [
+        4.7,
+        21.0
+       ],
+       [
+        5.25,
+        21.8
+       ],
+       [
+        5.25,
+        31.9
+       ],
+       [
+        4.7,
+        32.6
+       ],
+       [
+        3.2,
+        32.95
+       ],
+       [
+        0,
+        32.95
+       ]
+      ]
+     },
+     {
+      "name": "disch_flange",
+      "axis": "z",
+      "c": [
+       3.7,
+       -6.0
+      ],
+      "mat": "paint",
+      "steps": 96,
+      "profile": [
+       [
+        1.3,
+        16.8125
+       ],
+       [
+        3.5,
+        16.8125
+       ],
+       [
+        3.5,
+        17.5
+       ],
+       [
+        1.3,
+        17.5
+       ]
+      ]
+     }
+    ],
+    "extx": [
+     {
+      "name": "scroll",
+      "len": 3.4,
+      "x0": 3.7,
+      "mat": "paint",
+      "bevel": 0.15,
+      "pts": [
+       [
+        -3.5,
+        10.75
+       ],
+       [
+        -2.7,
+        15.75
+       ],
+       [
+        -2.7,
+        16.5125
+       ],
+       [
+        -7.4,
+        16.5125
+       ],
+       [
+        -7.4,
+        12.75
+       ],
+       [
+        -6.2,
+        10.75
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "sbolt",
+      "axis": "x",
+      "n": 4,
+      "bc": 6.0,
+      "start_deg": 45,
+      "o": [
+       0,
+       10.75
+      ],
+      "holes": {
+       "parts": [
+        "suct_flange"
+       ],
+       "d": 0.75,
+       "len": 1.2,
+       "c": [
+        0.07500000000000001
+       ]
+      }
+     },
+     {
+      "name": "dbolt",
+      "axis": "z",
+      "n": 4,
+      "bc": 5.5,
+      "start_deg": 45,
+      "o": [
+       3.7,
+       -6.0
+      ],
+      "holes": {
+       "parts": [
+        "disch_flange"
+       ],
+       "d": 0.75,
+       "len": 1.2,
+       "c": [
+        17.16
+       ]
+      }
+     }
+    ],
+    "holes": [
+     {
+      "part": "base",
+      "axis": "z",
+      "d": 0.75,
+      "len": 4.0,
+      "c": 1.525,
+      "pts": [
+       [
+        3.0,
+        -6.4375
+       ],
+       [
+        3.0,
+        6.4375
+       ],
+       [
+        28.0,
+        -6.4375
+       ],
+       [
+        28.0,
+        6.4375
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "paint": {
+    "rgb": [
+     0.16,
+     0.3,
+     0.24
+    ],
+    "rough": 0.38,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.05,
+    "noise_scale": 30
+   },
+   "guard": {
+    "rgb": [
+     0.16,
+     0.3,
+     0.24
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel"
+   },
+   "motor": {
+    "rgb": [
+     0.2,
+     0.22,
+     0.24
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel"
+   },
+   "steel": {
+    "rgb": [
+     0.62,
+     0.62,
+     0.63
+    ],
+    "rough": 0.3,
+    "metal": 1.0
+   }
+  },
+  "dim_sources": {
+   "table": "read, standard seal, S frame, motor frame 182T row: HA 14-5/8 (base width), HB 31 (base length), HC max 33-1/4 (suction face to motor end), HD 10-3/4 (shaft axis above base bottom), 2HE 12-7/8 and HF1 25 (bolting), HH 3/4 (bolt hole), HM max 16 (motor top above base bottom, used as motor radius 5.25 = HM - HD), HO 17-1/2 (discharge flange face above base bottom), HP 3 (base end to first bolt hole), Y 4 (suction face to discharge centreline), Z 6 (shaft axis to discharge centreline)",
+   "flanges": "read: discharge 2-1/2 in, 11/16 thick, 7 OD, suction 3 in, 3/4 thick, 7-1/2 OD, 125# ANSI",
+   "drawing": "measured from the page 4 outline drawing rendered at 500 dpi: side view HB 31 is 550 px, 17.7 px/in, HD checks to 2 percent, HO to 1 percent, front view HA is 232 px, 15.9 px/in. Baseplate height 3.05, suction flange face 0.3 beyond the base end, volute outside diameter 12.4 (front view), volute axial span 1.0 to 5.8 from the suction face, casing cover and bearing frame taper to 3.2 dia at 9.8 and end at 12.3, frame foot 9.9 to 12.1, coupling guard 12.3 to 20.2 long and 7.5 to 13.7 high, motor riser top 6.25, motor body from 20.6, tangential discharge throat walls 2.7 and 7.4 from the axis in the front view, pump feet 0.7 to 6.6",
+   "NOT SOURCED": "guard, riser and frame foot widths across the base (6.0, 8.0, 4.0), pump foot section, discharge and suction neck diameters, bolt circles drawn 6.0 and 5.5, motor end bell shape and terminal box, scroll drawn as a flat sided extrusion over the volute, paint colours (no colour named in the submittal, green and grey are placeholders), coupling and shaft inside the guard, gauge tappings omitted"
+  }
+ },
+ "40-actuatordia": {
+  "builder": "d40_proc",
+  "name": "Spring opposed pneumatic diaphragm actuator, reverse acting, size 30, without handwheel or valve",
+  "products": [
+   {
+    "mfr": "Fisher (Emerson)",
+    "cat": "667 size 30",
+    "desc": "Reverse acting spring opposed diaphragm actuator for sliding stem control valves, 0.2 to 1.0 bar or 0.4 to 2.0 bar operating range",
+    "urls": [
+     "https://acdamerica.net/downloads/fisher-657-667-bulletin.pdf",
+     "https://www.emerson.com/documents/automation/product-bulletin-fisher-657-667-diaphragm-actuators-en-122352.pdf"
+    ],
+    "file": "specs/fisher_657_667_bulletin_D100087X012_2017.pdf",
+    "note": "Product Bulletin 61.1:657 D100087X012 September 2017 (16 pages), checked to be a PDF, distributor copy because the emerson.com URL returned a text error to the script"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "casing",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "paint",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        14.37
+       ],
+       [
+        2.57,
+        14.37
+       ],
+       [
+        2.57,
+        14.77
+       ],
+       [
+        4.25,
+        14.77
+       ],
+       [
+        4.65,
+        15.1
+       ],
+       [
+        4.85,
+        15.8
+       ],
+       [
+        4.85,
+        17.11
+       ],
+       [
+        5.69,
+        17.11
+       ],
+       [
+        5.69,
+        17.47
+       ],
+       [
+        4.85,
+        17.47
+       ],
+       [
+        4.85,
+        17.9
+       ],
+       [
+        4.6,
+        18.45
+       ],
+       [
+        4.1,
+        18.81
+       ],
+       [
+        0,
+        18.81
+       ]
+      ]
+     },
+     {
+      "name": "neck",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "paint",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        7.8
+       ],
+       [
+        1.85,
+        7.8
+       ],
+       [
+        1.85,
+        13.6
+       ],
+       [
+        2.1,
+        14.1
+       ],
+       [
+        2.1,
+        14.4
+       ],
+       [
+        0,
+        14.4
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "leg_l",
+      "size": [
+       0.6,
+       1.4,
+       7.8
+      ],
+      "loc": [
+       -2.24,
+       0,
+       3.9
+      ],
+      "mat": "paint",
+      "bevel": 0.08
+     },
+     {
+      "name": "leg_r",
+      "size": [
+       0.6,
+       1.4,
+       7.8
+      ],
+      "loc": [
+       2.24,
+       0,
+       3.9
+      ],
+      "mat": "paint",
+      "bevel": 0.08
+     },
+     {
+      "name": "yoke_top",
+      "size": [
+       5.08,
+       1.4,
+       0.8
+      ],
+      "loc": [
+       0,
+       0,
+       7.8
+      ],
+      "mat": "paint",
+      "bevel": 0.1
+     },
+     {
+      "name": "yoke_base",
+      "size": [
+       5.08,
+       1.4,
+       0.6
+      ],
+      "loc": [
+       0,
+       0,
+       0.3
+      ],
+      "mat": "paint",
+      "bevel": 0.08
+     },
+     {
+      "name": "connector",
+      "size": [
+       2.8,
+       0.5,
+       0.9
+      ],
+      "loc": [
+       0,
+       0,
+       7.62
+      ],
+      "mat": "steel",
+      "bevel": 0.12
+     }
+    ],
+    "cyls": [
+     {
+      "name": "stem",
+      "d": 0.5,
+      "len": 6.78,
+      "loc": [
+       0,
+       0,
+       11.01
+      ],
+      "axis": "z",
+      "mat": "steel"
+     }
+    ],
+    "circ": [
+     {
+      "name": "cbolt",
+      "axis": "z",
+      "n": 16,
+      "bc": 10.78,
+      "start_deg": 11.25,
+      "studs": {
+       "d": 0.31,
+       "s0": 16.75,
+       "s1": 17.83,
+       "mat": "steel"
+      },
+      "nuts": {
+       "af": 0.5,
+       "h": 0.25,
+       "at": [
+        16.98,
+        17.6
+       ],
+       "mat": "steel"
+      }
+     }
+    ]
+   }
+  },
+  "materials": {
+   "paint": {
+    "rgb": [
+     0.32,
+     0.36,
+     0.42
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.04,
+    "noise_scale": 30
+   },
+   "steel": {
+    "rgb": [
+     0.66,
+     0.66,
+     0.67
+    ],
+    "rough": 0.3,
+    "metal": 1.0
+   }
+  },
+  "dim_sources": {
+   "table": "read, table 8 inch values, size 30, 667: C 11.38 (casing flange diameter), D 2.125 (yoke boss), E 18.81 (yoke bottom to top of casing), K 7.62 (yoke bottom to stem connector), B 1.50 (connector travel band), Hc 4.69 and Jc 6.75 (handwheel, not modelled)",
+   "drawing": "measured from figure 8 (generic drawing for sizes 30 to 87, left view) rendered at 600 dpi: drawn C is 576 px and E 933 px, E/C 1.62 against 1.65 for size 30, so 50.1 px/in is used. Upper casing r 4.85 with dome to r 4.1 at the top, flange 0.36 thick at 17.11 to 17.47, lower casing r 4.85 to 14.77, hub r 2.57 down to 14.37, neck r 1.85 flaring to 2.1 under the hub, yoke legs 0.6 wide at 2.24 off the axis, yoke 5.08 wide at the base, B measured 1.54 (1.50 read), 16 casing bolts (projected spacing 22.5 deg) on about a 10.8 circle, nuts about 0.5 across flats, stem 0.5, stem connector 2.8 x 0.9",
+   "conflict": "K measured 9.44 on the figure against 7.62 in the table for size 30, and the measured K/E (0.51) does not match the table series (0.41 for sizes 30 and 40), so the table K is used and the yoke window top is placed at K + 0.2",
+   "NOT SOURCED": "yoke depth front to back (1.4), yoke cross bar section, connector depth, bolt and nut sizes beyond the figure scale, pressure connection plug, paint colour (not named in the bulletin, grey placeholder). Omitted: top mounted handwheel (optional, the plain 667 is the common form), valve body, bonnet, packing and travel indicator scale"
+  }
+ },
+ "40-positioner": {
+  "builder": "d40_proc",
+  "name": "Digital valve positioner (HART digital valve controller), without the integral filter regulator",
+  "products": [
+   {
+    "mfr": "Fisher (Emerson)",
+    "cat": "FIELDVUE DVC6200",
+    "desc": "Digital valve controller, integral mounting to 657/667 size i actuators or bracket mounting to IEC 60534-6, VDI/VDE 3845 and NAMUR actuators, 1/4-18 NPT output A and B, 1/2-14 NPT or M20 conduit both sides",
+    "urls": [
+     "https://www.emerson.com/documents/automation/product-bulletin-fieldvue-dvc6200-series-digital-valve-controller-dimensions-en-en-11301204.pdf"
+    ],
+    "file": "specs/fisher_DVC6200_dimensions_D103543X012_2025.pdf",
+    "note": "Product Bulletin D103543X012 May 2025 (12 pages), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "back_block",
+      "size": [
+       4.1,
+       1.86,
+       5.17
+      ],
+      "loc": [
+       0.0,
+       -0.93,
+       2.585
+      ],
+      "mat": "housing",
+      "bevel": 0.1
+     },
+     {
+      "name": "mid_housing",
+      "size": [
+       5.8,
+       1.84,
+       5.17
+      ],
+      "loc": [
+       0.0,
+       -2.78,
+       2.585
+      ],
+      "mat": "housing",
+      "bevel": 0.12
+     },
+     {
+      "name": "flange",
+      "size": [
+       5.83,
+       0.2,
+       5.17
+      ],
+      "loc": [
+       0.0,
+       -3.8,
+       2.585
+      ],
+      "mat": "housing",
+      "bevel": 0.06
+     },
+     {
+      "name": "cover",
+      "size": [
+       5.5,
+       1.5,
+       5.01
+      ],
+      "loc": [
+       0.0,
+       -4.65,
+       2.585
+      ],
+      "mat": "cover",
+      "bevel": 0.35
+     },
+     {
+      "name": "panel",
+      "size": [
+       3.84,
+       0.43,
+       3.36
+      ],
+      "loc": [
+       -0.82,
+       -5.515,
+       2.53
+      ],
+      "mat": "cover",
+      "bevel": 0.15
+     },
+     {
+      "name": "label",
+      "size": [
+       2.85,
+       0.06,
+       0.95
+      ],
+      "loc": [
+       -0.725,
+       -5.73,
+       2.475
+      ],
+      "mat": "label",
+      "bevel": 0.03
+     },
+     {
+      "name": "tb_neck",
+      "size": [
+       2.12,
+       1.58,
+       2.9
+      ],
+      "loc": [
+       -3.8,
+       -1.64,
+       2.99
+      ],
+      "mat": "housing",
+      "bevel": 0.1
+     },
+     {
+      "name": "tb_plate",
+      "size": [
+       1.13,
+       0.83,
+       3.85
+      ],
+      "loc": [
+       -5.465,
+       -2.015,
+       3.035
+      ],
+      "mat": "housing",
+      "bevel": 0.08
+     }
+    ],
+    "cyls": [
+     {
+      "name": "tb_cap",
+      "d": 2.9,
+      "len": 1.64,
+      "loc": [
+       -4.96,
+       -3.25,
+       3.01
+      ],
+      "axis": "y",
+      "mat": "housing",
+      "bevel": 0.08
+     },
+     {
+      "name": "tb_lid",
+      "d": 2.5,
+      "len": 0.08,
+      "loc": [
+       -4.96,
+       -4.1,
+       3.01
+      ],
+      "axis": "y",
+      "mat": "cover"
+     },
+     {
+      "name": "btn0",
+      "d": 1.04,
+      "len": 0.15,
+      "loc": [
+       1.89,
+       -5.47,
+       4.15
+      ],
+      "axis": "y",
+      "mat": "button"
+     },
+     {
+      "name": "btn1",
+      "d": 1.04,
+      "len": 0.15,
+      "loc": [
+       1.89,
+       -5.47,
+       2.58
+      ],
+      "axis": "y",
+      "mat": "button"
+     },
+     {
+      "name": "btn2",
+      "d": 1.04,
+      "len": 0.15,
+      "loc": [
+       1.89,
+       -5.47,
+       1.02
+      ],
+      "axis": "y",
+      "mat": "button"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.3,
+     0.33,
+     0.36
+    ],
+    "rough": 0.42,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.04,
+    "noise_scale": 30
+   },
+   "cover": {
+    "rgb": [
+     0.3,
+     0.33,
+     0.36
+    ],
+    "rough": 0.35,
+    "metal": 0.0,
+    "finish": "enamel"
+   },
+   "label": {
+    "rgb": [
+     0.75,
+     0.76,
+     0.78
+    ],
+    "rough": 0.3,
+    "metal": 0.6
+   },
+   "button": {
+    "rgb": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rough": 0.5,
+    "metal": 0.0
+   }
+  },
+  "dim_sources": {
+   "figure 1": "read: overall width with regulator 11.75, housing 5.83 wide, terminal box axis 2.16 below the housing top, overall depth with regulator area 5.73 (145.7 mm), terminal box cap front 4.05 from the back face (102.9 mm), regulator 2.4 and 2.34 (regulator not modelled)",
+   "drawing": "measured on page 2 front view at 300 dpi (housing 5.83 is 501 px, 86.2 px/in) and page 3 top view at 300 dpi (5.73 is 622 px, 108.6 px/in): housing 5.17 high, back block 4.10 wide and 1.86 deep, housing 5.8 wide to 3.70, cover flange to 3.90, cover 5.5 wide to 5.40 with raised front panel 3.84 x 3.36 to 5.73, terminal box cap 2.9 dia and 1.64 long centred 4.96 left of the housing centre, its mount plate 3.85 high and neck to the housing, three round buttons 1.04 dia at 1.89 right of centre",
+   "NOT SOURCED": "back block and housing heights assumed equal to the cover height, edge radii, fins and screws, nameplate drawn as a plain plate, paint colour (not named in the bulletin, grey placeholder). Omitted: Fisher 67CFR filter regulator (optional, shown in the figure), magnet array and mounting bracket, gauges"
+  }
+ },
+ "40-instrfield": {
+  "builder": "d40_proc",
+  "name": "In-line gauge pressure transmitter, aluminum housing, SST sensor module, 1/2-14 NPT female process connection, no display",
+  "products": [
+   {
+    "mfr": "Rosemount (Emerson)",
+    "cat": "3051TG, pressure range option 0 to 4, output code A, aluminum/SST housing",
+    "desc": "Rosemount 3051T in-line pressure transmitter, Type 1 drawing 03031-2097",
+    "urls": [
+     "https://www.emerson.com/documents/automation/type-1-drawing-rosemount-3051t-pressure-products-2d-pdf-en-73874.pdf"
+    ],
+    "file": "specs/rosemount_3051T_type1_drawing_03031-2097.pdf",
+    "note": "Type 1 drawing 03031-2097 rev AO (6 sheets), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "module",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "sst",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        0.64
+       ],
+       [
+        0.515,
+        0.64
+       ],
+       [
+        0.515,
+        1.08
+       ],
+       [
+        0.925,
+        1.08
+       ],
+       [
+        0.925,
+        2.17
+       ],
+       [
+        1.25,
+        2.46
+       ],
+       [
+        1.25,
+        2.52
+       ],
+       [
+        1.3,
+        2.52
+       ],
+       [
+        1.3,
+        2.72
+       ],
+       [
+        1.31,
+        2.75
+       ],
+       [
+        1.31,
+        3.87
+       ],
+       [
+        0,
+        3.87
+       ]
+      ]
+     },
+     {
+      "name": "collar",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "housing",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        3.87
+       ],
+       [
+        1.29,
+        3.87
+       ],
+       [
+        1.29,
+        4.12
+       ],
+       [
+        0,
+        4.12
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hex",
+      "d": 1.13,
+      "len": 0.64,
+      "loc": [
+       0,
+       0,
+       0.32
+      ],
+      "axis": "z",
+      "mat": "sst",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "body",
+      "d": 3.0,
+      "len": 3.19,
+      "loc": [
+       0,
+       0,
+       5.54
+      ],
+      "axis": "y",
+      "mat": "housing",
+      "bevel": 0.05
+     },
+     {
+      "name": "cover_f",
+      "d": 3.04,
+      "len": 0.57,
+      "loc": [
+       0,
+       -1.88,
+       5.54
+      ],
+      "axis": "y",
+      "mat": "housing",
+      "bevel": 0.1
+     },
+     {
+      "name": "cover_b",
+      "d": 3.04,
+      "len": 0.57,
+      "loc": [
+       0,
+       1.88,
+       5.54
+      ],
+      "axis": "y",
+      "mat": "housing",
+      "bevel": 0.1
+     },
+     {
+      "name": "window",
+      "d": 1.6,
+      "len": 0.04,
+      "loc": [
+       0,
+       -2.165,
+       5.54
+      ],
+      "axis": "y",
+      "mat": "glass"
+     },
+     {
+      "name": "conduit",
+      "d": 1.12,
+      "len": 4.08,
+      "loc": [
+       0,
+       0,
+       6.52
+      ],
+      "axis": "x",
+      "mat": "housing",
+      "bevel": 0.06
+     }
+    ],
+    "boxes": [
+     {
+      "name": "lower_housing",
+      "size": [
+       2.54,
+       3.0,
+       1.0
+      ],
+      "loc": [
+       0,
+       0,
+       4.62
+      ],
+      "mat": "housing",
+      "bevel": 0.15
+     },
+     {
+      "name": "nameplate",
+      "size": [
+       0.04,
+       1.3,
+       1.0
+      ],
+      "loc": [
+       1.33,
+       0,
+       3.3
+      ],
+      "mat": "plate",
+      "bevel": 0.01
+     }
+    ],
+    "holes": [
+     {
+      "part": "conduit",
+      "axis": "x",
+      "d": 0.7,
+      "len": 0.5,
+      "c": 2.04,
+      "pts": [
+       [
+        0,
+        6.52
+       ]
+      ]
+     },
+     {
+      "part": "conduit",
+      "axis": "x",
+      "d": 0.7,
+      "len": 0.5,
+      "c": -2.04,
+      "pts": [
+       [
+        0,
+        6.52
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.42,
+     0.44,
+     0.47
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.04,
+    "noise_scale": 40
+   },
+   "sst": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.72
+    ],
+    "rough": 0.25,
+    "metal": 1.0
+   },
+   "glass": {
+    "rgb": [
+     0.15,
+     0.16,
+     0.18
+    ],
+    "rough": 0.1,
+    "metal": 0.0
+   },
+   "plate": {
+    "rgb": [
+     0.78,
+     0.78,
+     0.8
+    ],
+    "rough": 0.3,
+    "metal": 0.8
+   }
+  },
+  "dim_sources": {
+   "sheet 1": "read: overall height 7.22 (range option 0-4), width across conduit bosses 4.09, depth across covers 4.29, 5.13 with the optional display, 1.30 process end",
+   "drawing": "measured on sheet 1 rendered at 120 dpi, where the drawing is full size (7.22 is 867 px, 120.1 px/in, 4.29 is 513 px): hex process adapter 1.13 across corners to 0.64, neck 1.03 dia to 1.08, sensor module lower body 1.85 dia to 2.17 tapering to 2.5 at 2.46, ring 2.6 dia 2.52 to 2.72, module 2.62 dia to 3.87, housing collar 2.58 to 4.12, housing body 3.0 dia and 3.19 long about a front to back axis at 5.54, covers 3.04 dia and 0.57 deep each side, conduit bosses 1.12 dia at 6.52 reaching 2.04 each side, lower housing 2.54 wide to 5.0",
+   "NOT SOURCED": "cover ribs, wrench flats and bosses on the module, conduit thread bore (drawn 0.7), front cover centre disc (the warning label area on the drawing) drawn dark, blind cover (no display option), nameplate size, housing paint colour (not named on the drawing, grey placeholder)"
+  }
+ },
+ "40-heatexp": {
+  "builder": "d40_proc",
+  "name": "Shell and tube U-tube heat exchanger (steam in shell), 8 in shell, 4 ft tubes, 2 pass cast iron head, no legs",
+  "products": [
+   {
+    "mfr": "Bell & Gossett (Xylem Inc.)",
+    "cat": "SU84-2",
+    "desc": "Type SU U-tube heat exchanger, 8 in series, 2 pass, steel shell, cast iron head, steel tube sheet, copper 3/4 OD tubes, ASME, heating surface 32 sq ft, approx. shipping weight 184 lb",
+    "urls": [
+     "https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/c-121.2b.pdf"
+    ],
+    "file": "specs/bg_SU_8in_C-121.2B.pdf",
+    "note": "Submittal C-121.2B (3 pages), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "head",
+      "axis": "x",
+      "c": [
+       0,
+       6.375
+      ],
+      "mat": "iron",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        0.0
+       ],
+       [
+        3.6,
+        0.3
+       ],
+       [
+        5.3,
+        1.3
+       ],
+       [
+        5.9,
+        2.9
+       ],
+       [
+        6.375,
+        2.9
+       ],
+       [
+        6.375,
+        4.4
+       ],
+       [
+        0,
+        4.4
+       ]
+      ]
+     },
+     {
+      "name": "tubesheet",
+      "axis": "x",
+      "c": [
+       0,
+       6.375
+      ],
+      "mat": "steel",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        4.4
+       ],
+       [
+        6.075,
+        4.4
+       ],
+       [
+        6.075,
+        5.5
+       ],
+       [
+        0,
+        5.5
+       ]
+      ]
+     },
+     {
+      "name": "shell",
+      "axis": "x",
+      "c": [
+       0,
+       6.375
+      ],
+      "mat": "steel",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        5.5
+       ],
+       [
+        6.375,
+        5.5
+       ],
+       [
+        6.375,
+        6.9
+       ],
+       [
+        4.3125,
+        6.9
+       ],
+       [
+        4.3125,
+        51.775
+       ],
+       [
+        3.7125,
+        52.775
+       ],
+       [
+        2.5125,
+        53.295
+       ],
+       [
+        0,
+        53.375
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "w_top",
+      "d": 4.4,
+      "len": 1.0,
+      "loc": [
+       -0.2,
+       0,
+       8.875
+      ],
+      "axis": "x",
+      "mat": "iron",
+      "bevel": 0.05
+     },
+     {
+      "name": "w_bot",
+      "d": 4.4,
+      "len": 1.0,
+      "loc": [
+       -0.2,
+       0,
+       3.875
+      ],
+      "axis": "x",
+      "mat": "iron",
+      "bevel": 0.05
+     },
+     {
+      "name": "x_inlet",
+      "d": 4.4,
+      "len": 2.3125,
+      "loc": [
+       9.625,
+       0,
+       11.34375
+      ],
+      "axis": "z",
+      "mat": "steel",
+      "bevel": 0.05
+     },
+     {
+      "name": "y_drain",
+      "d": 1.7,
+      "len": 1.025,
+      "loc": [
+       46.625,
+       0,
+       1.9500000000000002
+      ],
+      "axis": "z",
+      "mat": "steel",
+      "bevel": 0.03
+     },
+     {
+      "name": "tap",
+      "d": 1.2,
+      "len": 0.8,
+      "loc": [
+       46.625,
+       -4.5125,
+       6.375
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "bevel": 0.03
+     }
+    ],
+    "holes": [
+     {
+      "part": "w_top",
+      "axis": "x",
+      "d": 3.0,
+      "len": 0.6,
+      "c": -0.7,
+      "pts": [
+       [
+        0,
+        8.875
+       ]
+      ]
+     },
+     {
+      "part": "w_bot",
+      "axis": "x",
+      "d": 3.0,
+      "len": 0.6,
+      "c": -0.7,
+      "pts": [
+       [
+        0,
+        3.875
+       ]
+      ]
+     },
+     {
+      "part": "x_inlet",
+      "axis": "z",
+      "d": 3.0,
+      "len": 0.6,
+      "c": 12.5,
+      "pts": [
+       [
+        9.625,
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "steel": {
+    "rgb": [
+     0.25,
+     0.26,
+     0.27
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.05,
+    "noise_scale": 20
+   },
+   "iron": {
+    "rgb": [
+     0.22,
+     0.22,
+     0.23
+    ],
+    "rough": 0.6,
+    "metal": 0.0,
+    "noise": 0.1,
+    "noise_scale": 25
+   }
+  },
+  "dim_sources": {
+   "table": "read, SU84-2 row: A 53-3/8 overall length, B 9-5/8 head end to steam inlet centreline, E 37 steam inlet to the 3/4 NPT tapping, F 8-5/8 shell OD, G 4-15/16 shell axis to the bottom of the condensate drain, H 12-1/2 head bottom to the top of the steam inlet, S 6-1/8 shell axis to the top of the steam inlet, R 5 between the two W (3 NPT) tube connections, X 3 NPT steam inlet, Y 1 NPT condensate drain",
+   "materials": "read: head cast iron, shell steel, tube sheet steel, tubes copper 3/4 OD, nuts and bolts steel",
+   "derived": "head radius 6.375 = H - S, so the axis sits 6.375 above the floor, W connections placed 2.5 above and below the axis (R split equally, as drawn in the 2 pass head view)",
+   "ratio": "the side view is a generic drawing for all sizes (its B, E and A do not scale together), so these are placed by ratio of A and flagged: head dome 2.9 long, head flange 2.9 to 4.4, tube sheet 4.4 to 5.5, shell flange 5.5 to 6.9, shell end dish the last 1.6, W bosses 4.4 dia measured against the 2 pass head circle",
+   "NOT SOURCED": "head dome shape, flange bolting (not modelled), boss and coupling lengths and diameters, drain and tapping sizes beyond their thread names, side of the 3/4 NPT tapping, paint colours (not named, dark grey placeholder). Omitted: legs (supplied only when specified)"
+  }
+ },
+ "40-vessel": {
+  "builder": "d40_proc",
+  "name": "Vertical ASME air receiver, 80 gal, 20 in OD x 63 in, base ring with 4 feet",
+  "products": [
+   {
+    "mfr": "Manchester Tank & Equipment Co.",
+    "cat": "302414",
+    "desc": "Vertical air receiver, 80 gal, 10.8 cu ft, MAWP 200 psi at 400 F, ASME Section VIII Div. 1, CRN E7399.2C, weight 200 lb",
+    "urls": [
+     "https://mantank.com/upl/downloads/library/302414.pdf",
+     "https://compressedairsystems.com/Asset/10-120%20Vert.pdf"
+    ],
+    "file": "specs/manchester_tank_302414_vertical_air_receiver.pdf",
+    "note": "Drawing 302414 (1 page), checked to be a PDF. The catalogue table (vertical 10-120 gal) is kept as dl40c/mantank_vertical_10-120.pdf only"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "tank",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "shell",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        2.5625
+       ],
+       [
+        1.3053,
+        2.6053
+       ],
+       [
+        2.5882,
+        2.7329
+       ],
+       [
+        3.8268,
+        2.9431
+       ],
+       [
+        5.0,
+        3.2324
+       ],
+       [
+        6.0876,
+        3.5957
+       ],
+       [
+        7.0711,
+        4.027
+       ],
+       [
+        7.9335,
+        4.5187
+       ],
+       [
+        8.6603,
+        5.0625
+       ],
+       [
+        9.2388,
+        5.6491
+       ],
+       [
+        9.6593,
+        6.2684
+       ],
+       [
+        9.9144,
+        6.9099
+       ],
+       [
+        10.0,
+        7.5625
+       ],
+       [
+        10.0,
+        8.2625
+       ],
+       [
+        10.0,
+        59.8625
+       ],
+       [
+        10.0,
+        60.5625
+       ],
+       [
+        9.9144,
+        61.2151
+       ],
+       [
+        9.6593,
+        61.8566
+       ],
+       [
+        9.2388,
+        62.4759
+       ],
+       [
+        8.6603,
+        63.0625
+       ],
+       [
+        7.9335,
+        63.6063
+       ],
+       [
+        7.0711,
+        64.098
+       ],
+       [
+        6.0876,
+        64.5293
+       ],
+       [
+        5.0,
+        64.8926
+       ],
+       [
+        3.8268,
+        65.1819
+       ],
+       [
+        2.5882,
+        65.3921
+       ],
+       [
+        1.3053,
+        65.5197
+       ],
+       [
+        0.0,
+        65.5625
+       ]
+      ]
+     },
+     {
+      "name": "basering",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "shell",
+      "steps": 96,
+      "profile": [
+       [
+        6.81,
+        0
+       ],
+       [
+        7.0,
+        0
+       ],
+       [
+        7.0,
+        4.2917857857285755
+       ],
+       [
+        6.81,
+        4.2917857857285755
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "foot0",
+      "size": [
+       3.2,
+       2.0,
+       0.25
+      ],
+      "loc": [
+       5.869,
+       5.869,
+       0.125
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       45
+      ]
+     },
+     {
+      "name": "gusset0",
+      "size": [
+       3.0,
+       0.25,
+       3.0
+      ],
+      "loc": [
+       5.798,
+       5.798,
+       1.6
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       45
+      ]
+     },
+     {
+      "name": "foot1",
+      "size": [
+       3.2,
+       2.0,
+       0.25
+      ],
+      "loc": [
+       -5.869,
+       5.869,
+       0.125
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       135
+      ]
+     },
+     {
+      "name": "gusset1",
+      "size": [
+       3.0,
+       0.25,
+       3.0
+      ],
+      "loc": [
+       -5.798,
+       5.798,
+       1.6
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       135
+      ]
+     },
+     {
+      "name": "foot2",
+      "size": [
+       3.2,
+       2.0,
+       0.25
+      ],
+      "loc": [
+       -5.869,
+       -5.869,
+       0.125
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       225
+      ]
+     },
+     {
+      "name": "gusset2",
+      "size": [
+       3.0,
+       0.25,
+       3.0
+      ],
+      "loc": [
+       -5.798,
+       -5.798,
+       1.6
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       225
+      ]
+     },
+     {
+      "name": "foot3",
+      "size": [
+       3.2,
+       2.0,
+       0.25
+      ],
+      "loc": [
+       5.869,
+       -5.869,
+       0.125
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       315
+      ]
+     },
+     {
+      "name": "gusset3",
+      "size": [
+       3.0,
+       0.25,
+       3.0
+      ],
+      "loc": [
+       5.798,
+       -5.798,
+       1.6
+      ],
+      "mat": "shell",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       315
+      ]
+     },
+     {
+      "name": "asme_plate",
+      "size": [
+       5.3,
+       0.4,
+       4.5
+      ],
+      "loc": [
+       -2.5,
+       -10.15,
+       50.6125
+      ],
+      "mat": "plate",
+      "bevel": 0.05
+     }
+    ],
+    "cyls": [
+     {
+      "name": "n7_low",
+      "d": 3.0,
+      "len": 1.6,
+      "loc": [
+       0,
+       -10.4,
+       13.0625
+      ],
+      "axis": "y",
+      "mat": "fitting",
+      "bevel": 0.05
+     },
+     {
+      "name": "n7_high",
+      "d": 3.0,
+      "len": 1.6,
+      "loc": [
+       10.4,
+       0,
+       55.0625
+      ],
+      "axis": "x",
+      "mat": "fitting",
+      "bevel": 0.05
+     },
+     {
+      "name": "n6_a",
+      "d": 1.8,
+      "len": 1.6,
+      "loc": [
+       10.4,
+       0,
+       49.0625
+      ],
+      "axis": "x",
+      "mat": "fitting",
+      "bevel": 0.04
+     },
+     {
+      "name": "n6_b",
+      "d": 1.8,
+      "len": 1.6,
+      "loc": [
+       -10.4,
+       0,
+       49.0625
+      ],
+      "axis": "x",
+      "mat": "fitting",
+      "bevel": 0.04
+     },
+     {
+      "name": "n5_top",
+      "d": 1.8,
+      "len": 1.2,
+      "loc": [
+       0,
+       0,
+       65.76249999999999
+      ],
+      "axis": "z",
+      "mat": "fitting",
+      "bevel": 0.04
+     },
+     {
+      "name": "n3",
+      "d": 1.0,
+      "len": 1.0,
+      "loc": [
+       -8.5,
+       0,
+       63.39641343821319
+      ],
+      "axis": "z",
+      "mat": "fitting",
+      "bevel": 0.03
+     }
+    ],
+    "holes": [
+     {
+      "part": "n7_low",
+      "axis": "y",
+      "d": 2.2,
+      "len": 0.6,
+      "c": -11.2,
+      "pts": [
+       [
+        0,
+        13.0625
+       ]
+      ]
+     },
+     {
+      "part": "n7_high",
+      "axis": "x",
+      "d": 2.2,
+      "len": 0.6,
+      "c": 11.2,
+      "pts": [
+       [
+        0,
+        55.0625
+       ]
+      ]
+     },
+     {
+      "part": "n6_a",
+      "axis": "x",
+      "d": 1.4,
+      "len": 0.6,
+      "c": 11.2,
+      "pts": [
+       [
+        0,
+        49.0625
+       ]
+      ]
+     },
+     {
+      "part": "n6_b",
+      "axis": "x",
+      "d": 1.4,
+      "len": 0.6,
+      "c": -11.2,
+      "pts": [
+       [
+        0,
+        49.0625
+       ]
+      ]
+     },
+     {
+      "part": "n5_top",
+      "axis": "z",
+      "d": 1.4,
+      "len": 0.6,
+      "c": 66.3625,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "shell": {
+    "rgb": [
+     0.3,
+     0.31,
+     0.32
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.05,
+    "noise_scale": 15
+   },
+   "fitting": {
+    "rgb": [
+     0.3,
+     0.31,
+     0.32
+    ],
+    "rough": 0.45,
+    "metal": 0.0
+   },
+   "plate": {
+    "rgb": [
+     0.72,
+     0.72,
+     0.74
+    ],
+    "rough": 0.3,
+    "metal": 0.8
+   }
+  },
+  "dim_sources": {
+   "drawing": "read on drawing 302414: length 63, shell 20 (marked I.D. on the end view, 20 O.D. in the head part number and catalogue OD column), heads 2:1 elliptical, base ring 14 O.D. extending 2-9/16 below the bottom head, fittings from the bottom head end: 2 NPT radial at 10-1/2 and 52-1/2, 1-1/4 NPT radial pair (180 apart) at 46-1/2, 1-1/4 NPT flat flange on the top head centre, 1/4 NPT flat flange 8-1/2 off the axis on the top head, 1/2 NPT at the bottom head centre (hidden in the ring, not modelled), ASME data plate 7 from the top head seam, 4 slots 9/16 x 7/8 on a 17 bolt circle 90 deg apart at 45 deg",
+   "derived": "elliptical head depth 5.0 = OD/4 for a 2:1 head",
+   "measured": "from the side view at 110 dpi (63 is 533 px, 8.46 px/in): head plus straight flange 5.7 (so 0.7 straight flange), boss projection 1.2, 2 NPT boss 3.0 dia, 1-1/4 boss 1.8 dia, data plate bracket 5.3 x 4.5, feet reach about 9.2 from the axis and stand about 4 high",
+   "conflict": "shell marked 20 I.D. on the end view against 20 O.D. in the parts list and catalogue, O.D. used. Catalogue TH 65.75 against 63 + 2-9/16 = 65.56 here",
+   "NOT SOURCED": "base ring and foot plate thickness, foot width 2.0, gusset shape, boss bores, nameplate, primer colour (catalogue says one coat of standard shop primer, no colour, grey placeholder)"
+  }
+ },
+ "40-rotameter": {
+  "builder": "d40_proc",
+  "name": "Industrial glass tube variable area flowmeter (rotameter), 127 mm low flow, NPT female, horizontal inlet and outlet",
+  "products": [
+   {
+    "mfr": "Brooks Instrument",
+    "cat": "GT1600 series, 1020 (H-IN / H-OUT), 127 mm low flow, tube size 02 or 06, NPT-F",
+    "desc": "Industrial glass tube VA flow meter, 316/316L process fittings, 316 stainless steel frame, polycarbonate safety shield, ASME B31.1 and B31.3",
+    "urls": [
+     "https://www.brooksinstrument.com/hubfs/Data-Sheet-GT1600-EN.pdf"
+    ],
+    "file": "specs/brooks_GT1600_data_sheet.pdf",
+    "note": "Data sheet GT1600 EN (11 pages), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "fit_bot",
+      "size": [
+       1.56,
+       1.56,
+       0.763
+      ],
+      "loc": [
+       -0.06,
+       0,
+       0.3815
+      ],
+      "mat": "ss",
+      "bevel": 0.05
+     },
+     {
+      "name": "fit_top",
+      "size": [
+       1.62,
+       1.56,
+       0.7999999999999989
+      ],
+      "loc": [
+       -0.04,
+       0,
+       8.707
+      ],
+      "mat": "ss",
+      "bevel": 0.05
+     },
+     {
+      "name": "side_l",
+      "size": [
+       0.19,
+       2.13,
+       6.731999999999999
+      ],
+      "loc": [
+       -0.97,
+       0,
+       4.535
+      ],
+      "mat": "ss",
+      "bevel": 0.02
+     },
+     {
+      "name": "side_r",
+      "size": [
+       0.19,
+       2.13,
+       6.731999999999999
+      ],
+      "loc": [
+       0.97,
+       0,
+       4.535
+      ],
+      "mat": "ss",
+      "bevel": 0.02
+     },
+     {
+      "name": "back",
+      "size": [
+       2.13,
+       0.12,
+       6.731999999999999
+      ],
+      "loc": [
+       0,
+       1.005,
+       4.535
+      ],
+      "mat": "ss",
+      "bevel": 0.02
+     },
+     {
+      "name": "scale",
+      "size": [
+       1.2,
+       0.04,
+       6.067
+      ],
+      "loc": [
+       0,
+       0.75,
+       4.5715
+      ],
+      "mat": "scale",
+      "bevel": 0.0
+     },
+     {
+      "name": "shield",
+      "size": [
+       1.75,
+       0.08,
+       6.731999999999999
+      ],
+      "loc": [
+       0,
+       -0.965,
+       4.535
+      ],
+      "mat": "pc",
+      "bevel": 0.02
+     }
+    ],
+    "cyls": [
+     {
+      "name": "ring_bot",
+      "d": 2.19,
+      "len": 0.406,
+      "loc": [
+       0,
+       0,
+       0.966
+      ],
+      "axis": "z",
+      "mat": "ss",
+      "bevel": 0.03
+     },
+     {
+      "name": "ring_top",
+      "d": 2.19,
+      "len": 0.4060000000000006,
+      "loc": [
+       0,
+       0,
+       8.104
+      ],
+      "axis": "z",
+      "mat": "ss",
+      "bevel": 0.03
+     },
+     {
+      "name": "oring_bot",
+      "d": 2.22,
+      "len": 0.15,
+      "loc": [
+       0,
+       0,
+       0.861
+      ],
+      "axis": "z",
+      "mat": "black"
+     },
+     {
+      "name": "oring_top",
+      "d": 2.22,
+      "len": 0.15,
+      "loc": [
+       0,
+       0,
+       8.208
+      ],
+      "axis": "z",
+      "mat": "black"
+     },
+     {
+      "name": "tube",
+      "d": 1.0,
+      "len": 6.731999999999999,
+      "loc": [
+       0,
+       0,
+       4.535
+      ],
+      "axis": "z",
+      "mat": "glass"
+     },
+     {
+      "name": "float",
+      "d": 0.5,
+      "len": 0.35,
+      "loc": [
+       0,
+       0,
+       3.6
+      ],
+      "axis": "z",
+      "mat": "ssdark",
+      "verts": 24
+     }
+    ],
+    "holes": [
+     {
+      "part": "fit_bot",
+      "axis": "x",
+      "d": 0.55,
+      "len": 0.6,
+      "c": 0.63,
+      "pts": [
+       [
+        0,
+        0.271
+       ]
+      ]
+     },
+     {
+      "part": "fit_top",
+      "axis": "x",
+      "d": 0.55,
+      "len": 0.6,
+      "c": 0.63,
+      "pts": [
+       [
+        0,
+        8.861
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "ss": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.72
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.05,
+    "noise_scale": 40
+   },
+   "ssdark": {
+    "rgb": [
+     0.55,
+     0.55,
+     0.57
+    ],
+    "rough": 0.25,
+    "metal": 1.0
+   },
+   "glass": {
+    "rgb": [
+     0.92,
+     0.95,
+     0.96
+    ],
+    "rough": 0.03,
+    "metal": 0.0,
+    "trans": 1.0
+   },
+   "pc": {
+    "rgb": [
+     0.94,
+     0.96,
+     0.97
+    ],
+    "rough": 0.05,
+    "metal": 0.0,
+    "trans": 1.0
+   },
+   "scale": {
+    "rgb": [
+     0.85,
+     0.85,
+     0.85
+    ],
+    "rough": 0.5,
+    "metal": 0.0
+   },
+   "black": {
+    "rgb": [
+     0.04,
+     0.04,
+     0.04
+    ],
+    "rough": 0.5,
+    "metal": 0.0
+   }
+  },
+  "dim_sources": {
+   "table": "read, 127 low flow, size 02/06, NPT-F, H-IN / H-OUT, model 1020: A 8.59 (inlet to outlet centres), B 0.63 (axis to port face), C 2.13 (frame width), P 7.24, Q 1.48 and N 0.22 (panel mounting holes, not modelled)",
+   "materials": "read: 316/316L process fittings, 316 stainless steel frame, polycarbonate safety shield, glass metering tube",
+   "ratio": "the front view is one generic drawing for both scale lengths and matches the 250 mm series (C/A 0.16 drawn, 0.17 for 250, 0.25 for 127), so heights are placed by ratio of A (0.0123 in/px) and widths by ratio of C (0.019 in/px): end fittings 0.76 and 0.80 tall and 1.56 wide, end rings 2.19 dia and 0.41 tall with O-ring bands, frame 1.17 to 7.90, window 1.54 to 7.61",
+   "NOT SOURCED": "frame depth (taken equal to C from the side view proportion), side wall and back thickness, glass tube outside diameter 1.0, float shape and position, scale plate size, port bore 0.55, shield thickness. Omitted: scale graduations, alarm option, panel brackets"
+  }
+ },
+ "40-actuatormotor": {
+  "builder": "d40_proc",
+  "name": "Quarter turn electric valve actuator, 800 lb-in, NEMA 4/4X, with manual override handwheel (no spinner)",
+  "products": [
+   {
+    "mfr": "Bray International",
+    "cat": "S70-008 (Series 70, sizes 008/012/020 share the housing)",
+    "desc": "Series 70 electric actuator, weatherproof NEMA Type 4, 4X and IP65, 800 lb-in, ISO 5211 mounting 5/16-18 x 2.76 BC (F07) and 1/2-13 x 4.92 BC (F12), 3/4 NPT conduit entry 2 places, weight 28 lb",
+    "urls": [
+     "https://www.bray.com/docs/default-source/specifications/weights-dimensions/electric-actuators-series-70-wd-en-us.pdf"
+    ],
+    "file": "specs/bray_S70_sales_reference_drawings.pdf",
+    "note": "Series 70 Sales Reference Drawings (8 pages), drawing 70-003 to 065 on page 3, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "body",
+      "size": [
+       10.2,
+       8.8,
+       4.865
+      ],
+      "loc": [
+       0,
+       0,
+       2.7325
+      ],
+      "mat": "alu",
+      "bevel": 0.35
+     },
+     {
+      "name": "skirt",
+      "size": [
+       5.2,
+       4.4,
+       0.3
+      ],
+      "loc": [
+       0,
+       0,
+       0.15
+      ],
+      "mat": "alu",
+      "bevel": 0.05
+     },
+     {
+      "name": "pad",
+      "size": [
+       6.3,
+       0.3,
+       2.152
+      ],
+      "loc": [
+       0,
+       -4.5,
+       2.511
+      ],
+      "mat": "alu",
+      "bevel": 0.06
+     }
+    ],
+    "alathe": [
+     {
+      "name": "cover",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "alu",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        5.115
+       ],
+       [
+        5.05,
+        5.115
+       ],
+       [
+        5.05,
+        6.35
+       ],
+       [
+        4.8,
+        6.6
+       ],
+       [
+        0,
+        6.6
+       ]
+      ]
+     },
+     {
+      "name": "indicator",
+      "axis": "z",
+      "c": [
+       0,
+       -2.9
+      ],
+      "mat": "ind",
+      "steps": 64,
+      "profile": [
+       [
+        0,
+        6.6
+       ],
+       [
+        1.95,
+        6.6
+       ],
+       [
+        1.95,
+        6.85
+       ],
+       [
+        1.7,
+        7.35
+       ],
+       [
+        1.1,
+        7.8
+       ],
+       [
+        0,
+        7.96
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hw_stem",
+      "d": 1.1,
+      "len": 2.2,
+      "loc": [
+       6.199999999999999,
+       0,
+       2.4
+      ],
+      "axis": "x",
+      "mat": "alu",
+      "bevel": 0.04
+     },
+     {
+      "name": "handwheel",
+      "d": 4.2,
+      "len": 0.5,
+      "loc": [
+       7.55,
+       0,
+       2.4
+      ],
+      "axis": "x",
+      "mat": "wheel",
+      "bevel": 0.1
+     }
+    ],
+    "holes": [
+     {
+      "part": "pad",
+      "axis": "y",
+      "d": 1.0,
+      "len": 1.2,
+      "c": -4.4,
+      "pts": [
+       [
+        -0.78,
+        2.6
+       ],
+       [
+        0.78,
+        2.6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "alu": {
+    "rgb": [
+     0.55,
+     0.56,
+     0.58
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.04,
+    "noise_scale": 30
+   },
+   "ind": {
+    "rgb": [
+     0.12,
+     0.12,
+     0.12
+    ],
+    "rough": 0.2,
+    "metal": 0.0,
+    "coat": 0.5
+   },
+   "wheel": {
+    "rgb": [
+     0.45,
+     0.46,
+     0.48
+    ],
+    "rough": 0.45,
+    "metal": 0.0
+   }
+  },
+  "dim_sources": {
+   "table": "read, S70-008/012/020 row: A 10.1 cover diameter, B 7.8 output axis to handwheel face, D 6.6 base to cover top, E 2.4 base to handwheel axis, J 2.6 base to conduit centres, H 3/4 NPT conduit, K 5/16-18 x 2.76 BC, M 1/2-13 x 4.92 BC, weight 28 lb. Read on the drawing: indicator 1.36 above the cover, conduit centres .78 each side of the axis",
+   "ratio": "the drawing is one generic figure for sizes 003 to 065 (drawn A/D 1.26 against 1.53 for 008), so parts are placed by ratio: vertical scale D/230 px (0.0287 in/px), plan sizes from the top view scaled to A (31 px/in): body 10.2 x 8.8 with the cover seam at 5.17, indicator dome 3.9 dia offset 2.9 toward the conduit face, conduit pad 6.3 wide from 1.44 to 3.6, handwheel 4.2 dia and 0.5 thick on a 1.1 dia stem",
+   "NOT SOURCED": "edge radii, cover bolt lugs (not modelled), base skirt size, conduit bore 1.0, mounting flange boss (flat base drawn), paint and indicator colours (not named in the document, grey and dark placeholders). Omitted: optional handwheel spinner"
+  }
+ },
+ "40-actuatorpiston": {
+  "builder": "d40_proc",
+  "name": "Rack and pinion pneumatic piston actuator, double acting, size 83, with visual position indicator",
+  "products": [
+   {
+    "mfr": "Bray International",
+    "cat": "92-83 (Series 92 double acting, size 83, same envelope as 93-83 spring return)",
+    "desc": "Opposed piston rack and pinion pneumatic actuator, ISO 5211 F05/F07 mounting, 1/4 NPT air, NAMUR solenoid mounting and output shaft top, double acting weight 6.3 lb",
+    "urls": [
+     "https://www.bray.com/docs/default-source/drawings-models/drawings/series-92-93.pdf"
+    ],
+    "file": "specs/bray_S92_93_drawing_SR92-93-i.pdf",
+    "note": "SR Drawing #92-93-i August 2012 Rev. 0 (2 pages), checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "extx": [
+     {
+      "name": "body",
+      "pts": [
+       [
+        -1.393,
+        4.27
+       ],
+       [
+        1.527,
+        4.27
+       ],
+       [
+        2.201,
+        3.469
+       ],
+       [
+        2.314,
+        2.135
+       ],
+       [
+        2.089,
+        0.61
+       ],
+       [
+        1.752,
+        0.0
+       ],
+       [
+        -1.73,
+        0.0
+       ],
+       [
+        -2.067,
+        0.61
+       ],
+       [
+        -2.246,
+        2.135
+       ],
+       [
+        -2.067,
+        3.469
+       ]
+      ],
+      "len": 5.362,
+      "x0": 0.0,
+      "mat": "anod",
+      "bevel": 0.05
+     },
+     {
+      "name": "cap",
+      "pts": [
+       [
+        -1.421,
+        4.27
+       ],
+       [
+        1.558,
+        4.27
+       ],
+       [
+        2.245,
+        3.469
+       ],
+       [
+        2.36,
+        2.135
+       ],
+       [
+        2.131,
+        0.61
+       ],
+       [
+        1.787,
+        0.0
+       ],
+       [
+        -1.765,
+        0.0
+       ],
+       [
+        -2.108,
+        0.61
+       ],
+       [
+        -2.291,
+        2.135
+       ],
+       [
+        -2.108,
+        3.469
+       ]
+      ],
+      "len": 1.019,
+      "x0s": [
+       -3.191,
+       3.191
+      ],
+      "mat": "cap",
+      "bevel": 0.12
+     }
+    ],
+    "cyls": [
+     {
+      "name": "boss",
+      "d": 1.5,
+      "len": 0.12,
+      "loc": [
+       0,
+       0,
+       4.329999999999999
+      ],
+      "axis": "z",
+      "mat": "anod"
+     },
+     {
+      "name": "shaft",
+      "d": 0.54,
+      "len": 0.79,
+      "loc": [
+       0,
+       0,
+       4.664999999999999
+      ],
+      "axis": "z",
+      "mat": "zinc"
+     },
+     {
+      "name": "air_port",
+      "d": 0.3,
+      "len": 0.04,
+      "loc": [
+       0.3,
+       -2.2899999999999996,
+       0.79
+      ],
+      "axis": "y",
+      "mat": "dark"
+     },
+     {
+      "name": "ind_hub",
+      "d": 0.9,
+      "len": 0.3700000000000001,
+      "loc": [
+       0,
+       0,
+       5.244999999999999
+      ],
+      "axis": "z",
+      "mat": "ind"
+     }
+    ],
+    "boxes": [
+     {
+      "name": "ind_wing",
+      "size": [
+       2.5,
+       0.9,
+       0.3
+      ],
+      "loc": [
+       0,
+       0,
+       5.279999999999999
+      ],
+      "mat": "ind",
+      "bevel": 0.1
+     }
+    ]
+   }
+  },
+  "materials": {
+   "anod": {
+    "rgb": [
+     0.72,
+     0.73,
+     0.75
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "noise": 0.04,
+    "noise_scale": 40
+   },
+   "cap": {
+    "rgb": [
+     0.45,
+     0.46,
+     0.48
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel"
+   },
+   "zinc": {
+    "rgb": [
+     0.66,
+     0.67,
+     0.68
+    ],
+    "rough": 0.3,
+    "metal": 1.0
+   },
+   "dark": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.6,
+    "metal": 0.0
+   },
+   "ind": {
+    "rgb": [
+     0.25,
+     0.26,
+     0.27
+    ],
+    "rough": 0.4,
+    "metal": 0.0
+   }
+  },
+  "dim_sources": {
+   "table": "read, size 83: F 7.40 overall length, M 4.27 body height, E 5.43 to the top of the indicator, N 2.28 (body side to axis, used as half width), Q 1.58 and .59 NAMUR top holes, S .79 air port height, J .50, L 1.46, U .47, A F05 1.97, B F07 2.76, air 1/4 NPT. Materials read: body extruded aluminum anodized, end caps die cast aluminum polyester coated, pinion carbon steel zinc plated (Bray Commercial IA-16 page, not stored)",
+   "ratio": "the drawing is generic for all sizes (drawn N/M 0.44 against 0.53 for size 83), so the end view outline is drawn from the figure scaled to 2N wide and M high, end caps 1.02 long each (57 of 414 px of F), output boss 1.5 dia, shaft 0.54 dia, indicator 2.5 x 0.9 wing on a 0.9 hub",
+   "conflict": "end view figure places the axis at the body centre while N read as axis to body side gives the same, the drawn N arrow (1.87 at the figure scale) is shorter than the table, table used",
+   "NOT SOURCED": "end cap chamfers and bolts, body flutes, air port drawn as a 0.3 dark disc, indicator shape and height split, colours (anodized and polyester coated named but no colours, grey placeholders). Omitted: travel stop screws, NAMUR plugs, bottom ISO flange pattern"
+  }
+ },
+ "40-compressorp": {
+  "builder": "d40_proc",
+  "name": "Tank mounted two stage reciprocating air compressor, 80 gal vertical ASME receiver, belt drive",
+  "products": [
+   {
+    "mfr": "Ingersoll Rand",
+    "cat": "2475N5 / 2475N7.5 value package",
+    "desc": "Two stage reciprocating compressor on 80 gal vertical ASME receiver, enclosed beltguard, finned intercooler, 3/4 NPT air outlet service valve, approximate weight 500 lb",
+    "urls": [
+     "https://www.portlandcompressor.com/docs/compressors/2475N5-and-2475N7.5-Value-Package-Dimensional-Drawing.pdf"
+    ],
+    "file": "specs/ingersoll_rand_2475N_GA2811302.pdf",
+    "note": "General arrangement drawing GA2811302 rev 02 (1 sheet, D size, scale 1/8 in = 1 in), distributor copy, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "tank",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "paint",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        2.06
+       ],
+       [
+        1.877,
+        2.134
+       ],
+       [
+        3.708,
+        2.354
+       ],
+       [
+        5.448,
+        2.714
+       ],
+       [
+        7.053,
+        3.206
+       ],
+       [
+        8.485,
+        3.817
+       ],
+       [
+        9.708,
+        4.533
+       ],
+       [
+        10.692,
+        5.336
+       ],
+       [
+        11.413,
+        6.206
+       ],
+       [
+        11.852,
+        7.121
+       ],
+       [
+        12.0,
+        8.06
+       ],
+       [
+        12.0,
+        42.61
+       ],
+       [
+        12.0,
+        48.61
+       ],
+       [
+        11.852,
+        47.671
+       ],
+       [
+        11.413,
+        46.756
+       ],
+       [
+        10.692,
+        45.886
+       ],
+       [
+        9.708,
+        45.083
+       ],
+       [
+        8.485,
+        44.367
+       ],
+       [
+        7.053,
+        43.756
+       ],
+       [
+        5.448,
+        43.264
+       ],
+       [
+        3.708,
+        42.904
+       ],
+       [
+        1.877,
+        42.684
+       ],
+       [
+        0.0,
+        42.61
+       ]
+      ]
+     },
+     {
+      "name": "skirt",
+      "axis": "z",
+      "c": [
+       0,
+       0
+      ],
+      "mat": "paint",
+      "steps": 96,
+      "profile": [
+       [
+        9.55,
+        0.4
+       ],
+       [
+        9.8,
+        0.4
+       ],
+       [
+        9.8,
+        5.33
+       ],
+       [
+        9.55,
+        5.33
+       ]
+      ]
+     },
+     {
+      "name": "motor",
+      "axis": "y",
+      "c": [
+       -6.67,
+       57.07
+      ],
+      "mat": "motor",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -6.9
+       ],
+       [
+        4.3,
+        -6.9
+       ],
+       [
+        4.9,
+        -6.3
+       ],
+       [
+        4.9,
+        5.4
+       ],
+       [
+        4.3,
+        6.0
+       ],
+       [
+        0,
+        6.0
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "platform",
+      "size": [
+       25.78,
+       11.6,
+       0.4
+      ],
+      "loc": [
+       1.6000000000000005,
+       -0.7,
+       51.98
+      ],
+      "mat": "paint",
+      "bevel": 0.05
+     },
+     {
+      "name": "pl_leg_l",
+      "size": [
+       0.4,
+       11.6,
+       4.18
+      ],
+      "loc": [
+       -10.22,
+       -0.7,
+       50.09
+      ],
+      "mat": "paint",
+      "bevel": 0.03
+     },
+     {
+      "name": "pl_leg_r",
+      "size": [
+       0.4,
+       11.6,
+       4.18
+      ],
+      "loc": [
+       13.78,
+       -0.7,
+       50.09
+      ],
+      "mat": "paint",
+      "bevel": 0.03
+     },
+     {
+      "name": "guard",
+      "size": [
+       30.660000000000004,
+       4.7,
+       15.549999999999997
+      ],
+      "loc": [
+       1.1100000000000003,
+       8.45,
+       57.555
+      ],
+      "mat": "paint",
+      "bevel": 0.3
+     },
+     {
+      "name": "crankcase",
+      "size": [
+       8.62,
+       6.6,
+       10.219999999999999
+      ],
+      "loc": [
+       8.129999999999999,
+       -3.6,
+       56.67
+      ],
+      "mat": "pump",
+      "bevel": 0.3
+     },
+     {
+      "name": "cyl_l",
+      "size": [
+       4.4,
+       5.0,
+       5.5
+      ],
+      "loc": [
+       2.93,
+       -3.6,
+       63.56
+      ],
+      "mat": "pump",
+      "bevel": 0.2,
+      "rot": [
+       0,
+       -45,
+       0
+      ]
+     },
+     {
+      "name": "cyl_r",
+      "size": [
+       3.6,
+       4.6,
+       5.5
+      ],
+      "loc": [
+       13.07,
+       -3.6,
+       63.56
+      ],
+      "mat": "pump",
+      "bevel": 0.2,
+      "rot": [
+       0,
+       45,
+       0
+      ]
+     },
+     {
+      "name": "plate",
+      "size": [
+       5.5,
+       0.15,
+       2.2
+      ],
+      "loc": [
+       0,
+       -11.95,
+       39.11
+      ],
+      "mat": "nameplate",
+      "bevel": 0.02
+     },
+     {
+      "name": "foot0",
+      "size": [
+       3.4,
+       1.6,
+       0.25
+      ],
+      "loc": [
+       7.495,
+       7.495,
+       0.125
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       45
+      ]
+     },
+     {
+      "name": "gus0",
+      "size": [
+       2.4,
+       0.25,
+       2.4
+      ],
+      "loc": [
+       7.354,
+       7.354,
+       1.3
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       45
+      ]
+     },
+     {
+      "name": "foot1",
+      "size": [
+       3.4,
+       1.6,
+       0.25
+      ],
+      "loc": [
+       -7.495,
+       7.495,
+       0.125
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       135
+      ]
+     },
+     {
+      "name": "gus1",
+      "size": [
+       2.4,
+       0.25,
+       2.4
+      ],
+      "loc": [
+       -7.354,
+       7.354,
+       1.3
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       135
+      ]
+     },
+     {
+      "name": "foot2",
+      "size": [
+       3.4,
+       1.6,
+       0.25
+      ],
+      "loc": [
+       -7.495,
+       -7.495,
+       0.125
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       225
+      ]
+     },
+     {
+      "name": "gus2",
+      "size": [
+       2.4,
+       0.25,
+       2.4
+      ],
+      "loc": [
+       -7.354,
+       -7.354,
+       1.3
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       225
+      ]
+     },
+     {
+      "name": "foot3",
+      "size": [
+       3.4,
+       1.6,
+       0.25
+      ],
+      "loc": [
+       7.495,
+       -7.495,
+       0.125
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       315
+      ]
+     },
+     {
+      "name": "gus3",
+      "size": [
+       2.4,
+       0.25,
+       2.4
+      ],
+      "loc": [
+       7.354,
+       -7.354,
+       1.3
+      ],
+      "mat": "paint",
+      "bevel": 0.03,
+      "rot": [
+       0,
+       0,
+       315
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "outlet",
+      "d": 1.8,
+      "len": 5.629999999999998,
+      "loc": [
+       14.514999999999999,
+       0,
+       25.6
+      ],
+      "axis": "x",
+      "mat": "brass",
+      "bevel": 0.05
+     },
+     {
+      "name": "filter",
+      "d": 5.0,
+      "len": 2.0,
+      "loc": [
+       16.44,
+       -3.6,
+       65.78
+      ],
+      "axis": "y",
+      "mat": "motor",
+      "bevel": 0.2
+     }
+    ]
+   }
+  },
+  "materials": {
+   "paint": {
+    "rgb": [
+     0.3,
+     0.31,
+     0.33
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "noise": 0.04,
+    "noise_scale": 20
+   },
+   "pump": {
+    "rgb": [
+     0.22,
+     0.23,
+     0.24
+    ],
+    "rough": 0.55,
+    "metal": 0.0,
+    "noise": 0.08,
+    "noise_scale": 25
+   },
+   "motor": {
+    "rgb": [
+     0.35,
+     0.36,
+     0.38
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel"
+   },
+   "brass": {
+    "rgb": [
+     0.62,
+     0.5,
+     0.3
+    ],
+    "rough": 0.35,
+    "metal": 1.0
+   },
+   "nameplate": {
+    "rgb": [
+     0.75,
+     0.75,
+     0.77
+    ],
+    "rough": 0.3,
+    "metal": 0.8
+   }
+  },
+  "dim_sources": {
+   "drawing": "read on GA2811302: overall height 68.88, width 37.75, depth 25.75, receiver 24.00 dia, 80 gal ASME, tank bottom 2.06 above the floor, air outlet 25.50 above the floor, beltguard face 12.00 from the tank axis, 18.00 and 17.31 tank axis to the left and right extents at the outlet, mounting slots .56 x .88 on a 22.50 bolt circle",
+   "measured": "the sheet is drawn at the stated 1/8 in = 1 in, rendered at 90 dpi (11.25 px/in real, tank 24.00 is 270 px): heads 6.0 deep, shell to 42.6, base skirt 19.6 dia to 5.3, pump platform 25.8 wide at 52.2 on two legs, beltguard 30.7 wide 15.5 high 4.7 thick, crankcase 8.6 wide 10.2 high 6.6 deep, cylinders 4.4 (LP) and 3.6 (HP) wide tilted 45 deg, motor 9.8 dia at 57.1 high 6.7 left of the axis, inlet filter 5.0 dia, ASME plate 5.5 x 2.2",
+   "NOT SOURCED": "motor length (front face aligned with the pump front, rear at the beltguard), cylinder depth, foot plate and gusset sizes, cylinder fins and heads drawn as plain blocks, colours (not named on the drawing, grey placeholders). Omitted: motor starter (not required on single phase units), intercooler tubing, pressure switch, gauges and relief valves, inspection openings"
+  }
+ }
+}

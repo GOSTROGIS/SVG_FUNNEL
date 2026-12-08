@@ -2603,9 +2603,28 @@
    "sources": [
     "https://imperialgroup.s3.amazonaws.com/site/GV0296-6in-90deg-Elbow.PDF"
    ],
-   "status": "ready",
+   "status": "done",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, four mitred pieces with beads, crimped end, proportions match the 90 deg view"
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, four mitred pieces with beads, crimped end, proportions match the 90 deg view",
+   "outputs": {
+    "still": "renders\\23-ductelbow.png",
+    "web": "renders\\23-ductelbow-240.webp",
+    "hero": "renders\\23-ductelbow-hero.png",
+    "heroweb": "renders\\23-ductelbow-hero-960.webp",
+    "turn": "renders\\23-ductelbow-turn.webp"
+   },
+   "bytes": {
+    "still": 642952,
+    "web": 11938,
+    "hero": 715404,
+    "heroweb": 22796,
+    "turn": 357730
+   },
+   "rendered": "2026-12-08 09:05:37",
+   "times": {
+    "turn_s": 10.7
+   },
+   "machine": "gabriel-pc"
   },
   "23-ducttee": {
    "id": "23-ducttee",
@@ -2617,9 +2636,24 @@
    "sources": [
     "https://imperialgroup.s3.amazonaws.com/site/GV0893-6in-x-6in-x-6in-Tee.PDF"
    ],
-   "status": "ready",
+   "status": "done",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, run with crimped end, beads and 6 in branch dropping 3 in below the run"
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, run with crimped end, beads and 6 in branch dropping 3 in below the run",
+   "outputs": {
+    "still": "renders/23-ducttee.png",
+    "web": "renders/23-ducttee-240.webp",
+    "hero": "renders/23-ducttee-hero.png",
+    "heroweb": "renders/23-ducttee-hero-960.webp",
+    "turn": "renders/23-ducttee-turn.webp"
+   },
+   "bytes": {
+    "still": 581548,
+    "web": 10544,
+    "hero": 659859,
+    "heroweb": 15034,
+    "turn": 346868
+   },
+   "machine": "gabriel-pc"
   },
   "23-ducttransition": {
    "id": "23-ducttransition",
@@ -2631,9 +2665,24 @@
    "sources": [
     "https://imperialgroup.s3.amazonaws.com/site/GV0811-6in-to-4in-Short-Reducer-30ga.PDF"
    ],
-   "status": "ready",
+   "status": "done",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, 6 in collar, cone, beads and crimped 3 7/8 in small end"
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, 6 in collar, cone, beads and crimped 3 7/8 in small end",
+   "outputs": {
+    "still": "renders/23-ducttransition.png",
+    "web": "renders/23-ducttransition-240.webp",
+    "hero": "renders/23-ducttransition-hero.png",
+    "heroweb": "renders/23-ducttransition-hero-960.webp",
+    "turn": "renders/23-ducttransition-turn.webp"
+   },
+   "bytes": {
+    "still": 546080,
+    "web": 10208,
+    "hero": 646806,
+    "heroweb": 13666,
+    "turn": 329900
+   },
+   "machine": "gabriel-pc"
   },
   "23-turningvane": {
    "id": "23-turningvane",
@@ -2645,9 +2694,24 @@
    "sources": [
     "https://www.durodynecanada.com/wp-content/uploads/D-MATE_Pdf/vaneandrail_submittal.pdf"
    ],
-   "status": "ready",
+   "status": "done",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, five double wall vanes at 2 1/8 in spacing between flat rails with embossed pockets"
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, five double wall vanes at 2 1/8 in spacing between flat rails with embossed pockets",
+   "outputs": {
+    "still": "renders/23-turningvane.png",
+    "web": "renders/23-turningvane-240.webp",
+    "hero": "renders/23-turningvane-hero.png",
+    "heroweb": "renders/23-turningvane-hero-960.webp",
+    "turn": "renders/23-turningvane-turn.webp"
+   },
+   "bytes": {
+    "still": 604985,
+    "web": 11422,
+    "hero": 667460,
+    "heroweb": 18680,
+    "turn": 394208
+   },
+   "machine": "gabriel-pc"
   },
   "23-hrv": {
    "id": "23-hrv",
@@ -2659,9 +2723,28 @@
    "sources": [
     "https://broan-nutone.com/getmedia/2cdeba47-b9c0-470b-9107-8902dba64d9b/Spec_Sheet_V150H75NT_V150H75NS.pdf"
    ],
-   "status": "ready",
+   "status": "done",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, galvanized cabinet, four 5 in top collars at the drawn centres, control box on the front face"
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, galvanized cabinet, four 5 in top collars at the drawn centres, control box on the front face",
+   "outputs": {
+    "still": "renders\\23-hrv.png",
+    "web": "renders\\23-hrv-240.webp",
+    "hero": "renders\\23-hrv-hero.png",
+    "heroweb": "renders\\23-hrv-hero-960.webp",
+    "turn": "renders\\23-hrv-turn.webp"
+   },
+   "bytes": {
+    "still": 593198,
+    "web": 9400,
+    "hero": 659069,
+    "heroweb": 15238,
+    "turn": 290900
+   },
+   "rendered": "2026-12-08 09:06:59",
+   "times": {
+    "turn_s": 0.8
+   },
+   "machine": "gabriel-pc"
   },
   "23-erv": {
    "id": "23-erv",
@@ -2673,9 +2756,30 @@
    "sources": [
     "https://gasexperts.ca/wp-content/uploads/2021/03/vanEE-AI-Series-V150E-spec-sheet-English.pdf"
    ],
-   "status": "ready",
+   "status": "done",
    "round": 2,
-   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, same cabinet model as 23-hrv (shared platform)"
+   "check": "quick 512 px still 2026-12-08 (4 spp, 4 s): builds and renders, same cabinet model as 23-hrv (shared platform)",
+   "outputs": {
+    "still": "renders\\23-erv.png",
+    "web": "renders\\23-erv-240.webp",
+    "hero": "renders\\23-erv-hero.png",
+    "heroweb": "renders\\23-erv-hero-960.webp",
+    "turn": "renders\\23-erv-turn.webp"
+   },
+   "bytes": {
+    "still": 593198,
+    "web": 9400,
+    "hero": 659069,
+    "heroweb": 15238,
+    "turn": 290900
+   },
+   "rendered": "2026-12-08 09:10:44",
+   "times": {
+    "still_s": 47.8,
+    "hero_s": 55.6,
+    "turn_s": 38.6
+   },
+   "machine": "gabriel-pc"
   },
   "23-fancab": {
    "id": "23-fancab",

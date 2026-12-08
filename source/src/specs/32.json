@@ -1,0 +1,3391 @@
+{
+ "32-signpost": {
+  "builder": "d3233_site",
+  "name": "Steel U-channel sign post, 2.00 lb/ft, 3/8 in holes on 1 in centres, hot-dip galvanized",
+  "products": [
+   {
+    "mfr": "Franklin Industries",
+    "cat": "U Channel Sign Post 2.00 lb/ft, galvanized",
+    "desc": "Flanged U channel sign post re-rolled from standard T rail (91 lb/yd or more), ASTM A499 Grade 60, 2.00 lb/ft before punching, punched with .375 in holes on 1.0 in centres full length, first and last hole 1.0 in from the end, galvanized per ASTM A123 (baked enamel or powder coat optional)",
+    "urls": [
+     "http://franklinindustriesco.com/wp-content/uploads/2018/12/Brochure_UPost_FI_2018.pdf"
+    ],
+    "file": "specs/franklin_u_channel_post_brochure_2018.pdf",
+    "note": "Franklin Industries U Channel Post brochure (2018), checked to be a PDF (4 pages). The catalogue gives no part number for a length, so the record names the weight and finish. Same 2 lb/ft section and punching as the 8 and 10 ft stock posts sold by other suppliers (ACP International UC-8/GLV technical data sheet), not used for dimensions"
+   }
+  ],
+  "dims": {
+   "site": {
+    "zext": [
+     {
+      "name": "post",
+      "pts": [
+       [
+        -1.5625,
+        0.703
+       ],
+       [
+        -0.9375,
+        0.703
+       ],
+       [
+        -0.625,
+        -0.703
+       ],
+       [
+        0.625,
+        -0.703
+       ],
+       [
+        0.9375,
+        0.703
+       ],
+       [
+        1.5625,
+        0.703
+       ]
+      ],
+      "t": 0.11,
+      "z0": 0.0,
+      "z1": 36.0,
+      "mat": "galvanized"
+     }
+    ],
+    "holes": [
+     {
+      "part": "post",
+      "axis": "y",
+      "d": 0.375,
+      "len": 0.6,
+      "c": -0.703,
+      "row": {
+       "a": 0.0,
+       "b0": 35.0,
+       "db": -1.0,
+       "n": 35
+      }
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galvanized": {
+    "rgb": [
+     0.62,
+     0.64,
+     0.66
+    ],
+    "rough": 0.38,
+    "metal": 1.0,
+    "noise": 0.04,
+    "noise_scale": 2.5
+   }
+  },
+  "dim_sources": {
+   "section": "read: Flanged Channel Properties table, 2.00 lb/ft: A (overall depth) 1.516, B (overall width) 3.125, C (back width) 1.250, D (flange width) .625, area .59 sq in. Section shape (flat flanges, sloped webs, flat back) from the 2.00 lbs/ft sketch, which is not to scale",
+   "thickness": "derived, not printed: 0.11 in = read area .59 sq in divided by the developed mid-line length (2 x .625 flange + 2 x 1.445 web + 1.25 back = 5.39 in)",
+   "holes": "read: .375 in diameter holes on 1.0 in centres full length, first hole 1.0 in from the end, on the back (sign mounting face) centre line",
+   "NOT SOURCED": "length: only a 36 in top segment is modelled so the section reads at library size (stock lengths are not listed by Franklin), corner radii (drawn sharp, the sketch shows small radii), web angle taken as straight lines between the read A, B, C, D points, galvanized colour and texture"
+  }
+ },
+ "32-bikerack": {
+  "builder": "d3233_site",
+  "name": "Inverted U bike rack, 2-3/8 in OD steel tube, 36 in high, surface flange mount, black powder coat",
+  "products": [
+   {
+    "mfr": "Reliance Foundry Co. Ltd. (Surrey, BC)",
+    "cat": "R-8238-FL",
+    "desc": "Sheffield inverted U-rack, 2 bike, ASTM A36 carbon steel 2-3/8 in OD 11 gauge tube, height 36 in, cross span 22 in, bolt-down flanges (\u00d86 in, 3 holes on \u00d84-1/2 in), 1/2 in stainless button head bolts with stainless washers into 1/2 in drop-in concrete inserts, polyester powder coat (textured black standard), 28 lb",
+    "urls": [
+     "https://www.reliance-foundry.com/bike-parking/all-bike-parking/r-8238-u-rack",
+     "https://www.reliance-foundry.com/wp-content/uploads/r-8238-bike-parking-product-drawing.pdf"
+    ],
+    "file": "specs/reliance_R-8238_product_drawing.pdf",
+    "note": "Reliance Foundry product drawing R8238 rev C1, checked to be a PDF (4 pages, EM and FL versions). Page 3 is drawing R8238FL. Gauge 11 and textured black are read from the product page"
+   }
+  ],
+  "dims": {
+   "site": {
+    "tubes": [
+     {
+      "name": "rack",
+      "pts": [
+       [
+        -10.9375,
+        0,
+        0.25
+       ],
+       [
+        -10.9375,
+        0,
+        34.8125
+       ],
+       [
+        10.9375,
+        0,
+        34.8125
+       ],
+       [
+        10.9375,
+        0,
+        0.25
+       ]
+      ],
+      "od": 2.375,
+      "bend_r": 10.9375,
+      "mat": "powder_black"
+     }
+    ],
+    "cyls": [
+     {
+      "name": "flange0",
+      "d": 6.0,
+      "len": 0.25,
+      "loc": [
+       -10.9375,
+       0,
+       0.125
+      ],
+      "axis": "z",
+      "mat": "powder_black",
+      "verts": 64,
+      "bevel": 0.03
+     },
+     {
+      "name": "washer0_0",
+      "d": 1.25,
+      "len": 0.05,
+      "loc": [
+       -8.6875,
+       0.0,
+       0.275
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "head0_0",
+      "d": 0.875,
+      "len": 0.27,
+      "loc": [
+       -8.6875,
+       0.0,
+       0.435
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32,
+      "bevel": 0.1
+     },
+     {
+      "name": "washer0_1",
+      "d": 1.25,
+      "len": 0.05,
+      "loc": [
+       -12.0625,
+       1.9486,
+       0.275
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "head0_1",
+      "d": 0.875,
+      "len": 0.27,
+      "loc": [
+       -12.0625,
+       1.9486,
+       0.435
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32,
+      "bevel": 0.1
+     },
+     {
+      "name": "washer0_2",
+      "d": 1.25,
+      "len": 0.05,
+      "loc": [
+       -12.0625,
+       -1.9486,
+       0.275
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "head0_2",
+      "d": 0.875,
+      "len": 0.27,
+      "loc": [
+       -12.0625,
+       -1.9486,
+       0.435
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32,
+      "bevel": 0.1
+     },
+     {
+      "name": "flange2",
+      "d": 6.0,
+      "len": 0.25,
+      "loc": [
+       10.9375,
+       0,
+       0.125
+      ],
+      "axis": "z",
+      "mat": "powder_black",
+      "verts": 64,
+      "bevel": 0.03
+     },
+     {
+      "name": "washer2_0",
+      "d": 1.25,
+      "len": 0.05,
+      "loc": [
+       8.6875,
+       0.0,
+       0.275
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "head2_0",
+      "d": 0.875,
+      "len": 0.27,
+      "loc": [
+       8.6875,
+       0.0,
+       0.435
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32,
+      "bevel": 0.1
+     },
+     {
+      "name": "washer2_1",
+      "d": 1.25,
+      "len": 0.05,
+      "loc": [
+       12.0625,
+       -1.9486,
+       0.275
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "head2_1",
+      "d": 0.875,
+      "len": 0.27,
+      "loc": [
+       12.0625,
+       -1.9486,
+       0.435
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32,
+      "bevel": 0.1
+     },
+     {
+      "name": "washer2_2",
+      "d": 1.25,
+      "len": 0.05,
+      "loc": [
+       12.0625,
+       1.9486,
+       0.275
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32
+     },
+     {
+      "name": "head2_2",
+      "d": 0.875,
+      "len": 0.27,
+      "loc": [
+       12.0625,
+       1.9486,
+       0.435
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 32,
+      "bevel": 0.1
+     }
+    ]
+   }
+  },
+  "materials": {
+   "powder_black": {
+    "rgb": [
+     0.035,
+     0.035,
+     0.038
+    ],
+    "rough": 0.55,
+    "finish": "enamel_matte",
+    "noise": 0.08,
+    "noise_scale": 60
+   },
+   "stainless": {
+    "rgb": [
+     0.78,
+     0.78,
+     0.79
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.02,
+    "noise_scale": 40
+   }
+  },
+  "dim_sources": {
+   "frame": "read: R8238FL height 36, tube \u00d82 3/8, flange \u00d86, flange centres 21 7/8 (plan view), cross span 22 (front view, taken as the nominal span, the 21 7/8 is used for the leg centres)",
+   "top": "measured from the front view (not to scale, so shape only): the top is a half circle tangent to both legs, modelled with a centreline radius of half the leg spacing",
+   "bolts": "read: parts list 6 x 1/2 x 1-1/4 stainless button head cap bolts, 6 x stainless washers 1/2 OD 1-1/4 thick .05, 6 x 1/2 drop-in inserts, so 3 per flange, on a \u00d84 1/2 bolt circle. The 3 7/8 printed across two holes equals 4 1/2 x cos 30, so the holes are 120 deg apart with one on the leg centre line (taken toward the outside)",
+   "NOT SOURCED": "flange thickness (0.25), button head diameter and height (0.875, 0.27), which side the single hole faces, weld bead not modelled, tube wall not modelled (closed solid look), powder coat texture and colour value"
+  }
+ },
+ "32-trashrecept": {
+  "builder": "d3233_site",
+  "name": "Round litter receptacle, 34.4 US gal, perforated 316 stainless shell on a stainless tube frame, surface mount",
+  "products": [
+   {
+    "mfr": "Reliance Foundry Co. Ltd. (Surrey, BC)",
+    "cat": "R-5002",
+    "desc": "Trash bin, outdoor, 316 stainless steel inside and out, satin #6 buffed, top open lid, internal zinc plated steel bucket, 34.4 gal, height 46 in, 105 lb, bolted to concrete with 4 x M8 x 40 mm stainless anchor bolts, washers and nuts",
+    "urls": [
+     "https://www.reliance-foundry.com/wp-content/uploads/r-5002-litter-receptacle-product-drawing.pdf"
+    ],
+    "file": "specs/reliance_R-5002_product_drawing.pdf",
+    "note": "Reliance Foundry drawing R5002 rev A01, checked to be a PDF (1 page, marked not to scale)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "lathe": [
+     {
+      "name": "body_low",
+      "mat": "stainless",
+      "profile": [
+       [
+        0,
+        6.6
+       ],
+       [
+        10.25,
+        6.6
+       ],
+       [
+        10.25,
+        8.9
+       ],
+       [
+        10.19,
+        8.9
+       ],
+       [
+        10.19,
+        6.66
+       ],
+       [
+        0,
+        6.66
+       ]
+      ]
+     },
+     {
+      "name": "body_high",
+      "mat": "stainless",
+      "profile": [
+       [
+        10.19,
+        35.2
+       ],
+       [
+        10.25,
+        35.2
+       ],
+       [
+        10.25,
+        44.0
+       ],
+       [
+        10.19,
+        44.0
+       ]
+      ]
+     },
+     {
+      "name": "lid",
+      "mat": "stainless",
+      "profile": [
+       [
+        0,
+        44.0
+       ],
+       [
+        10.25,
+        44.0
+       ],
+       [
+        10.25,
+        46.0
+       ],
+       [
+        0,
+        46.0
+       ]
+      ]
+     },
+     {
+      "name": "bucket",
+      "mat": "zinc_dark",
+      "profile": [
+       [
+        0,
+        6.9
+       ],
+       [
+        9.5625,
+        6.9
+       ],
+       [
+        9.5625,
+        34.5875
+       ],
+       [
+        9.5125,
+        34.5875
+       ],
+       [
+        9.5125,
+        6.95
+       ],
+       [
+        0,
+        6.95
+       ]
+      ]
+     }
+    ],
+    "perf": [
+     {
+      "name": "body_perf",
+      "r": 10.22,
+      "z0": 8.9,
+      "z1": 35.2,
+      "nu": 90,
+      "nv": 42,
+      "a": 0.2,
+      "mat": "stainless",
+      "t": 0.06
+     }
+    ],
+    "tubes": [
+     {
+      "name": "frame",
+      "pts": [
+       [
+        0,
+        -13.32125,
+        0.2
+       ],
+       [
+        0,
+        -13.32125,
+        40.599999999999994
+       ],
+       [
+        -0.0519,
+        -13.32125,
+        41.1267
+       ],
+       [
+        -0.2055,
+        -13.32125,
+        41.6332
+       ],
+       [
+        -0.455,
+        -13.32125,
+        42.1
+       ],
+       [
+        -0.7908,
+        -13.32125,
+        42.5092
+       ],
+       [
+        -1.2,
+        -13.32125,
+        42.845
+       ],
+       [
+        -1.6668,
+        -13.32125,
+        43.0945
+       ],
+       [
+        -2.1733,
+        -13.32125,
+        43.2481
+       ],
+       [
+        -2.7,
+        -13.32125,
+        43.3
+       ],
+       [
+        -3.4767,
+        -13.2802,
+        43.3
+       ],
+       [
+        -4.2487,
+        -13.1572,
+        43.3
+       ],
+       [
+        -5.0111,
+        -12.9532,
+        43.3
+       ],
+       [
+        -5.7593,
+        -12.6693,
+        43.3
+       ],
+       [
+        -6.4886,
+        -12.3072,
+        43.3
+       ],
+       [
+        -7.1945,
+        -11.8693,
+        43.3
+       ],
+       [
+        -7.8727,
+        -11.3582,
+        43.3
+       ],
+       [
+        -8.5191,
+        -10.7771,
+        43.3
+       ],
+       [
+        -9.1295,
+        -10.1296,
+        43.3
+       ],
+       [
+        -9.7004,
+        -9.4195,
+        43.3
+       ],
+       [
+        -10.228,
+        -8.6515,
+        43.3
+       ],
+       [
+        -10.7093,
+        -7.83,
+        43.3
+       ],
+       [
+        -11.1411,
+        -6.9603,
+        43.3
+       ],
+       [
+        -11.521,
+        -6.0477,
+        43.3
+       ],
+       [
+        -11.8464,
+        -5.0978,
+        43.3
+       ],
+       [
+        -12.1155,
+        -4.1165,
+        43.3
+       ],
+       [
+        -12.3265,
+        -3.1098,
+        43.3
+       ],
+       [
+        -12.4781,
+        -2.0839,
+        43.3
+       ],
+       [
+        -12.5695,
+        -1.0452,
+        43.3
+       ],
+       [
+        -12.6,
+        0.0,
+        43.3
+       ],
+       [
+        -12.5695,
+        1.0452,
+        43.3
+       ],
+       [
+        -12.4781,
+        2.0839,
+        43.3
+       ],
+       [
+        -12.3265,
+        3.1098,
+        43.3
+       ],
+       [
+        -12.1155,
+        4.1165,
+        43.3
+       ],
+       [
+        -11.8464,
+        5.0978,
+        43.3
+       ],
+       [
+        -11.521,
+        6.0477,
+        43.3
+       ],
+       [
+        -11.1411,
+        6.9603,
+        43.3
+       ],
+       [
+        -10.7093,
+        7.83,
+        43.3
+       ],
+       [
+        -10.228,
+        8.6515,
+        43.3
+       ],
+       [
+        -9.7004,
+        9.4195,
+        43.3
+       ],
+       [
+        -9.1295,
+        10.1296,
+        43.3
+       ],
+       [
+        -8.5191,
+        10.7771,
+        43.3
+       ],
+       [
+        -7.8727,
+        11.3582,
+        43.3
+       ],
+       [
+        -7.1945,
+        11.8693,
+        43.3
+       ],
+       [
+        -6.4886,
+        12.3072,
+        43.3
+       ],
+       [
+        -5.7593,
+        12.6693,
+        43.3
+       ],
+       [
+        -5.0111,
+        12.9532,
+        43.3
+       ],
+       [
+        -4.2487,
+        13.1572,
+        43.3
+       ],
+       [
+        -3.4767,
+        13.2802,
+        43.3
+       ],
+       [
+        -2.7,
+        13.32125,
+        43.3
+       ],
+       [
+        -2.1733,
+        13.32125,
+        43.2481
+       ],
+       [
+        -1.6668,
+        13.32125,
+        43.0945
+       ],
+       [
+        -1.2,
+        13.32125,
+        42.845
+       ],
+       [
+        -0.7908,
+        13.32125,
+        42.5092
+       ],
+       [
+        -0.455,
+        13.32125,
+        42.1
+       ],
+       [
+        -0.2055,
+        13.32125,
+        41.6332
+       ],
+       [
+        -0.0519,
+        13.32125,
+        41.1267
+       ],
+       [
+        0,
+        13.32125,
+        40.599999999999994
+       ],
+       [
+        0,
+        13.32125,
+        0.2
+       ]
+      ],
+      "od": 1.42,
+      "mat": "stainless"
+     }
+    ],
+    "boxes": [
+     {
+      "name": "plate0",
+      "size": [
+       6.4,
+       2.5,
+       0.2
+      ],
+      "loc": [
+       0,
+       -13.32125,
+       0.1
+      ],
+      "mat": "stainless",
+      "bevel": 0.05
+     },
+     {
+      "name": "plate2",
+      "size": [
+       6.4,
+       2.5,
+       0.2
+      ],
+      "loc": [
+       0,
+       13.32125,
+       0.1
+      ],
+      "mat": "stainless",
+      "bevel": 0.05
+     }
+    ],
+    "cyls": [
+     {
+      "name": "nut0_0",
+      "d": 0.51,
+      "len": 0.25,
+      "loc": [
+       -2.2,
+       -13.32125,
+       0.325
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 6
+     },
+     {
+      "name": "stud0_0",
+      "d": 0.315,
+      "len": 0.35,
+      "loc": [
+       -2.2,
+       -13.32125,
+       0.45
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 16
+     },
+     {
+      "name": "nut0_1",
+      "d": 0.51,
+      "len": 0.25,
+      "loc": [
+       2.2,
+       -13.32125,
+       0.325
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 6
+     },
+     {
+      "name": "stud0_1",
+      "d": 0.315,
+      "len": 0.35,
+      "loc": [
+       2.2,
+       -13.32125,
+       0.45
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 16
+     },
+     {
+      "name": "nut2_0",
+      "d": 0.51,
+      "len": 0.25,
+      "loc": [
+       -2.2,
+       13.32125,
+       0.325
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 6
+     },
+     {
+      "name": "stud2_0",
+      "d": 0.315,
+      "len": 0.35,
+      "loc": [
+       -2.2,
+       13.32125,
+       0.45
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 16
+     },
+     {
+      "name": "nut2_1",
+      "d": 0.51,
+      "len": 0.25,
+      "loc": [
+       2.2,
+       13.32125,
+       0.325
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 6
+     },
+     {
+      "name": "stud2_1",
+      "d": 0.315,
+      "len": 0.35,
+      "loc": [
+       2.2,
+       13.32125,
+       0.45
+      ],
+      "axis": "z",
+      "mat": "stainless",
+      "verts": 16
+     }
+    ]
+   }
+  },
+  "materials": {
+   "stainless": {
+    "rgb": [
+     0.78,
+     0.78,
+     0.79
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "noise": 0.02,
+    "noise_scale": 40
+   },
+   "zinc_dark": {
+    "rgb": [
+     0.45,
+     0.46,
+     0.47
+    ],
+    "rough": 0.4,
+    "metal": 1.0,
+    "noise": 0.04
+   }
+  },
+  "dim_sources": {
+   "read": "height 46, plan circle \u00d820 1/2 (taken as the shell and lid), \u00d819 1/8 in section B-B (taken as the inner bucket), inner bucket height 27 11/16, plan overall 28 1/16 across the frame and 23 9/16 from the frame to the far side of the shell, 4 x M8 x 40 anchor bolts, washers and nuts",
+   "measured": "front elevation rendered at 200 dpi, 23.98 px/in from the 46 in dimension (1103 px), +/- 0.1 in: lid 2.0 thick (44 to 46), solid band 35.2 to 44, perforated band 8.9 to 35.2 with 42 rows (0.63 in pitch) and about 0.71 in column pitch (90 around), holes 0.6 of the pitch, shell bottom at 6.6, frame tube 1.42 OD with the bend into the arm at 43.3 (centre) on a 2.7 radius, arm reaching 12.6 left of the shell axis, base plates 6.4 long 0.2 thick, anchors 2.2 either side of the post",
+   "frame": "two posts in front of and behind the shell (plan shows both arm ends, the elevation one post), joined by a half ellipse arm round the left side at the lid level, path through the read 28 1/16 and the measured 12.6",
+   "NOT SOURCED": "the drawing is marked not to scale and the elevation width (20.5) does not match the 19 1/8 printed in the section, so that figure is read as the bucket. Top opening of the lid (cut on the right side) not modelled, base plate width (2.5), shell wall (0.06), perforation shape drawn square, satin finish values, bucket wall"
+  }
+ },
+ "32-bench": {
+  "builder": "d3233b_site",
+  "name": "Park bench, 6 ft, powder coated cast iron end frames with arms, 5 seat and 3 back wood slats, surface mount",
+  "products": [
+   {
+    "mfr": "Reliance Foundry Co. Ltd. (Surrey, BC)",
+    "cat": "R-5526",
+    "desc": "St. Louis Bench, 6 foot: cast iron with steel bracket(s) and stainless steel hardware, slats Thermo-Ash, maple or recycled plastic lumber, polyester powder coat, overall height 31 1/2, seat height 17 1/2, depth 26 3/8, 160 to 165 lb, 8 x 1/2 in stainless wedge anchors",
+    "urls": [
+     "https://www.reliance-foundry.com/wp-content/uploads/r-5526-bench-product-drawing.pdf",
+     "https://www.reliance-foundry.com/shop/park-benches/r-552x-st-louis"
+    ],
+    "file": "specs/reliance_R-5526_bench_product_drawing.pdf",
+    "note": "Reliance Foundry drawing STLBench_Public rev A03, 3 sheets, sheet 3 is the 6 ft bench, checked to be a PDF, marked not to scale"
+   }
+  ],
+  "materials": {
+   "iron_black": {
+    "rgb": [
+     0.025,
+     0.025,
+     0.027
+    ],
+    "rough": 0.42,
+    "finish": "enamel"
+   },
+   "steel_black": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "rough": 0.45,
+    "finish": "enamel"
+   },
+   "thermo_ash": {
+    "rgb": [
+     0.2,
+     0.11,
+     0.055
+    ],
+    "rough": 0.6,
+    "noise": 0.15,
+    "noise_scale": 6
+   }
+  },
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "seat0",
+      "size": [
+       72,
+       2.65,
+       1.52
+      ],
+      "loc": [
+       0,
+       2.725,
+       15.711
+      ],
+      "rot": [
+       -6,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "seat1",
+      "size": [
+       72,
+       2.65,
+       1.52
+      ],
+      "loc": [
+       0,
+       -0.481,
+       16.112
+      ],
+      "rot": [
+       -4,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "seat2",
+      "size": [
+       72,
+       2.65,
+       1.52
+      ],
+      "loc": [
+       0,
+       -3.768,
+       16.433
+      ],
+      "rot": [
+       -2,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "seat3",
+      "size": [
+       72,
+       2.65,
+       1.52
+      ],
+      "loc": [
+       0,
+       -7.014,
+       16.553
+      ],
+      "rot": [
+       0,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "seat4",
+      "size": [
+       72,
+       2.65,
+       1.52
+      ],
+      "loc": [
+       0,
+       -10.261,
+       16.513
+      ],
+      "rot": [
+       2,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "back0",
+      "size": [
+       72,
+       1.52,
+       2.65
+      ],
+      "loc": [
+       0,
+       9.379,
+       29.9
+      ],
+      "rot": [
+       -16.4,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "back1",
+      "size": [
+       72,
+       1.52,
+       2.65
+      ],
+      "loc": [
+       0,
+       7.976,
+       25.691
+      ],
+      "rot": [
+       -16.4,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "back2",
+      "size": [
+       72,
+       1.52,
+       2.65
+      ],
+      "loc": [
+       0,
+       6.693,
+       21.323
+      ],
+      "rot": [
+       -16.4,
+       0,
+       0
+      ],
+      "mat": "thermo_ash",
+      "bevel": 0.12
+     },
+     {
+      "name": "bkstrap0",
+      "size": [
+       1.3,
+       0.25,
+       11.0
+      ],
+      "loc": [
+       -11.97,
+       8.89,
+       25.36
+      ],
+      "rot": [
+       -16.4,
+       0,
+       0
+      ],
+      "mat": "steel_black"
+     },
+     {
+      "name": "seatstrap0",
+      "size": [
+       1.3,
+       15.5,
+       0.25
+      ],
+      "loc": [
+       -11.97,
+       -3.768,
+       14.669
+      ],
+      "rot": [
+       -2,
+       0,
+       0
+      ],
+      "mat": "steel_black"
+     },
+     {
+      "name": "bkstrap1",
+      "size": [
+       1.3,
+       0.25,
+       11.0
+      ],
+      "loc": [
+       11.97,
+       8.89,
+       25.36
+      ],
+      "rot": [
+       -16.4,
+       0,
+       0
+      ],
+      "mat": "steel_black"
+     },
+     {
+      "name": "seatstrap1",
+      "size": [
+       1.3,
+       15.5,
+       0.25
+      ],
+      "loc": [
+       11.97,
+       -3.768,
+       14.669
+      ],
+      "rot": [
+       -2,
+       0,
+       0
+      ],
+      "mat": "steel_black"
+     }
+    ],
+    "extx": [
+     {
+      "name": "endframe",
+      "mat": "iron_black",
+      "pts": [
+       [
+        13.226,
+        0.0
+       ],
+       [
+        13.106,
+        0.561
+       ],
+       [
+        12.705,
+        1.363
+       ],
+       [
+        12.345,
+        2.164
+       ],
+       [
+        11.784,
+        3.768
+       ],
+       [
+        11.142,
+        6.974
+       ],
+       [
+        10.701,
+        10.18
+       ],
+       [
+        10.501,
+        13.387
+       ],
+       [
+        10.461,
+        14.99
+       ],
+       [
+        10.621,
+        18.196
+       ],
+       [
+        10.982,
+        21.403
+       ],
+       [
+        11.222,
+        24.609
+       ],
+       [
+        11.182,
+        27.816
+       ],
+       [
+        11.102,
+        29.419
+       ],
+       [
+        10.982,
+        30.621
+       ],
+       [
+        10.701,
+        31.022
+       ],
+       [
+        10.341,
+        31.102
+       ],
+       [
+        10.02,
+        30.862
+       ],
+       [
+        10.421,
+        29.419
+       ],
+       [
+        9.98,
+        28.617
+       ],
+       [
+        9.419,
+        27.816
+       ],
+       [
+        9.098,
+        27.014
+       ],
+       [
+        8.818,
+        26.212
+       ],
+       [
+        8.577,
+        25.411
+       ],
+       [
+        8.297,
+        24.609
+       ],
+       [
+        8.056,
+        23.808
+       ],
+       [
+        7.816,
+        23.006
+       ],
+       [
+        7.575,
+        22.204
+       ],
+       [
+        7.375,
+        21.403
+       ],
+       [
+        7.174,
+        20.601
+       ],
+       [
+        6.974,
+        19.8
+       ],
+       [
+        6.854,
+        18.998
+       ],
+       [
+        6.653,
+        18.196
+       ],
+       [
+        6.253,
+        17.715
+       ],
+       [
+        5.451,
+        17.315
+       ],
+       [
+        6.052,
+        16.393
+       ],
+       [
+        5.972,
+        14.99
+       ],
+       [
+        5.531,
+        14.389
+       ],
+       [
+        2.645,
+        14.589
+       ],
+       [
+        -1.363,
+        14.83
+       ],
+       [
+        -5.371,
+        15.07
+       ],
+       [
+        -9.379,
+        15.23
+       ],
+       [
+        -11.944,
+        15.391
+       ],
+       [
+        -12.064,
+        17.395
+       ],
+       [
+        -12.024,
+        18.998
+       ],
+       [
+        -11.864,
+        19.8
+       ],
+       [
+        -11.784,
+        20.521
+       ],
+       [
+        -12.986,
+        20.681
+       ],
+       [
+        -13.146,
+        19.8
+       ],
+       [
+        -12.986,
+        14.99
+       ],
+       [
+        -12.786,
+        13.387
+       ],
+       [
+        -12.505,
+        11.784
+       ],
+       [
+        -12.144,
+        10.18
+       ],
+       [
+        -11.703,
+        8.577
+       ],
+       [
+        -11.182,
+        6.974
+       ],
+       [
+        -10.581,
+        5.371
+       ],
+       [
+        -9.94,
+        3.768
+       ],
+       [
+        -9.218,
+        2.164
+       ],
+       [
+        -8.938,
+        1.363
+       ],
+       [
+        -9.138,
+        0.561
+       ],
+       [
+        -9.299,
+        0.0
+       ],
+       [
+        -6.293,
+        0.0
+       ],
+       [
+        -6.453,
+        0.561
+       ],
+       [
+        -6.854,
+        1.363
+       ],
+       [
+        -7.134,
+        2.164
+       ],
+       [
+        -7.495,
+        3.768
+       ],
+       [
+        -7.655,
+        5.371
+       ],
+       [
+        -7.615,
+        6.974
+       ],
+       [
+        -7.335,
+        8.577
+       ],
+       [
+        -6.573,
+        9.98
+       ],
+       [
+        -5.13,
+        10.982
+       ],
+       [
+        -2.365,
+        11.583
+       ],
+       [
+        0.401,
+        10.982
+       ],
+       [
+        2.164,
+        10.18
+       ],
+       [
+        3.687,
+        9.379
+       ],
+       [
+        4.89,
+        8.577
+       ],
+       [
+        5.932,
+        7.776
+       ],
+       [
+        7.575,
+        6.172
+       ],
+       [
+        8.858,
+        4.569
+       ],
+       [
+        9.86,
+        2.966
+       ],
+       [
+        10.581,
+        1.764
+       ],
+       [
+        10.661,
+        0.561
+       ],
+       [
+        10.261,
+        0.0
+       ]
+      ],
+      "len": 0.84,
+      "x0s": [
+       -32.97,
+       32.97
+      ],
+      "bevel": 0.06
+     },
+     {
+      "name": "armband",
+      "mat": "iron_black",
+      "pts": [
+       [
+        5.651,
+        15.792
+       ],
+       [
+        4.248,
+        16.794
+       ],
+       [
+        2.645,
+        17.876
+       ],
+       [
+        0.0,
+        19.399
+       ],
+       [
+        -2.325,
+        20.2
+       ],
+       [
+        -5.772,
+        21.002
+       ],
+       [
+        -9.379,
+        21.323
+       ],
+       [
+        -11.784,
+        21.202
+       ],
+       [
+        -12.665,
+        20.681
+       ]
+      ],
+      "t": 0.8,
+      "len": 0.84,
+      "x0s": [
+       -32.97,
+       32.97
+      ],
+      "bevel": 0.06
+     }
+    ]
+   }
+  },
+  "dim_sources": {
+   "read": "R-5526 sheet 3: length 72, overall height 31 1/2, seat height 17 1/2, depth 26 3/8, 8 x 1/2 in wedge anchors, Thermo-Ash slats, polyester powder coat",
+   "measured": "sheet 3 rendered at 200 dpi. Side view 24.95 px/in (26 3/8 = 658 px, 17 1/2 seat height agrees within 1 percent): end frame outline traced row by row (back leg, upright, arm band about 0.8 thick, front leg, arch top 11.5 above grade, feet 2.9 long), seat slat sections 2.65 x 1.52 on a curve tilting from 6 deg (rear) to -2 deg (front), back slats leaning 16.4 deg. Front view 25.01 px/in (72 = 1801 px, 31 1/2 agrees): frames centred 32.97 either side of the middle, 0.84 thick, centre brackets 1.3 wide at 11.97 either side, front and side views agree on scale",
+   "NOT SOURCED": "the drawing is marked not to scale (both views agree on scale, so it was measured). Bracket thickness (0.25), length and exact path, slat end chamfers, carriage bolts and nuts, anchor bolts (below grade), end frame thickness across the arm (drawn the same as the leg), wood grain and colour, powder coat sheen"
+  }
+ },
+ "32-gatepedestrian": {
+  "builder": "d3233_site",
+  "name": "Single swing pedestrian gate, 4 ft opening x 5 ft 1 in high, 2 x 2 in steel frame with folded welded wire panel, on two 3 x 3 in posts",
+  "products": [
+   {
+    "mfr": "Omega Fence Systems (Laval, QC), sold as Phoenix Fence",
+    "cat": "Omega single swing gate, 4'-0\" opening, 5'-1\" height (drawing 2-07)",
+    "desc": "Single swing gate with Omega architectural welded wire panel, gate frame 2 x 2 in 14 gauge, press galvanized steel caps, C-profile top and bottom 5/8 x 5/8 x 5/8 in, hinge system, latch, 3 x 3 in 11 gauge posts for openings up to 8 ft, concrete foundation to frost depth",
+    "urls": [
+     "https://phoenixfence.ca/wp-content/uploads/2018/03/Omega-Welded-Wire-Single-Swing-Gate.pdf"
+    ],
+    "file": "specs/omega_phoenix_single_swing_gate_2-07.pdf",
+    "note": "Omega Fence Systems drawing 2-07 (July 2009) hosted by Phoenix Fence, checked to be a PDF (1 page)"
+   }
+  ],
+  "materials": {
+   "galv": {
+    "rgb": [
+     0.62,
+     0.63,
+     0.64
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "galv"
+   },
+   "wire": {
+    "rgb": [
+     0.6,
+     0.61,
+     0.62
+    ],
+    "rough": 0.4,
+    "metal": 1.0,
+    "finish": "galv"
+   }
+  },
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "post_h",
+      "size": [
+       3,
+       3,
+       63.5
+      ],
+      "loc": [
+       -25.5,
+       0,
+       31.75
+      ],
+      "mat": "galv",
+      "bevel": 0.12
+     },
+     {
+      "name": "post_l",
+      "size": [
+       3,
+       3,
+       63.5
+      ],
+      "loc": [
+       25.5,
+       0,
+       31.75
+      ],
+      "mat": "galv",
+      "bevel": 0.12
+     },
+     {
+      "name": "postcap_h",
+      "size": [
+       3.3,
+       3.3,
+       0.4
+      ],
+      "loc": [
+       -25.5,
+       0,
+       63.7
+      ],
+      "mat": "galv",
+      "bevel": 0.08
+     },
+     {
+      "name": "postcap_l",
+      "size": [
+       3.3,
+       3.3,
+       0.4
+      ],
+      "loc": [
+       25.5,
+       0,
+       63.7
+      ],
+      "mat": "galv",
+      "bevel": 0.08
+     },
+     {
+      "name": "stile_h",
+      "size": [
+       2.0,
+       2.0,
+       59.0
+      ],
+      "loc": [
+       -20.4,
+       0,
+       30.0
+      ],
+      "mat": "galv",
+      "bevel": 0.08
+     },
+     {
+      "name": "stile_l",
+      "size": [
+       2.0,
+       2.0,
+       59.0
+      ],
+      "loc": [
+       21.1,
+       0,
+       30.0
+      ],
+      "mat": "galv",
+      "bevel": 0.08
+     },
+     {
+      "name": "rail_top",
+      "size": [
+       39.5,
+       2.0,
+       2.0
+      ],
+      "loc": [
+       0.35,
+       0,
+       58.5
+      ],
+      "mat": "galv",
+      "bevel": 0.08
+     },
+     {
+      "name": "rail_bot",
+      "size": [
+       39.5,
+       2.0,
+       2.0
+      ],
+      "loc": [
+       0.35,
+       0,
+       1.5
+      ],
+      "mat": "galv",
+      "bevel": 0.08
+     },
+     {
+      "name": "cap_h",
+      "size": [
+       2.15,
+       2.15,
+       0.3
+      ],
+      "loc": [
+       -20.4,
+       0,
+       59.65
+      ],
+      "mat": "galv",
+      "bevel": 0.06
+     },
+     {
+      "name": "cap_l",
+      "size": [
+       2.15,
+       2.15,
+       0.3
+      ],
+      "loc": [
+       21.1,
+       0,
+       59.65
+      ],
+      "mat": "galv",
+      "bevel": 0.06
+     },
+     {
+      "name": "cprof_top",
+      "size": [
+       39.5,
+       0.625,
+       0.625
+      ],
+      "loc": [
+       0.35,
+       0,
+       57.188
+      ],
+      "mat": "galv"
+     },
+     {
+      "name": "cprof_bot",
+      "size": [
+       39.5,
+       0.625,
+       0.625
+      ],
+      "loc": [
+       0.35,
+       0,
+       2.812
+      ],
+      "mat": "galv"
+     },
+     {
+      "name": "hingearm0",
+      "size": [
+       2.4,
+       0.9,
+       0.9
+      ],
+      "loc": [
+       -23.2,
+       0,
+       52.300000000000004
+      ],
+      "mat": "galv"
+     },
+     {
+      "name": "hingearm1",
+      "size": [
+       2.4,
+       0.9,
+       0.9
+      ],
+      "loc": [
+       -23.2,
+       0,
+       7.1000000000000005
+      ],
+      "mat": "galv"
+     },
+     {
+      "name": "latchbody",
+      "size": [
+       2.6,
+       1.0,
+       1.0
+      ],
+      "loc": [
+       22.7,
+       0,
+       37.0
+      ],
+      "mat": "galv"
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hinge0",
+      "d": 1.0,
+      "len": 1.6,
+      "axis": "z",
+      "loc": [
+       -22.0,
+       0,
+       52.6
+      ],
+      "mat": "galv"
+     },
+     {
+      "name": "hinge1",
+      "d": 1.0,
+      "len": 1.6,
+      "axis": "z",
+      "loc": [
+       -22.0,
+       0,
+       7.4
+      ],
+      "mat": "galv"
+     },
+     {
+      "name": "latchcollar",
+      "d": 1.2,
+      "len": 1.4,
+      "axis": "z",
+      "loc": [
+       23.1,
+       0,
+       35.0
+      ],
+      "mat": "galv"
+     },
+     {
+      "name": "hw00",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       4.525
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw01",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       9.725
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw02",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       14.925
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw03",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       20.125
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw04",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       25.325
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw05",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       35.725
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw06",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       40.925
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw07",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       46.125
+      ],
+      "mat": "wire",
+      "verts": 12
+     },
+     {
+      "name": "hw08",
+      "d": 0.2,
+      "len": 39.5,
+      "axis": "x",
+      "loc": [
+       0.35,
+       0.2,
+       51.325
+      ],
+      "mat": "wire",
+      "verts": 12
+     }
+    ],
+    "tubes": [
+     {
+      "name": "vw00",
+      "pts": [
+       [
+        -17.75,
+        0,
+        3.125
+       ],
+       [
+        -17.75,
+        0,
+        5.2
+       ],
+       [
+        -17.75,
+        -1.0,
+        6.4
+       ],
+       [
+        -17.75,
+        0,
+        7.6
+       ],
+       [
+        -17.75,
+        0,
+        28.6
+       ],
+       [
+        -17.75,
+        -1.0,
+        29.8
+       ],
+       [
+        -17.75,
+        0,
+        31.0
+       ],
+       [
+        -17.75,
+        0,
+        52.1
+       ],
+       [
+        -17.75,
+        -1.0,
+        53.3
+       ],
+       [
+        -17.75,
+        0,
+        54.5
+       ],
+       [
+        -17.75,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw01",
+      "pts": [
+       [
+        -15.94,
+        0,
+        3.125
+       ],
+       [
+        -15.94,
+        0,
+        5.2
+       ],
+       [
+        -15.94,
+        -1.0,
+        6.4
+       ],
+       [
+        -15.94,
+        0,
+        7.6
+       ],
+       [
+        -15.94,
+        0,
+        28.6
+       ],
+       [
+        -15.94,
+        -1.0,
+        29.8
+       ],
+       [
+        -15.94,
+        0,
+        31.0
+       ],
+       [
+        -15.94,
+        0,
+        52.1
+       ],
+       [
+        -15.94,
+        -1.0,
+        53.3
+       ],
+       [
+        -15.94,
+        0,
+        54.5
+       ],
+       [
+        -15.94,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw02",
+      "pts": [
+       [
+        -14.13,
+        0,
+        3.125
+       ],
+       [
+        -14.13,
+        0,
+        5.2
+       ],
+       [
+        -14.13,
+        -1.0,
+        6.4
+       ],
+       [
+        -14.13,
+        0,
+        7.6
+       ],
+       [
+        -14.13,
+        0,
+        28.6
+       ],
+       [
+        -14.13,
+        -1.0,
+        29.8
+       ],
+       [
+        -14.13,
+        0,
+        31.0
+       ],
+       [
+        -14.13,
+        0,
+        52.1
+       ],
+       [
+        -14.13,
+        -1.0,
+        53.3
+       ],
+       [
+        -14.13,
+        0,
+        54.5
+       ],
+       [
+        -14.13,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw03",
+      "pts": [
+       [
+        -12.32,
+        0,
+        3.125
+       ],
+       [
+        -12.32,
+        0,
+        5.2
+       ],
+       [
+        -12.32,
+        -1.0,
+        6.4
+       ],
+       [
+        -12.32,
+        0,
+        7.6
+       ],
+       [
+        -12.32,
+        0,
+        28.6
+       ],
+       [
+        -12.32,
+        -1.0,
+        29.8
+       ],
+       [
+        -12.32,
+        0,
+        31.0
+       ],
+       [
+        -12.32,
+        0,
+        52.1
+       ],
+       [
+        -12.32,
+        -1.0,
+        53.3
+       ],
+       [
+        -12.32,
+        0,
+        54.5
+       ],
+       [
+        -12.32,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw04",
+      "pts": [
+       [
+        -10.51,
+        0,
+        3.125
+       ],
+       [
+        -10.51,
+        0,
+        5.2
+       ],
+       [
+        -10.51,
+        -1.0,
+        6.4
+       ],
+       [
+        -10.51,
+        0,
+        7.6
+       ],
+       [
+        -10.51,
+        0,
+        28.6
+       ],
+       [
+        -10.51,
+        -1.0,
+        29.8
+       ],
+       [
+        -10.51,
+        0,
+        31.0
+       ],
+       [
+        -10.51,
+        0,
+        52.1
+       ],
+       [
+        -10.51,
+        -1.0,
+        53.3
+       ],
+       [
+        -10.51,
+        0,
+        54.5
+       ],
+       [
+        -10.51,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw05",
+      "pts": [
+       [
+        -8.7,
+        0,
+        3.125
+       ],
+       [
+        -8.7,
+        0,
+        5.2
+       ],
+       [
+        -8.7,
+        -1.0,
+        6.4
+       ],
+       [
+        -8.7,
+        0,
+        7.6
+       ],
+       [
+        -8.7,
+        0,
+        28.6
+       ],
+       [
+        -8.7,
+        -1.0,
+        29.8
+       ],
+       [
+        -8.7,
+        0,
+        31.0
+       ],
+       [
+        -8.7,
+        0,
+        52.1
+       ],
+       [
+        -8.7,
+        -1.0,
+        53.3
+       ],
+       [
+        -8.7,
+        0,
+        54.5
+       ],
+       [
+        -8.7,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw06",
+      "pts": [
+       [
+        -6.89,
+        0,
+        3.125
+       ],
+       [
+        -6.89,
+        0,
+        5.2
+       ],
+       [
+        -6.89,
+        -1.0,
+        6.4
+       ],
+       [
+        -6.89,
+        0,
+        7.6
+       ],
+       [
+        -6.89,
+        0,
+        28.6
+       ],
+       [
+        -6.89,
+        -1.0,
+        29.8
+       ],
+       [
+        -6.89,
+        0,
+        31.0
+       ],
+       [
+        -6.89,
+        0,
+        52.1
+       ],
+       [
+        -6.89,
+        -1.0,
+        53.3
+       ],
+       [
+        -6.89,
+        0,
+        54.5
+       ],
+       [
+        -6.89,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw07",
+      "pts": [
+       [
+        -5.08,
+        0,
+        3.125
+       ],
+       [
+        -5.08,
+        0,
+        5.2
+       ],
+       [
+        -5.08,
+        -1.0,
+        6.4
+       ],
+       [
+        -5.08,
+        0,
+        7.6
+       ],
+       [
+        -5.08,
+        0,
+        28.6
+       ],
+       [
+        -5.08,
+        -1.0,
+        29.8
+       ],
+       [
+        -5.08,
+        0,
+        31.0
+       ],
+       [
+        -5.08,
+        0,
+        52.1
+       ],
+       [
+        -5.08,
+        -1.0,
+        53.3
+       ],
+       [
+        -5.08,
+        0,
+        54.5
+       ],
+       [
+        -5.08,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw08",
+      "pts": [
+       [
+        -3.27,
+        0,
+        3.125
+       ],
+       [
+        -3.27,
+        0,
+        5.2
+       ],
+       [
+        -3.27,
+        -1.0,
+        6.4
+       ],
+       [
+        -3.27,
+        0,
+        7.6
+       ],
+       [
+        -3.27,
+        0,
+        28.6
+       ],
+       [
+        -3.27,
+        -1.0,
+        29.8
+       ],
+       [
+        -3.27,
+        0,
+        31.0
+       ],
+       [
+        -3.27,
+        0,
+        52.1
+       ],
+       [
+        -3.27,
+        -1.0,
+        53.3
+       ],
+       [
+        -3.27,
+        0,
+        54.5
+       ],
+       [
+        -3.27,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw09",
+      "pts": [
+       [
+        -1.46,
+        0,
+        3.125
+       ],
+       [
+        -1.46,
+        0,
+        5.2
+       ],
+       [
+        -1.46,
+        -1.0,
+        6.4
+       ],
+       [
+        -1.46,
+        0,
+        7.6
+       ],
+       [
+        -1.46,
+        0,
+        28.6
+       ],
+       [
+        -1.46,
+        -1.0,
+        29.8
+       ],
+       [
+        -1.46,
+        0,
+        31.0
+       ],
+       [
+        -1.46,
+        0,
+        52.1
+       ],
+       [
+        -1.46,
+        -1.0,
+        53.3
+       ],
+       [
+        -1.46,
+        0,
+        54.5
+       ],
+       [
+        -1.46,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw10",
+      "pts": [
+       [
+        0.35,
+        0,
+        3.125
+       ],
+       [
+        0.35,
+        0,
+        5.2
+       ],
+       [
+        0.35,
+        -1.0,
+        6.4
+       ],
+       [
+        0.35,
+        0,
+        7.6
+       ],
+       [
+        0.35,
+        0,
+        28.6
+       ],
+       [
+        0.35,
+        -1.0,
+        29.8
+       ],
+       [
+        0.35,
+        0,
+        31.0
+       ],
+       [
+        0.35,
+        0,
+        52.1
+       ],
+       [
+        0.35,
+        -1.0,
+        53.3
+       ],
+       [
+        0.35,
+        0,
+        54.5
+       ],
+       [
+        0.35,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw11",
+      "pts": [
+       [
+        2.16,
+        0,
+        3.125
+       ],
+       [
+        2.16,
+        0,
+        5.2
+       ],
+       [
+        2.16,
+        -1.0,
+        6.4
+       ],
+       [
+        2.16,
+        0,
+        7.6
+       ],
+       [
+        2.16,
+        0,
+        28.6
+       ],
+       [
+        2.16,
+        -1.0,
+        29.8
+       ],
+       [
+        2.16,
+        0,
+        31.0
+       ],
+       [
+        2.16,
+        0,
+        52.1
+       ],
+       [
+        2.16,
+        -1.0,
+        53.3
+       ],
+       [
+        2.16,
+        0,
+        54.5
+       ],
+       [
+        2.16,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw12",
+      "pts": [
+       [
+        3.97,
+        0,
+        3.125
+       ],
+       [
+        3.97,
+        0,
+        5.2
+       ],
+       [
+        3.97,
+        -1.0,
+        6.4
+       ],
+       [
+        3.97,
+        0,
+        7.6
+       ],
+       [
+        3.97,
+        0,
+        28.6
+       ],
+       [
+        3.97,
+        -1.0,
+        29.8
+       ],
+       [
+        3.97,
+        0,
+        31.0
+       ],
+       [
+        3.97,
+        0,
+        52.1
+       ],
+       [
+        3.97,
+        -1.0,
+        53.3
+       ],
+       [
+        3.97,
+        0,
+        54.5
+       ],
+       [
+        3.97,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw13",
+      "pts": [
+       [
+        5.78,
+        0,
+        3.125
+       ],
+       [
+        5.78,
+        0,
+        5.2
+       ],
+       [
+        5.78,
+        -1.0,
+        6.4
+       ],
+       [
+        5.78,
+        0,
+        7.6
+       ],
+       [
+        5.78,
+        0,
+        28.6
+       ],
+       [
+        5.78,
+        -1.0,
+        29.8
+       ],
+       [
+        5.78,
+        0,
+        31.0
+       ],
+       [
+        5.78,
+        0,
+        52.1
+       ],
+       [
+        5.78,
+        -1.0,
+        53.3
+       ],
+       [
+        5.78,
+        0,
+        54.5
+       ],
+       [
+        5.78,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw14",
+      "pts": [
+       [
+        7.59,
+        0,
+        3.125
+       ],
+       [
+        7.59,
+        0,
+        5.2
+       ],
+       [
+        7.59,
+        -1.0,
+        6.4
+       ],
+       [
+        7.59,
+        0,
+        7.6
+       ],
+       [
+        7.59,
+        0,
+        28.6
+       ],
+       [
+        7.59,
+        -1.0,
+        29.8
+       ],
+       [
+        7.59,
+        0,
+        31.0
+       ],
+       [
+        7.59,
+        0,
+        52.1
+       ],
+       [
+        7.59,
+        -1.0,
+        53.3
+       ],
+       [
+        7.59,
+        0,
+        54.5
+       ],
+       [
+        7.59,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw15",
+      "pts": [
+       [
+        9.4,
+        0,
+        3.125
+       ],
+       [
+        9.4,
+        0,
+        5.2
+       ],
+       [
+        9.4,
+        -1.0,
+        6.4
+       ],
+       [
+        9.4,
+        0,
+        7.6
+       ],
+       [
+        9.4,
+        0,
+        28.6
+       ],
+       [
+        9.4,
+        -1.0,
+        29.8
+       ],
+       [
+        9.4,
+        0,
+        31.0
+       ],
+       [
+        9.4,
+        0,
+        52.1
+       ],
+       [
+        9.4,
+        -1.0,
+        53.3
+       ],
+       [
+        9.4,
+        0,
+        54.5
+       ],
+       [
+        9.4,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw16",
+      "pts": [
+       [
+        11.21,
+        0,
+        3.125
+       ],
+       [
+        11.21,
+        0,
+        5.2
+       ],
+       [
+        11.21,
+        -1.0,
+        6.4
+       ],
+       [
+        11.21,
+        0,
+        7.6
+       ],
+       [
+        11.21,
+        0,
+        28.6
+       ],
+       [
+        11.21,
+        -1.0,
+        29.8
+       ],
+       [
+        11.21,
+        0,
+        31.0
+       ],
+       [
+        11.21,
+        0,
+        52.1
+       ],
+       [
+        11.21,
+        -1.0,
+        53.3
+       ],
+       [
+        11.21,
+        0,
+        54.5
+       ],
+       [
+        11.21,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw17",
+      "pts": [
+       [
+        13.02,
+        0,
+        3.125
+       ],
+       [
+        13.02,
+        0,
+        5.2
+       ],
+       [
+        13.02,
+        -1.0,
+        6.4
+       ],
+       [
+        13.02,
+        0,
+        7.6
+       ],
+       [
+        13.02,
+        0,
+        28.6
+       ],
+       [
+        13.02,
+        -1.0,
+        29.8
+       ],
+       [
+        13.02,
+        0,
+        31.0
+       ],
+       [
+        13.02,
+        0,
+        52.1
+       ],
+       [
+        13.02,
+        -1.0,
+        53.3
+       ],
+       [
+        13.02,
+        0,
+        54.5
+       ],
+       [
+        13.02,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw18",
+      "pts": [
+       [
+        14.83,
+        0,
+        3.125
+       ],
+       [
+        14.83,
+        0,
+        5.2
+       ],
+       [
+        14.83,
+        -1.0,
+        6.4
+       ],
+       [
+        14.83,
+        0,
+        7.6
+       ],
+       [
+        14.83,
+        0,
+        28.6
+       ],
+       [
+        14.83,
+        -1.0,
+        29.8
+       ],
+       [
+        14.83,
+        0,
+        31.0
+       ],
+       [
+        14.83,
+        0,
+        52.1
+       ],
+       [
+        14.83,
+        -1.0,
+        53.3
+       ],
+       [
+        14.83,
+        0,
+        54.5
+       ],
+       [
+        14.83,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw19",
+      "pts": [
+       [
+        16.64,
+        0,
+        3.125
+       ],
+       [
+        16.64,
+        0,
+        5.2
+       ],
+       [
+        16.64,
+        -1.0,
+        6.4
+       ],
+       [
+        16.64,
+        0,
+        7.6
+       ],
+       [
+        16.64,
+        0,
+        28.6
+       ],
+       [
+        16.64,
+        -1.0,
+        29.8
+       ],
+       [
+        16.64,
+        0,
+        31.0
+       ],
+       [
+        16.64,
+        0,
+        52.1
+       ],
+       [
+        16.64,
+        -1.0,
+        53.3
+       ],
+       [
+        16.64,
+        0,
+        54.5
+       ],
+       [
+        16.64,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     },
+     {
+      "name": "vw20",
+      "pts": [
+       [
+        18.45,
+        0,
+        3.125
+       ],
+       [
+        18.45,
+        0,
+        5.2
+       ],
+       [
+        18.45,
+        -1.0,
+        6.4
+       ],
+       [
+        18.45,
+        0,
+        7.6
+       ],
+       [
+        18.45,
+        0,
+        28.6
+       ],
+       [
+        18.45,
+        -1.0,
+        29.8
+       ],
+       [
+        18.45,
+        0,
+        31.0
+       ],
+       [
+        18.45,
+        0,
+        52.1
+       ],
+       [
+        18.45,
+        -1.0,
+        53.3
+       ],
+       [
+        18.45,
+        0,
+        54.5
+       ],
+       [
+        18.45,
+        0,
+        56.875
+       ]
+      ],
+      "od": 0.2,
+      "mat": "wire"
+     }
+    ]
+   }
+  },
+  "dim_sources": {
+   "read": "drawing 2-07: opening 4'-0\" gives G 43.5 (gate width = opening - 4.5), posts 3 x 3 (Omega, up to 8 ft), height 5'-1\" gives A 5'-3 1/2\" (post above grade), B 57 1/2 (panel), C 59 (gate frame), gate frame 2 x 2 14 gauge, C-profile 5/8 x 5/8 x 5/8 top and bottom, 1/2 in (12.7 mm) clearance under the gate",
+   "measured": "elevation rendered at 250 dpi: the view is not uniformly scaled (13.56 px/in across from G = 590 px, 14.4 px/in up from C = 850 px and B = 828 px), each axis measured on its own scale: hinge side gap 2.6 and latch side gap 1.9 (sum 4.5, agrees with the read G), hinges at 52.6 and 7.4 above grade, latch at about 35 to 37, panel vertical wires 1.81 apart, horizontal wires 5.2 apart, V folds centred at 53.3, 29.8 and 6.4, fold height 2.4",
+   "NOT SOURCED": "wire diameter (0.2), fold depth (1.0 toward the front), hinge and latch sizes and shapes (simplified to boxes and cylinders), post cap size, finish (galvanized drawn, Omega also sells powder coated colours), adjacent fence panels, brackets and concrete foundations not modelled, mesh spacing is from a schematic broken view and should be checked against an Omega panel data sheet"
+  }
+ }
+}

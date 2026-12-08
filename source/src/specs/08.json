@@ -1,0 +1,202 @@
+{
+ "08-accesspanel": {
+  "builder": "accessdoor",
+  "mount": "plate",
+  "name": "Access door, universal flush, 12 x 12 in, steel, white prime coat",
+  "products": [
+   {
+    "mfr": "Acudor Products",
+    "cat": "UF-5000 12 x 12",
+    "desc": "Universal flush metal access door for walls and ceilings, 16 ga door, 18 ga mounting frame, one-piece outer flange, continuous concealed hinge, slotted screwdriver cam latch, baked white prime coat",
+    "urls": [
+     "https://www.acudor.com/images/products/flush/UF5000/UF-5000_Submittals.pdf",
+     "https://acudor.com/products/flush-access-doors/uf-5000"
+    ],
+    "file": "specs/acudor_UF-5000_submittal.pdf",
+    "note": "Submittal (c) 2020, checked to be a PDF. Acudor lists a Canadian office (info@acudor.ca, 905 area code)"
+   }
+  ],
+  "dims": {
+   "access": {
+    "door": 11.45,
+    "flange": 13.62,
+    "frame": 12.25,
+    "frame_d": 1.25,
+    "flange_t": 0.06,
+    "door_t": 0.06,
+    "frame_t": 0.048,
+    "door_r": 0.4,
+    "gap": 0.06,
+    "latch": {
+     "d": 0.61,
+     "from_edge": 1.05,
+     "head_h": 0.08
+    }
+   }
+  },
+  "materials": {
+   "paint_white": {
+    "rgb": [
+     0.85,
+     0.85,
+     0.84
+    ],
+    "rough": 0.45
+   }
+  },
+  "dim_sources": {
+   "sizes": "read: 12 x 12 row, A = B = 11.45 (door), C = D = 13.62 (flange), E = F = 12.25 (frame), frame depth 1.25 in, wall opening nominal + 3/8, one latch",
+   "gauge": "read: 16 ga door and flange, 18 ga frame (taken as 0.060 and 0.048 in)",
+   "door corner and latch": "measured on the front view at 400 dpi (flange 13.62 in = 1113 px, 81.7 px/in, +/-0.02 in): door corner radius about 0.40 in, latch screw head 0.61 in across, centred 1.05 in from the latch edge at mid height, hinge on the left",
+   "NOT SOURCED": "gap between door and flange (0.06), latch head height, flange edge round, prime coat colour and gloss"
+  }
+ },
+ "08-closer": {
+  "builder": "closer",
+  "mount": "plate",
+  "name": "Door closer, surface mounted, hinge (pull) side, regular arm, plastic cover",
+  "products": [
+   {
+    "mfr": "LCN (Allegion)",
+    "cat": "4040XP REG (4040XP-3077 regular arm, 4040XP-72 plastic cover)",
+    "desc": "4040XP Series surface mounted closer, non-handed, hinge (pull) side mounting with regular arm, standard plastic cover",
+    "urls": [
+     "https://us.allegion.com/content/dam/allegion-us-2/web-files/lcn/information-documents/LCN_4040XP_Cut_Sheet_113110.pdf",
+     "https://spadinasecurity.com/wp-content/uploads/2026/08/LCN_4040XP_Cut_Sheet_Toronto.pdf"
+    ],
+    "file": "specs/lcn_4040XP_cut_sheet.pdf",
+    "note": "Cut sheet 013110 Rev. 03/26, checked to be a PDF, dimensions on page 6. The second URL is a Toronto distributor copy (not downloaded), shown as evidence of Canadian supply"
+   }
+  ],
+  "dims": {
+   "closer": {
+    "len": 12.25,
+    "h": 3.5,
+    "proj": 2.25,
+    "top_drop": 0.25,
+    "corner_r": 0.23,
+    "shoe": {
+     "w": 2.6875,
+     "proj": 1.0625,
+     "bot": 0.32,
+     "top": 1.09,
+     "x_from_body_left": 11.16
+    },
+    "arm": {
+     "pivot_x": 7.98,
+     "z_above_body": 0.35,
+     "spindle_d": 0.6,
+     "w": 0.6,
+     "t": 0.3
+    }
+   }
+  },
+  "materials": {
+   "closer_alum": {
+    "rgb": [
+     0.55,
+     0.56,
+     0.57
+    ],
+    "rough": 0.45,
+    "finish": "plastic"
+   },
+   "arm_black": {
+    "rgb": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "rough": 0.4,
+    "finish": "enamel"
+   }
+  },
+  "dim_sources": {
+   "body": "read: 12-1/4 in long, 2-1/4 in projection, 3-1/2 in and 3-3/4 in from door top to the bottom of the closer (so the body top sits 1/4 in below the door top), shoe 2-11/16 in wide, 1-1/16 in projection",
+   "scale": "measured on page 6 hinge side elevation at 400 dpi: 12-1/4 in = 642 px (52.4 px/in), +/-0.03 in",
+   "measured": "body height 3.47 in (taken 3-1/2), cover corner radius about 0.23, shoe 0.32 to 1.09 in above the door top, shoe centre 11.16 in from the body's left end (10-7/16 in from the frame edge read), arm leaves the body about 7.98 in from the left end",
+   "NOT SOURCED": "arm and forearm section, spindle and hub sizes and the folded arm drawn as one straight bar to the shoe, arm height above the body, cover colour (aluminum painted finish assumed) and black arm, frame and door not modelled"
+  }
+ },
+ "08-elecstrike": {
+  "builder": "estrike",
+  "mount": "plate",
+  "name": "Electric strike, heavy duty, stainless steel, 4-7/8 in ANSI faceplate",
+  "products": [
+   {
+    "mfr": "HES (ASSA ABLOY)",
+    "cat": "1006-630 with DB faceplate",
+    "desc": "1006 Series universal electric strike, stainless steel, fail secure, 12/24 VDC, strike body depth 1-11/16 in, 630 satin stainless, shown with the DB 4-7/8 x 1-1/4 in faceplate as on the maker's dimension drawing",
+    "urls": [
+     "https://www.hesinnovations.com/content/dam/assa-abloy/americas/ems/hes/document/AADSS1203080.pdf"
+    ],
+    "file": "specs/hes_1006_data_sheet.pdf",
+    "note": "Data sheet updated 6/11/25, checked to be a PDF, dimensions on page 2. Footer lists ASSA ABLOY Canada (assaabloydss.ca)"
+   }
+  ],
+  "dims": {
+   "strike": {
+    "fp_w": 1.25,
+    "fp_h": 4.875,
+    "fp_t": 0.12,
+    "fp_r": 0.06,
+    "depth": 1.6875,
+    "body_w": 1.75,
+    "body_h": 3.375,
+    "hole_pitch": 4.15,
+    "hole_x_from_left": 0.6,
+    "hole_d": 0.33,
+    "screw_head": 0.42,
+    "opening": {
+     "x_from_left": 0.24,
+     "h": 3.14
+    },
+    "keeper": {
+     "w": 0.79,
+     "recess": 0.05
+    },
+    "drum": {
+     "r": 0.55,
+     "x_from_left": 1.51,
+     "y_behind_fp": 0.48
+    }
+   }
+  },
+  "materials": {
+   "stainless_satin": {
+    "rgb": [
+     0.7,
+     0.7,
+     0.71
+    ],
+    "rough": 0.42,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   },
+   "steel_zinc": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "overall": "read: faceplate 4-7/8 x 1-1/4 in, body 3-3/8 in high, 1-3/4 in wide, 2-1/16 in over the keeper drum, 1-11/16 in from faceplate front to body back, stainless steel, 630 satin stainless finish",
+   "scale": "measured on page 2 at 400 dpi: front view 4-7/8 in = 1140 px (233.8 px/in), top view 2-1/16 in = 470 px (228 px/in), +/-0.03 in",
+   "measured": "faceplate thickness about 0.12, screw holes 4.15 in apart (4-1/8 in on the HES cutout sheet), 0.60 in from the faceplate's left edge, ring 0.42 in, bore 0.33 in. faceplate opening 3.14 in high starting 0.24 in from the left edge and open to the right edge, keeper drum radius about 0.55 centred 1.51 in across and 0.48 in behind the faceplate",
+   "NOT SOURCED": "keeper face drawn as a plain recessed block (its jaw and lip are simplified), screw heads, faceplate corner radius, the stepped body outline drawn as one box, wiring and connector not modelled, stainless satin colour, roughness and brushing (rendering choice)"
+  }
+ }
+}

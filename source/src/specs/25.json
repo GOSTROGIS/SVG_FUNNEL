@@ -1,0 +1,2771 @@
+{
+ "25-actuator": {
+  "builder": "d40_proc",
+  "name": "Direct coupled damper actuator, non-spring return, 45 in-lb, 24 V on/off floating, screw terminals",
+  "products": [
+   {
+    "mfr": "Belimo Aircontrols (USA), Inc.",
+    "cat": "LMB24-3-T",
+    "desc": "LMB24-3-T on/off, floating point, non-spring return, 24 V, torque 45 in-lb [5 Nm], shaft 1/4 to 5/8 in with the standard universal clamp, screw terminals, NEMA 1, housing UL94-5VA, weight 1.0 lb",
+    "urls": [
+     "https://alliedcontrols.com/downloads/belimo/datasheets/LMB24-3-T.pdf",
+     "https://zotsupply.com/content/PDFs/Belimo/Actuators/LMB-Series/belimo_LMB24-3-T_datasheet_en-us.pdf"
+    ],
+    "file": "specs/belimo_LMB24-3-T_datasheet_2020.pdf",
+    "note": "Belimo technical data sheet dated 02/10/2020 (3 pages) with the dimension drawing on page 2, distributor copy checked to be a PDF because belimo.com returned an Access Denied HTML page to the script. The 2026 issue (second URL) carries the same views without printed values"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "base",
+      "size": [
+       1.7,
+       2.6,
+       0.65
+      ],
+      "loc": [
+       -0.01,
+       0,
+       0.325
+      ],
+      "mat": "housing",
+      "bevel": 0.08
+     },
+     {
+      "name": "housing",
+      "size": [
+       2.86,
+       2.6,
+       2.34
+      ],
+      "loc": [
+       2.27,
+       0,
+       1.17
+      ],
+      "mat": "housing",
+      "bevel": 0.1
+     },
+     {
+      "name": "override",
+      "size": [
+       0.67,
+       0.08,
+       0.72
+      ],
+      "loc": [
+       2.625,
+       -1.32,
+       1.98
+      ],
+      "mat": "button",
+      "bevel": 0.02
+     },
+     {
+      "name": "indicator",
+      "size": [
+       1.75,
+       2.16,
+       0.33
+      ],
+      "loc": [
+       -0.105,
+       0,
+       1.685
+      ],
+      "mat": "indicator",
+      "bevel": 0.04
+     },
+     {
+      "name": "bracket",
+      "size": [
+       1.6,
+       1.6,
+       0.12
+      ],
+      "loc": [
+       -0.05,
+       0,
+       1.46
+      ],
+      "mat": "clamp",
+      "bevel": 0.02
+     }
+    ],
+    "cyls": [
+     {
+      "name": "clamp",
+      "d": 1.53,
+      "len": 0.75,
+      "loc": [
+       0,
+       0,
+       1.025
+      ],
+      "axis": "z",
+      "mat": "clamp",
+      "verts": 64,
+      "bevel": 0.03
+     },
+     {
+      "name": "stud_a",
+      "d": 0.19,
+      "len": 0.4,
+      "loc": [
+       -1.0,
+       -0.54,
+       1.08
+      ],
+      "axis": "x",
+      "mat": "clamp",
+      "verts": 24
+     },
+     {
+      "name": "stud_b",
+      "d": 0.19,
+      "len": 0.4,
+      "loc": [
+       -1.0,
+       0.54,
+       1.08
+      ],
+      "axis": "x",
+      "mat": "clamp",
+      "verts": 24
+     },
+     {
+      "name": "nut_a",
+      "d": 0.38,
+      "len": 0.15,
+      "loc": [
+       -0.88,
+       -0.54,
+       1.08
+      ],
+      "axis": "x",
+      "mat": "clamp",
+      "verts": 6,
+      "bevel": 0.01
+     },
+     {
+      "name": "nut_b",
+      "d": 0.38,
+      "len": 0.15,
+      "loc": [
+       -0.88,
+       0.54,
+       1.08
+      ],
+      "axis": "x",
+      "mat": "clamp",
+      "verts": 6,
+      "bevel": 0.01
+     }
+    ],
+    "holes": [
+     {
+      "part": "clamp",
+      "axis": "z",
+      "d": 0.84,
+      "len": 2.0,
+      "c": 1.0,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ],
+      "verts": 48
+     },
+     {
+      "part": "base",
+      "axis": "z",
+      "d": 0.84,
+      "len": 2.0,
+      "c": 0.3,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ],
+      "verts": 48
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "indicator": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "button": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "clamp": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "finish": "plated",
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "read": "data sheet page 2 (inches [mm]): overall length 4.57 [116], width 2.6 [66], height 2.34 [59.4], shaft axis 0.86 [22] from the clamp end, axis to housing end 3.7 [94], indicator top 1.85 [47] above the base, shaft 1/4 to 5/8 in standard clamp, torque 45 in-lb, weight 1.0 lb",
+   "conflict": "the side view labels the axis to housing end as 3.47 [88] while the top view labels it 3.7 [94]. Measured on the side view figure the span is 3.76 at the scale its own 2.34 and 1.85 heights give (about 206 px/in vertical, 209 px/in horizontal), which matches 3.7 and the 4.57 overall (0.86 + 3.7). The figure value 3.7 is used",
+   "measured": "page 2 rasterised at 400 dpi, top view 4.57 in = 957 px (209 px/in), 2.6 in = 555 px (213 px/in), side view 2.34 in = 481 px (206 px/in), +/-0.03 in: base block x -0.86 to 0.84 and 0.65 high, housing step at x 0.84, universal clamp ring 1.53 dia from z 0.65 to 1.40 with a 0.84 bore, indicator plate x -0.98 to 0.77 from z 1.52 to 1.85 and 2.16 wide (scale arc chord), clamp studs 0.19 dia at y +/-0.54 and z 1.08 reaching x -1.20, nuts 0.38 across at x -0.96 to -0.81, override button x 2.29 to 2.96 from z 1.62 to 2.34 standing 0.06 proud of the side",
+   "NOT SOURCED": "edge radii, bracket plate size and thickness under the indicator (1.60 x 1.60 x 0.12), the housing seam slope, vent slots and terminal cover detail (not modelled), which side the override button is on (put on the camera side), anti-rotation strap (omitted), housing, indicator and button colours (not named in the document, neutral grey placeholders), clamp finish"
+  }
+ },
+ "25-tstat": {
+  "builder": "d40_proc",
+  "name": "Wall module (room temperature sensor) with setpoint dial, override button and LED, for BAS controllers",
+  "mount": "plate",
+  "products": [
+   {
+    "mfr": "Honeywell",
+    "cat": "TR23/U",
+    "desc": "TR23 direct wired wall module, 20K ohm NTC space temperature sensor, setpoint dial 55 to 85 F, override (bypass) button with LED, LonWorks bus jack, mounts on a 2 x 4 in or 60 mm junction box",
+    "urls": [
+     "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/hbt-bms-TR21-TR22-TR23-WallModules-EN-SpecificationData.pdf"
+    ],
+    "file": "specs/honeywell_TR21_TR22_TR23_spec_63-1321E-06.pdf",
+    "note": "Specification data 63-1321E-06 (2023), Fig. 2 module dimensions on page 3, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "zext": [
+     {
+      "name": "body",
+      "pts": [
+       [
+        1.5,
+        0.0
+       ],
+       [
+        1.5,
+        -0.55
+       ],
+       [
+        1.5,
+        -0.611
+       ],
+       [
+        1.41,
+        -0.642
+       ],
+       [
+        1.31,
+        -0.675
+       ],
+       [
+        1.16,
+        -0.719
+       ],
+       [
+        1.01,
+        -0.757
+       ],
+       [
+        0.86,
+        -0.79
+       ],
+       [
+        0.5,
+        -0.846
+       ],
+       [
+        0.0,
+        -0.875
+       ],
+       [
+        -0.5,
+        -0.846
+       ],
+       [
+        -0.86,
+        -0.79
+       ],
+       [
+        -1.01,
+        -0.757
+       ],
+       [
+        -1.16,
+        -0.719
+       ],
+       [
+        -1.31,
+        -0.675
+       ],
+       [
+        -1.41,
+        -0.642
+       ],
+       [
+        -1.5,
+        -0.611
+       ],
+       [
+        -1.5,
+        -0.55
+       ],
+       [
+        -1.5,
+        0.0
+       ]
+      ],
+      "z0": 0.0,
+      "z1": 4.5625,
+      "mat": "housing",
+      "bevel": 0.12
+     }
+    ],
+    "boxes": [
+     {
+      "name": "tab",
+      "size": [
+       0.17,
+       0.08,
+       0.19
+      ],
+      "loc": [
+       0.0,
+       -0.43,
+       -0.095
+      ],
+      "mat": "housing",
+      "bevel": 0.02
+     }
+    ],
+    "cyls": [
+     {
+      "name": "bezel",
+      "d": 1.9,
+      "len": 0.1,
+      "loc": [
+       0.0,
+       -0.85,
+       1.59
+      ],
+      "axis": "y",
+      "mat": "housing",
+      "verts": 96,
+      "bevel": 0.02
+     },
+     {
+      "name": "knob",
+      "d": 1.62,
+      "len": 0.24,
+      "loc": [
+       0.0,
+       -0.92,
+       1.59
+      ],
+      "axis": "y",
+      "mat": "knob",
+      "verts": 96,
+      "bevel": 0.04
+     },
+     {
+      "name": "override",
+      "d": 0.53,
+      "len": 0.1,
+      "loc": [
+       1.04,
+       -0.75,
+       0.7
+      ],
+      "axis": "y",
+      "mat": "knob",
+      "verts": 48,
+      "bevel": 0.03
+     },
+     {
+      "name": "led",
+      "d": 0.12,
+      "len": 0.05,
+      "loc": [
+       1.1,
+       -0.725,
+       1.2
+      ],
+      "axis": "y",
+      "mat": "led",
+      "verts": 24
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "knob": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "led": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.2,
+    "metal": 0.0,
+    "coat": 0.5
+   }
+  },
+  "dim_sources": {
+   "read": "Fig. 2 (inches (mm)): width 3 (76.5), body height 4 9/16 (116), overall height with the bottom tab 4 3/4 (120), body depth 7/8 (22), depth to the dial top 1 (26.5)",
+   "measured": "page 3 rasterised at 400 dpi, front view 3 in = 608 px (203 px/in), 4 9/16 in = 915 px (201 px/in), bottom view 7/8 in = 177 px (202 px/in), +/-0.03 in: dial centred across the width 2.97 below the top, bezel 1.90 dia, knob 1.62 dia (bottom view), override button 0.53 dia at 1.04 right of centre and 3.86 below the top, LED 0.12 dia at 1.10 right and 3.36 below the top, bottom tab 0.17 wide and 0.19 long about 0.43 off the wall, face depth at the side edges 0.60 to 0.65 rising to 0.79 at 0.86 from centre",
+   "ratio": "the face crown under the dial is hidden in the bottom view, so the face between +/-0.86 follows a circular arc (radius 4.39) fitted through the measured edge points and the 7/8 centre depth",
+   "NOT SOURCED": "edge radii, bezel thickness (0.10) and how far the override button and LED stand proud, dial scale markings, vent slots, logo and LonWorks jack (not modelled), housing, knob and LED colours (not named in the document, neutral grey placeholders)"
+  }
+ },
+ "25-sensortemp": {
+  "builder": "d40_proc",
+  "name": "Duct temperature sensor, 6 in probe, plastic enclosure with mounting ears",
+  "products": [
+   {
+    "mfr": "Honeywell",
+    "cat": "C7041B (6 in probe)",
+    "desc": "Series 2000 C7041B duct discharge air temperature sensor, 20K ohm NTC at 77 F, insertion length 6 in (152 mm) or 12 in (305 mm). Modelled with the 6 in probe",
+    "urls": [
+     "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/manuals-and-guides/installation-guides/62-0220.pdf"
+    ],
+    "file": "specs/honeywell_duct_immersion_outdoor_strap_sensors_62-0220-06.pdf",
+    "note": "Installation instructions 62-0220-06, Fig. 1 C7041B,C dimensions on page 2, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "plate",
+      "size": [
+       2.07,
+       0.13,
+       3.9
+      ],
+      "loc": [
+       0,
+       -0.065,
+       2.505
+      ],
+      "mat": "housing",
+      "bevel": 0.03
+     },
+     {
+      "name": "body",
+      "size": [
+       2.25,
+       2.22,
+       4.02
+      ],
+      "loc": [
+       0,
+       -1.24,
+       2.52
+      ],
+      "mat": "housing",
+      "bevel": 0.3
+     },
+     {
+      "name": "ears",
+      "size": [
+       3.6,
+       0.23,
+       0.71
+      ],
+      "loc": [
+       0,
+       -0.245,
+       2.495
+      ],
+      "mat": "housing",
+      "bevel": 0.06
+     },
+     {
+      "name": "latch",
+      "size": [
+       0.77,
+       0.45,
+       0.26
+      ],
+      "loc": [
+       0,
+       -1.975,
+       4.66
+      ],
+      "mat": "housing",
+      "bevel": 0.05
+     },
+     {
+      "name": "tab",
+      "size": [
+       1.18,
+       0.52,
+       0.51
+      ],
+      "loc": [
+       0,
+       -1.68,
+       0.255
+      ],
+      "mat": "housing",
+      "bevel": 0.08
+     }
+    ],
+    "cyls": [
+     {
+      "name": "ko_r1",
+      "d": 0.85,
+      "len": 0.04,
+      "loc": [
+       1.125,
+       -1.14,
+       3.26
+      ],
+      "axis": "x",
+      "mat": "housing",
+      "verts": 48,
+      "bevel": 0.01
+     },
+     {
+      "name": "ko_r2",
+      "d": 0.85,
+      "len": 0.04,
+      "loc": [
+       1.125,
+       -1.14,
+       1.76
+      ],
+      "axis": "x",
+      "mat": "housing",
+      "verts": 48,
+      "bevel": 0.01
+     },
+     {
+      "name": "ko_l1",
+      "d": 0.85,
+      "len": 0.04,
+      "loc": [
+       -1.125,
+       -1.14,
+       3.26
+      ],
+      "axis": "x",
+      "mat": "housing",
+      "verts": 48,
+      "bevel": 0.01
+     },
+     {
+      "name": "ko_l2",
+      "d": 0.85,
+      "len": 0.04,
+      "loc": [
+       -1.125,
+       -1.14,
+       1.76
+      ],
+      "axis": "x",
+      "mat": "housing",
+      "verts": 48,
+      "bevel": 0.01
+     },
+     {
+      "name": "ko_bot",
+      "d": 0.85,
+      "len": 0.04,
+      "loc": [
+       0,
+       -0.8,
+       0.51
+      ],
+      "axis": "z",
+      "mat": "housing",
+      "verts": 48,
+      "bevel": 0.01
+     }
+    ],
+    "alathe": [
+     {
+      "name": "probe",
+      "axis": "y",
+      "c": [
+       0,
+       2.51
+      ],
+      "mat": "probe",
+      "steps": 48,
+      "profile": [
+       [
+        0,
+        0
+       ],
+       [
+        0.13,
+        0
+       ],
+       [
+        0.13,
+        5.87
+       ],
+       [
+        0.09,
+        5.97
+       ],
+       [
+        0,
+        6.0
+       ]
+      ]
+     }
+    ],
+    "holes": [
+     {
+      "part": "ears",
+      "axis": "y",
+      "d": 0.18,
+      "len": 1.0,
+      "c": -0.245,
+      "verts": 24,
+      "pts": [
+       [
+        -1.62,
+        2.5
+       ],
+       [
+        -1.56,
+        2.5
+       ],
+       [
+        -1.5,
+        2.5
+       ],
+       [
+        1.5,
+        2.5
+       ],
+       [
+        1.56,
+        2.5
+       ],
+       [
+        1.62,
+        2.5
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "probe": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   }
+  },
+  "dim_sources": {
+   "read": "Fig. 1 (inches (mm)): height 4.79 (122), body width 2.25 (57), width over the mounting ears 3.60 (91), depth 2.35 (60). Insertion length 6 in (152 mm) or 12 in (305 mm) read from the sensor table on page 1, 6 in modelled",
+   "measured": "page 2 rasterised at 400 dpi, 2.25 in = 276 px, 3.60 in = 444 px, 4.79 in = 591 px, 2.35 in = 292 px (about 123 px/in), +/-0.03 in: body 4.02 high from 0.51 to 4.53 above the bottom of the bottom tab, top latch 0.77 wide reaching 4.79, bottom tab 1.18 wide and 0.51 high, mounting plate 2.07 wide, 3.90 high, 0.13 thick, ears 0.71 high and 0.23 thick standing 0.13 off the duct with slots 0.30 x 0.18 at +/-1.56, probe 0.26 dia on the plate centre 2.51 above the bottom, round tip, knockout circles 0.85 dia on each side at 3.26 and 1.76 high and 1.14 off the duct, one on the bottom 0.80 off the duct",
+   "NOT SOURCED": "edge radii, latch and tab depths (0.45 and 0.52), knockout relief (drawn as 0.02 in raised discs), cover window and vent ribs (not modelled), probe tip radius, enclosure colour and probe finish (not named in the document, neutral grey and plated steel placeholders)"
+  }
+ },
+ "25-vavctrl": {
+  "builder": "d40_proc",
+  "name": "VAV box controller with integrated damper actuator and airflow sensor, BACnet MS/TP",
+  "products": [
+   {
+    "mfr": "Distech Controls Inc. (Brossard, QC)",
+    "cat": "ECB-VAVS",
+    "desc": "ECB-VAVS BACnet B-ASC programmable VAV controller, 9 points (3 UI, 3 DO, 1 UO), on-board airflow sensor, integrated Belimo brushless damper actuator 45 in-lb, 95 deg, shaft 5/16 to 3/4 in, FR/ABS housing UL94-5VB, plenum rated, 7.90 x 5.51 x 3.70 in (H x W x D) without terminal covers",
+    "urls": [
+     "https://www.messung.com/images/marketing-collateral/bacnet-ms-tp-controllers/ECB-VAV/ECB-VAVS-SP/ECB-VAVS-SP.pdf"
+    ],
+    "file": "specs/distech_ECB-VAVS_spec_sheet_SP_15_EN.pdf",
+    "note": "Distech specification sheet ECB-VAVS_SP_15_EN (5 pages, 2022), Figure 1 dimensions on page 4, distributor copy checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "rear",
+      "size": [
+       4.55,
+       1.58,
+       4.6
+      ],
+      "loc": [
+       0,
+       -0.79,
+       3.53
+      ],
+      "mat": "housing",
+      "bevel": 0.08
+     },
+     {
+      "name": "act_housing",
+      "size": [
+       2.61,
+       0.68,
+       1.67
+      ],
+      "loc": [
+       0.005,
+       -0.34,
+       6.665
+      ],
+      "mat": "housing",
+      "bevel": 0.1
+     },
+     {
+      "name": "clamp_bar",
+      "size": [
+       1.56,
+       0.69,
+       0.58
+      ],
+      "loc": [
+       0.01,
+       -1.145,
+       7.17
+      ],
+      "mat": "clamp",
+      "bevel": 0.03
+     },
+     {
+      "name": "tab",
+      "size": [
+       1.04,
+       0.39,
+       1.23
+      ],
+      "loc": [
+       0,
+       -0.195,
+       0.615
+      ],
+      "mat": "housing",
+      "bevel": 0.15
+     }
+    ],
+    "extx": [
+     {
+      "name": "cover",
+      "pts": [
+       [
+        -1.58,
+        6.01
+       ],
+       [
+        -3.49,
+        6.01
+       ],
+       [
+        -3.57,
+        5.514
+       ],
+       [
+        -3.631,
+        5.018
+       ],
+       [
+        -3.675,
+        4.522
+       ],
+       [
+        -3.701,
+        4.026
+       ],
+       [
+        -3.71,
+        3.53
+       ],
+       [
+        -3.701,
+        3.034
+       ],
+       [
+        -3.675,
+        2.538
+       ],
+       [
+        -3.631,
+        2.042
+       ],
+       [
+        -3.57,
+        1.546
+       ],
+       [
+        -3.49,
+        1.05
+       ],
+       [
+        -1.58,
+        1.05
+       ]
+      ],
+      "len": 4.55,
+      "x0": 0.0,
+      "mat": "housing",
+      "bevel": 0.1
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hub",
+      "d": 0.95,
+      "len": 0.35,
+      "loc": [
+       0,
+       -0.855,
+       6.64
+      ],
+      "axis": "y",
+      "mat": "clamp",
+      "verts": 48,
+      "bevel": 0.02
+     },
+     {
+      "name": "stud_a",
+      "d": 0.16,
+      "len": 0.44,
+      "loc": [
+       -0.54,
+       -1.22,
+       7.68
+      ],
+      "axis": "z",
+      "mat": "clamp",
+      "verts": 24
+     },
+     {
+      "name": "stud_b",
+      "d": 0.16,
+      "len": 0.44,
+      "loc": [
+       0.51,
+       -1.22,
+       7.68
+      ],
+      "axis": "z",
+      "mat": "clamp",
+      "verts": 24
+     },
+     {
+      "name": "nut_a",
+      "d": 0.4,
+      "len": 0.14,
+      "loc": [
+       -0.54,
+       -1.22,
+       7.53
+      ],
+      "axis": "z",
+      "mat": "clamp",
+      "verts": 6,
+      "bevel": 0.01
+     },
+     {
+      "name": "nut_b",
+      "d": 0.4,
+      "len": 0.14,
+      "loc": [
+       0.51,
+       -1.22,
+       7.53
+      ],
+      "axis": "z",
+      "mat": "clamp",
+      "verts": 6,
+      "bevel": 0.01
+     },
+     {
+      "name": "barb_a",
+      "d": 0.19,
+      "len": 0.62,
+      "loc": [
+       0.82,
+       -0.855,
+       0.92
+      ],
+      "axis": "z",
+      "mat": "housing",
+      "verts": 24
+     },
+     {
+      "name": "barb_b",
+      "d": 0.19,
+      "len": 0.62,
+      "loc": [
+       1.29,
+       -0.855,
+       0.92
+      ],
+      "axis": "z",
+      "mat": "housing",
+      "verts": 24
+     },
+     {
+      "name": "grommet",
+      "d": 0.26,
+      "len": 0.08,
+      "loc": [
+       0,
+       -0.43,
+       0.54
+      ],
+      "axis": "y",
+      "mat": "clamp",
+      "verts": 32
+     }
+    ],
+    "tubes": [
+     {
+      "name": "ubolt",
+      "pts": [
+       [
+        -0.54,
+        -1.22,
+        7.46
+       ],
+       [
+        -0.54,
+        -1.22,
+        6.83
+       ],
+       [
+        0.0,
+        -1.22,
+        6.27
+       ],
+       [
+        0.51,
+        -1.22,
+        6.83
+       ],
+       [
+        0.51,
+        -1.22,
+        7.46
+       ]
+      ],
+      "od": 0.16,
+      "mat": "clamp",
+      "bend_r": 0.1
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "clamp": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "finish": "plated",
+    "noise": 0.06
+   }
+  },
+  "dim_sources": {
+   "read": "Figure 1 (inches [mm]): height 7.90 [200.61], width 5.51 [139.93], depth 3.70 [94.04], actuator shaft 2.75 [69.96] from the left edge and 2.27 [57.62] to each body side, shaft 6.09 [154.76] above the grommet hole and 0.55 [13.85] from the hole to the bottom, clamp studs reaching 0.40 [10.05] above the housing, housing top 0.86 [21.95] above the shaft, U-bolt plane 1.25 [31.75] off the mounting face, grommet travel +/-0.20 [5]",
+   "measured": "page 4 rasterised at 400 dpi, front view 5.51 in = 944 px and 7.90 in = 1354 px (171 px/in), profile 3.70 in = 638 px (172 px/in), +/-0.03 in: body 4.55 wide from 1.04 to 6.01 above the bottom, rear section 1.58 deep from 1.23 to 5.83, front cover crowned from 3.49 deep at its ends to 3.70 at mid height, actuator housing 2.61 wide and 0.68 deep up to 7.50, clamp bar 1.56 wide, 0.58 high and 0.69 deep, studs 0.16 dia at -0.54 and +0.51, nuts 0.35 across flats, U-bolt bottom 6.27 above the bottom, output hub 0.95 dia, grommet tab 1.04 wide and 0.39 deep, pressure barbs 0.19 dia at 0.82 and 1.29 right of the shaft reaching 0.61 above the bottom",
+   "ratio": "the cover face between the measured ends and the 3.70 crown is a circular arc (radius 14.1) through the three points",
+   "NOT SOURCED": "edge radii, the hub depth (0.35), grommet size, U-bolt bend radius. Omitted: pluggable terminal blocks on both sides (front positions drawn but depth not shown), the top right tab, vent slots, the cover grille and LED windows, terminal covers (accessory). Housing and clamp colours not named in the document (neutral grey and plated steel placeholders)"
+  }
+ },
+ "25-sensorco2": {
+  "builder": "d40_proc",
+  "name": "Wall mount CO2 sensor (NDIR), analog output and relay",
+  "mount": "plate",
+  "products": [
+   {
+    "mfr": "Honeywell",
+    "cat": "C7232A (wall mount)",
+    "desc": "C7232A carbon dioxide sensor and controller, wall mount, NDIR diffusion sampling, 0 to 2000 ppm, 0/2-10 Vdc or 0/4-20 mA output plus SPST relay, 24 Vac/dc, NEMA 1, mounts on a single gang box. Models with or without a 4-digit LCD",
+    "urls": [
+     "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/63-2571.pdf"
+    ],
+    "file": "specs/honeywell_C7232_product_data_63-2571-16.pdf",
+    "note": "Product data 63-2571-16 (13 pages), Fig. 1 C7232A dimensions on page 2, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "zext": [
+     {
+      "name": "body",
+      "z0": 0.0,
+      "z1": 5.0625,
+      "mat": "housing",
+      "bevel": 0.08,
+      "pts": [
+       [
+        1.578,
+        0.0
+       ],
+       [
+        1.578,
+        -0.65
+       ],
+       [
+        1.13,
+        -1.0
+       ],
+       [
+        -1.13,
+        -1.0
+       ],
+       [
+        -1.578,
+        -0.65
+       ],
+       [
+        -1.578,
+        0.0
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "window",
+      "size": [
+       1.98,
+       0.02,
+       4.07
+      ],
+      "loc": [
+       0.0,
+       -1.01,
+       2.555
+      ],
+      "mat": "window",
+      "bevel": 0.005
+     }
+    ]
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "window": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.3,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Fig. 1 (inches (mm)): width 3-5/32 (80), height 5-1/16 (128), depth 1 (25)",
+   "ratio": "Fig. 1 is not drawn to one scale (page 2 at 600 dpi: width 442 px for 3-5/32 = 140 px/in, height 765 px for 5-1/16 = 151 px/in, depth 128 px for 1 in), so parts are placed by ratio on each axis from the read sizes: sides straight to 0.65 off the wall then chamfered to a front face 2.26 wide, front panel 1.98 wide from 0.52 to 4.59 above the bottom",
+   "NOT SOURCED": "edge radii, front panel relief (drawn 0.02 proud), the subbase band at the top, bottom vent slots, logo and LCD (not modelled), housing colour (not named in the document, neutral grey placeholder)"
+  }
+ },
+ "25-sensorhumidity": {
+  "builder": "d40_proc",
+  "name": "Wall module, room humidity and temperature sensor, no setpoint dial",
+  "mount": "plate",
+  "products": [
+   {
+    "mfr": "Honeywell",
+    "cat": "TR21-H/U",
+    "desc": "TR21-H direct wired wall module, 20K ohm NTC space temperature sensor plus humidity sensor, no setpoint dial, override or fan switch, mounts on a 2 x 4 in or 60 mm junction box",
+    "urls": [
+     "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/hbt-bms-TR21-TR22-TR23-WallModules-EN-SpecificationData.pdf"
+    ],
+    "file": "specs/honeywell_TR21_TR22_TR23_spec_63-1321E-06.pdf",
+    "note": "Specification data 63-1321E-06 (2023), Fig. 2 module dimensions on page 3, checked to be a PDF"
+   }
+  ],
+  "dims": {
+   "site": {
+    "zext": [
+     {
+      "name": "body",
+      "pts": [
+       [
+        1.5,
+        0.0
+       ],
+       [
+        1.5,
+        -0.55
+       ],
+       [
+        1.5,
+        -0.611
+       ],
+       [
+        1.41,
+        -0.642
+       ],
+       [
+        1.31,
+        -0.675
+       ],
+       [
+        1.16,
+        -0.719
+       ],
+       [
+        1.01,
+        -0.757
+       ],
+       [
+        0.86,
+        -0.79
+       ],
+       [
+        0.5,
+        -0.846
+       ],
+       [
+        0.0,
+        -0.875
+       ],
+       [
+        -0.5,
+        -0.846
+       ],
+       [
+        -0.86,
+        -0.79
+       ],
+       [
+        -1.01,
+        -0.757
+       ],
+       [
+        -1.16,
+        -0.719
+       ],
+       [
+        -1.31,
+        -0.675
+       ],
+       [
+        -1.41,
+        -0.642
+       ],
+       [
+        -1.5,
+        -0.611
+       ],
+       [
+        -1.5,
+        -0.55
+       ],
+       [
+        -1.5,
+        0.0
+       ]
+      ],
+      "z0": 0.0,
+      "z1": 4.5625,
+      "mat": "housing",
+      "bevel": 0.12
+     }
+    ],
+    "boxes": [
+     {
+      "name": "tab",
+      "size": [
+       0.17,
+       0.08,
+       0.19
+      ],
+      "loc": [
+       0.0,
+       -0.43,
+       -0.095
+      ],
+      "mat": "housing",
+      "bevel": 0.02
+     }
+    ],
+    "cyls": []
+   }
+  },
+  "materials": {
+   "housing": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Fig. 2 right hand views (without temperature dial or fan switch, TR21): width 3 (76.5), body height 4 9/16 (116), overall height with the bottom tab 4 3/4 (120), depth 7/8 (22). Table 1 lists TR21-H/U with temperature and humidity sensing",
+   "measured": "same housing as 25-tstat (page 3 at 400 dpi, about 202 px/in, +/-0.03 in): face depth at the side edges 0.60 to 0.65 rising to 0.79 at 0.86 from centre, bottom tab 0.17 wide and 0.19 long about 0.43 off the wall",
+   "ratio": "face crown between +/-0.86 follows a circular arc (radius 4.39) fitted through the measured edge points and the 7/8 centre depth",
+   "NOT SOURCED": "edge radii, vent slots and logo (not modelled), housing colour (not named in the document, neutral grey placeholder)"
+  }
+ },
+ "25-sensorpressure": {
+  "builder": "d40_proc",
+  "name": "Very low differential pressure transducer, terminal strip, barbed pressure ports, on a zinc plated steel base",
+  "mount": "plate",
+  "products": [
+   {
+    "mfr": "Setra Systems",
+    "cat": "Model 264 (2641, T1 terminal strip)",
+    "desc": "Model 264 very low differential pressure transducer, unidirectional 0 to 0.1 through 0 to 100 in. W.C. or bidirectional ranges, 4 to 20 mA or 0 to 5 VDC, fire retardant glass filled polyester case (UL 94 V-0), four screw holes on a removable zinc plated steel base (2.75 in snap track), 3/16 in O.D. barbed brass pressure fittings, weight about 10 oz",
+    "urls": [
+     "https://www.transcat.ca/media/pdf/Setra264.pdf"
+    ],
+    "file": "specs/setra_264_spec_SSP264_RevG_2008.pdf",
+    "note": "Setra data sheet SSP264 Rev. G 01/24/08 (2 pages) as distributed by Transcat, Code T1 outline drawing on page 2, checked to be a PDF (setra.com and two other distributor links returned HTML pages to the script)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "base",
+      "size": [
+       5.062,
+       0.11,
+       2.75
+      ],
+      "loc": [
+       0,
+       -0.055,
+       0
+      ],
+      "mat": "base",
+      "bevel": 0.03
+     },
+     {
+      "name": "lip",
+      "size": [
+       3.95,
+       0.077,
+       2.6
+      ],
+      "loc": [
+       0.03,
+       -0.1485,
+       0
+      ],
+      "mat": "case",
+      "bevel": 0.03
+     },
+     {
+      "name": "case",
+      "size": [
+       3.87,
+       1.624,
+       2.5
+      ],
+      "loc": [
+       0,
+       -0.999,
+       0
+      ],
+      "mat": "case",
+      "bevel": 0.35
+     }
+    ],
+    "cyls": [
+     {
+      "name": "boss_low",
+      "d": 0.44,
+      "len": 0.13,
+      "loc": [
+       -1.49,
+       -1.876,
+       0
+      ],
+      "axis": "y",
+      "mat": "case",
+      "verts": 32,
+      "bevel": 0.02
+     },
+     {
+      "name": "boss_high",
+      "d": 0.44,
+      "len": 0.13,
+      "loc": [
+       -0.3,
+       -1.876,
+       0
+      ],
+      "axis": "y",
+      "mat": "case",
+      "verts": 32,
+      "bevel": 0.02
+     },
+     {
+      "name": "barb_low",
+      "d": 0.1875,
+      "len": 0.465,
+      "loc": [
+       -1.49,
+       -2.1725,
+       0
+      ],
+      "axis": "y",
+      "mat": "fitting",
+      "verts": 24,
+      "bevel": 0.01
+     },
+     {
+      "name": "barb_high",
+      "d": 0.1875,
+      "len": 0.465,
+      "loc": [
+       -0.3,
+       -2.1725,
+       0
+      ],
+      "axis": "y",
+      "mat": "fitting",
+      "verts": 24,
+      "bevel": 0.01
+     }
+    ],
+    "holes": [
+     {
+      "part": "base",
+      "axis": "y",
+      "d": 0.145,
+      "len": 0.5,
+      "c": -0.055,
+      "verts": 20,
+      "pts": [
+       [
+        -2.281,
+        -0.9185
+       ],
+       [
+        -2.281,
+        -0.831
+       ],
+       [
+        -2.281,
+        -0.7434999999999999
+       ],
+       [
+        -2.281,
+        0.7434999999999999
+       ],
+       [
+        -2.281,
+        0.831
+       ],
+       [
+        -2.281,
+        0.9185
+       ],
+       [
+        2.281,
+        -0.9185
+       ],
+       [
+        2.281,
+        -0.831
+       ],
+       [
+        2.281,
+        -0.7434999999999999
+       ],
+       [
+        2.281,
+        0.7434999999999999
+       ],
+       [
+        2.281,
+        0.831
+       ],
+       [
+        2.281,
+        0.9185
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "case": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "base": {
+    "rgb": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "rough": 0.32,
+    "metal": 1.0,
+    "finish": "plated",
+    "noise": 0.06
+   },
+   "fitting": {
+    "rgb": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   }
+  },
+  "dim_sources": {
+   "read": "page 2 Code T1 drawing (in/mm): base 5.062 (128.57) x 2.750 (69.85), mounting holes on 4.562 (115.87) x 1.662 (42.21), port spacing 1.187 (30.15), case top 1.811 (45.99) above the back of the base and 1.624 (41.25) above the case lip, ports 0.594 (15.08) above the case top, mounting slot 0.312 (7.92) long. Physical description: 3/16 in O.D. barbed fittings, zinc plated steel base",
+   "measured": "page 2 rasterised at 400 dpi, plan 5.062 in = 770 px and 2.750 in = 415 px (151 to 152 px/in), side 1.811 in = 271 px (150 px/in), +/-0.03 in: base 0.11 thick, case lip 3.95 x 2.60, case 3.87 long and 2.50 wide with about 0.35 corner rounding, ports at 1.49 and 0.30 left of the base centre on the long axis, port bosses 0.44 dia and 0.13 high, slots 0.145 wide",
+   "NOT SOURCED": "base plate outline (drawn as a plain rectangle, the ear notches and bends not modelled), case width taper, edge radii, terminal strip cover, zero and span screws, mounting screw and labels (not modelled), case colour (not named, neutral grey placeholder), fitting colour (named brass but no colour value, neutral metal placeholder), base finish colour"
+  }
+ },
+ "25-basrouter": {
+  "builder": "d21b_proc",
+  "name": "BACnet network router, DIN rail module (BACnet/IP to MS/TP to Ethernet)",
+  "products": [
+   {
+    "mfr": "Contemporary Controls",
+    "cat": "BASrouter BASRT-B, DIN-rail mount",
+    "desc": "Compact BACnet multi-network router, BACnet/IP, BACnet Ethernet and MS/TP, one 10/100 Mbps Ethernet port and one optically isolated MS/TP port, 24 VAC/VDC, metal case on 35 mm DIN rail, BTL listed, UL 508 and C22.2 No. 142",
+    "urls": [
+     "https://ccontrols.com/basautomation/basrouter.php",
+     "https://www.ccontrol.com/pdf/ds/BASrouter-datasheet.pdf"
+    ],
+    "file": "specs/ccontrols_BASrouter_datasheet_DS-BASRTB00-AD5_2025-01.pdf",
+    "note": "Data sheet DS-BASRTB00-AD5 January 2025, checked to be a PDF (9 pages). Page 8 has the mechanical drawing (side and front views, dimensioned)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "body",
+      "size": [
+       1.0,
+       2.74,
+       4.85
+      ],
+      "loc": [
+       0.0,
+       -1.37,
+       2.425
+      ],
+      "mat": "body",
+      "bevel": 0.04
+     },
+     {
+      "name": "term_top",
+      "size": [
+       0.63,
+       0.811,
+       0.64
+      ],
+      "loc": [
+       -0.134,
+       -0.9735,
+       5.12
+      ],
+      "mat": "term",
+      "bevel": 0.03
+     },
+     {
+      "name": "term_front",
+      "size": [
+       0.3,
+       0.56,
+       0.634
+      ],
+      "loc": [
+       0.081,
+       -2.97,
+       1.153
+      ],
+      "mat": "term",
+      "bevel": 0.03
+     },
+     {
+      "name": "rj45",
+      "size": [
+       0.51,
+       0.035,
+       0.694
+      ],
+      "loc": [
+       -0.056,
+       -2.7375,
+       3.353
+      ],
+      "mat": "port",
+      "bevel": 0.01
+     },
+     {
+      "name": "aux",
+      "size": [
+       0.18,
+       0.035,
+       0.34
+      ],
+      "loc": [
+       0.109,
+       -2.7375,
+       2.248
+      ],
+      "mat": "port",
+      "bevel": 0.01
+     }
+    ],
+    "cyls": [
+     {
+      "name": "led_pwr",
+      "d": 0.13,
+      "len": 0.04,
+      "loc": [
+       0.0,
+       -2.74,
+       4.486
+      ],
+      "axis": "y",
+      "mat": "led",
+      "verts": 24,
+      "bevel": 0.0
+     },
+     {
+      "name": "led_eth",
+      "d": 0.13,
+      "len": 0.04,
+      "loc": [
+       0.0,
+       -2.74,
+       3.893
+      ],
+      "axis": "y",
+      "mat": "led",
+      "verts": 24,
+      "bevel": 0.0
+     },
+     {
+      "name": "led_mstp",
+      "d": 0.13,
+      "len": 0.04,
+      "loc": [
+       0.0,
+       -2.74,
+       1.698
+      ],
+      "axis": "y",
+      "mat": "led",
+      "verts": 24,
+      "bevel": 0.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "body": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "term": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "port": {
+    "rgb": [
+     0.0044,
+     0.004,
+     0.0048
+    ],
+    "rough": 0.6,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --obsidian)"
+   },
+   "led": {
+    "rgb": [
+     0.8,
+     0.8,
+     0.78
+    ],
+    "rough": 0.2,
+    "metal": 0.0,
+    "finish": "frosted"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "DS-BASRTB00-AD5 page 8: case 4.85 (123 mm) tall, 2.74 (70 mm) deep, 1.00 (26 mm) wide, top power terminal block 0.59 (15 mm) above the case centred 0.97 (25 mm) from the back, front MS/TP terminal block 0.51 (13 mm) proud, DIN rail centreline 2.42 (61 mm) from the top",
+   "measured": "page 8 drawing rendered at 300 dpi, 197.3 px/in (4.85 = 957 px, 2.74 = 542 px, 1.00 = 198 px): top terminal block 0.81 deep x 0.63 wide, front MS/TP block z 0.84 to 1.47 x 0.30 wide, RJ45 opening 0.51 x 0.69 at z 3.01, Aux USB 0.18 x 0.34 at z 2.08, LEDs 0.13 dia at z 4.49, 3.89 and 1.70",
+   "NOT SOURCED": "DIN rail clip, side label, screw heads, jumpers and lettering not modelled. Case colour not named (metal case, data sheet photo shows a dark case), so JZ house palette ink, terminal blocks also ink, port openings obsidian (JZ Electric house palette (jzelectric.ca --ink, --obsidian)). LED lens finish a rendering choice. Alternatives: Loytec, Johnson Controls and Distech BACnet routers"
+  }
+ },
+ "25-basgw": {
+  "builder": "d21b_proc",
+  "name": "BAS gateway (Modbus to BACnet), DIN rail module",
+  "products": [
+   {
+    "mfr": "Contemporary Controls",
+    "cat": "BASgatewayLX BASGLX-M1, DIN-rail mount",
+    "desc": "Modbus RTU/ASCII and Modbus TCP to BACnet/IP gateway, one 10/100 Mbps Ethernet port, one opto-isolated EIA-485 port, up to 100 Modbus devices and 1000 points, 24 VAC/VDC, metal case on 35 mm DIN rail, UL 508 and C22.2 No. 142",
+    "urls": [
+     "http://www.ccontrols.com/basautomation/basgatewaylx.php",
+     "https://ccontrols.com/pdf/ds/DS-BASGTWY0B.pdf"
+    ],
+    "file": "specs/ccontrols_BASgatewayLX_datasheet_DS-BASGTWY0-AD2.pdf",
+    "note": "Data sheet DS-BASGTWY0-AD2, checked to be a PDF (13 pages). Page 12 has the dimensioned DIN-rail and panel mount drawings. The maker's page lists BASGSX-M1 as the recommended replacement, no drawing for it was checked"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "body",
+      "size": [
+       1.61,
+       3.79,
+       5.15
+      ],
+      "loc": [
+       0.0,
+       -1.895,
+       2.575
+      ],
+      "mat": "body",
+      "bevel": 0.04
+     },
+     {
+      "name": "term_top",
+      "size": [
+       0.62,
+       0.817,
+       0.64
+      ],
+      "loc": [
+       0.159,
+       -0.9865,
+       5.42
+      ],
+      "mat": "term",
+      "bevel": 0.03
+     },
+     {
+      "name": "term_front",
+      "size": [
+       0.37,
+       0.64,
+       1.105
+      ],
+      "loc": [
+       0.286,
+       -4.06,
+       1.1935
+      ],
+      "mat": "term",
+      "bevel": 0.03
+     },
+     {
+      "name": "rj45",
+      "size": [
+       0.54,
+       0.035,
+       0.669
+      ],
+      "loc": [
+       0.196,
+       -3.7875,
+       2.4265
+      ],
+      "mat": "port",
+      "bevel": 0.01
+     },
+     {
+      "name": "usb",
+      "size": [
+       0.6,
+       0.035,
+       0.306
+      ],
+      "loc": [
+       0.164,
+       -3.7875,
+       3.209
+      ],
+      "mat": "port",
+      "bevel": 0.01
+     }
+    ],
+    "cyls": [
+     {
+      "name": "led_pwr",
+      "d": 0.125,
+      "len": 0.04,
+      "loc": [
+       0.244,
+       -3.79,
+       4.41
+      ],
+      "axis": "y",
+      "mat": "led",
+      "verts": 24,
+      "bevel": 0.0
+     },
+     {
+      "name": "led_tx",
+      "d": 0.125,
+      "len": 0.04,
+      "loc": [
+       0.17,
+       -3.79,
+       1.871
+      ],
+      "axis": "y",
+      "mat": "led",
+      "verts": 24,
+      "bevel": 0.0
+     },
+     {
+      "name": "led_rx",
+      "d": 0.125,
+      "len": 0.04,
+      "loc": [
+       0.374,
+       -3.79,
+       1.871
+      ],
+      "axis": "y",
+      "mat": "led",
+      "verts": 24,
+      "bevel": 0.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "body": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "term": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "port": {
+    "rgb": [
+     0.0044,
+     0.004,
+     0.0048
+    ],
+    "rough": 0.6,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --obsidian)"
+   },
+   "led": {
+    "rgb": [
+     0.8,
+     0.8,
+     0.78
+    ],
+    "rough": 0.2,
+    "metal": 0.0,
+    "finish": "frosted"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "DS-BASGTWY0-AD2 page 12 DIN-rail drawing: case 5.15 (131 mm) tall, 3.79 (96 mm) deep (3.95 to the DIN rail), 1.61 (41 mm) wide, top power terminal block 0.59 (15 mm) above the case centred 0.97 (25 mm) from the back, front EIA-485 terminal block 0.59 (15 mm) proud",
+   "measured": "page 12 drawing rendered at 300 dpi, 176.4 px/in (5.15 = 906 px, 3.79 = 670 px, 1.61 = 284 px): top terminal block 0.82 deep x 0.62 wide, front EIA-485 block z 0.64 to 1.75 x 0.37 wide, RJ45 opening 0.54 x 0.67 at z 2.09, USB opening 0.60 x 0.31 at z 3.06, LEDs 0.125 dia (power z 4.41, Tx and Rx z 1.87)",
+   "NOT SOURCED": "DIN rail clip, side label, reset hole, screw heads and lettering not modelled. Case colour not named (metal case, data sheet photo shows a light case), so JZ house palette opal, terminal blocks ink, port openings obsidian (JZ Electric house palette (jzelectric.ca --opal, --ink, --obsidian)). LED lens finish a rendering choice. Alternatives: Babel Buster, Loytec and FieldServer gateways"
+  }
+ },
+ "25-flowsw": {
+  "builder": "d21b_proc",
+  "name": "Flow switch, paddle type, liquid, 1 in. NPT, general purpose enclosure",
+  "products": [
+   {
+    "mfr": "McDonnell & Miller (Xylem)",
+    "cat": "Series FS4-3, part 114400, general purpose liquid flow switch",
+    "desc": "Paddle type liquid flow switch for 1 to 6 in. pipe, 1 in. NPT, SPDT snap switch, sealed Monel bellows, four stainless steel paddles 1, 2, 3 and 6 in., two electrical knock-outs, NEMA 1, 160 psi, 32 to 300 F, UL, CSA",
+    "urls": [
+     "https://www.xylem.com/en-us/products--services/heating-ventilation-air-conditioning-hvac-plumbing/steam-boiler-controls/flow-switches/series-fs4-3-general-purpose-liquid-flow-switches/",
+     "https://d1gwoui0vzuwqz.cloudfront.net/userfiles/documents/product/m/mcdonnell_miller_114400_specification_sheet.pdf"
+    ],
+    "file": "specs/mcdonnell_miller_FS4-3_catalog_page_2007.pdf",
+    "note": "McDonnell & Miller (ITT) catalog pages 90 and 91, Flow Switches, Series FS4-3, QuarkXPress file dated 2007-03-07, distributor copy of the maker's own pages, checked to be a PDF (2 pages). Page 90 has the front and side dimension figures and the A to N table. The same table is in the current McDonnell & Miller general catalog (MM-825N). A distributor notes the FS4 series is being replaced by the FS251"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "encl",
+      "size": [
+       3.0,
+       3.375,
+       2.9375
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       1.4688
+      ],
+      "mat": "encl",
+      "bevel": 0.2
+     },
+     {
+      "name": "paddle",
+      "size": [
+       0.15,
+       1.125,
+       3.4375
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       -3.7812
+      ],
+      "mat": "ss",
+      "bevel": 0.02
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hex",
+      "d": 1.6599,
+      "len": 1.11,
+      "loc": [
+       0.0,
+       0.0,
+       -0.555
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "thread",
+      "d": 1.315,
+      "len": 0.9525,
+      "loc": [
+       0.0,
+       0.0,
+       -1.5863
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.02
+     },
+     {
+      "name": "ko_front",
+      "d": 0.875,
+      "len": 0.04,
+      "loc": [
+       0.0,
+       -1.6875,
+       2.2188
+      ],
+      "axis": "y",
+      "mat": "ko",
+      "verts": 32,
+      "bevel": 0.0
+     },
+     {
+      "name": "ko_back",
+      "d": 0.875,
+      "len": 0.04,
+      "loc": [
+       0.0,
+       1.6875,
+       2.2188
+      ],
+      "axis": "y",
+      "mat": "ko",
+      "verts": 32,
+      "bevel": 0.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "encl": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "body": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "ko": {
+    "rgb": [
+     0.0044,
+     0.004,
+     0.0048
+    ],
+    "rough": 0.6,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --obsidian)"
+   },
+   "ss": {
+    "rgb": [
+     0.62,
+     0.62,
+     0.63
+    ],
+    "rough": 0.25,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "FS4-3 table: A 3 (76) enclosure width, B 1 1/2 axis to side, C 7/8 (22) knock-out, D 2 7/32 (56) knock-out centre above the enclosure bottom, E 8 7/16 (211) enclosure top to paddle tip, F 2 15/16 (75) enclosure height, G 3 3/8 (86) enclosure depth, H 1 11/16 axis to face, J 1 7/16 (37) hex, K 1 1/8 (29) paddle width, L 3 7/16 (87) below the thread, M 2 1/16 (52) enclosure bottom to thread end, N 1 in. NPT. Paddles stainless steel. Thread outside diameter 1.315 is the 1 in. NPT pipe size",
+   "measured": "page 90 figures rendered at 600 dpi (low resolution bitmap figures, about 63 to 66 px/in from F, M and A): hex from the enclosure bottom to 1.11 below it, thread below that to M, paddle drawn as a 0.15 line edge on",
+   "NOT SOURCED": "the figure draws the neck wider than J (table used), enclosure corner rounding (0.2 bevel), cover screws, adjusting screw, flow arrow and lettering not modelled, paddle shown flat (it bends in the pipe). Enclosure colour not named, so JZ house palette opal, hex and thread body colour not named so ink, knock-outs obsidian (JZ Electric house palette (jzelectric.ca --opal, --ink, --obsidian)), stainless paddle finish a rendering choice. Alternatives for status: current switches (Veris H608) and differential pressure switches"
+  }
+ },
+ "25-meterbtu": {
+  "builder": "d21b_proc",
+  "name": "BTU (thermal energy) meter transmitter, wall mount NEMA 13 enclosure with LCD",
+  "products": [
+   {
+    "mfr": "ONICON",
+    "cat": "System-10 BTU Meter, SYS-10-1xxx (NEMA 13 enclosure with LCD display)",
+    "desc": "Microprocessor BTU meter for chilled, hot and condenser water, matched supply and return temperature sensors, works with ONICON flow meters ordered separately, white backlit LCD, membrane keypad, optional BACnet MS/TP or IP, MODBUS, N2, P1 interface, four 3/4 in. conduit openings, CSA C900.1",
+    "urls": [
+     "https://www.onicon.com/products/system-10-btu-meter",
+     "https://www.onicon.com/wp-content/uploads/system-10-installation-and-operation-guide-doc-0002341.pdf"
+    ],
+    "file": "specs/onicon_System-10_installation_operation_guide_DOC-0002341_RevD.pdf",
+    "note": "Installation and operation guide DOC-0002341 Rev D, checked to be a PDF (48 pages). Page 13 section 3.2.1 Transmitter Details and Dimensions has the front view (10 3/4 in. and 6 in.) and dimensioned right side and bottom conduit views"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "box",
+      "size": [
+       8.294,
+       3.691,
+       10.04
+      ],
+      "loc": [
+       0.0,
+       -1.8455,
+       5.142
+      ],
+      "mat": "encl",
+      "bevel": 0.15
+     },
+     {
+      "name": "door",
+      "size": [
+       8.294,
+       0.454,
+       10.284
+      ],
+      "loc": [
+       0.0,
+       -3.918,
+       5.142
+      ],
+      "mat": "encl",
+      "bevel": 0.15
+     },
+     {
+      "name": "window",
+      "size": [
+       6.09,
+       0.05,
+       6.587
+      ],
+      "loc": [
+       0.036,
+       -4.15,
+       6.2085
+      ],
+      "mat": "encl",
+      "bevel": 0.12
+     },
+     {
+      "name": "panel",
+      "size": [
+       4.811,
+       0.08,
+       4.692
+      ],
+      "loc": [
+       0.0355,
+       -4.155,
+       6.161
+      ],
+      "mat": "panel",
+      "bevel": 0.01
+     },
+     {
+      "name": "lcd",
+      "size": [
+       3.223,
+       0.09,
+       1.375
+      ],
+      "loc": [
+       -0.0475,
+       -4.16,
+       7.3695
+      ],
+      "mat": "lcd",
+      "bevel": 0.01
+     },
+     {
+      "name": "latch_t",
+      "size": [
+       0.592,
+       1.091,
+       1.256
+      ],
+      "loc": [
+       4.443,
+       -3.2365,
+       8.543
+      ],
+      "mat": "latch",
+      "bevel": 0.05
+     },
+     {
+      "name": "latch_b",
+      "size": [
+       0.592,
+       1.091,
+       1.351
+      ],
+      "loc": [
+       4.443,
+       -3.2365,
+       1.7415
+      ],
+      "mat": "latch",
+      "bevel": 0.05
+     },
+     {
+      "name": "tab_t",
+      "size": [
+       6.99,
+       0.11,
+       0.593
+      ],
+      "loc": [
+       0.012,
+       0.055,
+       10.5805
+      ],
+      "mat": "encl",
+      "bevel": 0.03
+     },
+     {
+      "name": "tab_b",
+      "size": [
+       6.99,
+       0.11,
+       0.616
+      ],
+      "loc": [
+       0.012,
+       0.055,
+       -0.308
+      ],
+      "mat": "encl",
+      "bevel": 0.03
+     },
+     {
+      "name": "key0",
+      "size": [
+       0.66,
+       0.13,
+       0.66
+      ],
+      "loc": [
+       -1.161,
+       -4.18,
+       5.403
+      ],
+      "mat": "key",
+      "bevel": 0.05
+     },
+     {
+      "name": "key1",
+      "size": [
+       0.66,
+       0.13,
+       0.66
+      ],
+      "loc": [
+       -0.071,
+       -4.18,
+       5.403
+      ],
+      "mat": "key",
+      "bevel": 0.05
+     },
+     {
+      "name": "key2",
+      "size": [
+       0.66,
+       0.13,
+       0.66
+      ],
+      "loc": [
+       0.995,
+       -4.18,
+       5.403
+      ],
+      "mat": "key",
+      "bevel": 0.05
+     }
+    ],
+    "cyls": [
+     {
+      "name": "ko0",
+      "d": 1.115,
+      "len": 0.04,
+      "loc": [
+       4.147,
+       -2.5,
+       3.372
+      ],
+      "axis": "x",
+      "mat": "ko",
+      "verts": 32,
+      "bevel": 0.0
+     },
+     {
+      "name": "ko1",
+      "d": 1.115,
+      "len": 0.04,
+      "loc": [
+       4.147,
+       -2.5,
+       5.122
+      ],
+      "axis": "x",
+      "mat": "ko",
+      "verts": 32,
+      "bevel": 0.0
+     },
+     {
+      "name": "ko2",
+      "d": 1.115,
+      "len": 0.04,
+      "loc": [
+       4.147,
+       -2.5,
+       6.872
+      ],
+      "axis": "x",
+      "mat": "ko",
+      "verts": 32,
+      "bevel": 0.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "encl": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "latch": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "panel": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "key": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "ko": {
+    "rgb": [
+     0.0044,
+     0.004,
+     0.0048
+    ],
+    "rough": 0.6,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --obsidian)"
+   },
+   "lcd": {
+    "rgb": [
+     0.75,
+     0.76,
+     0.75
+    ],
+    "rough": 0.3,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "white backlit LCD named by ONICON, value a rendering choice"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "DOC-0002341 page 13: 10 3/4 in. overall height (mounting tabs), 6 in. between the mounting holes, right side conduit holes 1.115 dia on 2.500 from the back, 3.250 above the bottom and 1.750 apart (three), one 1.115 bottom hole, four 3/4 in. conduit openings, wall must carry 40 lb, NEMA 13, white backlit LCD",
+   "measured": "front view rendered at 200 dpi, 42.2 px/in (6 in. hole spacing = 253 px, the 10 3/4 dimension lines span 454 px = 42.2 px/in, but the drawn tabs reach 0.35 past them, flagged): door 8.29 wide x 10.28 tall, window 6.09 x 6.59, keypad panel 4.81 x 4.69, LCD 3.22 x 1.37, three keys 0.66 square, latches 0.59 proud on the right, tabs 6.99 wide reaching 0.59 above and below. Right side view 55.0 px/in (1.750 = 96 px, 3.250 = 179 px): depth 4.15 overall, door 0.45, box 10.04 tall, latches from 2.69 to 3.78 ahead of the wall, tabs 0.11 thick",
+   "NOT SOURCED": "window, panel, LCD and key projections (0.03 to 0.1), corner rounding, hinge, tab holes, bottom conduit hole (position not given in plan), label and key legends not modelled. Enclosure colour not named, so JZ house palette opal, latches and keypad panel ink, keys opal, conduit holes obsidian (JZ Electric house palette (jzelectric.ca --opal, --ink, --obsidian)), the window is modelled as a raised opal frame (its glazing not modelled). Flow meter and temperature sensors (separate items) not modelled. Alternatives: Badger, Siemens SITRANS and Kamstrup energy meters"
+  }
+ },
+ "25-basctrl": {
+  "builder": "d21b_proc",
+  "name": "BAS (DDC) programmable controller, 28 point, DIN rail or wall mount",
+  "products": [
+   {
+    "mfr": "Distech Controls",
+    "cat": "ECB-600 (BACnet B-AAC, 16 UI, 12 UO, no operator interface)",
+    "desc": "Microprocessor programmable controller for air handling units, chillers, boilers, pumps, cooling towers and central plants, BACnet MS/TP, BTL listed B-AAC, 24 VAC/DC, FR/ABS plastic housing UL94-5VB, plenum rated, DIN rail or wall mount, up to two ECx-400 I/O extension modules",
+    "urls": [
+     "https://www.distech-controls.com/products/detail/947845/distech-controls/ecb-600-and-ecx-400-series",
+     "https://www.controlstraders.com/assets/brochures/ECB-600.pdf",
+     "https://www.enocean-alliance.org/wp-content/uploads/2016/11/distech_05DI-DSEB600-17_01.pdf"
+    ],
+    "file": "specs/distech_ECB-600_spec_sheet_SP_27_EN.pdf",
+    "note": "Spec sheet ECB-600 Series_SP_27_EN (Distech's own document, distributor copy), checked to be a PDF (4 pages), page 4 has the dimension drawing (front and both side profiles). Older datasheet 05DI-DSEB600-17 (2013, 52 pages, copy specs/distech_ECB-600_ECx-400_datasheet_05DI-DSEB600-17.pdf) names the colours. Distech's product page lists suggested replacement products (Eclypse ECY-600)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "extx": [
+     {
+      "name": "casing",
+      "pts": [
+       [
+        0.0,
+        2.35
+       ],
+       [
+        0.0,
+        3.756
+       ],
+       [
+        -0.251,
+        4.287
+       ],
+       [
+        -0.717,
+        4.706
+       ],
+       [
+        -1.648,
+        4.659
+       ],
+       [
+        -1.732,
+        4.268
+       ],
+       [
+        -1.899,
+        3.337
+       ],
+       [
+        -1.983,
+        3.29
+       ],
+       [
+        -2.03,
+        2.35
+       ],
+       [
+        -1.983,
+        1.41
+       ],
+       [
+        -1.899,
+        1.363
+       ],
+       [
+        -1.732,
+        0.432
+       ],
+       [
+        -1.648,
+        0.041
+       ],
+       [
+        -0.717,
+        -0.006
+       ],
+       [
+        -0.251,
+        0.413
+       ],
+       [
+        0.0,
+        0.944
+       ]
+      ],
+      "len": 7.7,
+      "x0": 0.0,
+      "mat": "case",
+      "bevel": 0.03
+     }
+    ],
+    "boxes": [
+     {
+      "name": "term_top",
+      "size": [
+       7.077,
+       0.97,
+       0.643
+      ],
+      "loc": [
+       0.0045,
+       -1.235,
+       4.2915
+      ],
+      "mat": "conn",
+      "bevel": 0.03
+     },
+     {
+      "name": "term_bot",
+      "size": [
+       7.077,
+       0.97,
+       0.643
+      ],
+      "loc": [
+       0.0045,
+       -1.235,
+       0.4085
+      ],
+      "mat": "conn",
+      "bevel": 0.03
+     }
+    ]
+   }
+  },
+  "materials": {
+   "case": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "black casing named in Distech 05DI-DSEB600-17, value a rendering choice"
+   },
+   "conn": {
+    "rgb": [
+     0.3,
+     0.3,
+     0.3
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "grey connectors named in Distech 05DI-DSEB600-17, value a rendering choice"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "SP_27: dimensions H x W x D 4.7 x 7.7 x 2.03 in. (119.38 x 195.58 x 51.47 mm) for ECB-600/610, mounting holes 6.25 apart and 2.25 apart. 05DI-DSEB600-17: material FR/ABS, black and blue casing and grey connectors",
+   "measured": "page 4 drawing rendered at 300 dpi (107.4 px/in in the working image, 7.70 = 827 px, 2.03 = 217 px): side profile traced at eight points per half (back face to z 1.42 from centre, curved shoulder to the top at 0.72 deep, top flat to 1.65 deep, front step to 1.74 at 1.93 from centre and 1.91 at 0.99, front cover face from 0.94 to the centre) and mirrored, extruded over the 7.70 width; terminal rows 7.07 long and 0.64 tall, 0.06 from the top and bottom",
+   "NOT SOURCED": "the drawing's slight asymmetry is ignored (profile mirrored), terminal blocks drawn as one grey strip per row 0.97 deep, DIN clip, mounting holes, address switches, LEDs, jack and lettering not modelled. Which casing parts are blue is not stated, so the whole casing is black. Colour values a rendering choice. Alternatives: Distech ECY-600 Eclypse, Johnson Controls FAC/CGM, Honeywell Spyder and Siemens PXC controllers"
+  }
+ },
+ "25-graphicterminal": {
+  "builder": "d21b_proc",
+  "name": "Graphic terminal, 10.1 in. BACnet/IP touch panel",
+  "products": [
+   {
+    "mfr": "Siemens Smart Infrastructure",
+    "cat": "PXM40.E (S55623-H129), Desigo Control Point BACnet/IP touch panel 10.1 in.",
+    "desc": "Capacitive touch panel 10.1 in., 1280 x 800, integrated web server, AC/DC 24 V or PoE, for panel doors or wall mounting with frame PXA.V40, matt aluminum frame, reflecting glass",
+    "urls": [
+     "https://hit.sbt.siemens.com/RWD/app.aspx?action=ShowProduct&key=S55623-H128&lang=en&module=Catalog&rc=Baltics",
+     "https://cache.industry.siemens.com/dl/files/447/109996447/att_1346502/v1/A6V11687148.pdf"
+    ],
+    "file": "specs/siemens_A6V11664137_PXMxxE_touch_panels_2024-07-11.pdf",
+    "note": "Data sheet A6V11664137_en--_n edition 2024-07-11 (download ID A6V11687148), 14 pages, checked to be a PDF. Page 11 has the PXM40.E front, side and bottom views (drawing A6V10933114_M08_02)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "frame",
+      "size": [
+       11.378,
+       0.2441,
+       7.874
+      ],
+      "loc": [
+       0.0,
+       -0.1221,
+       0.0
+      ],
+      "mat": "alu",
+      "bevel": 0.04
+     },
+     {
+      "name": "glass",
+      "size": [
+       11.1692,
+       0.0138,
+       7.0824
+      ],
+      "loc": [
+       0.0,
+       -0.2431,
+       0.0107
+      ],
+      "mat": "glass",
+      "bevel": 0.005
+     },
+     {
+      "name": "screen",
+      "size": [
+       8.6016,
+       0.004,
+       5.4027
+      ],
+      "loc": [
+       0.0,
+       -0.25,
+       -0.0053
+      ],
+      "mat": "screen",
+      "bevel": 0.0
+     },
+     {
+      "name": "body",
+      "size": [
+       10.1812,
+       0.8307,
+       6.4804
+      ],
+      "loc": [
+       0.0,
+       0.4153,
+       0.0
+      ],
+      "mat": "alu",
+      "bevel": 0.02
+     },
+     {
+      "name": "rear",
+      "size": [
+       7.8347,
+       0.9606,
+       5.4724
+      ],
+      "loc": [
+       1.2481,
+       1.311,
+       0.0
+      ],
+      "mat": "ink",
+      "bevel": 0.02
+     }
+    ],
+    "cyls": [
+     {
+      "name": "led0",
+      "d": 0.1299,
+      "len": 0.0098,
+      "loc": [
+       4.9213,
+       -0.249,
+       2.9314
+      ],
+      "axis": "y",
+      "mat": "screen",
+      "verts": 24,
+      "bevel": 0.0
+     },
+     {
+      "name": "led1",
+      "d": 0.1299,
+      "len": 0.0098,
+      "loc": [
+       4.9213,
+       -0.249,
+       2.4606
+      ],
+      "axis": "y",
+      "mat": "screen",
+      "verts": 24,
+      "bevel": 0.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "alu": {
+    "rgb": [
+     0.55,
+     0.55,
+     0.56
+    ],
+    "rough": 0.5,
+    "metal": 1.0,
+    "finish": "plated",
+    "src": "Siemens names a matt aluminum frame, rgb and roughness are rendering choices"
+   },
+   "glass": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.05,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "Siemens names reflecting glass, tint JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "screen": {
+    "rgb": [
+     0.0044,
+     0.004,
+     0.0048
+    ],
+    "rough": 0.08,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --obsidian), screen off"
+   },
+   "ink": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.5,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "A6V11664137 page 11, PXM40.E: front 289 x 200 mm, body 258.6 x 164.6 mm, overall depth 52.3 mm, front frame 6.2 mm, 28.3 and 10.1 mm. Page 8: visible screen 21.7 x 13.6 cm. Page 10: matt aluminum frame, reflecting glass, 1810 g",
+   "measured": "page 11 rendered at 400 dpi, 3.68 to 3.69 px/mm from 289, 52.3 and 164.6. Glass inside the frame lip 283.7 x 179.9 mm, screen 218.5 x 137.2 mm (agrees with 21.7 x 13.6 cm), two 3.3 mm LEDs at the top right, body 21.1 deep, rear electronics box 199 x 139 x 24.4 mm, its left edge 76.7 mm from the frame edge (bottom view at 100 dpi)",
+   "NOT SOURCED": "Frame corner radius (0.04 in. bevel), glass and screen standing 0.15 to 0.2 mm proud, connectors, vents and cable clamp on the back not modelled. Shown as surface or panel door mounted with the back visible, wall frame PXA.V40 not modelled. Aluminum rgb a rendering choice, glass and screen in JZ house palette ink and obsidian. Alternatives: Distech Controls Eclypse Display ECY-Display-10, Delta Controls and Johnson Controls touch displays"
+  }
+ }
+}

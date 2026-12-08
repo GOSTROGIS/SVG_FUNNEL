@@ -19,3 +19,6 @@ Status 14:25 UTC: Division 28 complete (ready, done or skipped). Division 27 wor
 Status 14:50 UTC: Divisions 21, 25, 28 complete. 23 complete. Running: 27. Next: 22 (worker started 14:50), then 26 parts 1 and 2.
 
 PC repair, 14:45 UTC: the PC's manifest.json was cut off by the full disk. batch.py (safe save, one-time merge of manifest-add) and an empty manifest-add.json are on the PC. Still to write once Gabriel frees space, in this order, from /mnt/user-data/outputs/kit/src: build.py (expected mtime 1796732278990), specs.json (1796732278985), then manifest.json (1796739264046, the rebuilt one: 75 done, 107 ready). Re-stage first if any mtime changed. Then run a sync for 23-ducttee, 23-ducttransition, 23-turningvane and later renders.
+
+Gabriel 09:17 local: "THE 3D CAN BE GENERIC." Task A (JZ palette pass) is cancelled. New task C, next free slot: give every skipped electrical and mechanical symbol a generic 3D form sized to its maker's published envelope where one exists (status ready, flagged generic), so every item can be visualised in the Visual QS. Items with no envelope at all stay 2D.
+Running: branding profile (JZ first, any company), Visual QS, render sync.

@@ -1,0 +1,6100 @@
+{
+ "21-sprpendent": {
+  "builder": "sprpend",
+  "name": "Pendent sprinkler, K5.6 quick response, glass bulb, brass",
+  "products": [
+   {
+    "mfr": "Johnson Controls (TYCO)",
+    "cat": "TY3231 (Series TY-FRB)",
+    "desc": "Series TY-FRB 5.6 K-factor quick response standard coverage pendent sprinkler, 1/2 in. NPT, 3 mm glass bulb, natural brass finish",
+    "urls": [
+     "https://docs.jci.com/tycofire/tfp171",
+     "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/JXGj~rL_f_FBVCY52uMTJw/content"
+    ],
+    "file": "specs/tyco_tfp171_ty-frb.pdf",
+    "note": "Technical data sheet TFP171 (August 2026), checked to be a PDF (8 pages). Figure 2 page 2 is the 5.6 K drawing. cULus listed per the sheet"
+   }
+  ],
+  "dims": {
+   "spr": {
+    "mat": "brass",
+    "bulb_mat": "bulb_glass",
+    "thread": {
+     "r": 0.385,
+     "d0": -0.74,
+     "d1": -0.11
+    },
+    "body": {
+     "r": 0.48,
+     "d0": -0.11,
+     "d1": 0.12,
+     "flat": 0.427
+    },
+    "arm": {
+     "w": 0.07,
+     "t": 0.14,
+     "outer": [
+      [
+       0.46,
+       0.05
+      ],
+      [
+       0.45,
+       0.7
+      ],
+      [
+       0.4,
+       1.02
+      ],
+      [
+       0.37,
+       1.14
+      ],
+      [
+       0.27,
+       1.25
+      ]
+     ]
+    },
+    "boss": {
+     "r": 0.27,
+     "d0": 1.14,
+     "d1": 1.33
+    },
+    "button": {
+     "r0": 0.31,
+     "r1": 0.06,
+     "d0": 0.245,
+     "d1": 0.42
+    },
+    "bulb": {
+     "r": 0.065,
+     "d0": 0.4,
+     "d1": 0.98,
+     "end_r": 0.075,
+     "end_d": 1.0
+    },
+    "deflector": {
+     "r": 0.48,
+     "d": 1.38,
+     "t": 0.04,
+     "hub_r": 0.18,
+     "tines": 16,
+     "slot_w": 0.04,
+     "slot_r0": 0.3
+    }
+   }
+  },
+  "materials": {
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "bulb_glass": {
+    "rgb": [
+     0.85,
+     0.08,
+     0.06
+    ],
+    "rough": 0.05,
+    "trans": 0.9
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP171 Figure 2 (TY3231 pendent, 5.6 K, 1/2 in. NPT): overall 2-3/16 in. from thread end to deflector, 7/16 in. nominal make-in, 1-1/2 in. from the escutcheon plate seating surface to the deflector, 3 mm glass bulb, natural brass finish, parts frame, button, sealing assembly, bulb, compression screw, deflector",
+   "measured": "from Figure 2 pendent view rendered at 300 dpi, scale from the 2-3/16 dimension (402 px, 183.8 px/in). The 1-1/2 dimension measures 266 px (177 px/in), so the drawing is about 4 pct off scale, values +/-0.05 in: thread 0.77 dia ending 0.11 above the seat, wrench-flat body 0.97 dia, 0.85 across flats, frame arm outer edge 0.46 to 0.27 from the axis, arm 0.07 wide in view, frame boss 0.54 dia from 1.14 to 1.33 below the seat, button cone 0.62 dia, bulb 0.13 dia from 0.40 to 1.0 below the seat, deflector 0.96 dia at 1.38 to 1.42",
+   "NOT SOURCED": "seating surface placed on the ceiling line with no escutcheon (the pendent view shows none), arm thickness 0.14 and straight-segment arm path, compression screw and sealing assembly hidden in the boss, deflector tine count (16), slot width and depth, deflector drawn flat (the drawing shows it dished with bent tines), hub radius, thread drawn as a plain cylinder, bulb colour red (155 F) chosen as the common rating, brass and glass colour values"
+  },
+  "mount": "plate"
+ },
+ "21-sprupright": {
+  "builder": "sprpend",
+  "name": "Upright sprinkler, K5.6 quick response, glass bulb, brass",
+  "products": [
+   {
+    "mfr": "Johnson Controls (TYCO)",
+    "cat": "TY3131 (Series TY-FRB)",
+    "desc": "Series TY-FRB 5.6 K-factor quick response standard coverage upright sprinkler, 1/2 in. NPT, 3 mm glass bulb, natural brass finish",
+    "urls": [
+     "https://docs.jci.com/tycofire/tfp171",
+     "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/JXGj~rL_f_FBVCY52uMTJw/content"
+    ],
+    "file": "specs/tyco_tfp171_ty-frb.pdf",
+    "note": "Technical data sheet TFP171 (August 2026), checked to be a PDF (8 pages). Figure 2 page 2 is the 5.6 K drawing. cULus listed per the sheet"
+   }
+  ],
+  "dims": {
+   "spr": {
+    "mat": "brass",
+    "bulb_mat": "bulb_glass",
+    "thread": {
+     "r": 0.41,
+     "d0": -0.457,
+     "d1": 0.3
+    },
+    "body": {
+     "r": 0.49,
+     "d0": 0.28,
+     "d1": 0.42,
+     "flat": 0.6
+    },
+    "arm": {
+     "w": 0.08,
+     "t": 0.14,
+     "outer": [
+      [
+       0.6,
+       0.42
+      ],
+      [
+       0.565,
+       0.745
+      ],
+      [
+       0.54,
+       1.07
+      ],
+      [
+       0.52,
+       1.235
+      ],
+      [
+       0.42,
+       1.4
+      ],
+      [
+       0.31,
+       1.51
+      ]
+     ]
+    },
+    "boss": {
+     "r": 0.29,
+     "d0": 1.48,
+     "d1": 1.62
+    },
+    "button": {
+     "r0": 0.25,
+     "r1": 0.06,
+     "d0": 0.55,
+     "d1": 0.72
+    },
+    "bulb": {
+     "r": 0.065,
+     "d0": 0.69,
+     "d1": 1.38,
+     "end_r": 0.075,
+     "end_d": 1.38
+    },
+    "deflector": {
+     "r": 0.73,
+     "d": 1.62,
+     "t": 0.06,
+     "hub_r": 0.18,
+     "tines": 18,
+     "slot_w": 0.05,
+     "slot_r0": 0.45
+    }
+   }
+  },
+  "materials": {
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "bulb_glass": {
+    "rgb": [
+     0.85,
+     0.08,
+     0.06
+    ],
+    "rough": 0.05,
+    "trans": 0.9
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP171 Figure 2 (TY3131 upright, 5.6 K, 1/2 in. NPT): overall 2-3/16 in. from thread end to deflector top, 7/16 in. nominal make-in, 3 mm glass bulb, natural brass finish",
+   "measured": "from Figure 2 upright view rendered at 300 dpi, scale from the 2-3/16 dimension (402 px, 183.8 px/in, the 7/16 make-in measures 84 px = 0.457, +/-0.05 in). Depth measured from the make-in line (fitting face): thread 0.83 dia from 0.46 inside the fitting to 0.30 out, body 0.97 dia to 0.42, frame arm outer edge 0.60 at the body narrowing to 0.31 at 1.51, frame boss 0.58 dia at 1.48 to 1.62, button cone 0.50 dia at 0.55, bulb 0.13 dia from 0.69 to 1.38, deflector 1.46 dia from 1.56 to 1.72",
+   "NOT SOURCED": "fitting not modelled (thread shown fully, the fitting face is the back plane), wrench flats not modelled on the upright, arm thickness 0.14 and straight-segment arm path, deflector drawn as a flat slotted disc (the drawing shows a dished deflector with bent teeth), tooth count (18), slot width and depth, hub radius, thread drawn as a plain cylinder, bulb colour red (155 F) chosen as the common rating, brass and glass colour values"
+  },
+  "mount": "plate"
+ },
+ "21-sprsidewall": {
+  "builder": "d21b_proc",
+  "name": "Horizontal sidewall sprinkler, K5.6 quick response, glass bulb, brass",
+  "products": [
+   {
+    "mfr": "Johnson Controls (TYCO)",
+    "cat": "TY3331 (Series TY-FRB)",
+    "desc": "Series TY-FRB 5.6 K-factor quick response standard coverage horizontal sidewall sprinkler, 1/2 in. NPT, 3 mm glass bulb, natural brass finish",
+    "urls": [
+     "https://docs.jci.com/tycofire/tfp176",
+     "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/GjYamLcgtxwHCclUKVEuNg/content"
+    ],
+    "file": "specs/tyco_tfp176_ty-frb_sidewall.pdf",
+    "note": "Technical data sheet TFP176 (June 2025), checked to be a PDF (6 pages). Figure 1 page 2 is the TY3331 horizontal sidewall drawing. UL and C-UL listed per Table A"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "thread",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        0.6875
+       ],
+       [
+        0.425,
+        0.6875
+       ],
+       [
+        0.425,
+        0.0
+       ],
+       [
+        0,
+        0.0
+       ]
+      ]
+     },
+     {
+      "name": "body",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        0.0
+       ],
+       [
+        0.571,
+        0.0
+       ],
+       [
+        0.571,
+        -0.12
+       ],
+       [
+        0,
+        -0.12
+       ]
+      ]
+     },
+     {
+      "name": "boss",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        -1.058
+       ],
+       [
+        0.158,
+        -1.058
+       ],
+       [
+        0.158,
+        -1.381
+       ],
+       [
+        0,
+        -1.381
+       ]
+      ]
+     },
+     {
+      "name": "screw",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        -1.43
+       ],
+       [
+        0.158,
+        -1.43
+       ],
+       [
+        0.158,
+        -1.522
+       ],
+       [
+        0,
+        -1.522
+       ]
+      ]
+     },
+     {
+      "name": "button",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        -0.187
+       ],
+       [
+        -0.488,
+        -0.187
+       ],
+       [
+        -0.308,
+        -0.379
+       ],
+       [
+        0,
+        -0.379
+       ]
+      ]
+     },
+     {
+      "name": "bulb",
+      "axis": "y",
+      "mat": "bulb_glass",
+      "steps": 32,
+      "profile": [
+       [
+        0,
+        -0.379
+       ],
+       [
+        0.059,
+        -0.379
+       ],
+       [
+        0.059,
+        -1.058
+       ],
+       [
+        0,
+        -1.058
+       ]
+      ]
+     }
+    ],
+    "extx": [
+     {
+      "name": "arm_top",
+      "len": 0.123,
+      "mat": "brass",
+      "bevel": 0.012,
+      "pts": [
+       [
+        -0.12,
+        0.566
+       ],
+       [
+        -1.007,
+        0.491
+       ],
+       [
+        -1.2,
+        0.34
+       ],
+       [
+        -1.381,
+        0.158
+       ],
+       [
+        -1.058,
+        0.158
+       ],
+       [
+        -0.826,
+        0.378
+       ],
+       [
+        -0.12,
+        0.389
+       ]
+      ]
+     },
+     {
+      "name": "arm_bot",
+      "len": 0.123,
+      "mat": "brass",
+      "bevel": 0.012,
+      "pts": [
+       [
+        -0.12,
+        -0.389
+       ],
+       [
+        -0.826,
+        -0.378
+       ],
+       [
+        -1.058,
+        -0.158
+       ],
+       [
+        -1.381,
+        -0.158
+       ],
+       [
+        -1.2,
+        -0.34
+       ],
+       [
+        -1.007,
+        -0.491
+       ],
+       [
+        -0.12,
+        -0.566
+       ]
+      ]
+     }
+    ],
+    "exty": [
+     {
+      "name": "deflector",
+      "pts": [
+       [
+        -0.775,
+        0.389
+       ],
+       [
+        -0.906,
+        0.35
+       ],
+       [
+        -0.88,
+        0.147
+       ],
+       [
+        -0.767,
+        -0.024
+       ],
+       [
+        -0.477,
+        -0.115
+       ],
+       [
+        -0.477,
+        -0.26
+       ],
+       [
+        -0.44,
+        -0.324
+       ],
+       [
+        0.44,
+        -0.324
+       ],
+       [
+        0.477,
+        -0.26
+       ],
+       [
+        0.477,
+        -0.115
+       ],
+       [
+        0.767,
+        -0.024
+       ],
+       [
+        0.88,
+        0.147
+       ],
+       [
+        0.906,
+        0.35
+       ],
+       [
+        0.775,
+        0.389
+       ]
+      ],
+      "y0": -1.5,
+      "y1": -1.45,
+      "mat": "brass",
+      "bevel": 0.01
+     },
+     {
+      "name": "hat",
+      "pts": [
+       [
+        -0.19,
+        0.5625
+       ],
+       [
+        -0.775,
+        0.389
+       ],
+       [
+        0.775,
+        0.389
+       ],
+       [
+        0.19,
+        0.5625
+       ]
+      ],
+      "y0": -1.5,
+      "y1": -1.45,
+      "mat": "brass",
+      "bevel": 0.01,
+      "shear": [
+       0.389,
+       0.0,
+       0.571,
+       0.436
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "bulb_glass": {
+    "rgb": [
+     0.85,
+     0.08,
+     0.06
+    ],
+    "rough": 0.05,
+    "trans": 0.9
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP176 Figure 1 (TY3331 horizontal sidewall, 5.6 K, 1/2 in. NPT): 2-3/16 in. thread end to deflector face, 1-1/2 in. escutcheon plate seating surface to deflector face, 7/16 in. nominal make-in, 1-13/16 in. deflector width, 9/16 in. waterway centreline to top of deflector, 3 mm glass bulb, frame and HSW deflector bronze, natural brass finish (Table C), 155 F bulb is red (Table A)",
+   "measured": "Figure 1 rendered at 300 dpi. The figure is not uniformly scaled: depth forward of the seat uses the 1-1/2 dimension (265 px, 176.7 px/in), widths and heights use the 1-13/16 dimension (338 px, 186.5 px/in, the 9/16 measures 107 px = 0.57). Values +/-0.04 in: thread 0.85 dia, base 1.14 dia to 0.12 out, frame arms 0.125 wide (end view) running from 0.57/0.39 off axis at the base to 0.49/0.39 at 1.0 out then converging to the boss 0.32 dia from 1.06 to 1.38 out, button cone 0.62 dia at 0.38 out, bulb from 0.38 to 1.06 out, deflector plate face outline (wing tips at 0.35 above axis, lower tab 0.96 wide to 0.33 below axis), hat bent back from 0.39 above axis at the plate to 0.57 at 1.05 out, compression screw head 0.32 dia to 1.52 out",
+   "NOT SOURCED": "thread 0.6875 behind the seat taken as 2-3/16 less 1-1/2 and drawn as a plain cylinder, wrench flats not modelled, deflector plate thickness 0.05, hat drawn as a flat sheared plate (drawing shows it curved), deflector slots and lower step below the tab omitted, frame arm paths as straight segments, bulb ends not modelled, no escutcheon (the drawing shows none), brass and glass colour values"
+  },
+  "mount": "plate"
+ },
+ "21-sprconcealed": {
+  "builder": "d21b_proc",
+  "name": "Concealed pendent sprinkler, K5.6 quick response, flat cover plate",
+  "products": [
+   {
+    "mfr": "Johnson Controls (TYCO)",
+    "cat": "TY3531 Series RFII, P/N 517921155, with cover plate/retainer P/N 567924135",
+    "desc": "Series RFII 5.6 K-factor Royal Flush II concealed pendent sprinkler, quick response 3 mm bulb, 155 F, 1/2 in. NPT, with 139 F Signal White (RAL9003) cover plate/retainer assembly",
+    "urls": [
+     "https://docs.jci.com/tycofire/tfp181",
+     "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/xmJhVJHLJCO77YuktCNBQg/content"
+    ],
+    "file": "specs/tyco_tfp181_rfii_concealed.pdf",
+    "note": "Technical data sheet TFP181 (September 2026), checked to be a PDF (4 pages). Figure 2 page 3 gives the installation dimensions. UL and C-UL listed quick response per the sheet"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "thread",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        1.873
+       ],
+       [
+        0.4,
+        1.873
+       ],
+       [
+        0.4,
+        1.99
+       ],
+       [
+        0,
+        1.99
+       ]
+      ]
+     },
+     {
+      "name": "collar",
+      "axis": "y",
+      "mat": "steel_plated",
+      "profile": [
+       [
+        0,
+        1.732
+       ],
+       [
+        0.503,
+        1.732
+       ],
+       [
+        0.503,
+        1.943
+       ],
+       [
+        0,
+        1.943
+       ]
+      ]
+     },
+     {
+      "name": "cup",
+      "axis": "y",
+      "mat": "steel_plated",
+      "profile": [
+       [
+        0.45,
+        1.719
+       ],
+       [
+        1.0,
+        1.719
+       ],
+       [
+        1.1,
+        1.618
+       ],
+       [
+        1.1,
+        0.0
+       ],
+       [
+        1.06,
+        0.0
+       ],
+       [
+        1.06,
+        1.578
+       ],
+       [
+        0.97,
+        1.678
+       ],
+       [
+        0.45,
+        1.678
+       ]
+      ]
+     },
+     {
+      "name": "retainer",
+      "axis": "y",
+      "mat": "plate_white",
+      "profile": [
+       [
+        1.199,
+        0.0
+       ],
+       [
+        1.554,
+        0.0
+       ],
+       [
+        1.554,
+        -0.04
+       ],
+       [
+        1.199,
+        -0.04
+       ]
+      ]
+     },
+     {
+      "name": "cover",
+      "axis": "y",
+      "mat": "plate_white",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        -0.1875
+       ],
+       [
+        1.58,
+        -0.1875
+       ],
+       [
+        1.625,
+        -0.155
+       ],
+       [
+        1.625,
+        -0.134
+       ],
+       [
+        1.595,
+        -0.134
+       ],
+       [
+        1.565,
+        -0.155
+       ],
+       [
+        0,
+        -0.155
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "plate_white": {
+    "rgb": [
+     0.92,
+     0.92,
+     0.91
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel"
+   },
+   "steel_plated": {
+    "rgb": [
+     0.72,
+     0.73,
+     0.75
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP181 Figure 2: A cover plate diameter 3-1/4 in., B cover plate profile depth 3/16 in. below the face of the ceiling, C clearance hole 2-3/8 to 2-5/8 in., D face of fitting to face of ceiling 1-3/4 to 2-1/4 in., 1/2 in. threaded adjustment, 3/32 in. manufacturer preset gap, face of ceiling is the retaining ring mounting surface. Physical characteristics: support cup plated steel, cover plate and retainer brass. Finishes: cover plate Signal White (RAL9003) P/N 567924135 among nine listed",
+   "measured": "Figure 2 rendered at 300 dpi is drawn near full size (A = 970 px, 298.5 px/in), values +/-0.03 in: fitting face 1.99 above the ceiling (inside the D range), thread 0.80 dia below it, cup collar 1.00 dia from 1.74 to 1.94, support cup 2.20 dia with its top at 1.72 down to the ceiling, retainer ring 2.40 to 3.10 dia at the ceiling face",
+   "NOT SOURCED": "sheet thicknesses (cup 0.04, cover plate 0.032, retainer 0.04), cover plate rim curl shape, roll formed and dimpled threads drawn as plain cylinders, sprinkler frame, bulb and deflector inside the cup not modelled (hidden by the cup and cover plate when installed), solder tabs and guide pins omitted, Signal White drawn with a placeholder rgb (no RAL9003 colour value taken from a RAL reference), plated steel and brass colour values"
+  },
+  "mount": "plate"
+ },
+ "21-spresfr": {
+  "builder": "d21b_proc",
+  "name": "ESFR pendent sprinkler, K25.2, fusible link, brass",
+  "products": [
+   {
+    "mfr": "Johnson Controls (TYCO)",
+    "cat": "Model ESFR-25, SIN TY9226",
+    "desc": "Model ESFR-25 pendent sprinkler, 25.2 K-factor, early suppression fast response, 1 in. NPT, 165 F or 212 F fusible link, natural brass finish",
+    "urls": [
+     "https://docs.jci.com/tycofire/tfp312",
+     "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/Hw0FcFvFTQeaX2w0E2C7UQ/content"
+    ],
+    "file": "specs/tyco_tfp312_esfr-25.pdf",
+    "note": "Technical data sheet TFP312 (December 2024), checked to be a PDF (6 pages). Figure 1 page 2 is the dimensioned drawing. UL and C-UL listed per the sheet"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "thread",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        -0.797
+       ],
+       [
+        0.637,
+        -0.797
+       ],
+       [
+        0.637,
+        0.0
+       ],
+       [
+        0,
+        0.0
+       ]
+      ]
+     },
+     {
+      "name": "neck",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        -1.074
+       ],
+       [
+        0.592,
+        -1.074
+       ],
+       [
+        0.592,
+        -0.797
+       ],
+       [
+        0,
+        -0.797
+       ]
+      ]
+     },
+     {
+      "name": "button",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        -1.52
+       ],
+       [
+        0.617,
+        -1.52
+       ],
+       [
+        0.617,
+        -1.312
+       ],
+       [
+        0,
+        -1.312
+       ]
+      ]
+     },
+     {
+      "name": "boss",
+      "axis": "y",
+      "mat": "brass",
+      "profile": [
+       [
+        0,
+        -3.678
+       ],
+       [
+        0.349,
+        -3.678
+       ],
+       [
+        0.349,
+        -3.53
+       ],
+       [
+        0.173,
+        -3.119
+       ],
+       [
+        0,
+        -3.119
+       ]
+      ]
+     },
+     {
+      "name": "deflector",
+      "axis": "y",
+      "mat": "brass",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        -3.78
+       ],
+       [
+        0.88,
+        -3.78
+       ],
+       [
+        0.88,
+        -3.681
+       ],
+       [
+        0,
+        -3.681
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "link",
+      "size": [
+       0.06,
+       0.327,
+       0.798
+      ],
+      "loc": [
+       0.12,
+       -1.797,
+       0.0
+      ],
+      "mat": "nickel"
+     },
+     {
+      "name": "strut",
+      "size": [
+       0.18,
+       1.743,
+       0.242
+      ],
+      "loc": [
+       0.0,
+       -2.505,
+       0.0
+      ],
+      "mat": "monel"
+     }
+    ],
+    "extx": [
+     {
+      "name": "yoke",
+      "mat": "brass",
+      "bevel": 0.02,
+      "len": 1.24,
+      "pts": [
+       [
+        -1.01,
+        -0.855
+       ],
+       [
+        -1.01,
+        0.855
+       ],
+       [
+        -1.312,
+        1.001
+       ],
+       [
+        -1.312,
+        -1.001
+       ]
+      ]
+     },
+     {
+      "name": "arm_r",
+      "mat": "brass",
+      "bevel": 0.015,
+      "len": 0.16,
+      "pts": [
+       [
+        -1.01,
+        0.723
+       ],
+       [
+        -1.01,
+        0.855
+       ],
+       [
+        -1.312,
+        1.001
+       ],
+       [
+        -2.173,
+        1.001
+       ],
+       [
+        -3.53,
+        0.344
+       ],
+       [
+        -3.53,
+        0.173
+       ],
+       [
+        -3.119,
+        0.173
+       ],
+       [
+        -2.282,
+        0.723
+       ]
+      ]
+     },
+     {
+      "name": "arm_l",
+      "mat": "brass",
+      "bevel": 0.015,
+      "len": 0.16,
+      "pts": [
+       [
+        -2.282,
+        -0.723
+       ],
+       [
+        -3.119,
+        -0.173
+       ],
+       [
+        -3.53,
+        -0.173
+       ],
+       [
+        -3.53,
+        -0.344
+       ],
+       [
+        -2.173,
+        -1.001
+       ],
+       [
+        -1.312,
+        -1.001
+       ],
+       [
+        -1.01,
+        -0.855
+       ],
+       [
+        -1.01,
+        -0.723
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "nickel": {
+    "rgb": [
+     0.72,
+     0.71,
+     0.68
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "monel": {
+    "rgb": [
+     0.7,
+     0.69,
+     0.66
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP312 Figure 1: 3-13/16 in. thread end to deflector, 1-13/16 in. thread end to centreline of the thermal sensing element, 9/16 in. nominal make-in, 2 in. frame width, 1 in. NPT. Physical characteristics: frame brass, deflector bronze, hook and strut Monel, link assembly solder and nickel, natural brass finish",
+   "measured": "Figure 1 front view rendered at 300 dpi: across the axis 198 px/in from the 2 in. frame width, along the axis 202 px/in from the 3-13/16 dimension (the 1-13/16 measures 204 px/in), values +/-0.03 in: thread 1.30 dia to 0.80, neck 1.22 dia to 1.08, frame top 1.72 wide widening to 2.00 at 1.31, arms straight to 2.17 then converging to 0.69 wide at 3.53, window 1.44 wide closing to the boss at 3.12, boss cone 0.34 to 0.70 dia from 3.12 to 3.68, deflector 1.77 dia 0.10 thick at 3.78, sealing disc 1.24 dia from 1.31 to 1.52, link 0.80 x 0.33 at 1.63 to 1.96, strut 0.24 wide from 1.63 to 3.38. Side section view: frame top 1.24 deep",
+   "NOT SOURCED": "frame arm depth 0.16 and link depth 0.06 (arms and link are not dimensioned edge on), strut depth 0.18 taken at its narrow end in the side view, link offset 0.12 off the axis, hook and ejection spring omitted, wrench flats not modelled, deflector tines and slots not modelled (count not readable), thread drawn as a plain cylinder, no ceiling or fitting shown (the wall plane sits at the thread end), brass, nickel and Monel colour values, frame plane turned to face the camera side (the drawing front view is the plane of the arms)"
+  }
+ },
+ "21-pressgaugef": {
+  "builder": "d21b_proc",
+  "name": "Fire sprinkler service pressure gauge, 3-1/2 in. dial, 1/4 NPT lower connection",
+  "products": [
+   {
+    "mfr": "Ashcroft",
+    "cat": "1005P XUL, 3-1/2 in. (ordering code 35 W 1005 P H 02 L XUL 300#, built from the sheet's ordering code)",
+    "desc": "1005P XUL fire protection sprinkler service gauge, 3-1/2 in. dial, ABS case, polycarbonate push-in window, brass 1/4 NPT lower connection, 0/300 psi water, UL 393 listed, UL Canada listed, FM approved",
+    "urls": [
+     "https://www.ashcroft.com/wp-content/uploads/2020/09/datasheet-ashcroft-1005p-xul-fire-sprinkler-gauge.pdf"
+    ],
+    "file": "specs/ashcroft_1005P_XUL_sprinkler_gauge_RevC.pdf",
+    "note": "Data sheet 1005p-xul_gauge_ds_RevC_26-May-26, checked to be a PDF (3 pages). Page 3 has the dimension table and drawing (marked for reference only)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "case",
+      "axis": "y",
+      "mat": "case_abs",
+      "steps": 128,
+      "profile": [
+       [
+        0,
+        0.0
+       ],
+       [
+        1.7149999999999999,
+        0.0
+       ],
+       [
+        1.779,
+        -0.026
+       ],
+       [
+        1.805,
+        -0.09
+       ],
+       [
+        1.805,
+        -1.0499999999999998
+       ],
+       [
+        1.7449999999999999,
+        -1.0499999999999998
+       ],
+       [
+        1.7449999999999999,
+        -0.83
+       ],
+       [
+        0,
+        -0.83
+       ]
+      ]
+     },
+     {
+      "name": "bezel",
+      "axis": "y",
+      "mat": "case_abs",
+      "steps": 128,
+      "profile": [
+       [
+        1.73,
+        -1.0499999999999998
+       ],
+       [
+        1.85,
+        -1.0499999999999998
+       ],
+       [
+        1.85,
+        -1.14
+       ],
+       [
+        1.73,
+        -1.14
+       ]
+      ]
+     },
+     {
+      "name": "dial",
+      "axis": "y",
+      "mat": "dial_white",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -0.8399999999999999
+       ],
+       [
+        1.6900000000000002,
+        -0.8399999999999999
+       ],
+       [
+        1.6900000000000002,
+        -0.8599999999999999
+       ],
+       [
+        0,
+        -0.8599999999999999
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hex",
+      "d": 0.647,
+      "len": 0.315,
+      "loc": [
+       0.0,
+       -0.47,
+       -1.962
+      ],
+      "axis": "z",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.01
+     },
+     {
+      "name": "thread",
+      "d": 0.6,
+      "len": 0.6,
+      "loc": [
+       0.0,
+       -0.47,
+       -2.42
+      ],
+      "axis": "z",
+      "mat": "brass",
+      "verts": 32
+     }
+    ]
+   }
+  },
+  "materials": {
+   "case_abs": {
+    "rgb": [
+     0.03,
+     0.03,
+     0.035
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   },
+   "dial_white": {
+    "rgb": [
+     0.9,
+     0.9,
+     0.9
+    ],
+    "rough": 0.5,
+    "metal": 0.0
+   },
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Ashcroft 1005P XUL dimension table, 3-1/2 in. lower connection: A 3.70 (front diameter), B 1.14 (case depth), C 2.72 (dial centre to thread end), D 3.61 (case diameter), E 0.47 (connection centreline to case back), G 0.56 (socket wrench flats), 1/4 NPT. Specification: ABS case, polycarbonate push-in window, brass socket, dial black figures on white, pointer black aluminium",
+   "measured": "page 3 drawing rendered at 200 dpi (B = 100 px, 87.7 px/in, D = 335 px, 92.7 px/in, the drawing is marked for reference only), values +/-0.04 in: front rim 0.09 deep, back corner radius 0.09, socket hex from the case bottom to 2.12 below the dial centre, thread 0.60 dia from there to the thread end",
+   "NOT SOURCED": "case colour (the sheet does not name it, black placeholder), dial plane 0.28 behind the front and the polycarbonate window left out (with refractive caustics off the window shadows the dial), bezel 0.12 wide, dial graphics and pointer omitted (not dimensioned), neck between hex and thread merged into the hex, thread drawn as a plain cylinder, colour values, case wall 0.06 thick"
+  }
+ },
+ "21-inspectorstest": {
+  "builder": "d21b_proc",
+  "name": "Inspector's test and express drain valve with pressure relief, 1 in., 5.6K orifice",
+  "products": [
+   {
+    "mfr": "AGF Manufacturing",
+    "cat": "TESTanDRAIN Model 1011 with A-Kit, 1 in., 5.6K (1/2 in.) orifice, part 212A (drawing item 212A-L, 7000L lockable relief valve)",
+    "desc": "Single-handle bronze ball valve giving the inspector's test and express drain functions for wet sprinkler systems, tamper-resistant test orifice and sight glass, 400 psi rated, UL listed, FM approved, with A-Kit: Model 7000L 175 psi pressure relief valve with drain trim. TDS marks 5.6K as the most popular model",
+    "urls": [
+     "https://agfmfg.com/with-pressure-relief/1011A",
+     "https://content.agfmfg.com/assets/Uploads/TechDataSheet-1011.pdf",
+     "https://content.agfmfg.com/assets/Uploads/M1011A-L-PDF.zip"
+    ],
+    "file": "specs/agf_M1011A-L-100_1in_drawing_rev0.pdf",
+    "note": "Reference drawing M1011A-L-100 rev 0 (07MAR2022, scale 1:2, letter page) taken from the manufacturer's zip M1011A-L-PDF.zip, and data sheet TDS-1011 9/23 saved as specs/agf_TDS-1011_testandrain_9-23.pdf. Both checked to be PDFs"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "left_body",
+      "size": [
+       1.4,
+       1.68,
+       2.64
+      ],
+      "loc": [
+       -2.0,
+       0.0,
+       0.2
+      ],
+      "mat": "bronze",
+      "bevel": 0.06
+     },
+     {
+      "name": "boss_back",
+      "size": [
+       1.36,
+       0.88,
+       2.34
+      ],
+      "loc": [
+       -2.0,
+       0.96,
+       0.05
+      ],
+      "mat": "bronze",
+      "bevel": 0.08
+     },
+     {
+      "name": "boss_front",
+      "size": [
+       1.36,
+       1.0,
+       2.34
+      ],
+      "loc": [
+       -2.0,
+       -0.88,
+       0.05
+      ],
+      "mat": "bronze",
+      "bevel": 0.08
+     },
+     {
+      "name": "neck",
+      "size": [
+       0.55,
+       0.5,
+       2.05
+      ],
+      "loc": [
+       -1.025,
+       0.0,
+       -0.175
+      ],
+      "mat": "bronze",
+      "bevel": 0.03
+     },
+     {
+      "name": "centre_body",
+      "size": [
+       1.92,
+       1.84,
+       2.6
+      ],
+      "loc": [
+       0.21,
+       0.0,
+       0.1
+      ],
+      "mat": "bronze",
+      "bevel": 0.06
+     },
+     {
+      "name": "relief_inlet",
+      "size": [
+       0.95,
+       1.0,
+       1.49
+      ],
+      "loc": [
+       2.175,
+       0.0,
+       -0.325
+      ],
+      "mat": "bronze",
+      "bevel": 0.04
+     },
+     {
+      "name": "relief_housing",
+      "size": [
+       0.67,
+       1.6,
+       2.32
+      ],
+      "loc": [
+       3.015,
+       0.0,
+       0.13
+      ],
+      "mat": "casing",
+      "bevel": 0.05
+     },
+     {
+      "name": "relief_lockbox",
+      "size": [
+       1.5,
+       1.02,
+       2.3
+      ],
+      "loc": [
+       4.1,
+       0.01,
+       0.32
+      ],
+      "mat": "casing",
+      "bevel": 0.05
+     },
+     {
+      "name": "handle_hub",
+      "size": [
+       2.47,
+       0.15,
+       0.8
+      ],
+      "loc": [
+       -0.515,
+       -1.605,
+       0.0
+      ],
+      "mat": "handle",
+      "bevel": 0.02
+     },
+     {
+      "name": "handle_bar",
+      "size": [
+       2.25,
+       0.2,
+       0.8
+      ],
+      "loc": [
+       -3.425,
+       -2.23,
+       0.0
+      ],
+      "mat": "handle",
+      "bevel": 0.02
+     }
+    ],
+    "cyls": [
+     {
+      "name": "inlet_hex",
+      "d": 1.9399,
+      "len": 0.67,
+      "loc": [
+       -3.015,
+       0.0,
+       0.0
+      ],
+      "axis": "x",
+      "mat": "bronze",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "outlet_hex",
+      "d": 2.0785,
+      "len": 0.53,
+      "loc": [
+       1.435,
+       0.0,
+       0.0
+      ],
+      "axis": "x",
+      "mat": "bronze",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "cap_hex",
+      "d": 2.0785,
+      "len": 0.28,
+      "loc": [
+       0.02,
+       0.0,
+       1.54
+      ],
+      "axis": "z",
+      "mat": "bronze",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "sight_plug_front",
+      "d": 1.05,
+      "len": 0.12,
+      "loc": [
+       -1.98,
+       -1.44,
+       0.78
+      ],
+      "axis": "y",
+      "mat": "bronze",
+      "verts": 48,
+      "bevel": 0.02
+     },
+     {
+      "name": "sight_plug_front_hex",
+      "d": 0.7159,
+      "len": 0.12,
+      "loc": [
+       -1.98,
+       -1.56,
+       0.78
+      ],
+      "axis": "y",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "sight_plug_top_b",
+      "d": 1.0,
+      "len": 0.1,
+      "loc": [
+       -2.0,
+       0.95,
+       1.57
+      ],
+      "axis": "z",
+      "mat": "bronze",
+      "verts": 48,
+      "bevel": 0.02
+     },
+     {
+      "name": "sight_plug_top_f",
+      "d": 1.0,
+      "len": 0.1,
+      "loc": [
+       -2.0,
+       -0.92,
+       1.57
+      ],
+      "axis": "z",
+      "mat": "bronze",
+      "verts": 48,
+      "bevel": 0.02
+     },
+     {
+      "name": "stem_bonnet",
+      "d": 0.9,
+      "len": 0.61,
+      "loc": [
+       0.0,
+       -1.225,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "bronze",
+      "verts": 48,
+      "bevel": 0.02
+     },
+     {
+      "name": "stem_nut",
+      "d": 0.9238,
+      "len": 0.42,
+      "loc": [
+       0.0,
+       -1.89,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "stem_stud",
+      "d": 0.5,
+      "len": 0.18,
+      "loc": [
+       0.0,
+       -2.19,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "brass",
+      "verts": 24,
+      "bevel": 0.0
+     },
+     {
+      "name": "drain_port_l",
+      "d": 0.8,
+      "len": 0.43,
+      "loc": [
+       -2.0,
+       0.0,
+       -1.335
+      ],
+      "axis": "z",
+      "mat": "bronze",
+      "verts": 32,
+      "bevel": 0.0
+     },
+     {
+      "name": "drain_port_r",
+      "d": 0.83,
+      "len": 0.43,
+      "loc": [
+       2.41,
+       0.0,
+       -1.285
+      ],
+      "axis": "z",
+      "mat": "bronze",
+      "verts": 32,
+      "bevel": 0.0
+     }
+    ],
+    "zext": [
+     {
+      "name": "handle_bend",
+      "pts": [
+       [
+        -2.3,
+        -2.23
+       ],
+       [
+        -1.75,
+        -1.605
+       ]
+      ],
+      "t": 0.18,
+      "z0": -0.4,
+      "z1": 0.4,
+      "mat": "handle"
+     }
+    ],
+    "tubes": [
+     {
+      "name": "drain_tube",
+      "pts": [
+       [
+        -2.0,
+        0.0,
+        -1.5
+       ],
+       [
+        -2.0,
+        0.0,
+        -2.12
+       ],
+       [
+        2.41,
+        0.0,
+        -2.12
+       ],
+       [
+        2.41,
+        0.0,
+        -1.45
+       ]
+      ],
+      "od": 0.65,
+      "mat": "tube",
+      "bend_r": 0.3
+     }
+    ]
+   }
+  },
+  "materials": {
+   "bronze": {
+    "rgb": [
+     0.62,
+     0.4,
+     0.2
+    ],
+    "rough": 0.4,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "handle": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "fire red already used in specs.json (28-pull lexan_red, 28-hornstrobe abs_red), flagged NOT SOURCED"
+   },
+   "casing": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "fire red already used in specs.json (28-pull lexan_red, 28-hornstrobe abs_red), flagged NOT SOURCED"
+   },
+   "tube": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.35,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "AGF drawing M1011A-L-100 (1 in., A-Kit with 7000L): 8 1/4 body and relief valve length, 9 3/8 overall with handle, 1 3/8 centreline to back, 2 3/8 centreline to handle front, 1 3/4 centreline to top, 4 5/8 handle end to ball centre, 3 3/8 inlet face to ball centre, 2 1/8 and 4 7/8 relief valve heights, 3 3/4 overall depth, weight 3.9 lb. TDS-1011 1 in. row: A 5, B 1 3/8, C 2 3/8, D 9 1/8, E 3 3/8, F 4 5/8, G 1 3/4, H 4 1/2 (drawn with the 7000 relief, the drawing is the 7000L A-Kit and is used). Materials: body bronze, ball C.P. brass, stem brass, handle steel, indicator plate steel, 7000L bronze body with plastic casing (7000L page)",
+   "measured": "drawing rendered at 200 dpi, scale 1:2 so 100 px per inch (9 3/8 = 940 px, 100.3 px/in), values +/-0.03 in, origin at the ball centre and pipe centreline: inlet hex -3.35 to -2.68 (1.68 flats), sight glass body -2.70 to -1.30, z -1.12 to 1.52, its bosses to y +1.40 and -1.38, neck -1.30 to -0.75, centre body -0.75 to 1.17, y +/-0.92, z -1.20 to 1.40, top cap hex 1.80 flats to z 1.68, outlet hex 1.17 to 1.70 (1.80 flats), relief inlet 1.70 to 2.65, relief casing 2.68 to 3.35 (z -1.03 to 1.29, y +/-0.80) and 3.35 to 4.85 (z -0.83 to 1.47, y +/-0.51), handle bar 0.80 high 0.20 thick at y -2.23 from x -4.55, bend to the hub at y -1.60, stem nut 0.80 flats to y -2.28, drain ports 0.80 dia below x -2.00 and 2.41, drain tube 0.65 dia at z -2.12",
+   "NOT SOURCED": "all colour values. Bronze and brass are named materials, values are rendering choices. Handle steel and 7000L plastic casing recoloured 2026-12-08 to the fire red already used in specs.json (value [0.5, 0.025, 0.03] from 28-pull and 28-hornstrobe), AGF names no colour so the value is FLAGGED, NOT SOURCED. Drain tube material and colour not named so JZ house palette opal (JZ Electric house palette (jzelectric.ca --opal)). Simplified forms: bodies drawn as bevelled boxes, sight glass windows, test orifice, indicator plate, lettering, hose clamps, barbed elbows, relief lockout flag and lever, threads and bolt heads not modelled. Sight glass plug diameters 1.0 to 1.05 read off the drawing circles, plug heights 0.10 to 0.12 not dimensioned. Tube bend radius 0.30. 1 1/4, 1 1/2 and 2 in. sizes have their own drawings (M1011A-L-125, -150, -200) and are not modelled"
+  }
+ },
+ "21-controlvalve": {
+  "builder": "d21b_proc",
+  "name": "Supervised butterfly control valve, grooved, 4 in., weatherproof handwheel actuator",
+  "products": [
+   {
+    "mfr": "Victaulic",
+    "cat": "FireLock Series 705, 4 in. (4.500 OD), handwheel actuator, supervised open",
+    "desc": "Grooved end (OGS) butterfly valve for fire protection, ductile iron body with black alkyd enamel coating, weatherproof actuator housing with two supervisory switches, 300 psi, cULus, FM",
+    "urls": [
+     "https://www.victaulic.com/products/series-705-firelock-butterfly-valve-supervised-open/",
+     "https://assets.victaulic.com/assets/uploads/literature/10.81.pdf"
+    ],
+    "file": "specs/victaulic_10.81_series705_butterfly_RevP_2026-01.pdf",
+    "note": "Submittal 10.81 5662 Rev P updated 01/2026, checked to be a PDF (7 pages). Page 3 has the dimension figure (one generic drawing for all sizes) and the table"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "x",
+      "mat": "body",
+      "steps": 96,
+      "profile": [
+       [
+        2.06,
+        -2.315
+       ],
+       [
+        2.25,
+        -2.315
+       ],
+       [
+        2.25,
+        -1.335
+       ],
+       [
+        2.75,
+        -1.335
+       ],
+       [
+        2.75,
+        1.335
+       ],
+       [
+        2.25,
+        1.335
+       ],
+       [
+        2.25,
+        2.315
+       ],
+       [
+        2.06,
+        2.315
+       ]
+      ]
+     },
+     {
+      "name": "hw_rim",
+      "axis": "y",
+      "mat": "wheel",
+      "steps": 96,
+      "c": [
+       0.68,
+       6.5600000000000005
+      ],
+      "profile": [
+       [
+        1.9,
+        -4.22
+       ],
+       [
+        2.25,
+        -4.22
+       ],
+       [
+        2.25,
+        -3.5199999999999996
+       ],
+       [
+        1.9,
+        -3.5199999999999996
+       ]
+      ]
+     },
+     {
+      "name": "hw_web",
+      "axis": "y",
+      "mat": "wheel",
+      "steps": 96,
+      "c": [
+       0.68,
+       6.5600000000000005
+      ],
+      "profile": [
+       [
+        0,
+        -3.9999999999999996
+       ],
+       [
+        1.95,
+        -3.9999999999999996
+       ],
+       [
+        1.95,
+        -3.7399999999999998
+       ],
+       [
+        0,
+        -3.7399999999999998
+       ]
+      ]
+     },
+     {
+      "name": "hw_hub",
+      "axis": "y",
+      "mat": "wheel",
+      "steps": 48,
+      "c": [
+       0.68,
+       6.5600000000000005
+      ],
+      "profile": [
+       [
+        0,
+        -4.17
+       ],
+       [
+        0.55,
+        -4.17
+       ],
+       [
+        0.55,
+        -3.5199999999999996
+       ],
+       [
+        0,
+        -3.5199999999999996
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "neck",
+      "size": [
+       1.0,
+       1.0,
+       2.2
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       3.55
+      ],
+      "mat": "body",
+      "bevel": 0.05
+     },
+     {
+      "name": "bottom_boss",
+      "size": [
+       0.9,
+       0.9,
+       0.43
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       -2.665
+      ],
+      "mat": "body",
+      "bevel": 0.05
+     },
+     {
+      "name": "gearbox",
+      "size": [
+       2.6,
+       3.56,
+       1.79
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       5.545
+      ],
+      "mat": "actuator",
+      "bevel": 0.15
+     },
+     {
+      "name": "gearbox_cover",
+      "size": [
+       2.8,
+       3.7,
+       0.29
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       6.585
+      ],
+      "mat": "actuator",
+      "bevel": 0.06
+     }
+    ],
+    "cyls": [
+     {
+      "name": "disc",
+      "d": 4.08,
+      "len": 0.5,
+      "loc": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "disc",
+      "verts": 96,
+      "bevel": 0.03
+     },
+     {
+      "name": "input_shaft",
+      "d": 0.7,
+      "len": 1.74,
+      "loc": [
+       0.68,
+       -2.65,
+       6.56
+      ],
+      "axis": "y",
+      "mat": "actuator",
+      "verts": 32,
+      "bevel": 0.02
+     }
+    ]
+   }
+  },
+  "materials": {
+   "body": {
+    "rgb": [
+     0.02,
+     0.02,
+     0.022
+    ],
+    "rough": 0.35,
+    "metal": 0.0,
+    "finish": "enamel"
+   },
+   "disc": {
+    "rgb": [
+     0.55,
+     0.53,
+     0.5
+    ],
+    "rough": 0.3,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "actuator": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "wheel": {
+    "rgb": [
+     0.5841,
+     0.3712,
+     0.0685
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --gold)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Victaulic 10.81 table, 4 in. (4.500 OD): A 4.63 end to end, B 2.88 centreline to bottom, C 8.81 centreline to top of handwheel, F 5.50 body width, G 4.22 stem axis to handwheel face, H 4.50 handwheel diameter, I 0.68 handwheel offset from the body centreline, weight 14.0 lb. Body ductile iron with black alkyd enamel, actuator ductile iron housing",
+   "measured": "page 3 figure rendered at 300 dpi, generic drawing for all sizes (scales from the 4 in. table: F 51.8, C 50.5, B 50.3, A 49.7 px/in, used at 50.5 px/in, so the parts below are placed by ratio): grooved end hubs 0.98 long at pipe OD, neck 1.0 square from the body to z 4.65, gearbox z 4.65 to 6.44 and 3.56 across along the handwheel shaft, cover 0.29 thick, handwheel shaft 0.70 dia, handwheel rim 0.70 thick, bottom boss 0.9 square to B, bore 4.12 from the innermost seat circle in the end view (208 px), disc 0.5 thick shown open (edge-on band in the end view)",
+   "NOT SOURCED": "groove profile (OGS groove not drawn, ends are plain cylinders), gearbox length along the pipe (2.6, not visible in the figure), side lugs, disc, switch conduit entries and lettering not modelled, handwheel spokes drawn as a solid web, the figure's handwheel is drawn larger than H (table used). Disc is electroless nickel coated (named), value a rendering choice. Body black is a named finish, value a rendering choice. Actuator housing colour not named so JZ house palette ink, handwheel colour not named so JZ house palette gold (JZ Electric house palette (jzelectric.ca --ink, --gold)). Most common form for a riser control valve chosen, the OS&Y gate valve is the main alternative"
+  }
+ },
+ "21-sprdry": {
+  "builder": "d21b_proc",
+  "name": "Dry-type pendent sprinkler, 5.6K, standard response, standard escutcheon, 1 in. NPT",
+  "mount": "plate",
+  "products": [
+   {
+    "mfr": "TYCO (Johnson Controls)",
+    "cat": "Series DS-1 dry-type pendent TY3255, 5.6K, standard escutcheon, 155 F, chrome plated, order length 6 in.",
+    "desc": "Dry-type sprinkler, 1 in. NPT inlet, galvanized carbon steel casing, copper inlet and plug, stainless yoke and guide tube, 5 mm glass bulb, standard response, standard coverage, UL, C-UL, FM",
+    "urls": [
+     "https://docs.jci.com/tycofire/tfp500",
+     "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/lkiOaD2fyhNnstSpBHpeEQ/content"
+    ],
+    "file": "specs/tyco_tfp500_ds-1_dry_sprinkler_01-2025.pdf",
+    "note": "TFP500_01_2025, checked to be a PDF (8 pages). Figure 3 (page 5) is the pendent with standard escutcheon, Figure 1 (page 2) the assembly section. Order length is specified per job from the listed range, 6 in. chosen"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "escutcheon",
+      "axis": "y",
+      "mat": "chrome",
+      "steps": 96,
+      "profile": [
+       [
+        0.62,
+        0.0
+       ],
+       [
+        1.5,
+        0.0
+       ],
+       [
+        1.5,
+        -0.05
+       ],
+       [
+        1.4,
+        -0.13
+       ],
+       [
+        0.62,
+        -0.13
+       ]
+      ]
+     },
+     {
+      "name": "esc_cup",
+      "axis": "y",
+      "mat": "chrome",
+      "steps": 96,
+      "profile": [
+       [
+        0.64,
+        -0.13
+       ],
+       [
+        0.73,
+        -0.13
+       ],
+       [
+        0.73,
+        1.0
+       ],
+       [
+        0.64,
+        1.0
+       ]
+      ]
+     },
+     {
+      "name": "casing",
+      "axis": "y",
+      "mat": "galv",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -0.41
+       ],
+       [
+        0.63,
+        -0.41
+       ],
+       [
+        0.63,
+        5.7
+       ],
+       [
+        0,
+        5.7
+       ]
+      ]
+     },
+     {
+      "name": "inlet_band",
+      "axis": "y",
+      "mat": "galv",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        5.7
+       ],
+       [
+        0.65,
+        5.7
+       ],
+       [
+        0.65,
+        6.0
+       ],
+       [
+        0,
+        6.0
+       ]
+      ]
+     },
+     {
+      "name": "thread",
+      "axis": "y",
+      "mat": "brass",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        6.0
+       ],
+       [
+        0.595,
+        6.0
+       ],
+       [
+        0.595,
+        6.76
+       ],
+       [
+        0,
+        6.76
+       ]
+      ]
+     },
+     {
+      "name": "bulb_seat",
+      "axis": "y",
+      "mat": "chrome",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -0.7
+       ],
+       [
+        0.65,
+        -0.7
+       ],
+       [
+        0.65,
+        -0.41
+       ],
+       [
+        0,
+        -0.41
+       ]
+      ]
+     },
+     {
+      "name": "deflector",
+      "axis": "y",
+      "mat": "chrome",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -2.19
+       ],
+       [
+        0.59,
+        -2.19
+       ],
+       [
+        0.59,
+        -2.15
+       ],
+       [
+        0,
+        -2.15
+       ]
+      ]
+     },
+     {
+      "name": "comp_screw",
+      "axis": "y",
+      "mat": "chrome",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -2.15
+       ],
+       [
+        0.14,
+        -2.15
+       ],
+       [
+        0.14,
+        -1.92
+       ],
+       [
+        0,
+        -1.92
+       ]
+      ]
+     },
+     {
+      "name": "bulb",
+      "axis": "y",
+      "mat": "bulb_red",
+      "steps": 96,
+      "profile": [
+       [
+        0,
+        -1.88
+       ],
+       [
+        0.06,
+        -1.86
+       ],
+       [
+        0.0985,
+        -1.75
+       ],
+       [
+        0.0985,
+        -1.35
+       ],
+       [
+        0.06,
+        -1.25
+       ],
+       [
+        0,
+        -1.23
+       ]
+      ]
+     }
+    ],
+    "zext": [
+     {
+      "name": "frame_arms",
+      "mat": "chrome",
+      "z0": -0.09,
+      "z1": 0.09,
+      "pts": [
+       [
+        -0.52,
+        -0.7
+       ],
+       [
+        0.52,
+        -0.7
+       ],
+       [
+        0.2,
+        -1.95
+       ],
+       [
+        0.12,
+        -1.95
+       ],
+       [
+        0.4,
+        -0.78
+       ],
+       [
+        -0.4,
+        -0.78
+       ],
+       [
+        -0.12,
+        -1.95
+       ],
+       [
+        -0.2,
+        -1.95
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "chrome": {
+    "rgb": [
+     0.75,
+     0.75,
+     0.76
+    ],
+    "rough": 0.12,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "galv": {
+    "rgb": [
+     0.62,
+     0.63,
+     0.64
+    ],
+    "rough": 0.4,
+    "metal": 1.0,
+    "finish": "galv"
+   },
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "bulb_red": {
+    "rgb": [
+     0.8,
+     0.02,
+     0.02
+    ],
+    "rough": 0.05,
+    "metal": 0.0,
+    "trans": 0.6
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP500 Figure 3: escutcheon 3 in. dia, 1-3/4 in. dia (escutcheon cup), order length face of fitting to face of ceiling 2-3/4 to 48 in. in 1/4 in. steps, face of ceiling to deflector 2-3/16 +/-1/8. 1 in. NPT inlet. 5 mm bulb, 155 F bulb colour code red. Finishes listed: natural brass, chrome plated, polyester. Casing galvanized carbon steel, escutcheon carbon or stainless steel",
+   "measured": "Figure 3 rendered at 400 dpi, scale from the 3 in. escutcheon (302 px, 100.7 px/in) across and from 2-3/16 below the ceiling (235 px, 107 px/in) down, the figure is not exactly to scale (its 1-3/4 dia measures 1.46, the cup is drawn at the dimension), so these are placed by ratio, +/-0.1 in: casing 1.26 dia, inlet band 1.30, thread 1.19 dia rising 0.76 above the fitting face, escutcheon plate 0.13 thick, bulb seat 1.30 dia 0.41 to 0.70 below the ceiling, frame arms 1.04 wide at the seat tapering to 0.40 at the boss, deflector 1.17 dia at 2.19 below the ceiling",
+   "NOT SOURCED": "shown with the ceiling plane as the mounting plate (axis toward the camera, as 21-sprconcealed), frame arm thickness 0.18, deflector tines and slots not modelled (plain disc 0.04 thick), compression screw 0.28 dia, bulb shape, escutcheon cup drawn at the 1-3/4 dimension 1.13 high, colour values (chrome, galvanized and the red bulb are named, values are rendering choices), thread drawn as a plain cylinder, wrench flats not modelled"
+  }
+ },
+ "21-fdc": {
+  "builder": "d21b_proc",
+  "name": "Exposed fire department connection, 2-way, straight (back outlet), 4 in. NPT x 2 x 2-1/2 in. swivel inlets",
+  "products": [
+   {
+    "mfr": "Zurn Industries (Wilkins)",
+    "cat": "Model FDC2, 4X212-FDC2-EX-SC (straight body)",
+    "desc": "Exposed two-way fire department connection, cast brass body, single clapper, two 2-1/2 in. swivel inlets, 4 in. NPT standpipe connection, 300 psi, UL listed, C-UL listed, FM approved. Sold in Canada by Zurn Industries Limited, Brampton, Ontario",
+    "urls": [
+     "https://www.zurn.com/products/fire-protection/fire-department-connections",
+     "https://files.zurn.com/spec-sheets/fdc2-fire-department-connections.pdf"
+    ],
+    "file": "specs/zurn_FDC2_fire_department_connections_RevC.pdf",
+    "note": "Spec sheet Model FDC2 Rev C, 11/19, one page, checked to be a PDF. Dimension figure of the straight body in three views (plan, side, front)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "outlet_hub",
+      "d": 4.97,
+      "len": 0.8,
+      "loc": [
+       0.0,
+       -0.4,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "brass",
+      "verts": 96,
+      "bevel": 0.03
+     },
+     {
+      "name": "hub_band",
+      "d": 4.79,
+      "len": 0.54,
+      "loc": [
+       0.0,
+       -1.07,
+       0.0
+      ],
+      "axis": "y",
+      "mat": "brass",
+      "verts": 96,
+      "bevel": 0.02
+     }
+    ],
+    "tubes": [
+     {
+      "name": "swivel_l",
+      "pts": [
+       [
+        -1.8336901166456223,
+        -2.9536901166456224,
+        0.0
+       ],
+       [
+        -2.76,
+        -3.88,
+        0.0
+       ]
+      ],
+      "od": 3.37,
+      "mat": "brass"
+     },
+     {
+      "name": "bore_l",
+      "pts": [
+       [
+        -2.7529289321881345,
+        -3.8729289321881346,
+        0.0
+       ],
+       [
+        -2.7656568542494924,
+        -3.8856568542494925,
+        0.0
+       ]
+      ],
+      "od": 2.99,
+      "mat": "bore"
+     },
+     {
+      "name": "ring_l",
+      "pts": [
+       [
+        -1.6427712857252545,
+        -2.7627712857252544,
+        0.0
+       ],
+       [
+        -1.8336901166456223,
+        -2.9536901166456224,
+        0.0
+       ]
+      ],
+      "od": 3.03,
+      "mat": "brass"
+     },
+     {
+      "name": "branch_l",
+      "pts": [
+       [
+        0.0,
+        -1.12,
+        0.0
+       ],
+       [
+        -1.6427712857252545,
+        -2.7627712857252544,
+        0.0
+       ]
+      ],
+      "od": 3.03,
+      "mat": "brass"
+     },
+     {
+      "name": "swivel_r",
+      "pts": [
+       [
+        1.8336901166456223,
+        -2.9536901166456224,
+        0.0
+       ],
+       [
+        2.76,
+        -3.88,
+        0.0
+       ]
+      ],
+      "od": 3.37,
+      "mat": "brass"
+     },
+     {
+      "name": "bore_r",
+      "pts": [
+       [
+        2.7529289321881345,
+        -3.8729289321881346,
+        0.0
+       ],
+       [
+        2.7656568542494924,
+        -3.8856568542494925,
+        0.0
+       ]
+      ],
+      "od": 2.99,
+      "mat": "bore"
+     },
+     {
+      "name": "ring_r",
+      "pts": [
+       [
+        1.6427712857252545,
+        -2.7627712857252544,
+        0.0
+       ],
+       [
+        1.8336901166456223,
+        -2.9536901166456224,
+        0.0
+       ]
+      ],
+      "od": 3.03,
+      "mat": "brass"
+     },
+     {
+      "name": "branch_r",
+      "pts": [
+       [
+        0.0,
+        -1.12,
+        0.0
+       ],
+       [
+        1.6427712857252545,
+        -2.7627712857252544,
+        0.0
+       ]
+      ],
+      "od": 3.03,
+      "mat": "brass"
+     }
+    ]
+   }
+  },
+  "materials": {
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "bore": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Zurn FDC2 spec sheet, straight body 4X212-FDC2-EX-SC: overall width 8, overall depth from the back face of the outlet hub to the front of the swivels 5, outlet hub diameter 5 (front view callout), weight 7.5 lb. Casting brass, EPDM gaskets, 4 in. NPT outlet, 2 x 2-1/2 in. inlets",
+   "measured": "plan view rendered at 300 dpi and read at 2x. The figure is not uniformly scaled: across it gives 55 px/in from the 8 dimension, front to back 60 px/in from the 5 dimension. The across scale is confirmed by the hub (273 px = 4.96 against the 5 callout), so each axis is scaled to its own dimension and the parts are FLAGGED as placed by ratio. Values +/-0.05: outlet hub 4.97 dia 0.80 deep, hub band 4.79 dia 0.54 deep, swivel 3.37 dia 1.31 long, its outer face centre 2.76 off the centreline and 3.88 in front of the back face, seat ring 3.03 dia 0.27 long, branch body drawn at the ring diameter along the swivel axis to the hub band (its axis meets the centreline 1.12 in front of the back face). Swivel bore 2.99 dia from the front view by ratio (bore ellipse 340 px against the swivel's 383 px, heights are not foreshortened, 0.888 x 3.37, the front view itself is drawn at its own scale so only the ratio is used, FLAGGED). Swivel axes drawn at 45 deg (the stretched figure shows 42.7 deg)",
+   "NOT SOURCED": "the open swivel bore is shown as a flat dark disc at the swivel face (rendering choice, value of the contact shadow), threads, seat, pin lugs on the swivels, clapper pin housing and boss under the body, casting fillets and the cast 300 lettering not modelled (swivels drawn as solid cylinders, the front view is drawn at a third scale and is not used). Branch body diameter taken equal to the seat ring. Brass is the named material, colour value a rendering choice (same value as other brass in specs.json). No caps or wall plate: the product is sold without them. Mounted with the outlet hub on the wall (back face at y 0), inlets toward the viewer. Exposed straight body chosen as the common form, flush FDCs with a plate and the 90 deg body are the alternatives"
+  }
+ },
+ "21-backflowf": {
+  "builder": "d21b_proc",
+  "name": "Double check detector backflow assembly, 4 in., flanged OS&Y gate valves (bypass not modelled)",
+  "products": [
+   {
+    "mfr": "Zurn (Wilkins)",
+    "cat": "4-350DA, Model 350DA 4 in. with flanged end OS&Y gate valves",
+    "desc": "Ductile iron double check detector assembly for fire protection lines, fusion epoxy finish, ASME B16.42 Class 150 flanged connections, metered 3/4 in. Model 950XLD bypass, ASSE 1048, CSA B64.5, UL and C-UL classified, FM approved, 175 psi. Zurn Industries Limited, Brampton, Ontario for Canada",
+    "urls": [
+     "https://www.zurn.com/products/water-control/backflow-preventers/350da/4-350da",
+     "https://files.zurn.com/spec-sheets/350da_spec.pdf"
+    ],
+    "file": "specs/zurn_wilkins_350DA_spec_2026-10-27.pdf",
+    "note": "Spec sheet 350DA_spec.pdf REV October 27, 2026, 3 pages, checked to be a PDF. Page 2 has the dimension figure (one generic figure for all sizes, flanged and 350DAG grooved) and table. Older sheet BF-350DA Rev Q 9/22 has the same table. Flange OD and drilling from specs/transam_P04-05_CL150_flanges_B16.5.pdf (Class 150, same OD and drilling as B16.42 named by Zurn)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "gate_in_fl0",
+      "axis": "x",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        -18.81
+       ],
+       [
+        4.5,
+        -18.81
+       ],
+       [
+        4.5,
+        -17.88
+       ],
+       [
+        0,
+        -17.88
+       ]
+      ]
+     },
+     {
+      "name": "gate_in_fl1",
+      "axis": "x",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        -10.68
+       ],
+       [
+        4.5,
+        -10.68
+       ],
+       [
+        4.5,
+        -9.75
+       ],
+       [
+        0,
+        -9.75
+       ]
+      ]
+     },
+     {
+      "name": "gate_in_hub",
+      "axis": "x",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        -17.91
+       ],
+       [
+        2.7,
+        -17.91
+       ],
+       [
+        2.7,
+        -10.65
+       ],
+       [
+        0,
+        -10.65
+       ]
+      ]
+     },
+     {
+      "name": "gate_in_hwrim",
+      "axis": "z",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       -14.28,
+       0.0
+      ],
+      "profile": [
+       [
+        4.95,
+        19.04
+       ],
+       [
+        5.3,
+        19.04
+       ],
+       [
+        5.3,
+        19.82
+       ],
+       [
+        4.95,
+        19.82
+       ]
+      ]
+     },
+     {
+      "name": "gate_in_hwweb",
+      "axis": "z",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       -14.28,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        19.3
+       ],
+       [
+        4.96,
+        19.3
+       ],
+       [
+        4.96,
+        19.56
+       ],
+       [
+        0,
+        19.56
+       ]
+      ]
+     },
+     {
+      "name": "gate_in_hwhub",
+      "axis": "z",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       -14.28,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        19.04
+       ],
+       [
+        0.9,
+        19.04
+       ],
+       [
+        0.9,
+        19.82
+       ],
+       [
+        0,
+        19.82
+       ]
+      ]
+     },
+     {
+      "name": "gate_out_fl0",
+      "axis": "x",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        9.75
+       ],
+       [
+        4.5,
+        9.75
+       ],
+       [
+        4.5,
+        10.68
+       ],
+       [
+        0,
+        10.68
+       ]
+      ]
+     },
+     {
+      "name": "gate_out_fl1",
+      "axis": "x",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        17.88
+       ],
+       [
+        4.5,
+        17.88
+       ],
+       [
+        4.5,
+        18.81
+       ],
+       [
+        0,
+        18.81
+       ]
+      ]
+     },
+     {
+      "name": "gate_out_hub",
+      "axis": "x",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        10.65
+       ],
+       [
+        2.7,
+        10.65
+       ],
+       [
+        2.7,
+        17.91
+       ],
+       [
+        0,
+        17.91
+       ]
+      ]
+     },
+     {
+      "name": "gate_out_hwrim",
+      "axis": "z",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       14.28,
+       0.0
+      ],
+      "profile": [
+       [
+        4.95,
+        19.04
+       ],
+       [
+        5.3,
+        19.04
+       ],
+       [
+        5.3,
+        19.82
+       ],
+       [
+        4.95,
+        19.82
+       ]
+      ]
+     },
+     {
+      "name": "gate_out_hwweb",
+      "axis": "z",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       14.28,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        19.3
+       ],
+       [
+        4.96,
+        19.3
+       ],
+       [
+        4.96,
+        19.56
+       ],
+       [
+        0,
+        19.56
+       ]
+      ]
+     },
+     {
+      "name": "gate_out_hwhub",
+      "axis": "z",
+      "mat": "gate",
+      "steps": 96,
+      "c": [
+       14.28,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        19.04
+       ],
+       [
+        0.9,
+        19.04
+       ],
+       [
+        0.9,
+        19.82
+       ],
+       [
+        0,
+        19.82
+       ]
+      ]
+     },
+     {
+      "name": "body",
+      "axis": "x",
+      "mat": "body",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        -9.75
+       ],
+       [
+        4.5,
+        -9.75
+       ],
+       [
+        4.5,
+        -8.93
+       ],
+       [
+        2.98,
+        -8.93
+       ],
+       [
+        2.98,
+        -7.08
+       ],
+       [
+        4.3,
+        -7.0
+       ],
+       [
+        4.57,
+        -6.6
+       ],
+       [
+        4.57,
+        1.6
+       ],
+       [
+        4.3,
+        2.05
+       ],
+       [
+        3.6,
+        2.05
+       ],
+       [
+        3.6,
+        2.42
+       ],
+       [
+        4.3,
+        3.0
+       ],
+       [
+        4.65,
+        4.9
+       ],
+       [
+        4.3,
+        6.9
+       ],
+       [
+        3.2,
+        7.45
+       ],
+       [
+        2.98,
+        7.45
+       ],
+       [
+        2.98,
+        8.93
+       ],
+       [
+        4.5,
+        8.93
+       ],
+       [
+        4.5,
+        9.75
+       ],
+       [
+        0,
+        9.75
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "gate_in_body",
+      "size": [
+       5.6,
+       7.6,
+       5.94
+      ],
+      "loc": [
+       -14.28,
+       0.0,
+       2.97
+      ],
+      "mat": "gate",
+      "bevel": 0.15
+     },
+     {
+      "name": "gate_in_bonnetfl",
+      "size": [
+       8.0,
+       9.5,
+       2.03
+      ],
+      "loc": [
+       -14.28,
+       0.0,
+       6.955
+      ],
+      "mat": "gate",
+      "bevel": 0.08
+     },
+     {
+      "name": "gate_in_yokefl",
+      "size": [
+       5.9,
+       3.92,
+       1.0
+      ],
+      "loc": [
+       -14.28,
+       0.0,
+       10.7
+      ],
+      "mat": "gate",
+      "bevel": 0.06
+     },
+     {
+      "name": "gate_in_post0",
+      "size": [
+       0.55,
+       0.55,
+       5.9
+      ],
+      "loc": [
+       -14.28,
+       -1.49,
+       14.15
+      ],
+      "mat": "gate",
+      "bevel": 0.04
+     },
+     {
+      "name": "gate_in_post1",
+      "size": [
+       0.55,
+       0.55,
+       5.9
+      ],
+      "loc": [
+       -14.28,
+       1.49,
+       14.15
+      ],
+      "mat": "gate",
+      "bevel": 0.04
+     },
+     {
+      "name": "gate_in_bush",
+      "size": [
+       2.24,
+       4.1,
+       1.94
+      ],
+      "loc": [
+       -14.28,
+       0.0,
+       18.07
+      ],
+      "mat": "gate",
+      "bevel": 0.06
+     },
+     {
+      "name": "gate_out_body",
+      "size": [
+       5.6,
+       7.6,
+       5.94
+      ],
+      "loc": [
+       14.28,
+       0.0,
+       2.97
+      ],
+      "mat": "gate",
+      "bevel": 0.15
+     },
+     {
+      "name": "gate_out_bonnetfl",
+      "size": [
+       8.0,
+       9.5,
+       2.03
+      ],
+      "loc": [
+       14.28,
+       0.0,
+       6.955
+      ],
+      "mat": "gate",
+      "bevel": 0.08
+     },
+     {
+      "name": "gate_out_yokefl",
+      "size": [
+       5.9,
+       3.92,
+       1.0
+      ],
+      "loc": [
+       14.28,
+       0.0,
+       10.7
+      ],
+      "mat": "gate",
+      "bevel": 0.06
+     },
+     {
+      "name": "gate_out_post0",
+      "size": [
+       0.55,
+       0.55,
+       5.9
+      ],
+      "loc": [
+       14.28,
+       -1.49,
+       14.15
+      ],
+      "mat": "gate",
+      "bevel": 0.04
+     },
+     {
+      "name": "gate_out_post1",
+      "size": [
+       0.55,
+       0.55,
+       5.9
+      ],
+      "loc": [
+       14.28,
+       1.49,
+       14.15
+      ],
+      "mat": "gate",
+      "bevel": 0.04
+     },
+     {
+      "name": "gate_out_bush",
+      "size": [
+       2.24,
+       4.1,
+       1.94
+      ],
+      "loc": [
+       14.28,
+       0.0,
+       18.07
+      ],
+      "mat": "gate",
+      "bevel": 0.06
+     },
+     {
+      "name": "drain_boss",
+      "size": [
+       2.97,
+       2.6,
+       1.33
+      ],
+      "loc": [
+       -2.415,
+       0.0,
+       -4.965
+      ],
+      "mat": "body",
+      "bevel": 0.08
+     }
+    ],
+    "cyls": [
+     {
+      "name": "gate_in_dome",
+      "d": 5.14,
+      "len": 2.23,
+      "loc": [
+       -14.28,
+       0.0,
+       9.085
+      ],
+      "axis": "z",
+      "mat": "gate",
+      "verts": 64,
+      "bevel": 0.1
+     },
+     {
+      "name": "gate_in_stem",
+      "d": 1.0,
+      "len": 11.3,
+      "loc": [
+       -14.28,
+       0.0,
+       16.85
+      ],
+      "axis": "z",
+      "mat": "stem",
+      "verts": 32,
+      "bevel": 0.02
+     },
+     {
+      "name": "gate_out_dome",
+      "d": 5.14,
+      "len": 2.23,
+      "loc": [
+       14.28,
+       0.0,
+       9.085
+      ],
+      "axis": "z",
+      "mat": "gate",
+      "verts": 64,
+      "bevel": 0.1
+     },
+     {
+      "name": "gate_out_stem",
+      "d": 1.0,
+      "len": 11.3,
+      "loc": [
+       14.28,
+       0.0,
+       16.85
+      ],
+      "axis": "z",
+      "mat": "stem",
+      "verts": 32,
+      "bevel": 0.02
+     },
+     {
+      "name": "cover",
+      "d": 8.76,
+      "len": 1.71,
+      "loc": [
+       -2.35,
+       0.0,
+       5.255
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 96,
+      "bevel": 0.12
+     }
+    ],
+    "circ": [
+     {
+      "name": "gate_in_bolts",
+      "axis": "x",
+      "n": 8,
+      "bc": 7.5,
+      "start_deg": 22.5,
+      "holes": {
+       "parts": [
+        "gate_in_fl0",
+        "gate_in_fl1"
+       ],
+       "d": 0.75,
+       "len": 1.2,
+       "c": [
+        -18.345,
+        -10.215
+       ]
+      }
+     },
+     {
+      "name": "gate_in_port",
+      "axis": "x",
+      "n": 1,
+      "bc": 0.0,
+      "holes": {
+       "parts": [
+        "gate_in_fl0"
+       ],
+       "d": 4.0,
+       "len": 1.6,
+       "c": [
+        -18.81
+       ],
+       "verts": 64
+      }
+     },
+     {
+      "name": "gate_out_bolts",
+      "axis": "x",
+      "n": 8,
+      "bc": 7.5,
+      "start_deg": 22.5,
+      "holes": {
+       "parts": [
+        "gate_out_fl0",
+        "gate_out_fl1"
+       ],
+       "d": 0.75,
+       "len": 1.2,
+       "c": [
+        10.215,
+        18.345
+       ]
+      }
+     },
+     {
+      "name": "gate_out_port",
+      "axis": "x",
+      "n": 1,
+      "bc": 0.0,
+      "holes": {
+       "parts": [
+        "gate_out_fl1"
+       ],
+       "d": 4.0,
+       "len": 1.6,
+       "c": [
+        18.81
+       ],
+       "verts": 64
+      }
+     },
+     {
+      "name": "body_bolts",
+      "axis": "x",
+      "n": 8,
+      "bc": 7.5,
+      "start_deg": 22.5,
+      "holes": {
+       "parts": [
+        "body",
+        "body"
+       ],
+       "d": 0.75,
+       "len": 1.0,
+       "c": [
+        -9.34,
+        9.34
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "materials": {
+   "gate": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "fire red already used in specs.json (28-pull lexan_red), Zurn's own 4 in. 350DA photo shows red gate valves, value FLAGGED NOT SOURCED"
+   },
+   "body": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "stem": {
+    "rgb": [
+     0.5841,
+     0.3712,
+     0.0685
+    ],
+    "rough": 0.35,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --gold)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Zurn 350DA table, 4 in.: A 37 5/8 overall with gate valves, B 19 1/2 body less gate valves, C 4 1/2, D 9 centreline to bypass side, E 22 1/2 centreline to stem top with OS&Y open (18 1/4 closed), F 6 centreline to bottom, G 8, weight 296 lb with flanged OS&Y gates. Gate valves full port. Class 150 4 in. flanges (Trans Am B16.5 table, same OD and drilling as the B16.42 Class 150 named by Zurn): OD 9.00, bolt circle 7.50, 8 holes 0.75",
+   "measured": "page 2 figure rendered at 400 dpi and read at 2x. Generic figure for all sizes: across the 4 in. row it gives A 26.8, B 27.4, D 25.7, F 26.7 px/in, used at 26.84 px/in, so every part below is FLAGGED as placed by ratio. Gate valves 9.06 face to face (A less B, halved, figure 8.87), centred 14.28 off the body centre, flanges 0.93 thick, hub 5.4 dia, gate body 5.6 along the pipe x 7.6 across to z 5.94, bonnet flange 8.0 x 9.5 x 2.03, bonnet dome 5.14 dia to z 10.2, yoke flange 5.9 x 3.9 x 1.0, two yoke posts 0.55 square at +/-1.49 to z 17.1, yoke bushing 2.24 x 4.1 to z 19.04, handwheel 10.6 dia (rim 0.35, 0.78 thick) at z 19.04 to 19.82, stem 1.0 dia. Body 19.50 face to face (table B): flanges 0.82 thick, hubs 5.96 dia, first check bowl 9.14 dia from 7.08 before to 2.05 past the centre, neck 7.2 dia, second check bowl 9.3 dia from 2.42 to 7.45, access cover 8.76 dia z 4.40 to 6.11 centred 2.35 upstream, drain boss under the first bowl",
+   "NOT SOURCED": "Conflicts: the figure draws the stem top at 25.1 against the table's E 22 1/2 and the flanges at 9.5 to 9.9 against the Class 150 OD 9.00, table and standard used. Bypass assembly (3/4 in. 950XLD double check, water meter, ball valves, risers and unions) NOT MODELLED: the two figure views do not agree on where its risers meet the body, so it is left out rather than invented. Bowl ends rounded by four profile points, first bowl drawn concentric (the figure hangs it 0.3 below the centreline), flange bolts and nuts, gate body taper, gland, wedge, supervisory switch bosses, lettering and flow arrow not modelled, handwheel spokes drawn as a solid web. Colours: Zurn names the coating (fusion epoxy) but no colour. Gate valves in the fire red already used in specs.json because Zurn's own photo shows them red (FLAGGED), body and cover colour not named so JZ house palette ink, stem colour not named so JZ house palette gold (JZ Electric house palette (jzelectric.ca --ink, --gold)). 4 in. chosen as the common fire service size, flanged OS&Y version is the standard configuration (grooved and butterfly valve versions are the alternatives)"
+  }
+ },
+ "21-drainaux": {
+  "builder": "d21b_proc",
+  "name": "Auxiliary drain (drum drip) for dry and preaction systems, 1 in., two ball valves, galvanized",
+  "products": [
+   {
+    "mfr": "AGF Manufacturing",
+    "cat": "COLLECTanDRAIN Model 5300A (galvanized), drawing M5300 rev 1",
+    "desc": "Pre-assembled auxiliary drain (drum drip, low point drain) for dry and preaction sprinkler systems, 1 in. NPT inlet and outlet, galvanized steel collector with NFPA 25 signage, two 1 in. brass quarter-turn ball valves with steel handles, steel drain plug, 300 psi, UL/ULC listed (EX27218), FM approved",
+    "urls": [
+     "https://agfmfg.com/collectandrain/auxiliary-drains/5300/",
+     "https://content.agfmfg.com/assets/Uploads/M5300.pdf",
+     "https://content.agfmfg.com/assets/Uploads/TechDataSheet-5300-5300ALBV.pdf"
+    ],
+    "file": "specs/agf_M5300_collectandrain_drawing_rev1.pdf",
+    "note": "Reference drawing M5300 rev 1 (02JUN2017, scale 1:6) and data sheet TDS-5300-5300ALBV 1/23 saved as specs/agf_TDS-5300-5300ALBV_1-23.pdf. Both checked to be PDFs"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "plug",
+      "d": 0.72,
+      "len": 0.6,
+      "loc": [
+       0,
+       0,
+       0.3
+      ],
+      "axis": "z",
+      "mat": "steel",
+      "verts": 32,
+      "bevel": 0.02
+     },
+     {
+      "name": "valve_lo_end",
+      "d": 1.6,
+      "len": 1.14,
+      "loc": [
+       0,
+       0,
+       1.17
+      ],
+      "axis": "z",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "valve_lo_body",
+      "d": 1.84,
+      "len": 1.26,
+      "loc": [
+       0,
+       0,
+       2.37
+      ],
+      "axis": "z",
+      "mat": "brass",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "hexnip_lo",
+      "d": 1.36,
+      "len": 0.6,
+      "loc": [
+       0,
+       0,
+       3.3
+      ],
+      "axis": "z",
+      "mat": "galv",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "coupling_lo",
+      "d": 1.66,
+      "len": 0.7,
+      "loc": [
+       0,
+       0,
+       3.95
+      ],
+      "axis": "z",
+      "mat": "galv",
+      "verts": 48,
+      "bevel": 0.03
+     },
+     {
+      "name": "ring_lo",
+      "d": 2.96,
+      "len": 0.9,
+      "loc": [
+       0,
+       0,
+       5.85
+      ],
+      "axis": "z",
+      "mat": "galv",
+      "verts": 64,
+      "bevel": 0.04
+     },
+     {
+      "name": "pipe",
+      "d": 2.38,
+      "len": 10.8,
+      "loc": [
+       0,
+       0,
+       11.7
+      ],
+      "axis": "z",
+      "mat": "sign",
+      "verts": 64,
+      "bevel": 0.0
+     },
+     {
+      "name": "ring_hi",
+      "d": 2.96,
+      "len": 0.76,
+      "loc": [
+       0,
+       0,
+       17.48
+      ],
+      "axis": "z",
+      "mat": "galv",
+      "verts": 64,
+      "bevel": 0.04
+     },
+     {
+      "name": "coupling_hi",
+      "d": 1.66,
+      "len": 0.34,
+      "loc": [
+       0,
+       0,
+       19.67
+      ],
+      "axis": "z",
+      "mat": "galv",
+      "verts": 48,
+      "bevel": 0.02
+     },
+     {
+      "name": "hexnip_hi",
+      "d": 1.36,
+      "len": 0.56,
+      "loc": [
+       0,
+       0,
+       20.12
+      ],
+      "axis": "z",
+      "mat": "galv",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "valve_hi_body",
+      "d": 1.92,
+      "len": 1.3,
+      "loc": [
+       0,
+       0,
+       21.05
+      ],
+      "axis": "z",
+      "mat": "brass",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "valve_hi_end",
+      "d": 1.62,
+      "len": 0.94,
+      "loc": [
+       0,
+       0,
+       22.17
+      ],
+      "axis": "z",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "stem_hi",
+      "d": 0.5,
+      "len": 0.25,
+      "loc": [
+       0,
+       -1.025,
+       21.2
+      ],
+      "axis": "y",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.01
+     },
+     {
+      "name": "stem_lo",
+      "d": 0.5,
+      "len": 0.25,
+      "loc": [
+       0,
+       -1.025,
+       2.3
+      ],
+      "axis": "y",
+      "mat": "brass",
+      "verts": 6,
+      "bevel": 0.01
+     }
+    ],
+    "alathe": [
+     {
+      "name": "cone_lo",
+      "axis": "z",
+      "mat": "galv",
+      "steps": 64,
+      "c": [
+       0,
+       0
+      ],
+      "profile": [
+       [
+        0,
+        4.26
+       ],
+       [
+        0.77,
+        4.26
+       ],
+       [
+        1.43,
+        5.7
+       ],
+       [
+        1.43,
+        5.5
+       ],
+       [
+        0,
+        5.5
+       ]
+      ]
+     },
+     {
+      "name": "cone_hi",
+      "axis": "z",
+      "mat": "galv",
+      "steps": 64,
+      "c": [
+       0,
+       0
+      ],
+      "profile": [
+       [
+        0,
+        17.86
+       ],
+       [
+        1.43,
+        17.86
+       ],
+       [
+        1.43,
+        18.06
+       ],
+       [
+        0.77,
+        19.2
+       ],
+       [
+        0,
+        19.2
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "lever_lo",
+      "size": [
+       2.62,
+       0.1,
+       0.74
+      ],
+      "loc": [
+       -2.21,
+       -1.2,
+       2.23
+      ],
+      "mat": "handle",
+      "bevel": 0.03
+     },
+     {
+      "name": "lever_hi",
+      "size": [
+       0.8,
+       0.1,
+       3.7
+      ],
+      "loc": [
+       0.0,
+       -1.2,
+       22.85
+      ],
+      "mat": "handle",
+      "bevel": 0.03
+     }
+    ]
+   }
+  },
+  "materials": {
+   "galv": {
+    "rgb": [
+     0.62,
+     0.63,
+     0.64
+    ],
+    "rough": 0.4,
+    "metal": 1.0,
+    "finish": "galv"
+   },
+   "brass": {
+    "rgb": [
+     0.8,
+     0.6,
+     0.32
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "steel": {
+    "rgb": [
+     0.62,
+     0.63,
+     0.64
+    ],
+    "rough": 0.4,
+    "metal": 1.0,
+    "finish": "galv"
+   },
+   "handle": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "fire red already used in specs.json (28-pull lexan_red), AGF's own photo shows red handles, value FLAGGED NOT SOURCED"
+   },
+   "sign": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "fire red already used in specs.json (28-pull lexan_red), AGF's own photo shows the NFPA signage on the collector in red, value FLAGGED NOT SOURCED"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "AGF drawing M5300 and TDS 5300 row: 23 7/8 overall draining, 22 5/8 overall collecting, 21 7/8 and 18 7/8 valve centre heights, 3 collector diameter, 3 1/2 lever reach from the centreline, 3 3/4 overall depth, 2 1/4, weight 8.4 lb. 1 in. NPT connections, body galvanized steel (5300A), valves brass, handles steel, drain plug steel",
+   "measured": "collecting view rendered at 300 dpi, scale 1:6 so 50 px per inch (22 5/8 = 1132 px, 50.03 px/in, collector 147 px = 2.94 against 3), values +/-0.03 in from the bottom of the drain plug: plug 0.72 dia 0.60 high, lower valve 1.60 end and 1.84 body to z 3.0, hex nipple 1.36 to z 3.6, coupling 1.66 to z 4.3, reducer cone 1.54 to 2.86 to z 5.7, collar ring 2.96 dia z 5.4 to 6.3, collector pipe 2.38 dia z 6.3 to 17.1, top collar and cone mirrored to z 19.2, coupling, hex nipple, top valve 1.92 body to z 21.7 and 1.62 end to 22.63, lower lever 2.6 long reaching 3.52 from the centreline (3 1/2 read), upper lever 0.80 wide to z 24.7",
+   "NOT SOURCED": "lever thickness 0.10 and their offset in front of the valve (stems 0.50 hex, 0.25 long), valve bodies drawn as round cylinders, pipe threads, NFPA signage lettering and the side stop on the lower valve not modelled. Colours: galvanized steel and brass are named, values are rendering choices (as other galvanized and brass parts in specs.json). Handles (steel, colour not named) and the signage band on the collector use the fire red already in specs.json because AGF's own photo shows them red, FLAGGED. Shown in the collecting position (supply valve open, drain closed). The drum drip of a dry or preaction system is the commercial auxiliary drain product, a plain capped valve on a wet system low point is the alternative"
+  }
+ },
+ "21-delugevalve": {
+  "builder": "d21b_proc",
+  "name": "Deluge valve, 4 in., grooved x grooved, bare valve (trim not modelled)",
+  "products": [
+   {
+    "mfr": "Victaulic",
+    "cat": "FireLock NXT Series 769N deluge valve, 4 in. (4.500 OD), bare valve configuration",
+    "desc": "Low differential latched clapper deluge valve, ductile iron body ASTM A536 grade 65-45-12, grooved x grooved, 1 1/2 to 8 in., up to 300 psi, dry pilot, wet pilot or electric release, available bare, pre-trimmed, as Vic-Quick Riser or in a Series 745 Fire-Pac cabinet",
+    "urls": [
+     "https://www.victaulic.com/products/series-769n-firelock-nxt-deluge-system-check-valve",
+     "https://assets.victaulic.com/assets/uploads/literature/31.81.pdf"
+    ],
+    "file": "specs/victaulic_31.81_series769N_deluge_RevC_2021-06.pdf",
+    "note": "Submittal 31.81 09697 Rev C updated 06/2021, checked to be a PDF (11 pages). Page 5 has the dimension figure (one generic drawing of the 4 in. valve with dry pilot trim, front, side and plan views) and the table. Page 1 product rendering cropped to specs/victaulic_769N_product_photo_31.81_p1.png (reference only, no colour taken from it)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "body",
+      "axis": "z",
+      "mat": "body",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        0
+       ],
+       [
+        2.25,
+        0
+       ],
+       [
+        2.25,
+        3.424
+       ],
+       [
+        4.1,
+        4.468
+       ],
+       [
+        4.1,
+        12.192
+       ],
+       [
+        2.6,
+        13.779
+       ],
+       [
+        2.25,
+        13.779
+       ],
+       [
+        2.25,
+        15.03
+       ],
+       [
+        0,
+        15.03
+       ]
+      ]
+     }
+    ],
+    "exty": [
+     {
+      "name": "cover",
+      "mat": "body",
+      "y0": -4.47,
+      "y1": -3.0,
+      "bevel": 0.06,
+      "pts": [
+       [
+        -2.15,
+        3.93
+       ],
+       [
+        2.15,
+        3.93
+       ],
+       [
+        3.65,
+        5.43
+       ],
+       [
+        3.65,
+        11.03
+       ],
+       [
+        2.15,
+        12.53
+       ],
+       [
+        -2.15,
+        12.53
+       ],
+       [
+        -3.65,
+        11.03
+       ],
+       [
+        -3.65,
+        5.43
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     {
+      "name": "window",
+      "size": [
+       3.8,
+       0.37,
+       3.674
+      ],
+      "loc": [
+       -0.188,
+       -4.585,
+       8.601
+      ],
+      "mat": "body",
+      "bevel": 0.08
+     }
+    ],
+    "cyls": [
+     {
+      "name": "bolt0",
+      "d": 1.3,
+      "len": 0.4,
+      "loc": [
+       -1.837,
+       -4.67,
+       11.858
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt1",
+      "d": 1.3,
+      "len": 0.4,
+      "loc": [
+       1.67,
+       -4.67,
+       11.858
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt2",
+      "d": 1.3,
+      "len": 0.4,
+      "loc": [
+       -3.257,
+       -4.67,
+       8.935
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt3",
+      "d": 1.3,
+      "len": 0.4,
+      "loc": [
+       3.132,
+       -4.67,
+       8.935
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt4",
+      "d": 1.3,
+      "len": 0.4,
+      "loc": [
+       -3.048,
+       -4.67,
+       5.72
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt5",
+      "d": 1.3,
+      "len": 0.4,
+      "loc": [
+       2.923,
+       -4.67,
+       5.72
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt6",
+      "d": 1.3,
+      "len": 0.4,
+      "loc": [
+       0.0,
+       -4.67,
+       4.76
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     }
+    ]
+   }
+  },
+  "materials": {
+   "body": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "steel": {
+    "rgb": [
+     0.55,
+     0.55,
+     0.56
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Victaulic 31.81 table, 4 in. (4.500 OD): A 15.03 valve body takeout (end to end, valve installed vertical, flow up), A1 19.85 with control valve, B 35.25, C 13.00, D 22.25, D1 13.50, E 11.00, F 4.75, G 8.50, H 26.75, K 7.50, weight 59.0 lb bare, 95.0 lb with trim. Grooved ends at pipe OD 4.500. Body ductile iron",
+   "measured": "page 5 figure rendered at 400 dpi, scale from A (360 px = 15.03 in, 23.95 px/in, other table dimensions give 22.5 to 23.5 px/in on the same figure so the generic drawing is about 4 percent loose, parts below placed by ratio): front view, body centreline x 567 px, inlet end y 682 px. Inlet hub and neck to z 3.42, body widening to z 4.47, body 8.35 wide (front view) and 8.0 across (plan) modelled round at 4.1 radius from z 4.47 to 12.19, shoulder to z 13.78, outlet hub to A. Cover plate 7.31 wide x 8.6 tall, z 3.93 to 12.53, front face 4.47 ahead of the axis (plan view), raised window 3.8 x 3.68, seven cover bolts 1.3 across at their drawn positions",
+   "NOT SOURCED": "groove profile (ends are plain cylinders), cover plate thickness and chamfers, window and bolt head projection (0.3 and 0.4), side taps, rear housing seen in plan, nameplate and all trim (gauges, actuator, drain valve, alarm test valve, drip cup) not modelled: trim is not dimensioned part by part and the bare valve is a sold configuration. Body colour not named in 31.81 (Victaulic rendering shows a dark body with orange couplings), so JZ house palette ink (JZ Electric house palette (jzelectric.ca --ink)). Bolt steel a rendering choice. Alternatives: Tyco DV-5A and Viking Model F-1 deluge valves, also usually installed with full trim"
+  }
+ },
+ "21-preactionvalve": {
+  "builder": "d21b_proc",
+  "name": "Preaction valve (diaphragm type), 4 in., flanged x flanged, bare valve (trim not modelled)",
+  "products": [
+   {
+    "mfr": "Johnson Controls (TYCO)",
+    "cat": "DV-5A diaphragm valve, 4 in. (DN100), flange x flange, as used in the DV-5A electric/pneumatic double interlock preaction system",
+    "desc": "Diaphragm style automatic water control valve for preaction and deluge systems, epoxy coated ductile iron body and diaphragm cover ASTM A536 grade 65-45-12, aluminum zinc coated steel cover fasteners, 20 to 300 psi, vertical installation, UL/C-UL listed, FM approved",
+    "urls": [
+     "https://www.tyco-fire.com/products-and-solutions/valves-devices-and-components/deluge-and-preaction-valves-and-components/dv5a_pretrim_preaction_valve_fsp/dv-5a-pretrim-preaction-valve",
+     "https://docs.johnsoncontrols.com/tycofire/api/khub/documents/8C2gZWFzGmMBdW4jm3~C7w/content"
+    ],
+    "file": "specs/tyco_tfp1461_dv-5a_ep_double_interlock_preaction_09-2026.pdf",
+    "note": "Technical data sheet TFP1461 September 2026 (docs.jci.com/tycofire/tfp1461), checked to be a PDF (21 pages). Page 4 Figure 3 has the take-out drawing of each size (front and side views), page 2 Table A the flange drilling. Page 1 product photo cropped to specs/tyco_dv-5a_product_photo_tfp1461_p1.png (shows red valves)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "alathe": [
+     {
+      "name": "fl_in",
+      "axis": "z",
+      "mat": "body",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        0.0
+       ],
+       [
+        4.55,
+        0.0
+       ],
+       [
+        4.55,
+        0.85
+       ],
+       [
+        0,
+        0.85
+       ]
+      ]
+     },
+     {
+      "name": "fl_out",
+      "axis": "z",
+      "mat": "body",
+      "steps": 96,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        15.9
+       ],
+       [
+        4.55,
+        15.9
+       ],
+       [
+        4.55,
+        16.75
+       ],
+       [
+        0,
+        16.75
+       ]
+      ]
+     },
+     {
+      "name": "neck",
+      "axis": "z",
+      "mat": "body",
+      "steps": 64,
+      "c": [
+       0.0,
+       0.0
+      ],
+      "profile": [
+       [
+        0,
+        0.85
+       ],
+       [
+        2.55,
+        0.85
+       ],
+       [
+        2.55,
+        15.9
+       ],
+       [
+        0,
+        15.9
+       ]
+      ]
+     },
+     {
+      "name": "dome",
+      "axis": "y",
+      "mat": "body",
+      "steps": 96,
+      "c": [
+       0.0,
+       8.45
+      ],
+      "profile": [
+       [
+        0,
+        -5.737
+       ],
+       [
+        2.0,
+        -5.662
+       ],
+       [
+        3.5,
+        -5.362
+       ],
+       [
+        4.5,
+        -4.737
+       ],
+       [
+        5.0,
+        -3.987
+       ],
+       [
+        0,
+        -3.987
+       ]
+      ]
+     }
+    ],
+    "circ": [
+     {
+      "name": "flbolts",
+      "axis": "z",
+      "n": 8,
+      "bc": 7.5,
+      "start_deg": 22.5,
+      "holes": {
+       "parts": [
+        "fl_in",
+        "fl_out"
+       ],
+       "d": 0.75,
+       "len": 1.2,
+       "c": [
+        0.425,
+        16.325
+       ]
+      }
+     }
+    ],
+    "exty": [
+     {
+      "name": "cover",
+      "mat": "body",
+      "y0": -3.987,
+      "y1": -1.738,
+      "bevel": 0.08,
+      "pts": [
+       [
+        -5.5,
+        2.05
+       ],
+       [
+        5.625,
+        2.05
+       ],
+       [
+        6.332,
+        2.343
+       ],
+       [
+        6.625,
+        3.05
+       ],
+       [
+        6.625,
+        14.0
+       ],
+       [
+        6.332,
+        14.707
+       ],
+       [
+        5.625,
+        15.0
+       ],
+       [
+        -5.5,
+        15.0
+       ],
+       [
+        -6.207,
+        14.707
+       ],
+       [
+        -6.5,
+        14.0
+       ],
+       [
+        -6.5,
+        3.05
+       ],
+       [
+        -6.207,
+        2.343
+       ]
+      ]
+     },
+     {
+      "name": "body",
+      "mat": "body",
+      "y0": -1.738,
+      "y1": 2.388,
+      "bevel": 0.15,
+      "pts": [
+       [
+        -5.5,
+        2.05
+       ],
+       [
+        5.625,
+        2.05
+       ],
+       [
+        6.332,
+        2.343
+       ],
+       [
+        6.625,
+        3.05
+       ],
+       [
+        6.625,
+        14.0
+       ],
+       [
+        6.332,
+        14.707
+       ],
+       [
+        5.625,
+        15.0
+       ],
+       [
+        -5.5,
+        15.0
+       ],
+       [
+        -6.207,
+        14.707
+       ],
+       [
+        -6.5,
+        14.0
+       ],
+       [
+        -6.5,
+        3.05
+       ],
+       [
+        -6.207,
+        2.343
+       ]
+      ]
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hub",
+      "d": 2.0,
+      "len": 0.45,
+      "loc": [
+       0.0,
+       -5.837,
+       8.45
+      ],
+      "axis": "y",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "nut0",
+      "d": 1.75,
+      "len": 0.55,
+      "loc": [
+       -5.2,
+       -4.262,
+       13.75
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "nut1",
+      "d": 1.75,
+      "len": 0.55,
+      "loc": [
+       5.125,
+       -4.262,
+       13.75
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "nut2",
+      "d": 1.75,
+      "len": 0.55,
+      "loc": [
+       -5.2,
+       -4.262,
+       3.375
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.03
+     },
+     {
+      "name": "nut3",
+      "d": 1.75,
+      "len": 0.55,
+      "loc": [
+       5.125,
+       -4.262,
+       3.375
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.03
+     }
+    ]
+   }
+  },
+  "materials": {
+   "body": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "fire red already used in specs.json (28-pull lexan_red, 28-hornstrobe abs_red), flagged NOT SOURCED, because the TFP1461 product photo shows red valves"
+   },
+   "steel": {
+    "rgb": [
+     0.6,
+     0.6,
+     0.61
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP1461 Figure 3: 4 in. take-out 16-3/4 in. (425 mm) for all end connections. Table A: ANSI B16.42 Class 150 flange drilling for 4 in., bolt circle 7.50, eight 0.75 holes. Weight 116 lb flange x flange. Body and cover epoxy coated ductile iron",
+   "measured": "Figure 3 4 in. drawing rendered at 1200 dpi, scale from the take-out (670 px = 16.75 in, 40.0 px/in, the drawn flange OD then measures 9.1): flanges 9.1 OD x 0.85 thick, neck 5.1 across between flange and body, cover and body outline 13.1 wide x 12.95 tall (z 2.05 to 15.0) with about 1.0 corner radius, cover plate from 4.0 to 1.74 ahead of the axis, body back face 2.39 behind the axis, diaphragm dome 10.0 dia bulging to 5.74 ahead of the axis, centred 8.45 above the inlet face, centre hub 2.0 dia to 6.07 ahead, four corner cover nuts 1.75 across at their drawn positions",
+   "NOT SOURCED": "the body behind the cover is modelled as the cover outline extruded (the side view shows tapered back corners, a rear boss and port bosses, not modelled), flange bolt hole angle, nut height 0.55, dome profile between the measured crown and rim, cover ribs, lifting lugs, hoist rings, ports and all preaction trim (solenoid, actuator, gauges, drain) not modelled because the trim is not dimensioned part by part and the bare valve is sold separately from its trim. Body colour: fire red already in specs.json, flagged NOT SOURCED, because the maker's own photo shows red valves. Nut finish a rendering choice. The same body serves deluge systems. Alternatives: Victaulic Series 769N preaction and Viking Model F-1 with preaction trim"
+  }
+ },
+ "21-jockeypump": {
+  "builder": "d21b_proc",
+  "name": "Jockey (pressure maintenance) pump, vertical multistage in-line, 1 1/4 in. ANSI flanges, 3 hp TEFC motor",
+  "products": [
+   {
+    "mfr": "Grundfos",
+    "cat": "CR 3-15, 3 hp, 3 phase TEFC, 1 1/4 in. 250 lb RF ANSI flanges",
+    "desc": "Vertical multistage in-line centrifugal pump, cast iron base and pump head, stainless steel AISI 304 sleeve, chamber stack and impellers, cartridge shaft seal, 60 Hz. The CR 3 range is a common choice for fire pump jockey (pressure maintenance) duty",
+    "urls": [
+     "https://www.gogrundfos.com/hubfs/GRUNDFOS%20PRODUCT%20GUIDES/CR%20Product%20Guide-USA.pdf?hsLang=en"
+    ],
+    "file": "specs/grundfos_CR_CRI_CRN_60Hz_data_booklet_USA_2022.pdf",
+    "note": "Grundfos data booklet CR, CRI, CRN 60 Hz (US), created 2022-03-18, checked to be a PDF (76 pages). Page 40 (Technical data CR 3) has the oval and ANSI dimensional sketches (one generic sketch for all CR 3 models, TM03 1451 2205) and the table"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "feet",
+      "size": [
+       5.56,
+       8.688,
+       0.8125
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       0.4062
+      ],
+      "mat": "iron",
+      "bevel": 0.05
+     },
+     {
+      "name": "base",
+      "size": [
+       5.56,
+       5.5,
+       4.0205
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       2.8228
+      ],
+      "mat": "iron",
+      "bevel": 0.25
+     },
+     {
+      "name": "tbox",
+      "size": [
+       2.265,
+       6.86,
+       6.86
+      ],
+      "loc": [
+       -5.5575,
+       0.0,
+       27.058
+      ],
+      "mat": "motor",
+      "bevel": 0.2
+     }
+    ],
+    "cyls": [
+     {
+      "name": "hub",
+      "d": 3.5,
+      "len": 7.987,
+      "loc": [
+       0.0,
+       0.0,
+       3.0
+      ],
+      "axis": "x",
+      "mat": "iron",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "fl_in",
+      "d": 5.5,
+      "len": 0.944,
+      "loc": [
+       -4.4655,
+       0.0,
+       3.0
+      ],
+      "axis": "x",
+      "mat": "iron",
+      "verts": 64,
+      "bevel": 0.04
+     },
+     {
+      "name": "fl_out",
+      "d": 5.5,
+      "len": 0.944,
+      "loc": [
+       4.4655,
+       0.0,
+       3.0
+      ],
+      "axis": "x",
+      "mat": "iron",
+      "verts": 64,
+      "bevel": 0.04
+     },
+     {
+      "name": "sleeve",
+      "d": 4.889,
+      "len": 11.182,
+      "loc": [
+       0.0,
+       0.0,
+       10.424
+      ],
+      "axis": "z",
+      "mat": "steel",
+      "verts": 64,
+      "bevel": 0.02
+     },
+     {
+      "name": "head",
+      "d": 5.667,
+      "len": 0.833,
+      "loc": [
+       0.0,
+       0.0,
+       16.4315
+      ],
+      "axis": "z",
+      "mat": "iron",
+      "verts": 64,
+      "bevel": 0.04
+     },
+     {
+      "name": "stool",
+      "d": 3.889,
+      "len": 4.722,
+      "loc": [
+       0.0,
+       0.0,
+       19.209
+      ],
+      "axis": "z",
+      "mat": "iron",
+      "verts": 48,
+      "bevel": 0.03
+     },
+     {
+      "name": "m_flange",
+      "d": 5.389,
+      "len": 1.029,
+      "loc": [
+       0.0,
+       0.0,
+       22.0845
+      ],
+      "axis": "z",
+      "mat": "motor",
+      "verts": 64,
+      "bevel": 0.03
+     },
+     {
+      "name": "m_body",
+      "d": 9.45,
+      "len": 9.604,
+      "loc": [
+       0.0,
+       0.0,
+       27.401
+      ],
+      "axis": "z",
+      "mat": "motor",
+      "verts": 96,
+      "bevel": 0.08
+     },
+     {
+      "name": "m_fan",
+      "d": 9.45,
+      "len": 3.087,
+      "loc": [
+       0.0,
+       0.0,
+       33.7465
+      ],
+      "axis": "z",
+      "mat": "motor",
+      "verts": 96,
+      "bevel": 0.3
+     }
+    ]
+   }
+  },
+  "materials": {
+   "iron": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "motor": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "steel": {
+    "rgb": [
+     0.62,
+     0.62,
+     0.63
+    ],
+    "rough": 0.25,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "Grundfos CR 3 table, CR 3-15 3 hp 3 phase ANSI: B1 21.57 (548) floor to motor mounting face, B1+B2 35.29 (896) overall, D1 9.45 (240) motor diameter, D2 6.69 (170) axis to terminal box face. Sketch: 9 7/8 flange face to flange face, port centreline 3 above the floor, feet 13/16 high, base footprint 8 11/16 deep, base 5 9/16 wide, flange OD 5 1/2, 1 1/4 in. 250 lb RF flanges. Materials: pump head and base cast iron, sleeve stainless steel AISI 304",
+   "measured": "page 40 ANSI sketch rendered at 300 dpi, generic for all CR 3 (scale 18.0 px/in from the 3 in. port height and the 9 7/8 port to port, 17.6 to 18.3 px/in), parts placed by ratio: base casting up to 4.83, flange thickness 0.94, flange hub 3.5 dia (the \u00f83 1/2 callout), sleeve 4.89 dia, pump head flange 5.67 dia x 0.83, motor stool 3.89 dia x 4.72 tall under B1, so the sleeve runs to 16.02, motor mounting flange 5.39 dia over 7.5 percent of B2, finned body 70 percent, fan cover 22.5 percent, terminal box over 35 to 85 percent of B2 from the top",
+   "NOT SOURCED": "terminal box width (set equal to its drawn height) and inner face, base casting depth (set to the 5 1/2 flange OD), flange bolt holes and raised face, staybolts, motor fins, fan cover shape, priming and drain plugs, coupling guard and nameplates not modelled. Motor and cast iron colour not named, so JZ house palette ink (JZ Electric house palette (jzelectric.ca --ink)), stainless sleeve finish a rendering choice. Alternatives: other CR 3 and CR 1 stage counts, and the end-suction jockey pumps sold with fire pump packages"
+  }
+ },
+ "21-firepump": {
+  "builder": "d21b_proc",
+  "name": "Fire pump, horizontal split case, 6x5x15, bare pump (driver and base not modelled)",
+  "products": [
+   {
+    "mfr": "Armstrong Fluid Technology (S.A. Armstrong Limited, Toronto)",
+    "cat": "Series 4600F horizontal split case fire pump, 6x5x15, bare pump",
+    "desc": "Horizontal split case fire pump, tilted parting casing, suction and discharge on one centreline, UL, ULC and FM listed, ANSI 125 lb standard flanges (discharge flange thickness to ANSI 250 lb), right hand shown",
+    "urls": [
+     "https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/fireset-horizontal-split-case-diesel-and-electric/f46-49_4600f_pump_submittal.pdf?la=en",
+     "https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/fireset-horizontal-split-case-diesel-and-electric/hsc_ed/f46-512_6x5x12f_mf_hf_hsced_submittal.pdf?la=en",
+     "https://armstrongfluidtechnology.com/~/media/documents/sales-and-marketing/solution-outlines/f46-12_hsc_firepump_4600f_50hz.pdf"
+    ],
+    "file": "specs/armstrong_f46.49_4600F_pump_submittal_2026-09-24.pdf",
+    "note": "Submittal f46.49 dated September 24, 2026, 2 pages, checked to be a PDF. Page 1 has the generic end and side views, pages 1 and 2 the table. Electric driven package submittal f46.512 (6x5x12F/MF/HF, February 04, 2026) kept as specs/armstrong_f46.512_4600F_6x5x12F_electric_submittal_2026-02-04.pdf but not used for geometry (see dim_sources). Photo from solution outline f46.12 page 1 kept as specs/armstrong_4600F_product_photo_f46.12_p1.png (reference for colour family only)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "extx": [
+     {
+      "name": "volute",
+      "pts": [
+       [
+        0.0,
+        22.5
+       ],
+       [
+        -3.619,
+        21.94
+       ],
+       [
+        -6.231,
+        20.261
+       ],
+       [
+        -8.097,
+        17.836
+       ],
+       [
+        -8.843,
+        14.851
+       ],
+       [
+        -8.843,
+        12.239
+       ],
+       [
+        -8.284,
+        9.254
+       ],
+       [
+        -6.978,
+        6.269
+       ],
+       [
+        -5.112,
+        3.657
+       ],
+       [
+        -2.873,
+        1.791
+       ],
+       [
+        0.0,
+        0.858
+       ],
+       [
+        3.097,
+        1.231
+       ],
+       [
+        5.709,
+        2.537
+       ],
+       [
+        7.575,
+        4.776
+       ],
+       [
+        9.067,
+        7.761
+       ],
+       [
+        9.627,
+        11.119
+       ],
+       [
+        9.44,
+        14.478
+       ],
+       [
+        8.321,
+        17.836
+       ],
+       [
+        6.455,
+        20.075
+       ],
+       [
+        3.843,
+        21.754
+       ]
+      ],
+      "len": 3.73,
+      "x0": 0.0,
+      "mat": "body",
+      "bevel": 0.12
+     }
+    ],
+    "cyls": [
+     {
+      "name": "casing",
+      "d": 10.1,
+      "len": 13.806,
+      "loc": [
+       0.112,
+       0,
+       12.5
+      ],
+      "axis": "x",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.1
+     },
+     {
+      "name": "brg_l",
+      "d": 8.8,
+      "len": 4.328,
+      "loc": [
+       -8.955,
+       0,
+       12.5
+      ],
+      "axis": "x",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.1
+     },
+     {
+      "name": "brg_r",
+      "d": 8.8,
+      "len": 4.254,
+      "loc": [
+       9.142,
+       0,
+       12.5
+      ],
+      "axis": "x",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.1
+     },
+     {
+      "name": "cap_l",
+      "d": 5.4,
+      "len": 1.381,
+      "loc": [
+       -11.8095,
+       0,
+       12.5
+      ],
+      "axis": "x",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.08
+     },
+     {
+      "name": "cap_r",
+      "d": 5.4,
+      "len": 1.418,
+      "loc": [
+       11.978,
+       0,
+       12.5
+      ],
+      "axis": "x",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.08
+     },
+     {
+      "name": "shaft",
+      "d": 1.63,
+      "len": 3.313,
+      "loc": [
+       14.3435,
+       0,
+       12.5
+      ],
+      "axis": "x",
+      "mat": "steel",
+      "verts": 32,
+      "bevel": 0.0
+     },
+     {
+      "name": "dis_neck",
+      "d": 6.45,
+      "len": 11.66,
+      "loc": [
+       0,
+       -7.83,
+       8.0
+      ],
+      "axis": "y",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "dis_flange",
+      "d": 11.0,
+      "len": 1.34,
+      "loc": [
+       0,
+       -14.33,
+       8.0
+      ],
+      "axis": "y",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "suc_neck",
+      "d": 7.46,
+      "len": 11.88,
+      "loc": [
+       0,
+       7.94,
+       8.0
+      ],
+      "axis": "y",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "suc_flange",
+      "d": 11.0,
+      "len": 1.12,
+      "loc": [
+       0,
+       14.44,
+       8.0
+      ],
+      "axis": "y",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "vent",
+      "d": 1.3,
+      "len": 0.687,
+      "loc": [
+       0,
+       0.0,
+       22.6565
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 32,
+      "bevel": 0.0
+     }
+    ],
+    "boxes": [
+     {
+      "name": "foot_a",
+      "size": [
+       14.0,
+       -2.462,
+       1.04
+      ],
+      "loc": [
+       0.0,
+       5.709,
+       0.52
+      ],
+      "mat": "body",
+      "bevel": 0.05
+     },
+     {
+      "name": "foot_b",
+      "size": [
+       14.0,
+       -2.426,
+       1.04
+      ],
+      "loc": [
+       0.0,
+       -5.877,
+       0.52
+      ],
+      "mat": "body",
+      "bevel": 0.05
+     }
+    ],
+    "exty": [
+     {
+      "name": "leg_a",
+      "pts": [
+       [
+        -7.015,
+        1.04
+       ],
+       [
+        7.09,
+        1.04
+       ],
+       [
+        4.664,
+        4.963
+       ],
+       [
+        -4.478,
+        4.776
+       ]
+      ],
+      "y0": 4.712,
+      "y1": 5.512,
+      "mat": "body",
+      "bevel": 0.03,
+      "shear": [
+       1.04,
+       0.0,
+       4.888,
+       -1.2
+      ]
+     },
+     {
+      "name": "leg_b",
+      "pts": [
+       [
+        -7.015,
+        1.04
+       ],
+       [
+        7.09,
+        1.04
+       ],
+       [
+        4.664,
+        4.963
+       ],
+       [
+        -4.478,
+        4.776
+       ]
+      ],
+      "y0": -5.512,
+      "y1": -4.712,
+      "mat": "body",
+      "bevel": 0.03,
+      "shear": [
+       1.04,
+       0.0,
+       4.888,
+       1.2
+      ]
+     }
+    ],
+    "holes": [
+     {
+      "part": "dis_flange",
+      "axis": "y",
+      "d": 0.82,
+      "len": 3.0,
+      "c": -14.3,
+      "pts": [
+       [
+        3.894,
+        9.613
+       ],
+       [
+        1.613,
+        11.894
+       ],
+       [
+        -1.613,
+        11.894
+       ],
+       [
+        -3.894,
+        9.613
+       ],
+       [
+        -3.894,
+        6.387
+       ],
+       [
+        -1.613,
+        4.106
+       ],
+       [
+        1.613,
+        4.106
+       ],
+       [
+        3.894,
+        6.387
+       ]
+      ]
+     },
+     {
+      "part": "dis_flange",
+      "axis": "y",
+      "d": 4.85,
+      "len": 3.0,
+      "c": -14.3,
+      "pts": [
+       [
+        0,
+        8.0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "body": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "fire red already in specs.json (28-pull), NOT SOURCED value, used because Armstrong's own photo (f46.12 cover) shows a red pump"
+   },
+   "steel": {
+    "rgb": [
+     0.55,
+     0.55,
+     0.56
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "f46.49 table, 6x5x15: suction 6, discharge 5, A 14.00, CP 28.50, D 12.50, E 12.00, O 23.00, S 4.50, U 1.63, W 16.00, X 15.00, Y 15.00, weight 525 lb. Suction flange OD 11.00 agrees with the Class 150 6 in. flange in specs/transam_P04-05_CL150_flanges_B16.5.pdf",
+   "measured": "f46.49 page 1 rendered at 400 dpi. Both views scale at 26.8 px/in from the table (front view: Y 401 px, X 403, A 376, E 322, O 613, D 333, S 120, side view: CP 765, W 430, A 378, E 322). These fit the 6x5x15 row on every dimension, so the generic figure is drawn to that size and 6x5x15 is modelled (the 6x5x12 row disagrees on O and D). Shaft at D 12.5 above the foot bottom, nozzle centreline S 4.5 below it. Volute outline traced from the end view (20 points), width 3.73 from the vent tower in the side view. Casing body 10.1 dia from x -6.79 to 7.01, bearing housings 8.8 dia, 4.33 long each, end caps 5.4 dia, shaft extension to W 16.0. Discharge flange 11.0 OD x 1.34 thick, bore 4.85, eight 0.82 holes on an 8.43 circle at 22.5 deg, as drawn. Suction flange 1.12 thick at Y 15.0. Nozzle necks 6.45 (discharge) and 7.46 (suction) at the flange. Feet pads 14.0 (A) x 2.46 x 1.04, legs 0.8 thick leaning in 1.2 from pad to casing. These parts are placed by ratio from the generic drawing",
+   "NOT SOURCED": "Volute modelled as one constant width extrusion (the real spiral widens toward the discharge), casing parting flange lugs, bearing bracket arms and windows, packing glands, tapped holes, drain boss, suction flange holes and nameplate not modelled. Driver, coupling, guard and baseplate not modelled: the f46.512 electric driven figure does not agree with its own table at any one scale (HB 58 at 18.1 px/in, HM 21.22 at 21.9 px/in, HG 4.00 at 26 px/in), so it is not to scale and the bare pump (a sold configuration in f46.49) is shown. Body colour not named by Armstrong, fire red reused from specs.json (28-pull) because Armstrong's own photo shows a red pump. Shaft steel a rendering choice. Alternatives: end suction and vertical in-line fire pumps (Armstrong 4700F, 4800F), and diesel driven packages"
+  }
+ },
+ "21-riserdry": {
+  "builder": "d21b_proc",
+  "name": "Dry riser: dry pipe valve, 4 in., flanged x flanged, bare valve (trim not modelled)",
+  "products": [
+   {
+    "mfr": "TYCO (Johnson Controls)",
+    "cat": "Model DPV-1 Dry Pipe Valve, 4 in. (DN100), flange x flange, ANSI B16.1 Class 125 drilling",
+    "desc": "External resetting differential dry pipe valve, offset single clapper, ductile iron, vertical installation flow up, 250 psi, UL and C-UL listed, FM approved, flange x flange, flange x groove or groove x groove",
+    "urls": [
+     "https://www.tyco-fire.com/products-and-solutions/valves-devices-and-components/dry-system-valves/dpv1_fis/dpv-1-pre-trim-dry-pipe-valve",
+     "https://firealarm.com/wp-content/uploads/2025/10/TFP1020_01_2025.pdf",
+     "https://docs.jci.com/tycofire/tfp1020"
+    ],
+    "file": "specs/tyco_tfp1020_dpv-1_dry_pipe_valve_01-2025.pdf",
+    "note": "TFP1020 January 2025, 20 pages, checked to be a PDF. Distributor copy (firealarm.com) of the TYCO data sheet, the TYCO page links the same document number. Page 17 Figure 6 part 2 has the 4 in. valve with semi-assembled trim, side and front views. Page 5 Table A has the flange drilling"
+   }
+  ],
+  "dims": {
+   "site": {
+    "exty": [
+     {
+      "name": "body",
+      "pts": [
+       [
+        -2.375,
+        11.95
+       ],
+       [
+        2.5,
+        11.95
+       ],
+       [
+        2.825,
+        11.075
+       ],
+       [
+        3.625,
+        10.2
+       ],
+       [
+        4.5,
+        8.95
+       ],
+       [
+        5.125,
+        7.45
+       ],
+       [
+        5.425,
+        5.95
+       ],
+       [
+        5.5,
+        4.45
+       ],
+       [
+        5.375,
+        3.7
+       ],
+       [
+        2.125,
+        3.45
+       ],
+       [
+        2.125,
+        2.825
+       ],
+       [
+        -2.325,
+        2.825
+       ],
+       [
+        -2.625,
+        3.45
+       ],
+       [
+        -3.875,
+        3.7
+       ],
+       [
+        -3.925,
+        4.7
+       ],
+       [
+        -3.625,
+        6.95
+       ],
+       [
+        -3.125,
+        9.7
+       ],
+       [
+        -2.875,
+        10.95
+       ],
+       [
+        -2.575,
+        11.7
+       ]
+      ],
+      "y0": -4.6,
+      "y1": 4.55,
+      "mat": "body",
+      "bevel": 0.35
+     },
+     {
+      "name": "cover",
+      "pts": [
+       [
+        -3.375,
+        8.325
+       ],
+       [
+        4.125,
+        8.325
+       ],
+       [
+        4.625,
+        7.825
+       ],
+       [
+        4.625,
+        4.2
+       ],
+       [
+        4.125,
+        3.7
+       ],
+       [
+        -3.375,
+        3.7
+       ],
+       [
+        -3.875,
+        4.2
+       ],
+       [
+        -3.875,
+        7.825
+       ]
+      ],
+      "y0": -5.35,
+      "y1": -4.4,
+      "mat": "body",
+      "bevel": 0.08
+     },
+     {
+      "name": "window",
+      "pts": [
+       [
+        -2.375,
+        7.325
+       ],
+       [
+        3.125,
+        7.325
+       ],
+       [
+        3.75,
+        6.7
+       ],
+       [
+        3.75,
+        5.45
+       ],
+       [
+        3.125,
+        4.825
+       ],
+       [
+        -2.375,
+        4.825
+       ],
+       [
+        -3.0,
+        5.45
+       ],
+       [
+        -3.0,
+        6.7
+       ]
+      ],
+      "y0": -5.6,
+      "y1": -5.2,
+      "mat": "body",
+      "bevel": 0.06
+     }
+    ],
+    "cyls": [
+     {
+      "name": "fl_bot",
+      "d": 9.0,
+      "len": 0.45,
+      "loc": [
+       0,
+       0,
+       0.225
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.04
+     },
+     {
+      "name": "fl_bot_hub",
+      "d": 8.35,
+      "len": 0.375,
+      "loc": [
+       0,
+       0,
+       0.6375
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.03
+     },
+     {
+      "name": "neck_bot",
+      "d": 4.45,
+      "len": 2.625,
+      "loc": [
+       0,
+       0,
+       2.1375
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "fl_top",
+      "d": 9.0,
+      "len": 0.475,
+      "loc": [
+       0,
+       0,
+       13.3875
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.04
+     },
+     {
+      "name": "fl_top_hub",
+      "d": 8.35,
+      "len": 0.4,
+      "loc": [
+       0,
+       0,
+       12.95
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.03
+     },
+     {
+      "name": "neck_top",
+      "d": 4.9,
+      "len": 1.8,
+      "loc": [
+       0,
+       0,
+       11.85
+      ],
+      "axis": "z",
+      "mat": "body",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "bolt0",
+      "d": 1.0392,
+      "len": 0.4,
+      "loc": [
+       -2.75,
+       -5.5,
+       7.775
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt1",
+      "d": 1.0392,
+      "len": 0.4,
+      "loc": [
+       0.375,
+       -5.5,
+       7.95
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt2",
+      "d": 1.0392,
+      "len": 0.4,
+      "loc": [
+       3.625,
+       -5.5,
+       7.775
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt3",
+      "d": 1.0392,
+      "len": 0.4,
+      "loc": [
+       -3.175,
+       -5.5,
+       4.5
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt4",
+      "d": 1.0392,
+      "len": 0.4,
+      "loc": [
+       0.375,
+       -5.5,
+       4.25
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     },
+     {
+      "name": "bolt5",
+      "d": 1.0392,
+      "len": 0.4,
+      "loc": [
+       4.075,
+       -5.5,
+       4.5
+      ],
+      "axis": "y",
+      "mat": "steel",
+      "verts": 6,
+      "bevel": 0.02
+     }
+    ],
+    "holes": [
+     {
+      "part": "fl_bot",
+      "axis": "z",
+      "d": 0.75,
+      "len": 2.0,
+      "c": 0.2,
+      "pts": [
+       [
+        3.465,
+        1.435
+       ],
+       [
+        1.435,
+        3.465
+       ],
+       [
+        -1.435,
+        3.465
+       ],
+       [
+        -3.465,
+        1.435
+       ],
+       [
+        -3.465,
+        -1.435
+       ],
+       [
+        -1.435,
+        -3.465
+       ],
+       [
+        1.435,
+        -3.465
+       ],
+       [
+        3.465,
+        -1.435
+       ]
+      ]
+     },
+     {
+      "part": "fl_top",
+      "axis": "z",
+      "d": 0.75,
+      "len": 2.0,
+      "c": 13.4,
+      "pts": [
+       [
+        3.465,
+        1.435
+       ],
+       [
+        1.435,
+        3.465
+       ],
+       [
+        -1.435,
+        3.465
+       ],
+       [
+        -3.465,
+        1.435
+       ],
+       [
+        -3.465,
+        -1.435
+       ],
+       [
+        -1.435,
+        -3.465
+       ],
+       [
+        1.435,
+        -3.465
+       ],
+       [
+        3.465,
+        -1.435
+       ]
+      ]
+     },
+     {
+      "part": "fl_top",
+      "axis": "z",
+      "d": 4.03,
+      "len": 2.0,
+      "c": 13.4,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "materials": {
+   "body": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "steel": {
+    "rgb": [
+     0.55,
+     0.55,
+     0.56
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "TFP1020 Figure 6 part 2, 4 in.: takeout FxF 13-5/8 (346.1 mm), trim envelope 12 and 14 (front view), 12 and 6 (side view), 17-1/4 and 2-1/2 heights. Table A, ANSI B16.1 Class 125: bolt circle 7.50, eight 0.75 holes. Weight FxF without trim 77 lb",
+   "measured": "page 17 rendered at 400 dpi, scale 40.0 px/in from the takeout (545 px = 13.625 in, the 12 and 14 in. trim dimensions give 39.8 and 40.4, the side view takeout 39.85). Flanges 9.0 OD (359 px), plate 0.45 to 0.48 thick plus a 8.35 dia hub step to 0.83 to 0.88. Top neck 4.9 dia, bottom neck 4.45 dia. Body front outline (19 points) traced from the front view, offset to the right of the axis as drawn (offset clapper housing), depth 9.15 from the side view (4.6 ahead of the axis, 4.55 behind). Handhole cover 8.5 x 4.6 standing 0.75 proud, raised window 6.75 x 2.5, six cover bolts 0.9 across flats at their drawn positions",
+   "NOT SOURCED": "Body corners in the side view are rounded by a 0.35 bevel rather than traced, grooves, tapped ports, reset knob and nameplate not modelled. All trim (gauges, valves, drip funnel, alarm line) not modelled: not dimensioned part by part, the bare valve is sold separately (TFP1020 lists valve weights without trim). Body colour not named by TYCO, so JZ Electric house palette ink. Bolt steel a rendering choice. Alternatives: Victaulic Series 768N FireLock NXT, Viking Model F-1 dry valves, and complete dry valve risers with control valve and trim"
+  }
+ },
+ "21-riserwet": {
+  "builder": "d21b_proc",
+  "name": "Wet riser: sprinkler riser manifold, 4 in. grooved, with test and drain, gauge and flow switch",
+  "products": [
+   {
+    "mfr": "AGF Manufacturing Inc.",
+    "cat": "RiserPACK Model 8011 commercial, 4 in. groove x groove, steel, with locking pressure relief valve, 8482A-L (K5.6), drawing M8011C-L-400G rev 0",
+    "desc": "Pre-assembled floor control riser manifold for NFPA 13 wet systems, schedule 10 steel, rolled grooves, Model 2511 TESTanDRAIN 2 in. groove x groove with Model 7000L pressure relief valve, Model 7500 gauge with 7600 3-way valve, saddle water flow switch, 300 psi, UL/ULC listed and FM approved",
+    "urls": [
+     "https://agfmfg.com/riserpack/nfpa-13-commercial-systems/8011",
+     "https://content.agfmfg.com/assets/Uploads/M8011CS_pdf.zip",
+     "https://content.agfmfg.com/assets/Uploads/TechDataSheet-RiserPACK-COM.pdf"
+    ],
+    "file": "specs/agf_M8011C-L-400G_4in_riserpack_drawing_rev0.pdf",
+    "note": "Drawing M8011C-L-400G rev 0 dated 14MAR2022, scale 1:6, taken from the zip of steel drawings (M8011CS_pdf.zip), checked to be a PDF (1 page, front, side and plan views plus a colour render). Data sheet TDS-RiserPACK-COM v2 3/23 kept as specs/agf_TDS-RiserPACK-COM_v2_3-23.pdf (table: 4 in. steel A 14, B 19, C 8, D 6-7/8, E 17-1/8)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "pipe",
+      "d": 4.5,
+      "len": 14.0,
+      "loc": [
+       0,
+       0,
+       7.0
+      ],
+      "axis": "z",
+      "mat": "red",
+      "verts": 64,
+      "bevel": 0.03
+     },
+     {
+      "name": "branch",
+      "d": 2.375,
+      "len": 3.305,
+      "loc": [
+       -2.6525,
+       0,
+       10.004
+      ],
+      "axis": "x",
+      "mat": "red",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "coupling",
+      "d": 3.37,
+      "len": 1.875,
+      "loc": [
+       -5.2425,
+       0,
+       10.004
+      ],
+      "axis": "x",
+      "mat": "ink",
+      "verts": 8,
+      "bevel": 0.08
+     },
+     {
+      "name": "td_inlet",
+      "d": 2.375,
+      "len": 0.375,
+      "loc": [
+       -6.3675,
+       0,
+       10.004
+      ],
+      "axis": "x",
+      "mat": "gold",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "td_body",
+      "d": 2.88,
+      "len": 5.849,
+      "loc": [
+       -7.995,
+       0,
+       8.8945
+      ],
+      "axis": "z",
+      "mat": "gold",
+      "verts": 48,
+      "bevel": 0.08
+     },
+     {
+      "name": "td_outlet",
+      "d": 2.355,
+      "len": 1.5,
+      "loc": [
+       -7.995,
+       0,
+       5.22
+      ],
+      "axis": "z",
+      "mat": "gold",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "td_cap",
+      "d": 2.3,
+      "len": 0.675,
+      "loc": [
+       -7.995,
+       0,
+       12.1565
+      ],
+      "axis": "z",
+      "mat": "gold",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "prv",
+      "d": 1.43,
+      "len": 3.225,
+      "loc": [
+       -7.995,
+       0,
+       14.1065
+      ],
+      "axis": "z",
+      "mat": "gold",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "g_case",
+      "d": 3.9,
+      "len": 1.17,
+      "loc": [
+       5.745,
+       -0.18,
+       15.149
+      ],
+      "axis": "y",
+      "mat": "ink",
+      "verts": 48,
+      "bevel": 0.05
+     },
+     {
+      "name": "g_face",
+      "d": 3.6,
+      "len": 0.05,
+      "loc": [
+       5.745,
+       -0.77,
+       15.149
+      ],
+      "axis": "y",
+      "mat": "opal",
+      "verts": 64,
+      "bevel": 0.0
+     },
+     {
+      "name": "g_stem",
+      "d": 0.55,
+      "len": 0.675,
+      "loc": [
+       5.745,
+       0,
+       12.8315
+      ],
+      "axis": "z",
+      "mat": "gold",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "g_nipple",
+      "d": 0.55,
+      "len": 2.67,
+      "loc": [
+       3.435,
+       0,
+       11.744
+      ],
+      "axis": "x",
+      "mat": "gold",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "g_wheel",
+      "d": 1.92,
+      "len": 0.449,
+      "loc": [
+       5.745,
+       0.0,
+       9.9445
+      ],
+      "axis": "z",
+      "mat": "ink",
+      "verts": 6,
+      "bevel": 0.05
+     },
+     {
+      "name": "fs_saddle",
+      "d": 3.0,
+      "len": 1.12,
+      "loc": [
+       1.96,
+       0,
+       4.77
+      ],
+      "axis": "x",
+      "mat": "red",
+      "verts": 8,
+      "bevel": 0.1
+     },
+     {
+      "name": "fs_neck",
+      "d": 2.55,
+      "len": 1.875,
+      "loc": [
+       3.4575,
+       0,
+       4.77
+      ],
+      "axis": "x",
+      "mat": "red",
+      "verts": 48,
+      "bevel": 0.0
+     },
+     {
+      "name": "g_vstem",
+      "d": 0.4,
+      "len": 0.675,
+      "loc": [
+       5.745,
+       0.0,
+       10.507
+      ],
+      "axis": "z",
+      "mat": "gold",
+      "verts": 24,
+      "bevel": 0.0
+     }
+    ],
+    "boxes": [
+     {
+      "name": "g_valve",
+      "size": [
+       2.025,
+       0.975,
+       1.65
+      ],
+      "loc": [
+       5.7825,
+       0.0225,
+       11.669
+      ],
+      "mat": "gold",
+      "bevel": 0.05
+     },
+     {
+      "name": "fs_box",
+      "size": [
+       2.625,
+       3.495,
+       5.55
+      ],
+      "loc": [
+       5.7075,
+       0.0075,
+       5.52
+      ],
+      "mat": "red",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "red": {
+    "rgb": [
+     0.5,
+     0.025,
+     0.03
+    ],
+    "rough": 0.4,
+    "metal": 0.0,
+    "finish": "enamel",
+    "src": "fire red already in specs.json (28-pull), NOT SOURCED value, used because AGF's own drawing render shows a red manifold"
+   },
+   "gold": {
+    "rgb": [
+     0.5841,
+     0.3712,
+     0.0685
+    ],
+    "rough": 0.35,
+    "metal": 1.0,
+    "finish": "plated",
+    "src": "JZ Electric house palette (jzelectric.ca --gold)"
+   },
+   "ink": {
+    "rgb": [
+     0.0075,
+     0.0065,
+     0.0086
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --ink)"
+   },
+   "opal": {
+    "rgb": [
+     0.7682,
+     0.7529,
+     0.7084
+    ],
+    "rough": 0.3,
+    "metal": 0.0,
+    "finish": "plastic",
+    "src": "JZ Electric house palette (jzelectric.ca --opal)"
+   },
+   "contact_shadow": {
+    "rgb": [
+     0.012,
+     0.012,
+     0.012
+    ],
+    "rough": 0.9
+   }
+  },
+  "dim_sources": {
+   "read": "M8011C-L-400G: body 14 long, 4-1/2 OD, overall height 17-1/8, branch centreline 11-3/4 above the bottom, test and drain outlet bottom 4-1/2, envelope 11-3/4 left and 7 right of the axis, gauge 5-3/4 right, plan 19-3/8 x 6-5/8, weight 25.6 lb",
+   "measured": "drawing rendered at 400 dpi, scale 1:6 gives 66.67 px/in, checked on 11-3/4 (784 px), 7 (466 px), 4-1/2 (300 px) and 14 (934 px). Branch 2.375 dia to a 3.37 x 1.88 coupling, TESTanDRAIN body 2.88 dia from z 5.97 to 11.82 with 2.36 grooved outlet down to 4.47, cap 2.3, relief valve 1.43 dia to z 15.72. Gauge 3.9 dia x 1.17 thick centred 5.75 out at z 15.15, on a 0.55 nipple at z 11.74 with a 2.0 x 0.97 x 1.65 valve block and 1.92 handwheel. Flow switch box 2.63 x 3.5 x 5.55 (z 2.75 to 8.3), saddle 3.0 dia and neck 2.55 dia at z 4.77, valve stem 0.4 dia from the block down to the handwheel",
+   "NOT SOURCED": "Pipe grooves, sight glass, test and drain ball valve lever and drain hose, gauge dial markings, flow switch U-bolts, saddle ears and screws not modelled. Coupling, test and drain body, valve and gauge parts simplified to cylinders and boxes. Body colour not named by AGF, fire red reused from specs.json (28-pull) because AGF's render on the drawing shows a red manifold. Brass and bronze trim in JZ Electric house palette gold (jzelectric.ca --gold), coupling, gauge case and handwheel in JZ ink (jzelectric.ca --ink), gauge face JZ opal (jzelectric.ca --opal). Alternatives: Victaulic Series 747M FireLock floor control assembly, Viking riser manifold"
+  }
+ }
+}
