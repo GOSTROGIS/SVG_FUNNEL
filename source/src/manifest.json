@@ -7017,7 +7017,7 @@
    "id": "22-valvebalancing",
    "name": "Balancing valve",
    "class": "physical",
-   "status": "ready",
+   "status": "done",
    "round": 2,
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: 2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale",
@@ -7029,7 +7029,28 @@
     "https://amp.xylem.com/asset/a55d32d4-5f5d-427f-b023-2db2184d069e/Circuit-Setter-Plus-Calibrated-Balance-Valves-Submittal-A-549LFP-J.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (3.06 W x 2.17 D x 3.12 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 8.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 8.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-valvebalancing.png",
+    "web": "renders\\22-valvebalancing-240.webp",
+    "hero": "renders\\22-valvebalancing-hero.png",
+    "heroweb": "renders\\22-valvebalancing-hero-960.webp",
+    "turn": "renders\\22-valvebalancing-turn.webp"
+   },
+   "bytes": {
+    "still": 547448,
+    "web": 7422,
+    "hero": 610082,
+    "heroweb": 10336,
+    "turn": 234016
+   },
+   "rendered": "2026-12-09 07:58:21",
+   "times": {
+    "still_s": 61.4,
+    "hero_s": 59.7,
+    "turn_s": 44.8
+   },
+   "machine": "gabriel-pc"
   },
   "22-trapprimer": {
    "id": "22-trapprimer",
@@ -7224,7 +7245,7 @@
   "22-co": {
    "id": "22-co",
    "name": "Cleanout",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1440 drawing is generic for all sizes, A is only the nominal pipe size.",
    "generic": true,
@@ -7235,7 +7256,28 @@
     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/18636-source/639027033640000000/es-wd-co-200-r.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (7 dia x 5.5 in. (axis z)), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-co.png",
+    "web": "renders\\22-co-240.webp",
+    "hero": "renders\\22-co-hero.png",
+    "heroweb": "renders\\22-co-hero-960.webp",
+    "turn": "renders\\22-co-turn.webp"
+   },
+   "bytes": {
+    "still": 475755,
+    "web": 6966,
+    "hero": 607602,
+    "heroweb": 8994,
+    "turn": 253602
+   },
+   "rendered": "2026-12-09 08:02:18",
+   "times": {
+    "still_s": 53.0,
+    "hero_s": 58.8,
+    "turn_s": 45.1
+   },
+   "machine": "gabriel-pc"
   },
   "22-rd": {
    "id": "22-rd",
@@ -7279,7 +7321,7 @@
   "22-eyewash": {
    "id": "22-eyewash",
    "name": "Eyewash station",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width.",
    "generic": true,
@@ -7290,12 +7332,33 @@
     "https://media.bradleycorp.com/view/8982/Bradley_Eyewash_S19-230_B.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (15.875 W x 10.75 D x 14.875 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.9 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.9 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-eyewash.png",
+    "web": "renders\\22-eyewash-240.webp",
+    "hero": "renders\\22-eyewash-hero.png",
+    "heroweb": "renders\\22-eyewash-hero-960.webp",
+    "turn": "renders\\22-eyewash-turn.webp"
+   },
+   "bytes": {
+    "still": 538180,
+    "web": 7176,
+    "hero": 609374,
+    "heroweb": 10026,
+    "turn": 238622
+   },
+   "rendered": "2026-12-09 08:06:12",
+   "times": {
+    "still_s": 54.9,
+    "hero_s": 58.8,
+    "turn_s": 44.5
+   },
+   "machine": "gabriel-pc"
   },
   "22-valveprv": {
    "id": "22-valveprv",
    "name": "Pressure reducing valve",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins 70XL figure is not to scale and disagrees with its table.",
    "generic": true,
@@ -7306,12 +7369,33 @@
     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/20383-source/639119464590000000/es-lf25aub-pdf.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (5.3125 W x 3.125 D x 7 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 4.1 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 4.1 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-valveprv.png",
+    "web": "renders\\22-valveprv-240.webp",
+    "hero": "renders\\22-valveprv-hero.png",
+    "heroweb": "renders\\22-valveprv-hero-960.webp",
+    "turn": "renders\\22-valveprv-turn.webp"
+   },
+   "bytes": {
+    "still": 555664,
+    "web": 7338,
+    "hero": 611029,
+    "heroweb": 9518,
+    "turn": 224546
+   },
+   "rendered": "2026-12-09 08:10:04",
+   "times": {
+    "still_s": 53.8,
+    "hero_s": 58.3,
+    "turn_s": 46.5
+   },
+   "machine": "gabriel-pc"
   },
   "22-valvemixing": {
    "id": "22-valvemixing",
    "name": "Thermostatic mixing valve",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table.",
    "generic": true,
@@ -7322,7 +7406,28 @@
     "https://d1gwoui0vzuwqz.cloudfront.net/userfiles/documents/product/s/sym7-200_specsheet.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (5.9375 W x 3.3125 D x 8.9375 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-valvemixing.png",
+    "web": "renders\\22-valvemixing-240.webp",
+    "hero": "renders\\22-valvemixing-hero.png",
+    "heroweb": "renders\\22-valvemixing-hero-960.webp",
+    "turn": "renders\\22-valvemixing-turn.webp"
+   },
+   "bytes": {
+    "still": 555885,
+    "web": 7456,
+    "hero": 612242,
+    "heroweb": 9280,
+    "turn": 222770
+   },
+   "rendered": "2026-12-09 08:13:52",
+   "times": {
+    "still_s": 53.7,
+    "hero_s": 56.8,
+    "turn_s": 43.8
+   },
+   "machine": "gabriel-pc"
   },
   "22-strainerp": {
    "id": "22-strainerp",
@@ -7334,7 +7439,7 @@
   "22-union": {
    "id": "22-union",
    "name": "Union",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: NIBCO 733 gives one dimension only.",
    "generic": true,
@@ -7345,7 +7450,28 @@
     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/12332-source/639254037290000000/es-lf3001a-pdf.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (1.625 dia x 2.125 in. (axis x)), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-union.png",
+    "web": "renders\\22-union-240.webp",
+    "hero": "renders\\22-union-hero.png",
+    "heroweb": "renders\\22-union-hero-960.webp",
+    "turn": "renders\\22-union-turn.webp"
+   },
+   "bytes": {
+    "still": 486067,
+    "web": 7746,
+    "hero": 612226,
+    "heroweb": 11152,
+    "turn": 271994
+   },
+   "rendered": "2026-12-09 08:17:56",
+   "times": {
+    "still_s": 54.7,
+    "hero_s": 59.5,
+    "turn_s": 46.2
+   },
+   "machine": "gabriel-pc"
   },
   "22-hosebibb": {
    "id": "22-hosebibb",
@@ -7357,7 +7483,7 @@
   "22-ejectorpump": {
    "id": "22-ejectorpump",
    "name": "Sewage ejector",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zoeller 267 current sheet has no drawing.",
    "generic": true,
@@ -7368,7 +7494,28 @@
     "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/LE50-60Hz-Series_EN.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (10.9 W x 7.5 D x 12 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-ejectorpump.png",
+    "web": "renders\\22-ejectorpump-240.webp",
+    "hero": "renders\\22-ejectorpump-hero.png",
+    "heroweb": "renders\\22-ejectorpump-hero-960.webp",
+    "turn": "renders\\22-ejectorpump-turn.webp"
+   },
+   "bytes": {
+    "still": 550677,
+    "web": 7392,
+    "hero": 609511,
+    "heroweb": 9880,
+    "turn": 230754
+   },
+   "rendered": "2026-12-09 08:21:45",
+   "times": {
+    "still_s": 53.8,
+    "hero_s": 58.7,
+    "turn_s": 43.8
+   },
+   "machine": "gabriel-pc"
   },
   "25-sensoroccupancy": {
    "id": "25-sensoroccupancy",
@@ -8215,7 +8362,7 @@
    "id": "22-backflowp",
    "name": "Backflow preventer",
    "class": "physical",
-   "status": "ready",
+   "status": "done",
    "round": 2,
    "hold": "",
    "prior_hold": "no published envelope: the Watts ES-LF009 sheet on file (dl22e/lf009.pdf) gives A, B, C, D, L, M, N in side view only, no width across the pipe. Earlier reason: 2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built",
@@ -8227,7 +8374,28 @@
     "https://d2yn8sruhmqjt4.cloudfront.net/userfiles/documents/inriver/original/679641_rplf4a_spec_guide_11.2025.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (12.625 W x 3.125 D x 7.375 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-backflowp.png",
+    "web": "renders\\22-backflowp-240.webp",
+    "hero": "renders\\22-backflowp-hero.png",
+    "heroweb": "renders\\22-backflowp-hero-960.webp",
+    "turn": "renders\\22-backflowp-turn.webp"
+   },
+   "bytes": {
+    "still": 492648,
+    "web": 7266,
+    "hero": 613495,
+    "heroweb": 9920,
+    "turn": 258584
+   },
+   "rendered": "2026-12-09 08:25:45",
+   "times": {
+    "still_s": 51.8,
+    "hero_s": 59.4,
+    "turn_s": 46.7
+   },
+   "machine": "gabriel-pc"
   },
   "22-showerp": {
    "id": "22-showerp",
@@ -8384,7 +8552,7 @@
   "22-wc": {
    "id": "22-wc",
    "name": "Water closet",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "discontinued: Kohler K-3999 Highline (spec sheet US-CA 2026-11-12, copy specs/kohler_K-3999_highline_spec_US-CA_2026-11-12_discontinued.pdf, from https://techcomm.kohler.com/techcomm/pdf/K-3999_spec_US-CA_Kohler_en.pdf) is watermarked DISCONTINUED. Its drawing gives 18-1/8 W (tank) x 29-3/4 D x 31-1/4 H in., not used because the product is discontinued and no Kohler replacement is named on the sheet (task C follow-up 2026-12-08)",
    "generic": true,
@@ -8395,7 +8563,28 @@
     "https://techcomm.kohler.com/techcomm/pdf/K-78279_spec_US-CA_Kohler_en.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (18.0625 W x 29.5625 D x 30.375 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-wc.png",
+    "web": "renders\\22-wc-240.webp",
+    "hero": "renders\\22-wc-hero.png",
+    "heroweb": "renders\\22-wc-hero-960.webp",
+    "turn": "renders\\22-wc-turn.webp"
+   },
+   "bytes": {
+    "still": 548089,
+    "web": 7404,
+    "hero": 611879,
+    "heroweb": 9310,
+    "turn": 232928
+   },
+   "rendered": "2026-12-09 08:29:36",
+   "times": {
+    "still_s": 52.0,
+    "hero_s": 57.7,
+    "turn_s": 47.0
+   },
+   "machine": "gabriel-pc"
   },
   "22-urinal": {
    "id": "22-urinal",
@@ -8474,7 +8663,7 @@
   "22-fs": {
    "id": "22-fs",
    "name": "Floor sink",
-   "status": "ready",
+   "status": "done",
    "hold": "",
    "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan.",
    "generic": true,
@@ -8485,7 +8674,28 @@
     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/17888-source/639110975990000000/es-wd-fs-730.pdf"
    ],
    "note": "generic: form sized to the maker's published envelope (12 W x 12 D x 8.375 H in.), not the product shape (held-items maker swap 2026-12-09)",
-   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM",
+   "outputs": {
+    "still": "renders\\22-fs.png",
+    "web": "renders\\22-fs-240.webp",
+    "hero": "renders\\22-fs-hero.png",
+    "heroweb": "renders\\22-fs-hero-960.webp",
+    "turn": "renders\\22-fs-turn.webp"
+   },
+   "bytes": {
+    "still": 514268,
+    "web": 7332,
+    "hero": 616664,
+    "heroweb": 10640,
+    "turn": 248356
+   },
+   "rendered": "2026-12-09 08:33:30",
+   "times": {
+    "still_s": 53.8,
+    "hero_s": 58.5,
+    "turn_s": 44.7
+   },
+   "machine": "gabriel-pc"
   },
   "26-support": {
    "id": "26-support",
