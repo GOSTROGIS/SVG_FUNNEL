@@ -7017,10 +7017,19 @@
    "id": "22-valvebalancing",
    "name": "Balancing valve",
    "class": "physical",
-   "status": "skip",
+   "status": "ready",
    "round": 2,
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: 2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale",
-   "prior_hold": "2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale"
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: 2026-12-08: Watts LFCSM-61-S (ES-LFCSM-61-S, 2017) has one generic drawing for all sizes whose proportions match no table row (drawn C/A 0.52 and D/A 0.27 against 0.54 and 0.18 for 3/4 in.), so the memory plate, handle and body would be placed by ratio. Caleffi 132 is hydronic only (not potable) with an insulation shell. Retry with a sheet that draws one size to scale",
+   "generic": true,
+   "product": [
+    "Bell & Gossett (Xylem) Circuit Setter Plus CB-3/4 LF (part 117415LF)"
+   ],
+   "sources": [
+    "https://amp.xylem.com/asset/a55d32d4-5f5d-427f-b023-2db2184d069e/Circuit-Setter-Plus-Calibrated-Balance-Valves-Submittal-A-549LFP-J.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (3.06 W x 2.17 D x 3.12 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 8.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-trapprimer": {
    "id": "22-trapprimer",
@@ -7209,15 +7218,24 @@
    "id": "21-hosevalve",
    "name": "Hose valve",
    "status": "skip",
-   "hold": "no published envelope: the National Fire A55E/A56E sheet on file (tools_d21c/dl/nf_a56e.pdf) gives handwheel diameter A, height B and width E, the body depth is not published. Earlier reason: National Fire A56E sheet gives no body depth.",
-   "prior_hold": "National Fire A56E sheet gives no body depth."
+   "hold": "no published body depth: checked Potter Roemer 4060-4065 sheet (2024-01-07, specs/potterroemer_4060-4065_2024-01-07.pdf, gives handwheel dia A 5, height B 8-1/2 closed, outlet face C 2-5/8, outlet height D 2-3/4 for 4065) and Croker 5000 series p5-3 (specs/croker_5000_series_angle_hose_valves_p5-3.pdf, letters E and F point at the plan view with no stated meaning), plus National Fire A56E on file. None dimensions the body front to back, and using the handwheel diameter as depth would assume the body fits inside it (2026-12-09)",
+   "prior_hold": "no published envelope: the National Fire A55E/A56E sheet on file (tools_d21c/dl/nf_a56e.pdf) gives handwheel diameter A, height B and width E, the body depth is not published. Earlier reason: National Fire A56E sheet gives no body depth."
   },
   "22-co": {
    "id": "22-co",
    "name": "Cleanout",
-   "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1440 drawing is generic for all sizes, A is only the nominal pipe size.",
-   "prior_hold": "Zurn Z1440 drawing is generic for all sizes, A is only the nominal pipe size."
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1440 drawing is generic for all sizes, A is only the nominal pipe size.",
+   "generic": true,
+   "product": [
+    "Watts CO-200-R-4 (no hub)"
+   ],
+   "sources": [
+    "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/18636-source/639027033640000000/es-wd-co-200-r.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (7 dia x 5.5 in. (axis z)), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-rd": {
    "id": "22-rd",
@@ -7261,51 +7279,96 @@
   "22-eyewash": {
    "id": "22-eyewash",
    "name": "Eyewash station",
-   "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width.",
-   "prior_hold": "Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width."
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Guardian G1750/G1760 drawings do not show the valve piping or the bracket arm width.",
+   "generic": true,
+   "product": [
+    "Bradley S19-230B"
+   ],
+   "sources": [
+    "https://media.bradleycorp.com/view/8982/Bradley_Eyewash_S19-230_B.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (15.875 W x 10.75 D x 14.875 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.9 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-valveprv": {
    "id": "22-valveprv",
    "name": "Pressure reducing valve",
-   "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins 70XL figure is not to scale and disagrees with its table.",
-   "prior_hold": "Zurn Wilkins 70XL figure is not to scale and disagrees with its table."
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins 70XL figure is not to scale and disagrees with its table.",
+   "generic": true,
+   "product": [
+    "Watts LF25AUB-Z3 3/4 in."
+   ],
+   "sources": [
+    "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/20383-source/639119464590000000/es-lf25aub-pdf.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (5.3125 W x 3.125 D x 7 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 4.1 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-valvemixing": {
    "id": "22-valvemixing",
    "name": "Thermostatic mixing valve",
-   "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table.",
-   "prior_hold": "Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table."
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Wilkins ZW1070XL figure is not to scale and disagrees with its table.",
+   "generic": true,
+   "product": [
+    "Symmons TempControl 7-200"
+   ],
+   "sources": [
+    "https://d1gwoui0vzuwqz.cloudfront.net/userfiles/documents/product/s/sym7-200_specsheet.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (5.9375 W x 3.3125 D x 8.9375 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-strainerp": {
    "id": "22-strainerp",
    "name": "Strainer",
    "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Apollo 59LF gives length only.",
-   "prior_hold": "Apollo 59LF gives length only."
+   "hold": "no published width across the pipe: checked NIBCO T-221-A (specs/nibco_T-S-221-A_2021-10-04.pdf, gives B 3.25 length and C 2.15 height for 3/4 in., A is the solder length), Watts LF777SI (ES-LF777SI 1939, A length, B screen leg, C plug only) and Apollo 59 (length only) (2026-12-09)",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Apollo 59LF gives length only."
   },
   "22-union": {
    "id": "22-union",
    "name": "Union",
-   "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: NIBCO 733 gives one dimension only.",
-   "prior_hold": "NIBCO 733 gives one dimension only."
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: NIBCO 733 gives one dimension only.",
+   "generic": true,
+   "product": [
+    "Watts LF3001A 3/4 in."
+   ],
+   "sources": [
+    "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/12332-source/639254037290000000/es-lf3001a-pdf.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (1.625 dia x 2.125 in. (axis x)), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral cylinder sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-hosebibb": {
    "id": "22-hosebibb",
    "name": "Hose bibb",
    "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Woodford 17 gives no head or handle dimensions.",
-   "prior_hold": "Woodford 17 gives no head or handle dimensions."
+   "hold": "no third dimension: checked Woodford Model 24 (specs/woodford_model24_SS24.105_2026-10.pdf, rough-in 3 in. projection x 4 in. height, no width), Woodford 25 and 65/67 catalogues (rough-in lengths only), Zurn Z1341 and Prier C-155 (no head envelope) (2026-12-09)",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Woodford 17 gives no head or handle dimensions."
   },
   "22-ejectorpump": {
    "id": "22-ejectorpump",
    "name": "Sewage ejector",
-   "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zoeller 267 current sheet has no drawing.",
-   "prior_hold": "Zoeller 267 current sheet has no drawing."
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zoeller 267 current sheet has no drawing.",
+   "generic": true,
+   "product": [
+    "Liberty Pumps LE51A"
+   ],
+   "sources": [
+    "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/LE50-60Hz-Series_EN.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (10.9 W x 7.5 D x 12 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "25-sensoroccupancy": {
    "id": "25-sensoroccupancy",
@@ -8145,17 +8208,26 @@
    "class": "physical",
    "status": "skip",
    "round": 2,
-   "hold": "no published envelope: the Mainline ML-4963A submittal on file (dl22e/fp.pdf) gives A, B, C, D, E and Z1 along the flow only, the body width across the flow is not published. Earlier reason: 2026-12-08: Mainline ML-4963A fullport submittal (Edmonton, ABS black) dimensions the side section only (A 11-1/2, B 15-1/4, D 13-1/2), the body width across the flow and its plan shape are not drawn or dimensioned",
-   "prior_hold": "2026-12-08: Mainline ML-4963A fullport submittal (Edmonton, ABS black) dimensions the side section only (A 11-1/2, B 15-1/4, D 13-1/2), the body width across the flow and its plan shape are not drawn or dimensioned"
+   "hold": "no published width across the flow: checked MIFAB BV1000 (specs/mifab_BV1000_spec_2026-04-09.pdf, side section with A to I only), Canplas and IPEX bulletins (A to D along the flow and height), Zurn Z1091 (end of line type), plus Mainline ML-4963A on file (2026-12-09)",
+   "prior_hold": "no published envelope: the Mainline ML-4963A submittal on file (dl22e/fp.pdf) gives A, B, C, D, E and Z1 along the flow only, the body width across the flow is not published. Earlier reason: 2026-12-08: Mainline ML-4963A fullport submittal (Edmonton, ABS black) dimensions the side section only (A 11-1/2, B 15-1/4, D 13-1/2), the body width across the flow and its plan shape are not drawn or dimensioned"
   },
   "22-backflowp": {
    "id": "22-backflowp",
    "name": "Backflow preventer",
    "class": "physical",
-   "status": "skip",
+   "status": "ready",
    "round": 2,
-   "hold": "no published envelope: the Watts ES-LF009 sheet on file (dl22e/lf009.pdf) gives A, B, C, D, L, M, N in side view only, no width across the pipe. Earlier reason: 2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built",
-   "prior_hold": "2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built"
+   "hold": "",
+   "prior_hold": "no published envelope: the Watts ES-LF009 sheet on file (dl22e/lf009.pdf) gives A, B, C, D, L, M, N in side view only, no width across the pipe. Earlier reason: 2026-12-08: Watts ES-LF009 2611 gives one generic side pictorial for 1/2 to 2 in. with A, B, C, D, L, M, N, the body, relief valve, access cover and unions have no cross-section or plan view, so their shapes across the pipe cannot be built",
+   "generic": true,
+   "product": [
+    "Apollo (Aalberts) RPLF4A34, part 4ALF204A2F"
+   ],
+   "sources": [
+    "https://d2yn8sruhmqjt4.cloudfront.net/userfiles/documents/inriver/original/679641_rplf4a_spec_guide_11.2025.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (12.625 W x 3.125 D x 7.375 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.8 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-showerp": {
    "id": "22-showerp",
@@ -8312,10 +8384,18 @@
   "22-wc": {
    "id": "22-wc",
    "name": "Water closet",
-   "status": "skip",
-   "hold": "discontinued: Kohler K-3999 Highline (spec sheet US-CA 2026-11-12, copy specs/kohler_K-3999_highline_spec_US-CA_2026-11-12_discontinued.pdf, from https://techcomm.kohler.com/techcomm/pdf/K-3999_spec_US-CA_Kohler_en.pdf) is watermarked DISCONTINUED. Its drawing gives 18-1/8 W (tank) x 29-3/4 D x 31-1/4 H in., not used because the product is discontinued and no Kohler replacement is named on the sheet (task C follow-up 2026-12-08)",
-   "prior_hold": "Kohler K-3999 Highline sheet is marked discontinued and gives only an envelope and rough-in points for the shaped bowl and tank.",
-   "refetch_tried": "2026-12-08"
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "discontinued: Kohler K-3999 Highline (spec sheet US-CA 2026-11-12, copy specs/kohler_K-3999_highline_spec_US-CA_2026-11-12_discontinued.pdf, from https://techcomm.kohler.com/techcomm/pdf/K-3999_spec_US-CA_Kohler_en.pdf) is watermarked DISCONTINUED. Its drawing gives 18-1/8 W (tank) x 29-3/4 D x 31-1/4 H in., not used because the product is discontinued and no Kohler replacement is named on the sheet (task C follow-up 2026-12-08)",
+   "generic": true,
+   "product": [
+    "Kohler K-78279 Highline Arc"
+   ],
+   "sources": [
+    "https://techcomm.kohler.com/techcomm/pdf/K-78279_spec_US-CA_Kohler_en.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (18.0625 W x 29.5625 D x 30.375 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "22-urinal": {
    "id": "22-urinal",
@@ -8394,9 +8474,18 @@
   "22-fs": {
    "id": "22-fs",
    "name": "Floor sink",
-   "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan.",
-   "prior_hold": "Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan."
+   "status": "ready",
+   "hold": "",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Zurn Z1900 sheet has a section only: the grate slot pattern and the body corners are not drawn in plan.",
+   "generic": true,
+   "product": [
+    "Watts FS-730"
+   ],
+   "sources": [
+    "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/17888-source/639110975990000000/es-wd-fs-730.pdf"
+   ],
+   "note": "generic: form sized to the maker's published envelope (12 W x 12 D x 8.375 H in.), not the product shape (held-items maker swap 2026-12-09)",
+   "check": "quick 512 px still 2026-12-09 (4 spp, 3.7 s): builds and renders, one neutral box sized to the published envelope, render metadata note GENERIC FORM"
   },
   "26-support": {
    "id": "26-support",
@@ -8511,8 +8600,8 @@
    "id": "22-pipeanchor",
    "name": "Pipe anchor",
    "status": "skip",
-   "hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Pipe anchors are fabricated to the engineer's detail, no catalogue anchor with a to-scale drawing was found in one try.",
-   "prior_hold": "Pipe anchors are fabricated to the engineer's detail, no catalogue anchor with a to-scale drawing was found in one try."
+   "hold": "no catalogue anchor with a published to-scale drawing found: Anvil hanger catalogue anchors, Metraflex guide and anchor brochure (tables for pipe guides, I-beam anchors are custom) and HoldRite catalogue checked, anchors remain fabricated to the engineer's detail (2026-12-09)",
+   "prior_hold": "no published envelope: no overall envelope in any maker source on file. Earlier reason: Pipe anchors are fabricated to the engineer's detail, no catalogue anchor with a to-scale drawing was found in one try."
   },
   "26-clockrecep": {
    "id": "26-clockrecep",

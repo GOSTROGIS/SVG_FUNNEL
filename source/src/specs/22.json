@@ -6699,5 +6699,663 @@
    "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 60.0 W x 30.25 D x 14.5 H in.. front toward the camera (-Y), back face on y 0, up +Z",
    "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: basin, apron, rim flange, lumbar support and drain. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
   }
+ },
+ "22-valvebalancing": {
+  "builder": "d3233_site",
+  "name": "Calibrated balance valve, 3/4 in. NPT, lead free, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 3.06,
+    "d": 2.17,
+    "h": 3.12
+   },
+   "envelope_text": "3.06 W x 2.17 D x 3.12 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Bell & Gossett (Xylem)",
+    "cat": "Circuit Setter Plus CB-3/4 LF (part 117415LF)",
+    "desc": "Lead-free calibrated balance valve, 3/4 in. NPT, memory stop, readout valves, potable and HVAC use",
+    "urls": [
+     "https://amp.xylem.com/asset/a55d32d4-5f5d-427f-b023-2db2184d069e/Circuit-Setter-Plus-Calibrated-Balance-Valves-Submittal-A-549LFP-J.pdf"
+    ],
+    "file": "specs/bellgossett_circuit_setter_plus_A-549LFP-J_2026-03.pdf",
+    "note": "Submittal A-549LFP J (InDesign file dated 2026-03-06), checked to be a PDF (4 pages), dimensions on page 3"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       3.06,
+       2.17,
+       3.12
+      ],
+      "loc": [
+       0.0,
+       -1.085,
+       1.56
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.065
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Submittal A-549LFP J p3 table, CB-3/4 LF (NPT) row: A 3.06 in. (77.7 mm) length end to end (top view), B 2.17 in. (55.1 mm) width across the pipe including the handle (end view), C 3.12 in. (79.2 mm) height from body bottom to readout valve tops (top view). Table tolerance +/- 0.125 in.",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 3.06 W x 2.17 D x 3.12 H in.. pipe along X, front toward the camera (-Y), back face on y 0, bottom on z 0",
+   "NOT SOURCED": "edge round 0.065 in. (rendering choice), not modelled: body, handle, memory stop plate, readout valves, drain port, end threads, pipe centreline height (not dimensioned). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-co": {
+  "builder": "d3233_site",
+  "name": "Floor cleanout with round adjustable top, 4 in. no hub, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 7.0,
+    "len": 5.5
+   },
+   "envelope_text": "7 dia x 5.5 in. (axis z)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Watts",
+    "cat": "CO-200-R-4 (no hub)",
+    "desc": "Epoxy coated cast iron floor cleanout, 5 in. round adjustable gasketed nickel bronze top, brass gasketed plug, no hub outlet",
+    "urls": [
+     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/18636-source/639027033640000000/es-wd-co-200-r.pdf"
+    ],
+    "file": "specs/watts_ES-WD-CO-200-R_2410.pdf",
+    "note": "Engineering specification ES-WD-CO-200-R 2410 (2024), checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 7.0,
+      "len": 5.5,
+      "loc": [
+       0.0,
+       0.0,
+       2.75
+      ],
+      "axis": "z",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "ES-WD-CO-200-R drawing: overall diameter 7 in. (178) across the body flange, top 5-1/8 in. (130), Chart A NH body height 4-3/4 in. (121) for 2, 3 and 4 in. pipe, top adjustment above the body min 3/4 in. (19) max 2-1/2 in. (64). Envelope height 5.5 in. = 4-3/4 Chart A plus the 3/4 minimum top setting, round body so the generic form is a cylinder of the 7 in. diameter",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 7 dia x 5.5 in. (axis z). axis vertical (+Z), bottom on z 0, top set at the published minimum adjustment",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: stepped body, flange, 5-1/8 in. scoriated top, plug, side tapping, no hub outlet. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "choice": "top adjustment set at the published minimum 3/4 in. (range 3/4 to 2-1/2 in.), FLAGGED"
+  }
+ },
+ "22-eyewash": {
+  "builder": "d3233_site",
+  "name": "Eyewash unit, unmounted, stainless steel bowl, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 15.875,
+    "d": 10.75,
+    "h": 14.875
+   },
+   "envelope_text": "15.875 W x 10.75 D x 14.875 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Bradley",
+    "cat": "S19-230B",
+    "desc": "Unmounted eyewash unit with 10-3/4 in. stainless steel bowl, twin soft-flow heads, stay-open ball valve with push handle, 1-1/4 in. tailpiece",
+    "urls": [
+     "https://media.bradleycorp.com/view/8982/Bradley_Eyewash_S19-230_B.pdf"
+    ],
+    "file": "specs/bradley_S19-230_S19-230B_2024-02-14.pdf",
+    "note": "Bradley sheet Bradley_Eyewash_S19-230_B dated 2/14/2024, checked to be a PDF (2 pages), drawing on page 2"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       15.875,
+       10.75,
+       14.875
+      ],
+      "loc": [
+       0.0,
+       -5.375,
+       7.4375
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Page 2, Model S19-230B: plan bowl diameter 10-3/4 in. (273), overall length bowl plus push handle 15-7/8 in. (403), height sprayheads top to valve line 7-3/8 in. (187) plus tailpiece 7-1/2 in. (191) = 14-7/8 in. overall. Plan depth taken as the bowl diameter, the push handle sits within it in the plan view",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 15.875 W x 10.75 D x 14.875 H in.. front toward the camera (-Y), back face on y 0, bottom (tailpiece end) on z 0",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: round bowl, sprayheads, covers, ball valve, push handle, tailpiece, suggested 36 in. mounting height (shown standing on z 0). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-valveprv": {
+  "builder": "d3233_site",
+  "name": "Water pressure reducing valve, 3/4 in., single union, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 5.3125,
+    "d": 3.125,
+    "h": 7.0
+   },
+   "envelope_text": "5.3125 W x 3.125 D x 7 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Watts",
+    "cat": "LF25AUB-Z3 3/4 in.",
+    "desc": "Lead free water pressure reducing valve with integral strainer, union inlet, bypass, Z3 sealed spring cage",
+    "urls": [
+     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/20383-source/639119464590000000/es-lf25aub-pdf.pdf"
+    ],
+    "file": "specs/watts_ES-LF25AUB_2324.pdf",
+    "note": "Engineering specification ES-LF25AUB 2324 (2023), checked to be a PDF (2 pages), dimensions on page 2"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       5.3125,
+       3.125,
+       7.0
+      ],
+      "loc": [
+       0.0,
+       -1.5625,
+       3.5
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.094
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Page 2 table, 3/4 in. row: A1 5-5/16 in. (135) length single union less fitting, C (Max) 7 in. (178) overall height, D 1-1/2 in. (38) pipe centreline to body bottom, G 3-1/8 in. (79) width across the pipe (end view). F 9-7/16 in. includes the optional gauge and is not used",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 5.3125 W x 3.125 D x 7 H in.. pipe along X, front toward the camera (-Y), back face on y 0, bottom on z 0",
+   "NOT SOURCED": "edge round 0.094 in. (rendering choice), not modelled: spring bell, union nut, body, strainer cap, bypass, optional gauge, end fittings, pipe centreline 1-1/2 in. above the bottom. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-valvemixing": {
+  "builder": "d3233_site",
+  "name": "Thermostatic mixing valve, 3/4 in., generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 5.9375,
+    "d": 3.3125,
+    "h": 8.9375
+   },
+   "envelope_text": "5.9375 W x 3.3125 D x 8.9375 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Symmons",
+    "cat": "TempControl 7-200",
+    "desc": "Lead free thermostatic mixing valve, 3/4 in. inlets and outlet, integral check stops",
+    "urls": [
+     "https://d1gwoui0vzuwqz.cloudfront.net/userfiles/documents/product/s/sym7-200_specsheet.pdf"
+    ],
+    "file": "specs/symmons_7-200_ZV-1146_revG_2017-12.pdf",
+    "note": "Symmons specification submittal ZV-1146 REV G 121817, distributor CDN copy of the maker document, checked to be a PDF (2 pages), dimensions on page 2. Watts LFMMV (ES-LFMMV 2417) was checked first and gives no front to back depth"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       5.9375,
+       3.3125,
+       8.9375
+      ],
+      "loc": [
+       0.0,
+       -1.65625,
+       4.46875
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.099
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Page 2: D 5-15/16 in. (150) overall width hot to cold (view along the stem), C 8-15/16 in. (226) overall height outlet top to adjusting stem end (front view), F 3-5/16 in. (84) overall depth = E 2 in. plus G 1-5/16 in. (side view)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 5.9375 W x 3.3125 D x 8.9375 H in.. front toward the camera (-Y), back face on y 0, bottom (adjusting stem end) on z 0",
+   "NOT SOURCED": "edge round 0.099 in. (rendering choice), not modelled: body, inlet and outlet bosses, thermostat housing, adjusting stem, check stops. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED",
+   "date": "submittal dated 2017-12 (REV G), the newest Symmons sheet found, FLAGGED"
+  }
+ },
+ "22-union": {
+  "builder": "d3233_site",
+  "name": "Dielectric union, 3/4 in. FIP x solder, generic envelope form",
+  "generic": {
+   "form": "cylinder",
+   "envelope": {
+    "dia": 1.625,
+    "len": 2.125
+   },
+   "envelope_text": "1.625 dia x 2.125 in. (axis x)",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Watts",
+    "cat": "LF3001A 3/4 in.",
+    "desc": "Lead free dielectric union, female iron pipe thread to solder, zinc plated steel nut and adapter, brass tailpiece",
+    "urls": [
+     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/12332-source/639254037290000000/es-lf3001a-pdf.pdf"
+    ],
+    "file": "specs/watts_ES-LF3001A_2534.pdf",
+    "note": "Engineering specification ES-LF3001A 2534 (2025), checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "cyls": [
+     {
+      "name": "generic_envelope",
+      "d": 1.625,
+      "len": 2.125,
+      "loc": [
+       0.0,
+       0.0,
+       0.8125
+      ],
+      "axis": "x",
+      "mat": "generic_neutral",
+      "verts": 64,
+      "bevel": 0.049
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "ES-LF3001A table, 3/4 in. row: A 1-5/8 in. (41) diameter (drawing, across the body), B 2-1/8 in. (54) overall length along the axis. Round body, so the generic form is a cylinder",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain cylinder sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 1.625 dia x 2.125 in. (axis x). axis along X (pipe run), resting on z 0",
+   "NOT SOURCED": "edge round 0.049 in. (rendering choice), not modelled: hex nut, knurled adapter, brass solder tailpiece, insulator, gasket. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-ejectorpump": {
+  "builder": "d3233_site",
+  "name": "Submersible sewage ejector pump, 1/2 hp, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 10.9,
+    "d": 7.5,
+    "h": 12.0
+   },
+   "envelope_text": "10.9 W x 7.5 D x 12 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Liberty Pumps",
+    "cat": "LE51A",
+    "desc": "1/2 hp 115 V submersible sewage pump, 2 in. solids, 2 in. NPT discharge, wide-angle float switch, cast iron",
+    "urls": [
+     "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/LE50-60Hz-Series_EN.pdf"
+    ],
+    "file": "specs/liberty_LE50-60Hz_series_R12-2024.pdf",
+    "note": "LE50 series pump specification, page footers R12/2024, checked to be a PDF (8 pages), wide-angle switch dimensional data on page 2"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       10.9,
+       7.5,
+       12.0
+      ],
+      "loc": [
+       0.0,
+       -3.75,
+       6.0
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Page 2 (wide-angle switch series): plan 10.9 in. (27.7 cm) length including the 2 in. discharge flange, 7.5 in. (19.1 cm) motor housing diameter, height 12.0 in. (30.5 cm) overall (end view), 11.5 in. (29.2 cm) to the motor cap, discharge centre 5.9 in. (15 cm)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 10.9 W x 7.5 D x 12 H in.. front toward the camera (-Y), back face on y 0, bottom on z 0",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: volute, legs, motor housing, cap, carry handle, cord, discharge flange, wide-angle float switch (its projection across the 7.5 in. width is not dimensioned). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-backflowp": {
+  "builder": "d3233_site",
+  "name": "Reduced pressure backflow preventer, 3/4 in., generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 12.625,
+    "d": 3.125,
+    "h": 7.375
+   },
+   "envelope_text": "12.625 W x 3.125 D x 7.375 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Apollo (Aalberts)",
+    "cat": "RPLF4A34, part 4ALF204A2F",
+    "desc": "Lead free reduced pressure backflow preventer, 3/4 in., with full port ball valves, top mounted test cocks",
+    "urls": [
+     "https://d2yn8sruhmqjt4.cloudfront.net/userfiles/documents/inriver/original/679641_rplf4a_spec_guide_11.2025.pdf"
+    ],
+    "file": "specs/apollo_RP4A_RPLF4A_SS1381_2025-11.pdf",
+    "note": "Apollo submittal SS1381 11/25, distributor CDN copy of the maker document, checked to be a PDF (2 pages), dimensions on page 2"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       12.625,
+       3.125,
+       7.375
+      ],
+      "loc": [
+       0.0,
+       -1.5625,
+       3.6875
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.094
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Page 2 table, 3/4 in. column: A 12-5/8 in. (321) overall length with ball valves, C 7-3/8 in. (187) overall height = E 3-1/2 in. (89) above plus F 3-7/8 in. (98) below the pipe centreline, D 3-1/8 in. (79) overall width (top view). B 8-1/2 in. is between the ball valves and not used",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 12.625 W x 3.125 D x 7.375 H in.. pipe along X, front toward the camera (-Y), back face on y 0, bottom on z 0",
+   "NOT SOURCED": "edge round 0.094 in. (rendering choice), not modelled: check modules, relief valve, test cocks, ball valves and handles, pipe centreline 3-7/8 in. above the bottom. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-wc": {
+  "builder": "d3233_site",
+  "name": "Water closet, two-piece floor mount elongated, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 18.0625,
+    "d": 29.5625,
+    "h": 30.375
+   },
+   "envelope_text": "18.0625 W x 29.5625 D x 30.375 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Kohler",
+    "cat": "K-78279 Highline Arc",
+    "desc": "The Complete Solution two-piece elongated toilet, 1.28 gpf, 12 in. rough-in, Comfort Height",
+    "urls": [
+     "https://techcomm.kohler.com/techcomm/pdf/K-78279_spec_US-CA_Kohler_en.pdf"
+    ],
+    "file": "specs/kohler_K-78279_highline_arc_spec_US-CA_2026-10-19.pdf",
+    "note": "Kohler specification sheet US-CA dated 10-19-2026, checked to be a PDF (3 pages), not marked discontinued, drawing on page 3. Replaces the discontinued K-3999 Highline"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       18.0625,
+       29.5625,
+       30.375
+      ],
+      "loc": [
+       0.0,
+       -15.59375,
+       15.1875
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "Page 3: overall width 18-1/16 in. (459) at the tank (front view), overall depth tank back to bowl front 29-9/16 in. (751) (side view), tank back 13/16 in. (21) off the finished wall, overall height 30-3/8 in. (772), seat height 16-1/2 in. (419), 12 in. (305) rough-in",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 18.0625 W x 29.5625 D x 30.375 H in.. front toward the camera (-Y), back face 13/16 in. off the wall plane y 0 (tank set-off published), up +Z, bottom on z 0",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: vitreous china bowl, tank, lid, seat, trip lever, trapway, supply. colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
+ },
+ "22-fs": {
+  "builder": "d3233_site",
+  "name": "Floor sink, 12 in. square x 6 in. deep, generic envelope form",
+  "generic": {
+   "form": "box",
+   "envelope": {
+    "w": 12.0,
+    "d": 12.0,
+    "h": 8.375
+   },
+   "envelope_text": "12 W x 12 D x 8.375 H in.",
+   "label": "GENERIC FORM",
+   "basis": "overall envelope published by the maker, shape not published or not buildable",
+   "task": "held-items maker swap 2026-12-09"
+  },
+  "products": [
+   {
+    "mfr": "Watts",
+    "cat": "FS-730",
+    "desc": "12 in. square x 6 in. deep sanitary floor sink, acid resistant porcelain enamel interior, loose set enamelled cast iron grate, dome bottom strainer, no hub outlet",
+    "urls": [
+     "https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/17888-source/639110975990000000/es-wd-fs-730.pdf"
+    ],
+    "file": "specs/watts_ES-WD-FS-730_2612.pdf",
+    "note": "Engineering specification ES-WD-FS-730 2612 (2026), checked to be a PDF (1 page)"
+   }
+  ],
+  "dims": {
+   "site": {
+    "boxes": [
+     {
+      "name": "generic_envelope",
+      "size": [
+       12.0,
+       12.0,
+       8.375
+      ],
+      "loc": [
+       0.0,
+       -6.0,
+       4.1875
+      ],
+      "mat": "generic_neutral",
+      "bevel": 0.12
+     }
+    ]
+   }
+  },
+  "materials": {
+   "generic_neutral": {
+    "rgb": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "rough": 0.45,
+    "metal": 0.0,
+    "finish": "plastic"
+   }
+  },
+  "dim_sources": {
+   "read": "ES-WD-FS-730 drawing: top 12 in. (305) square, overall height 8-3/8 in. (213) rim top to outlet end, body depth 6-1/4 in. (159), inner 9 in. (229) square, 14-7/16 in. only with the optional -F flange (not used)",
+   "generic": "Gabriel 2026-12-08 09:17: the 3D can be generic. The maker publishes only an overall envelope for this shape, so the symbol is one plain box sized exactly to that envelope, labelled generic (spec key generic, render metadata note GENERIC FORM), no product shape implied. Envelope 12 W x 12 D x 8.375 H in.. front toward the camera (-Y), back face on y 0, bottom (outlet end) on z 0, shown above the floor",
+   "NOT SOURCED": "edge round 0.12 in. (rendering choice), not modelled: tapered enamelled body, grate, dome strainer, no hub outlet (the box fills the whole 12 in. square over the full 8-3/8 in. height). colour: library neutral studio material generic_neutral (rgb 0.5 0.5 0.5, roughness 0.45, plastic finish, the same values as the library's neutral grey placeholder housing in 25-actuator), not a product colour, FLAGGED"
+  }
  }
 }
