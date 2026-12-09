@@ -470,8 +470,8 @@
    "files": [
     {
      "path": "svg/26/symbols.json",
-     "bytes": 415684,
-     "sha256": "43da54f2262b2b476b119ae95533a938e597d7cc02b00219b4bf239f9493a91a"
+     "bytes": 437587,
+     "sha256": "4eb401bc8bf6d16852582d62c68d25bd5280d702ad1b7ea5fb588230127a09a8"
     }
    ]
   },
@@ -484,8 +484,8 @@
    "files": [
     {
      "path": "svg/27/symbols.json",
-     "bytes": 118319,
-     "sha256": "0630ea2f60146f8ddb2ed3989249e78aac59c80f728258c88e6624c14b2dfded"
+     "bytes": 123488,
+     "sha256": "10b2758288b6eea2c91442934047c864a88ece922dbb424297b5f7dec86a7f83"
     }
    ]
   },
