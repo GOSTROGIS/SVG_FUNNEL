@@ -141,6 +141,12 @@ def main():
                 "note": "products[].file names a copy kept by the render pipeline, not a file of this repository.",
             },
         })
+        # A generic form is a plain envelope built from the maker's overall size, not the product's shape.
+        # Its record is copied as the specs give it, so the catalogue and the site can say so on the render.
+        if spec.get("generic"):
+            sym["render"]["generic"] = spec["generic"]
+        else:
+            sym["render"].pop("generic", None)
         done.append(key)
     save_catalog(cat)
     print("renders imported: %d (%s)" % (len(done), ", ".join(done)))
