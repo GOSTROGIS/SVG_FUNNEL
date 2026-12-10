@@ -4,7 +4,7 @@ Usage (system python3, run from anywhere):
   python3 -I /tmp/symbols-pilot/src/batch.py                 # render every manifest item whose status is "ready"
   python3 -I /tmp/symbols-pilot/src/batch.py --only 26-recep,26-gfci
   python3 -I /tmp/symbols-pilot/src/batch.py --limit 2       # stop after two items (fits a 10-minute foreground call)
-  python3 -I /tmp/symbols-pilot/src/batch.py --force 26-recep # re-render one item from scratch
+  python3 -I /tmp/symbols-pilot/src/batch.py --force 26-recep # re-render one item from scratch (old files moved to renders/_superseded/)
   python3 -I /tmp/symbols-pilot/src/batch.py --status        # print the manifest summary and exit
 
 Manifest: src/manifest.json, one entry per symbol: id, name, class, product (manufacturer + catalogue numbers),
@@ -14,18 +14,40 @@ outputs and timings. Statuses are changed by hand or by this script only.
 Resumability: every step writes to a .part file and renames it, the manifest is rewritten atomically after each
 step, the still and the turntable are separate steps, and turntable frames already on disk are not re-rendered.
 Kill the process at any moment and run it again: finished files are kept, the next item continues where it stopped.
+Requeue (manifest-add.json, status ready + requeue): a done item whose specs.json entry is unchanged (spec_hash) is
+skipped; a changed one has its old outputs moved to renders/_superseded/<id>-<time>/ and is drawn again.
 A lock file (renders/.lock with the pid) keeps a second runner (and a second Blender) from starting.
 Outputs (renders/, lowercase kebab-case): <id>.png 1024 px RGBA master (transparent, contact shadow in alpha), <id>-240.webp,
 <id>-hero.png 1024 px opaque hero on the dark studio sweep (with floor reflection), <id>-hero-960.webp, <id>-turn.webp (24 eased frames, 320 px).
 Per-item timings go to renders/batch_log.jsonl.
 """
-import json, os, subprocess, sys, time
+import hashlib, json, os, shutil, subprocess, sys, time
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SRC = f"{ROOT}/src"; OUT = f"{ROOT}/renders"; FR = f"{OUT}/_frames"
 BLENDER = os.environ.get("SVG_KIT_BLENDER") or f"{ROOT}/blender-5.3.0-linux-x64/blender"
 MAN = f"{SRC}/manifest.json"; LOG = f"{OUT}/batch_log.jsonl"; LOCK = f"{OUT}/.lock"
 N_FRAMES = 24
+SUFFIXES = (".png", "-240.webp", "-hero.png", "-hero-960.webp", "-turn.webp")
+SUPERSEDED = f"{OUT}/_superseded"
+
+def spec_hashes():
+    """Fingerprint of each item's own specs.json entry. A render records the fingerprint it was made from, so a
+    requeue with the same entry is skipped and a requeue with a changed entry is drawn again."""
+    try: s = json.load(open(f"{SRC}/specs.json", encoding="utf-8"))
+    except (OSError, ValueError): return {}
+    return {k: hashlib.sha256(json.dumps(v, sort_keys=True).encode("utf-8")).hexdigest()[:16] for k, v in s.items() if not k.startswith("_")}
+
+def supersede(key):
+    """Move an item's finished outputs and any turntable frames aside to renders/_superseded/<key>-<time>/,
+    so the next pass draws it from scratch. Nothing is deleted: the old files stay there until a person removes them."""
+    names = [f"{OUT}/{key}{s}" for s in SUFFIXES] + [f"{FR}/{key}-f{i:02d}.png" for i in range(N_FRAMES)]
+    names = [n for n in names if os.path.exists(n)]
+    if not names: return 0
+    dest = f"{SUPERSEDED}/{key}-{time.strftime('%Y%m%d-%H%M%S')}"; os.makedirs(dest, exist_ok=True)
+    for n in names: shutil.move(n, os.path.join(dest, os.path.basename(n)))
+    log({"id": key, "step": "superseded", "files": len(names), "to": os.path.relpath(dest, ROOT), "t": time.time()})
+    return len(names)
 
 def load(): return json.load(open(MAN, encoding="utf-8"))
 def save(m, key=None):
@@ -96,6 +118,8 @@ def render_item(key, it, m):
         log({"id": key, "step": "turn", "s": tm["turn_s"], "t": time.time()})
     it["outputs"] = {k: os.path.relpath(v, ROOT) for k, v in o.items()}
     it["bytes"] = {k: os.path.getsize(v) for k, v in o.items()}
+    h = spec_hashes().get(key)
+    if h: it["spec_hash"] = h
     it["status"] = "done"; it["rendered"] = time.strftime("%Y-%m-%d %H:%M:%S"); save(m, key)
     log({"id": key, "step": "done", "still_s": tm.get("still_s"), "hero_s": tm.get("hero_s"), "turn_s": tm.get("turn_s"), "t": time.time()})
 
@@ -115,9 +139,16 @@ def main(a):
             q = json.load(open(add, encoding="utf-8")).get("items", {}); m = load(); n_add = 0
             stamp = os.path.getmtime(add)
             if m.get("_add_mtime") == stamp: q = {}   # this queue file was merged already: a requeue must not repeat every pass
+            hashes = spec_hashes() if q else {}
             for k, it in q.items():
                 cur = m["items"].get(k)
-                if cur is None or (cur.get("status") == "todo" and it.get("status") in ("ready", "done")) or (it.get("status") == "ready" and it.get("requeue")):
+                if it.get("status") == "ready" and it.get("requeue") and cur and cur.get("status") == "done":
+                    if cur.get("spec_hash") and cur.get("spec_hash") == hashes.get(k):
+                        print("unchanged", k, flush=True); continue      # same specs.json entry as the finished render
+                    moved = supersede(k)
+                    if moved: print("superseded", k, moved, "file(s)", flush=True)
+                    m["items"][k] = it; n_add += 1
+                elif cur is None or (cur.get("status") == "todo" and it.get("status") in ("ready", "done")) or (it.get("status") == "ready" and it.get("requeue")):
                     m["items"][k] = it; n_add += 1
             if q: m["_add_mtime"] = stamp; save(m)
             if n_add: print("queued", n_add, flush=True)
@@ -126,9 +157,7 @@ def main(a):
         force = a[a.index("--force") + 1].split(",") if "--force" in a else []
         limit = int(a[a.index("--limit") + 1]) if "--limit" in a else 10**6
         for k in force:
-            for suf in (".png", "-240.webp", "-hero.png", "-hero-960.webp", "-turn.webp"):
-                f = f"{OUT}/{k}{suf}"
-                if os.path.exists(f): os.remove(f)
+            supersede(k)
             m["items"][k]["status"] = "ready"; m["items"][k].pop("times", None)
         save(m); n = 0
         for k in list(m["items"]):
