@@ -47,11 +47,16 @@ Nothing in this repository is typed from memory or guessed.
 - Every render carries a `source`: the products it depicts (manufacturer, catalogue number, description,
   URLs of the product page and the drawing or datasheet), and `dimSources`, the render pipeline's own
   line for every value group. `values` sorts those lines by what each says about itself: `read` (printed
-  on a document), `measured` (scaled from a drawing), `notSourced` (a rendering choice), `other`. A line
-  is never reworded.
+  on a document), `measured` (scaled from a drawing), `approximate` (estimated where no source gives the
+  value), `notSourced` (a rendering choice), `other`. A line is never reworded.
+- A render built on one or more approximate values carries `render.approximate`: which values were
+  estimated and from what, as the specs give it. Approximate is allowed (Gabriel, 2026-12-10) only when
+  the record says so: an import whose `dimSources` hold an approximate line without that record is refused.
+  A render built only from a maker's overall envelope carries `render.generic` the same way.
 - Pixel sizes, frame counts and frame durations in the catalogue are read from the files.
 - A render with no product URL or no `dimSources` fails the check and SlipCurve refuses it.
-- If a value cannot be sourced, say so in `dimSources` under NOT SOURCED. Do not fill it in.
+- If a value cannot be sourced, say so in `dimSources` under NOT SOURCED, or estimate it and mark it
+  APPROXIMATE with what the estimate rests on. Never leave an estimate unmarked.
 
 ## How symbols flow into SlipCurve
 

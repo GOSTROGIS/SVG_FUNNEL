@@ -36,11 +36,14 @@ STILL_QUALITY, STILL_METHOD = 90, 6
 def split_sources(dim_sources):
     """Sort the pipeline's dim_sources lines by what they say about themselves. Nothing is reworded:
     a line that starts with "read" is read, "measured" is measured, a key naming NOT SOURCED is not sourced,
-    and anything else is kept under other, verbatim."""
-    out = {"read": [], "measured": [], "notSourced": [], "other": []}
+    a key naming APPROXIMATE or a line that starts with "approximate" is approximate (a value estimated where no
+    source gives it), and anything else is kept under other, verbatim."""
+    out = {"read": [], "measured": [], "approximate": [], "notSourced": [], "other": []}
     for what, note in dim_sources.items():
         n = str(note).strip().lower()
-        if "not sourced" in what.lower():
+        if "approximate" in what.lower() or n.startswith("approximate"):
+            out["approximate"].append({"what": what, "note": note})
+        elif "not sourced" in what.lower():
             out["notSourced"].append({"what": what, "note": note})
         elif n.startswith("read"):
             out["read"].append({"what": what, "note": note})
@@ -147,6 +150,15 @@ def main():
             sym["render"]["generic"] = spec["generic"]
         else:
             sym["render"].pop("generic", None)
+        # An approximate render has one or more values estimated where no source gives them (Gabriel 2026-12-10:
+        # approximate is fine when the metadata says so). The specs' approximate record is copied as given, and a
+        # render whose dim_sources hold an approximate line without one is refused, so the flag is never lost.
+        if spec.get("approximate"):
+            sym["render"]["approximate"] = spec["approximate"]
+        elif split_sources(spec["dim_sources"])["approximate"]:
+            sys.exit("%s: dim_sources hold approximate values but the specs give no approximate record" % key)
+        else:
+            sym["render"].pop("approximate", None)
         done.append(key)
     save_catalog(cat)
     print("renders imported: %d (%s)" % (len(done), ", ".join(done)))
