@@ -16,11 +16,11 @@
  },
  "importedFrom": {
   "repository": "GOSTROGIS/SLIPCURVE",
-  "commit": "4669d7d0737ca443a65e5142f2384d5ae9806498",
-  "packsCommit": "9535cabd6e25c2e9954c9a29b446203588a1257f",
+  "commit": "8d50894f144fc8348000fd01b6a67cb65b9e1eb5",
+  "packsCommit": "b00f8fa2125363ce7a16d771516b176ec2f69c9e",
   "packs": "engine/symbols/div*.js",
   "generator": "tools/symbolgen.mjs",
-  "importedAt": "2026-12-07T19:09:06+00:00"
+  "importedAt": "2026-12-11T10:00:20+00:00"
  },
  "licence": {
   "art": "No licence note came with the SVG artwork. The packs name their source as the owner's kit (tools/symbolkit, 2026-09-07), and each symbol keeps its artSrc record from the pack.",
@@ -464,14 +464,14 @@
   "26": {
    "title": "Electrical",
    "folder": "svg/26",
-   "count": 161,
+   "count": 164,
    "pack": "engine/symbols/div26.js",
    "packSource": "tools/symbolkit (owner kit 2026-09-07)",
    "files": [
     {
      "path": "svg/26/symbols.json",
-     "bytes": 589099,
-     "sha256": "a71363b24c7a1d10dbfa33e862628cc5d9c99f157339e3005a15e8a17ecf9c55"
+     "bytes": 604538,
+     "sha256": "366a60bb145d9b319ea3765a694deee59dec0080347bf6dd025ad5ea72a4efe7"
     }
    ]
   },
